@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout rime-hakka
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -27,10 +27,10 @@ jobs:
       - name: Validate YAML, H++ syllables, algebra traps, Traditional-only & rankings
         run: python3 scripts/validate_rime.py
 
-      - name: Install librime-bin & rime-data-luna-pinyin
+      - name: Install librime-bin, rime-prelude & rime-data-luna-pinyin
         run: |
           sudo apt-get update
-          sudo apt-get install -y librime-bin rime-data-luna-pinyin rime-data-prelude
+          sudo apt-get install -y librime-bin rime-prelude rime-data-luna-pinyin
 
       - name: Compile all 10 Hakka schemas with rime_deployer
         run: |
@@ -51,6 +51,8 @@ jobs:
               - schema: hakka_danshui
           EOF
           rime_deployer --build /tmp/rime-test-user /usr/share/rime-data /tmp/rime-test-user/build
+          ls -lh /tmp/rime-test-user/build/
+          test -s "/tmp/rime-test-user/build/luna_pinyin.table.bin"
           for sid in hakka_huiyang hakka_meixian hakka_changting hakka_xingning hakka_wuhua hakka_dabu hakka_baoan hakka_hk hakka_huidong hakka_danshui; do
             test -s "/tmp/rime-test-user/build/${sid}.schema.yaml"
             test -s "/tmp/rime-test-user/build/${sid}.prism.bin"
