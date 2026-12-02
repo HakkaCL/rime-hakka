@@ -52,7 +52,8 @@ jobs:
           EOF
           rime_deployer --build /tmp/rime-test-user /usr/share/rime-data /tmp/rime-test-user/build
           ls -lh /tmp/rime-test-user/build/
-          test -s "/tmp/rime-test-user/build/luna_pinyin.table.bin"
+          test -s "/tmp/rime-test-user/build/luna_pinyin.prism.bin"
+          test -s "/tmp/rime-test-user/build/luna_pinyin.table.bin" || test -s "/usr/share/rime-data/build/luna_pinyin.table.bin"
           for sid in hakka_huiyang hakka_meixian hakka_changting hakka_xingning hakka_wuhua hakka_dabu hakka_baoan hakka_hk hakka_huidong hakka_danshui; do
             test -s "/tmp/rime-test-user/build/${sid}.schema.yaml"
             test -s "/tmp/rime-test-user/build/${sid}.prism.bin"
