@@ -1,0 +1,16 @@
+# 複製或合併至 Rime 用戶目錄下的 `default.custom.yaml`，重新部署即可啟用。
+# 若只需要個別腔調，保留對應 `- schema:` 行並刪除其餘行即可。
+
+patch:
+  schema_list:
+    - schema: hakka_huiyang     # 客家話·標準惠陽腔（預設推薦）
+    - schema: hakka_meixian     # 客家話·梅縣腔
+    - schema: hakka_changting   # 客家話·長汀腔（五調）
+    - schema: hakka_xingning    # 客家話·興寧腔
+    - schema: hakka_wuhua       # 客家話·五華腔
+    - schema: hakka_dabu        # 客家話·大埔百侯腔
+    - schema: hakka_baoan       # 客家話·深圳寶安腔
+    - schema: hakka_hk          # 客家話·香港新界腔
+    # 以下為收詞精簡之地方土語方案（安裝 recipes/all 或對應單腔後取消註釋）：
+    # - schema: hakka_huidong   # 客家話·惠東大嶺腔
+    # - schema: hakka_danshui   # 客家話·惠陽淡水腔

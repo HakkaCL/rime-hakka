@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate schemas, dictionaries & librime build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout rime-hakka
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python validation dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install pyyaml PyHakka
+
+      - name: Validate YAML, H++ syllables, algebra traps, Traditional-only & rankings
+        run: python3 scripts/validate_rime.py
+
+      - name: Install librime-bin & rime-data-luna-pinyin
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librime-bin rime-data-luna-pinyin rime-data-prelude
+
+      - name: Compile all 10 Hakka schemas with rime_deployer
+        run: |
+          mkdir -p /tmp/rime-test-user
+          cp hakka_*.schema.yaml hakka_*.dict.yaml /tmp/rime-test-user/
+          cat > /tmp/rime-test-user/default.custom.yaml <<'EOF'
+          patch:
+            schema_list:
+              - schema: hakka_huiyang
+              - schema: hakka_meixian
+              - schema: hakka_changting
+              - schema: hakka_xingning
+              - schema: hakka_wuhua
+              - schema: hakka_dabu
+              - schema: hakka_baoan
+              - schema: hakka_hk
+              - schema: hakka_huidong
+              - schema: hakka_danshui
+          EOF
+          rime_deployer --build /tmp/rime-test-user /usr/share/rime-data /tmp/rime-test-user/build
+          for sid in hakka_huiyang hakka_meixian hakka_changting hakka_xingning hakka_wuhua hakka_dabu hakka_baoan hakka_hk hakka_huidong hakka_danshui; do
+            test -s "/tmp/rime-test-user/build/${sid}.schema.yaml"
+            test -s "/tmp/rime-test-user/build/${sid}.prism.bin"
+            test -s "/tmp/rime-test-user/build/${sid}.table.bin"
+            test -s "/tmp/rime-test-user/build/${sid}.reverse.bin"
+            echo "[librime OK] ${sid}"
+          done

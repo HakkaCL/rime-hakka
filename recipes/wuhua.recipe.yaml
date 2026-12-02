@@ -1,0 +1,10 @@
+# encoding: utf-8
+---
+recipe:
+  Rx: recipes/wuhua
+  args:
+  description: >-
+    客家話·五華腔 Rime 輸入方案（全繁體、H++ 1–8 調、支援普通話反查）
+install_files: >-
+  hakka_wuhua.schema.yaml
+  hakka_wuhua.dict.yaml

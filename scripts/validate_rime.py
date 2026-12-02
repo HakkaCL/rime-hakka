@@ -1,0 +1,336 @@
+#!/usr/bin/env python3
+"""Comprehensive QA & regression validator for HakkaCL/rime-hakka.
+
+Validates:
+  1. YAML syntax & required Rime schema fields (dependencies, reverse_lookup,
+     no `simplifier`, H++ 1-8 alphabet, `iiu -> iu` ordering).
+  2. `.dict.yaml` structural integrity: 3 TAB columns, zero duplicate `(text, code)`,
+     zero glottal `'` in codes, zero `□`/`……` placeholders, strictly Traditional
+     character audit (zero mainland simplified-only leaks).
+  3. Phonological validity of every unique syllable via `pyhakka.validate_syllable`
+     (when `pyhakka` is installed).
+  4. Full Rime `Projection::Apply` algebra simulation on every unique syllable:
+     - 0 invalid `-nk` keys (`ng` protection)
+     - 0 invalid `w1/w3/w5` keys from Dabu syllabic `v`
+     - `iiu1` -> `iu1` & `iu` (compatible) while `iiu1` != `yu1`
+     - `ib7` -> `yip7` (`zero_initial` before `coda`)
+     - Meixian `ziib7` -> `zep7` AND `zii1` -> `zi1` WITHOUT leaking into `ji1`
+     - Xingning/Dabu `rhii` -> `ri`
+  5. Linguistic ranking assertions (Top-1/Top-3 native Hakka priority & Viterbi
+     phrase cohesion checks).
+  6. Plum `recipe.yaml` and `recipes/*.recipe.yaml` file existence verification.
+"""
+
+from __future__ import annotations
+
+import argparse
+import math
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+# Unambiguous mainland-only simplified characters (excluding classical Traditional
+# homographs with independent Kangxi/Guangyun readings like 种 cung1 and 机 gi1).
+STRICT_SIMP_ONLY: frozenset[str] = frozenset(
+    "国华语东车马风龙门见贝长鸟鱼们这为发时会对说经过来进还没样点关开头实现问题学义电场动产务应当该认识书记写读话请让给无"
+)
+
+
+def parse_rime_rule(rule: str) -> tuple[str, str, str]:
+    """Parse a Rime algebra rule `op/pattern/replacement/` into Python regex."""
+    m = re.match(r"^(xform|derive|abbrev|erase)/(.*)/(.*)/$", rule)
+    if not m:
+        raise ValueError(f"Unsupported Rime algebra rule syntax: {rule!r}")
+    op, pat, repl = m.groups()
+    # Convert Perl $1/$2 backrefs to Python \1/\2
+    py_repl = re.sub(r"\$(\d+)", r"\\\1", repl)
+    return op, pat, py_repl
+
+
+def simulate_algebra(syllables: set[str], algebra: list[str]) -> dict[str, set[str]]:
+    """Simulate Rime `Projection::Apply` sequentially on each syllable."""
+    compiled = [(op, re.compile(pat), repl) for op, pat, repl in (parse_rime_rule(r) for r in algebra)]
+    out: dict[str, set[str]] = {}
+    for syl in syllables:
+        keys: set[str] = {syl}
+        for op, regex, repl in compiled:
+            next_keys = set(keys) if op in ("derive", "abbrev") else set()
+            for k in keys:
+                if op == "erase":
+                    if not regex.search(k):
+                        next_keys.add(k)
+                else:
+                    if regex.search(k):
+                        nk = regex.sub(repl, k)
+                        if nk:
+                            next_keys.add(nk)
+                    elif op == "xform":
+                        next_keys.add(k)
+            keys = next_keys
+        out[syl] = keys
+    return out
+
+
+def load_dict_entries(dict_path: Path) -> tuple[dict[str, Any], list[tuple[str, str, int]]]:
+    text = dict_path.read_text(encoding="utf-8")
+    m = re.search(r"^---\n(.*?)\n\.\.\.\n", text, flags=re.S | re.M)
+    if not m:
+        raise ValueError(f"{dict_path.name}: missing YAML frontmatter `--- ...`")
+    meta = yaml.safe_load(m.group(1))
+    body = text[m.end() :]
+    entries: list[tuple[str, str, int]] = []
+    for lineno, line in enumerate(body.splitlines(), start=1):
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) != 3:
+            raise ValueError(f"{dict_path.name} body line {lineno}: expected 3 TAB fields, got {len(parts)}: {line!r}")
+        word, code, w_str = parts
+        w = int(w_str)
+        if not (1 <= w <= 10_000_000):
+            raise ValueError(f"{dict_path.name} body line {lineno}: weight out of range: {w}")
+        entries.append((word, code, w))
+    return meta, entries
+
+
+def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
+    errors: list[str] = []
+    cfg = yaml.safe_load((repo_root / "presets/dialects.yaml").read_text(encoding="utf-8"))
+    dialects: list[dict[str, Any]] = cfg["dialects"]
+
+    pyhakka_mod = None
+    if check_pyhakka:
+        try:
+            import pyhakka  # type: ignore[import-not-found]
+            pyhakka_mod = pyhakka
+        except ImportError:
+            pyhakka_mod = None
+
+    for d in dialects:
+        sid = d["id"]
+        slug = d["slug"]
+        schema_path = repo_root / f"{sid}.schema.yaml"
+        dict_path = repo_root / f"{sid}.dict.yaml"
+
+        if not schema_path.exists():
+            errors.append(f"Missing schema: {schema_path.name}")
+            continue
+        if not dict_path.exists():
+            errors.append(f"Missing dict: {dict_path.name}")
+            continue
+
+        schema = yaml.safe_load(schema_path.read_text(encoding="utf-8"))
+
+        # 1. Schema structural checks
+        if schema.get("schema", {}).get("schema_id") != sid:
+            errors.append(f"{sid}: schema_id mismatch")
+        deps = schema.get("schema", {}).get("dependencies", [])
+        if "luna_pinyin" not in deps:
+            errors.append(f"{sid}: missing luna_pinyin dependency for reverse lookup")
+        if schema.get("reverse_lookup", {}).get("dictionary") != "luna_pinyin":
+            errors.append(f"{sid}: reverse_lookup must use luna_pinyin")
+        if "simplifier" in schema or any(
+            f == "simplifier" for f in schema.get("engine", {}).get("filters", [])
+        ):
+            errors.append(f"{sid}: simplifier found — repo must stay strictly Traditional")
+
+        alphabet = str(schema.get("speller", {}).get("alphabet", ""))
+        if alphabet != "zyxwvutsrqponmlkjihgfedcba":
+            errors.append(f"{sid}: speller.alphabet must be pure a-z (keep 1-9 for selection), got {alphabet!r}")
+
+        algebra: list[str] = schema.get("speller", {}).get("algebra", [])
+        if "xform/[0-8]$//" not in algebra:
+            errors.append(f"{sid}: missing toneless rule `xform/[0-8]$//`")
+
+        # 2. Dict structural checks
+        meta, entries = load_dict_entries(dict_path)
+        if meta.get("name") != sid:
+            errors.append(f"{sid}: dict name mismatch: {meta.get('name')}")
+        if meta.get("use_preset_vocabulary") is not False:
+            errors.append(f"{sid}: use_preset_vocabulary must be false")
+        if meta.get("sort") != "by_weight":
+            errors.append(f"{sid}: dict sort must be by_weight")
+
+        seen_pairs: set[tuple[str, str]] = set()
+        unique_syls: set[str] = set()
+        by_code: dict[str, list[tuple[str, int]]] = defaultdict(list)
+        by_toneless: dict[str, list[tuple[str, str, int]]] = defaultdict(list)
+        total_w = 0
+
+        for word, code, w in entries:
+            total_w += w
+            if (word, code) in seen_pairs:
+                errors.append(f"{sid}: duplicate entry ({word}, {code})")
+            seen_pairs.add((word, code))
+            if "'" in code:
+                errors.append(f"{sid}: raw glottal `'` leaked into dict code: {word}\t{code}")
+            if "□" in word or "…" in word:
+                errors.append(f"{sid}: placeholder char leaked into dict word: {word}")
+            bad_simp = [c for c in word if c in STRICT_SIMP_ONLY]
+            if bad_simp:
+                errors.append(f"{sid}: mainland simplified char(s) {bad_simp} in {word!r}")
+            for syl in code.split():
+                unique_syls.add(syl)
+                if not re.fullmatch(r"[a-z]+[0-8]", syl):
+                    errors.append(f"{sid}: malformed syllable {syl!r} in {word!r}")
+            by_code[code].append((word, w))
+            by_toneless[re.sub(r"[0-8]", "", code)].append((word, code, w))
+
+        # 3. PyHakka phonological validation
+        if pyhakka_mod is not None:
+            invalid_syls = []
+            for syl in sorted(unique_syls):
+                raw_syl = ("'iu" + syl[3:]) if syl.startswith("iiu") else syl
+                vr = pyhakka_mod.validate_syllable(
+                    raw_syl, scheme=pyhakka_mod.DEFAULT_SCHEME, dialect=slug
+                )
+                if not vr.valid:
+                    invalid_syls.append((syl, vr.errors))
+            if invalid_syls:
+                errors.append(f"{sid}: pyhakka invalid syllables: {invalid_syls[:5]}")
+
+        # 4. Algebra simulation & regression assertions
+        derived = simulate_algebra(unique_syls, algebra)
+        digit_leaks = [
+            (s, k)
+            for s, ks in derived.items()
+            for k in ks
+            if re.search(r"\d", k)
+        ]
+        if digit_leaks:
+            errors.append(f"{sid}: unconverted tone digits in derived keys: {digit_leaks[:5]}")
+
+        bad_nk = [
+            (s, k)
+            for s, ks in derived.items()
+            for k in ks
+            if re.search(r"nk$", k)
+        ]
+        if bad_nk:
+            errors.append(f"{sid}: CRITICAL ng->nk corruption: {bad_nk[:5]}")
+
+        if slug == "dabu-baihou":
+            bad_w = [
+                (s, k)
+                for s in ("v1", "v3", "v5")
+                if s in derived
+                for k in derived[s]
+                if k.startswith("w")
+            ]
+            if bad_w:
+                errors.append(f"{sid}: syllabic v corrupted to w: {bad_w}")
+
+        if d["features"].get("has_iiu"):
+            for iiu_syl in ("iiu1", "iiu3", "iiu5"):
+                if iiu_syl in derived:
+                    ks = derived[iiu_syl]
+                    if "iiu" not in ks:
+                        errors.append(f"{sid}: canonical iiu lost for {iiu_syl}: {ks}")
+                    if "iu" not in ks:
+                        errors.append(f"{sid}: {iiu_syl} failed to derive iu: {ks}")
+                    if "yu" in ks:
+                        errors.append(f"{sid}: order bug — {iiu_syl} leaked into yu: {ks}")
+
+        if slug == "huiyang" and "id7" in derived:
+            if not {"id", "yid", "yit", "it"}.issubset(derived["id7"]):
+                errors.append(f"{sid}: zero-initial before coda failed on id7: {derived['id7']}")
+
+        if slug == "meixian":
+            if "ziib7" in derived and not {"ziib", "zeb", "zep", "ziip"}.issubset(derived["ziib7"]):
+                errors.append(f"{sid}: Meixian iib->eb->ep failed on ziib7: {derived['ziib7']}")
+            if "zii1" in derived:
+                if "zi" not in derived["zii1"]:
+                    errors.append(f"{sid}: Meixian zii1 failed to derive zi: {derived['zii1']}")
+                if "ji" in derived["zii1"]:
+                    errors.append(f"{sid}: Meixian order bug — zii1 leaked into ji: {derived['zii1']}")
+            if "zi1" in derived and "ji" not in derived["zi1"]:
+                errors.append(f"{sid}: Meixian zi1 failed to derive ji: {derived['zi1']}")
+
+        if slug in ("xingning", "dabu-baihou"):
+            rhii_syls = [s for s in unique_syls if s.startswith("rhii")]
+            for s in rhii_syls:
+                if "ri" not in derived[s]:
+                    errors.append(f"{sid}: {s} failed to derive ri: {derived[s]}")
+
+        # 5. Native Hakka ranking sanity checks
+        for tl_k in by_toneless:
+            by_toneless[tl_k].sort(key=lambda x: -x[2])
+
+        if by_toneless.get("ngai"):
+            top_ngai = by_toneless["ngai"][0][0]
+            if top_ngai != "𠊎":
+                errors.append(f"{sid}: expected `𠊎` #1 for `ngai`, got {top_ngai!r}")
+
+        if sid == "hakka_huiyang":
+            checks = [("he", "係"), ("m", "唔"), ("gi", "佢"), ("sid", "食"), ("ngin", "人")]
+            for q, exp in checks:
+                got = by_toneless[q][0][0]
+                if got != exp:
+                    errors.append(f"{sid}: expected {exp!r} #1 for {q!r}, got {got!r}")
+            # Viterbi phrase check on 食飯 and 日頭
+            for phrase, pcode in (("食飯", "sid8 fan5"), ("日頭", "ngid7 teu2"), ("唔係", "m1 he5")):
+                pw = next((w for t, w in by_code.get(pcode, []) if t == phrase), 0)
+                cws = [
+                    next((w for t, w in by_code.get(sc, []) if t == ch), 0)
+                    for ch, sc in zip(phrase, pcode.split())
+                ]
+                if not (pw and all(cws)):
+                    errors.append(f"{sid}: missing phrase or char for Viterbi check {phrase}")
+                else:
+                    if math.log(pw / total_w) <= sum(math.log(c / total_w) for c in cws):
+                        errors.append(f"{sid}: Viterbi split beat whole phrase for {phrase}")
+
+        print(
+            f"[OK] {sid:16s} | chars+words={len(entries):6,d} | syls={len(unique_syls):4d} | "
+            f"avg_keys={sum(len(v) for v in derived.values()) / max(1, len(derived)):.2f}"
+        )
+
+    # 6. Plum recipe validation (strictly matches rime/plum `scripts/recipe.sh`)
+    recipe_files = [repo_root / "recipe.yaml", *sorted((repo_root / "recipes").glob("*.recipe.yaml"))]
+    for rf in recipe_files:
+        if not rf.exists():
+            errors.append(f"Missing recipe: {rf}")
+            continue
+        raw_txt = rf.read_text(encoding="utf-8")
+        if not re.search(r"^install_files:", raw_txt, flags=re.M):
+            errors.append(f"{rf.name}: `install_files:` must be a top-level (column 0) key for Plum")
+        doc = yaml.safe_load(raw_txt)
+        rx_val = str(doc.get("recipe", {}).get("Rx", ""))
+        if rf.parent.name == "recipes":
+            expected_rx = f"recipes/{rf.name.removesuffix('.recipe.yaml')}"
+            if rx_val != expected_rx:
+                errors.append(f"{rf.name}: Plum Rx mismatch: got {rx_val!r}, expected {expected_rx!r}")
+        install_files = str(doc.get("install_files", "")).split()
+        if not install_files:
+            errors.append(f"{rf.name}: empty install_files")
+        for f in install_files:
+            if not (repo_root / f).exists():
+                errors.append(f"{rf.name}: referenced file does not exist: {f}")
+
+    return errors
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--repo-root", type=Path, default=REPO_ROOT)
+    ap.add_argument("--no-pyhakka", action="store_true", help="Skip pyhakka syllable check")
+    args = ap.parse_args()
+
+    errs = validate_repo(args.repo_root, check_pyhakka=not args.no_pyhakka)
+    if errs:
+        print(f"\nVALIDATION FAILED ({len(errs)} error(s)):", file=sys.stderr)
+        for e in errs:
+            print(f"  - {e}", file=sys.stderr)
+        return 1
+    print("\nALL VALIDATIONS PASSED (0 errors).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

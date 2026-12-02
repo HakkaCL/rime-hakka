@@ -1,0 +1,24 @@
+# encoding: utf-8
+---
+recipe:
+  Rx: HakkaCL/rime-hakka
+  args:
+  description: >-
+    客家話多腔 Rime 輸入方案（含標準惠陽、梅縣、長汀、興寧、五華、大埔百侯、深圳寶安、香港新界八腔；全繁體、H++ 1–8 調、支援普通話反查）
+install_files: >-
+  hakka_huiyang.schema.yaml
+  hakka_huiyang.dict.yaml
+  hakka_meixian.schema.yaml
+  hakka_meixian.dict.yaml
+  hakka_changting.schema.yaml
+  hakka_changting.dict.yaml
+  hakka_xingning.schema.yaml
+  hakka_xingning.dict.yaml
+  hakka_wuhua.schema.yaml
+  hakka_wuhua.dict.yaml
+  hakka_dabu.schema.yaml
+  hakka_dabu.dict.yaml
+  hakka_baoan.schema.yaml
+  hakka_baoan.dict.yaml
+  hakka_hk.schema.yaml
+  hakka_hk.dict.yaml

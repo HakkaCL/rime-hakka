@@ -1,0 +1,10 @@
+# encoding: utf-8
+---
+recipe:
+  Rx: recipes/dabu
+  args:
+  description: >-
+    客家話·大埔百侯腔 Rime 輸入方案（全繁體、H++ 1–8 調、支援普通話反查）
+install_files: >-
+  hakka_dabu.schema.yaml
+  hakka_dabu.dict.yaml

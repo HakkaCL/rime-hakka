@@ -1,0 +1,95 @@
+# Rime schema
+# encoding: utf-8
+
+schema:
+  schema_id: hakka_dabu
+  name: 客家話·大埔百侯腔
+  version: "0.1.0"
+  author:
+    - 客家話計算語言學工作組 HakkaCL <https://github.com/HakkaCL>
+  description: |
+    廣東大埔百侯話（六調 45/224/31/51/21/5，含 ee=[æ] 與成音節 v），採用 H++ 1–8 調，相容 ee→e、zh/ch/sh→z/c/s、rh→r、ii→i 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
+  dependencies:
+    - luna_pinyin
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, 西文 ]
+  - name: full_shape
+    states: [ 半角, 全角 ]
+  - name: ascii_punct
+    states: [ 。，, ．， ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+    - reverse_lookup_translator
+  filters:
+    - uniquifier
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+  algebra:
+    - derive/^([zcs]h?|rh)ii([0-8]?)$/$1i$2/  # 相容舌尖元音 ii 簡寫作 i
+    - derive/ee/e/  # 相容大埔百侯 ee 簡寫作 e
+    - derive/^([zcs])h/$1/  # 相容 zh/ch/sh 簡寫作 z/c/s
+    - derive/^rh/r/  # 相容 rh 簡寫作 r
+    - derive/^i([aeou])/y$1/  # 相容齊齒零聲母 y- 拼寫（如 iu→yu, ia→ya, ien→yen）
+    - derive/^i([bdgmn])/yi$1/  # 相容齊齒零聲母 yi- 拼寫（如 id→yid, in→yin）
+    - derive/^i([0-8]?)$/yi$1/
+    - derive/^u([aeio])/w$1/  # 相容合口零聲母 w- 拼寫（如 ua→wa, ui→wi）
+    - derive/^u([bdgmn])/wu$1/  # 相容合口零聲母 wu- 拼寫（如 un→wun, ud→wud）
+    - derive/^u([0-8]?)$/wu$1/
+    - derive/^v([aeiou])/w$1/  # 相容民間以 w 代 v
+    - derive/b([0-8]?)$/p$1/  # 相容入聲尾 -b/-d/-g 寫作 -p/-t/-k
+    - derive/d([0-8]?)$/t$1/
+    - derive/([aeiou])g([0-8]?)$/$1k$2/
+    - xform/[0-8]$//  # 略去聲調輸入（詞典保留 1–8 調供候選標調與反查，數字鍵 1–9 專用於選詞）
+    - abbrev/^(ng|[zcs]h).+$/$1/  # 雙字母聲母簡拼（ng, zh, ch, sh）
+    - abbrev/^([a-z]).+$/$1/  # 首字母簡拼
+
+translator:
+  dictionary: hakka_dabu
+  spelling_hints: 8
+
+reverse_lookup:
+  dictionary: luna_pinyin
+  prefix: "`"
+  suffix: "'"
+  tips: 〔普通話反查〕
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([nl])ue/$1üe/
+    - xform/([jqxy])v/$1u/
+  comment_format:
+    - xform/^/[/
+    - xform/$/]/
+
+punctuator:
+  import_preset: default
+
+key_binder:
+  import_preset: default
+
+recognizer:
+  import_preset: default
+  patterns:
+    reverse_lookup: "^`[a-z']*'?$"
