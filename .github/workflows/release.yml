@@ -32,26 +32,19 @@ jobs:
           pip install pyyaml PyHakka
           python3 scripts/validate_rime.py
 
-      - name: Package bundles (main 8, full 10, and per-dialect zips)
+      - name: Package bundles (default Huiyang, full archive, and per-dialect zips)
         run: |
           mkdir -p dist
-          zip -j dist/rime-hakka-main8.zip \
+          zip -j dist/rime-hakka.zip \
             hakka_huiyang.{schema,dict}.yaml \
-            hakka_meixian.{schema,dict}.yaml \
-            hakka_changting.{schema,dict}.yaml \
-            hakka_xingning.{schema,dict}.yaml \
-            hakka_wuhua.{schema,dict}.yaml \
-            hakka_dabu.{schema,dict}.yaml \
-            hakka_baoan.{schema,dict}.yaml \
-            hakka_hk.{schema,dict}.yaml \
             default.custom.yaml.example LICENSE NOTICE.md
-          zip -j dist/rime-hakka-all10.zip \
+          zip -j dist/rime-hakka-all.zip \
             hakka_*.{schema,dict}.yaml \
             default.custom.yaml.example LICENSE NOTICE.md
           for sid in hakka_huiyang hakka_meixian hakka_changting hakka_xingning hakka_wuhua hakka_dabu hakka_baoan hakka_hk hakka_huidong hakka_danshui; do
             short="${sid#hakka_}"
             zip -j "dist/rime-hakka-${short}.zip" \
-              "${sid}.schema.yaml" "${sid}.dict.yaml" LICENSE NOTICE.md
+              "${sid}.schema.yaml" "${sid}.dict.yaml" default.custom.yaml.example LICENSE NOTICE.md
           done
           ls -lh dist/
 

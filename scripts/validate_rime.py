@@ -309,6 +309,13 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
         install_files = str(doc.get("install_files", "")).split()
         if not install_files:
             errors.append(f"{rf.name}: empty install_files")
+        if rf.name == "recipe.yaml" and install_files != [
+            "hakka_huiyang.schema.yaml",
+            "hakka_huiyang.dict.yaml",
+        ]:
+            errors.append(
+                f"recipe.yaml: default install must only include hakka_huiyang, got {install_files!r}"
+            )
         for f in install_files:
             if not (repo_root / f).exists():
                 errors.append(f"{rf.name}: referenced file does not exist: {f}")

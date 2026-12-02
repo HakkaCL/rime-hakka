@@ -686,7 +686,6 @@ def render_plum_recipes(dialects: list[dict[str, Any]], out_dir: Path) -> None:
       - `description:` directly under `recipe:` (sibling of `Rx:` and `args:`)
       - `Rx:` matches relative recipe path (e.g. `recipes/huiyang`) for sub-recipes
     """
-    main_ids = [d["id"] for d in dialects if d["tier"] == "main"]
     all_ids = [d["id"] for d in dialects]
 
     def _recipe_yaml(rx: str, desc: str, schema_ids: list[str]) -> str:
@@ -710,12 +709,12 @@ def render_plum_recipes(dialects: list[dict[str, Any]], out_dir: Path) -> None:
             ]
         )
 
-    # Root recipe installs all 8 mainstream Hakka varieties
+    # Root recipe installs the default Standard Huiyang schema only
     (out_dir / "recipe.yaml").write_text(
         _recipe_yaml(
             "HakkaCL/rime-hakka",
-            "客家話多腔 Rime 輸入方案（含標準惠陽、梅縣、長汀、興寧、五華、大埔百侯、深圳寶安、香港新界八腔；全繁體、H++ 1–8 調、支援普通話反查）",
-            main_ids,
+            "客家話 Rime 輸入方案（預設標準惠陽腔；全繁體、H++ 1–8 調、支援普通話反查）",
+            ["hakka_huiyang"],
         ),
         encoding="utf-8",
         newline="\n",
@@ -727,7 +726,7 @@ def render_plum_recipes(dialects: list[dict[str, Any]], out_dir: Path) -> None:
     (recipes_dir / "all.recipe.yaml").write_text(
         _recipe_yaml(
             "recipes/all",
-            "客家話全十腔 Rime 輸入方案（另含惠東大嶺、惠陽淡水）",
+            "客家話全部方言點 Rime 輸入方案（含全部十個方言點）",
             all_ids,
         ),
         encoding="utf-8",
