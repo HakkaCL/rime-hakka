@@ -61,3 +61,25 @@ jobs:
             test -s "/tmp/rime-test-user/build/${sid}.reverse.bin"
             echo "[librime OK] ${sid}"
           done
+
+      - name: Verify optional n->l lazy-sound patch with rime_deployer
+        run: |
+          mkdir -p /tmp/rime-test-nl
+          cp hakka_huiyang.schema.yaml hakka_huiyang.dict.yaml hakka_nl_fuzzy.yaml /tmp/rime-test-nl/
+          cat > /tmp/rime-test-nl/default.custom.yaml <<'EOF'
+          patch:
+            schema_list:
+              - schema: hakka_huiyang
+          EOF
+          cat > /tmp/rime-test-nl/hakka_huiyang.custom.yaml <<'EOF'
+          __patch:
+            - patch/+:
+                __include: hakka_nl_fuzzy:/patch
+          EOF
+          rime_deployer --build /tmp/rime-test-nl /usr/share/rime-data /tmp/rime-test-nl/build
+          grep -Fq 'derive/^n([aeiou])/l$1/' /tmp/rime-test-nl/build/hakka_huiyang.schema.yaml
+          BASE_SIZE=$(stat -c%s /tmp/rime-test-user/build/hakka_huiyang.prism.bin)
+          NL_SIZE=$(stat -c%s /tmp/rime-test-nl/build/hakka_huiyang.prism.bin)
+          echo "prism.bin size: default=${BASE_SIZE}, nl_fuzzy=${NL_SIZE}"
+          test "${NL_SIZE}" -gt "${BASE_SIZE}"
+          echo "[librime OK] hakka_huiyang + hakka_nl_fuzzy.yaml"

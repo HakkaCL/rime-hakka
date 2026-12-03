@@ -320,6 +320,51 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             if not (repo_root / f).exists():
                 errors.append(f"{rf.name}: referenced file does not exist: {f}")
 
+    # 7. Optional unidirectional n- -> l- lazy-sound patch validation
+    nl_patch_path = repo_root / "hakka_nl_fuzzy.yaml"
+    nl_recipe_path = repo_root / "recipes" / "nl_fuzzy.recipe.yaml"
+    if not nl_patch_path.exists():
+        errors.append("Missing hakka_nl_fuzzy.yaml")
+    if not nl_recipe_path.exists():
+        errors.append("Missing recipes/nl_fuzzy.recipe.yaml")
+    else:
+        nl_recipe_raw = nl_recipe_path.read_text(encoding="utf-8")
+        if not re.search(r"^patch_files:", nl_recipe_raw, flags=re.M):
+            errors.append("nl_fuzzy.recipe.yaml: missing top-level `patch_files:`")
+        if "$1" in nl_recipe_raw:
+            errors.append("nl_fuzzy.recipe.yaml: raw `$1` in patch_files would be stripped by Plum bash heredoc")
+
+    if nl_patch_path.exists():
+        nl_doc = yaml.safe_load(nl_patch_path.read_text(encoding="utf-8"))
+        nl_rules = list(nl_doc.get("patch", {}).get("speller/algebra/+", []))
+        if not nl_rules:
+            errors.append("hakka_nl_fuzzy.yaml: empty patch['speller/algebra/+']")
+        else:
+            hy_schema = yaml.safe_load((repo_root / "hakka_huiyang.schema.yaml").read_text(encoding="utf-8"))
+            hy_algebra = list(hy_schema["speller"]["algebra"])
+            test_syls = {"na1", "nam2", "nan2", "ni3", "nab8", "la1", "lam2", "loi2", "ngai2", "ngin2", "ng2"}
+            base_sim = simulate_algebra(test_syls, hy_algebra)
+            nl_sim = simulate_algebra(test_syls, hy_algebra + nl_rules)
+            # Default OFF: n- must NOT merge into l-
+            if "la" in base_sim["na1"] or "lam" in base_sim["nam2"] or "li" in base_sim["ni3"]:
+                errors.append("hakka_huiyang: n->l must be OFF by default")
+            # Patched ON: unidirectional n- -> l- (including -b->-p and l abbrev)
+            for syl, want in (("na1", "la"), ("nam2", "lam"), ("nan2", "lan"), ("ni3", "li"), ("nab8", "lap"), ("ni3", "l")):
+                if want not in nl_sim[syl]:
+                    errors.append(f"hakka_nl_fuzzy: expected {syl} -> {want}, got {sorted(nl_sim[syl])}")
+            # Strictly unidirectional: l- must NOT derive n-
+            for syl, forbid in (("la1", "na"), ("lam2", "nam"), ("loi2", "noi")):
+                if forbid in nl_sim[syl]:
+                    errors.append(f"hakka_nl_fuzzy: unidirectional rule leaked {syl} -> {forbid}")
+            # Zero ng- leakage
+            for syl in ("ngai2", "ngin2", "ng2"):
+                if any(k.startswith("l") for k in nl_sim[syl]):
+                    errors.append(f"hakka_nl_fuzzy: ng- leaked into l- for {syl}: {sorted(nl_sim[syl])}")
+            # Also verify uncommenting at top of algebra gives identical full-syllable keys
+            top_sim = simulate_algebra(test_syls, ["derive/^n([aeiou])/l$1/"] + hy_algebra)
+            if top_sim != nl_sim:
+                errors.append(f"hakka_nl_fuzzy: top vs append mismatch: top={top_sim} append={nl_sim}")
+
     return errors
 
 

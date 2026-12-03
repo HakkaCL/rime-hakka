@@ -1,0 +1,16 @@
+# encoding: utf-8
+---
+recipe:
+  Rx: recipes/nl_fuzzy
+  args:
+    - schema=hakka_huiyang
+  description: >-
+    啟用泥來混同（單向 n- → l- 懶音，預設應用於標準惠陽腔）
+
+install_files: >-
+  hakka_nl_fuzzy.yaml
+
+patch_files:
+  ${schema:-hakka_huiyang}.custom.yaml:
+    - patch/+:
+        __include: hakka_nl_fuzzy:/patch

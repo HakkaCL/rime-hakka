@@ -1,0 +1,8 @@
+# encoding: utf-8
+# 客家話泥來混同（單向 n- → l- 懶音）補丁
+# 僅將泥母 n- 併入來母 l-，不影響 ng-（如 𠊎 ngai、人 ngin）與成音節鼻音 n。
+
+patch:
+  "speller/algebra/+":
+    - derive/^n([aeiou])/l$1/
+    - abbrev/^l.+$/l/

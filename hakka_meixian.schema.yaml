@@ -48,6 +48,8 @@ speller:
   alphabet: zyxwvutsrqponmlkjihgfedcba
   delimiter: " '"
   algebra:
+    # 泥來混同（單向 n- → l- 懶音，預設關閉；取消下行註釋或在 hakka_meixian.custom.yaml 啟用後重新部署）
+    # - derive/^n([aeiou])/l$1/
     - derive/^([zcs])ii([mnbd])([0-8]?)$/$1e$2$3/  # 相容梅縣廣東客拼 em/en/eb/ed
     - derive/^zi(?!i)/ji/  # 相容梅縣廣東客拼 ji/qi/xi
     - derive/^ci(?!i)/qi/

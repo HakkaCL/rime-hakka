@@ -578,6 +578,12 @@ def render_schema_yaml(dialect: dict[str, Any], version: str) -> str:
         "  algebra:",
     ]
 
+    if dialect["features"].get("has_nl_distinction"):
+        lines.append(
+            f"    # 泥來混同（單向 n- → l- 懶音，預設關閉；取消下行註釋或在 {schema_id}.custom.yaml 啟用後重新部署）"
+        )
+        lines.append("    # - derive/^n([aeiou])/l$1/")
+
     for rule, comment in algebra_lines:
         if comment:
             lines.append(f"    - {rule}  # {comment}")
@@ -744,6 +750,51 @@ def render_plum_recipes(dialects: list[dict[str, Any]], out_dir: Path) -> None:
             encoding="utf-8",
             newline="\n",
         )
+
+    # Optional unidirectional n- -> l- lazy-sound patch file + Plum patch recipe
+    (out_dir / "hakka_nl_fuzzy.yaml").write_text(
+        "\n".join(
+            [
+                "# encoding: utf-8",
+                "# 客家話泥來混同（單向 n- → l- 懶音）補丁",
+                "# 僅將泥母 n- 併入來母 l-，不影響 ng-（如 𠊎 ngai、人 ngin）與成音節鼻音 n。",
+                "",
+                "patch:",
+                '  "speller/algebra/+":',
+                "    - derive/^n([aeiou])/l$1/",
+                "    - abbrev/^l.+$/l/",
+                "",
+            ]
+        ),
+        encoding="utf-8",
+        newline="\n",
+    )
+
+    (recipes_dir / "nl_fuzzy.recipe.yaml").write_text(
+        "\n".join(
+            [
+                "# encoding: utf-8",
+                "---",
+                "recipe:",
+                "  Rx: recipes/nl_fuzzy",
+                "  args:",
+                "    - schema=hakka_huiyang",
+                "  description: >-",
+                "    啟用泥來混同（單向 n- → l- 懶音，預設應用於標準惠陽腔）",
+                "",
+                "install_files: >-",
+                "  hakka_nl_fuzzy.yaml",
+                "",
+                "patch_files:",
+                "  ${schema:-hakka_huiyang}.custom.yaml:",
+                "    - patch/+:",
+                "        __include: hakka_nl_fuzzy:/patch",
+                "",
+            ]
+        ),
+        encoding="utf-8",
+        newline="\n",
+    )
 
 
 def build_all(

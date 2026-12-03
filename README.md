@@ -55,7 +55,34 @@ bash rime-install HakkaCL/rime-hakka
 
 輸入反引號 `` ` `` 後鍵入普通話拼音（如 `` `chifan ``、`` `shuijiao ``、`` `xi'an ``），候選詞旁即以 `[...]` 顯示對應的 H++ 客拼讀音。
 
-### 4. 關閉候選注音提示（可選）
+### 4. 泥來混同（`n- → l-` 懶音，預設關閉）
+
+標準惠陽腔預設保持泥來分立（`n-` 與 `l-` 區分）。若日常口語習慣將泥母 `n-` 讀作 `l-`（如打 `la` 出 `拿`、`lam` 出 `男／南`、`li` 出 `你`、`lan` 出 `難`、`lui` 出 `內`；**單向 `n- → l-`**，不影響 `ng-` 如 `𠊎`/`人`，候選旁仍顯示規範 `n-` 讀音），可任選其一方式開啟：
+
+- **方式一：東風破一鍵啟用（推薦，升級方案不丟設定）**
+
+  ```bash
+  bash rime-install HakkaCL/rime-hakka:recipes/nl_fuzzy
+  # 如需套用到其他泥來分立方案（例如梅縣腔）：
+  # bash rime-install HakkaCL/rime-hakka:recipes/nl_fuzzy:schema=hakka_meixian
+  ```
+
+- **方式二：手動補丁（升級不丟設定）**
+
+  在 Rime 用戶目錄新建或編輯 `hakka_huiyang.custom.yaml`，加入：
+
+  ```yaml
+  patch:
+    "speller/algebra/+":
+      - derive/^n([aeiou])/l$1/
+      - abbrev/^l.+$/l/
+  ```
+
+- **方式三：** 直接取消 `hakka_huiyang.schema.yaml` 內 `# - derive/^n([aeiou])/l$1/` 前的 `#` 號。
+
+修改後點擊「**重新部署**」即生效；如需關閉恢復泥來分立，刪除上述補丁行（或加回 `#` 號）並重新部署即可。
+
+### 5. 關閉候選注音提示（可選）
 
 方案預設在候選詞旁顯示客拼讀音以便核對聲調；如需關閉，在 `hakka_huiyang.custom.yaml` 加入：
 

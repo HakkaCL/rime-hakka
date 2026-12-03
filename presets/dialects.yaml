@@ -39,6 +39,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: true
     description: >-
       標準惠陽腔（六調 44/11/31/53/1/5，泥來分立，三四等保留 ien/ied，流攝讀 eu），
       採用 H++ 1–8 調，全繁體詞庫，支援普通話反查。
@@ -72,6 +73,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: true
     description: >-
       廣東梅縣梅城話（六調 44/11/31/52/1/5），採用 H++ 1–8 調，
       相容廣東客拼 em/en/eb/ed、ji/qi/xi、y- 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
@@ -104,6 +106,7 @@ dialects:
       has_oo: true
       has_ee: false
       enable_v_to_w: false
+      has_nl_distinction: true
     description: >-
       福建長汀話（五調 33/24/42/54/21，無入聲，j/q/x 與 zh/ch/sh 分立，o/oo 分立），
       採用 H++ 1–8 調（實收 1/2/3/5/6），相容 oo→o、zh/ch/sh→z/c/s，全繁體詞庫，支援普通話反查。
@@ -137,6 +140,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: true
     description: >-
       廣東興寧客家話（六調 44/11/21/52/2/5，翹舌音 zh/ch/sh/rh），採用 H++ 1–8 調，
       相容 zh/ch/sh→z/c/s、rh→r、ii→i 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
@@ -170,6 +174,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: true
     description: >-
       廣東五華華城話（六調 55/35/31/51/1/5，舌葉音 zh/ch/sh），採用 H++ 1–8 調，
       相容 zh/ch/sh→z/c/s、ii→i、v→w 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
@@ -203,6 +208,7 @@ dialects:
       has_oo: false
       has_ee: true
       enable_v_to_w: true
+      has_nl_distinction: true
     description: >-
       廣東大埔百侯話（六調 45/224/31/51/21/5，含 ee=[æ] 與成音節 v），採用 H++ 1–8 調，
       相容 ee→e、zh/ch/sh→z/c/s、rh→r、ii→i 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
@@ -236,6 +242,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: false
     description: >-
       廣東深圳寶安話（流攝讀 iu，喉塞 'iu 寫作 iiu 並相容打 iu 出候選），
       採用 H++ 1–8 調，全繁體詞庫，支援普通話反查。
@@ -269,6 +276,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: false
     description: >-
       香港新界客家話（喉塞 'iu 寫作 iiu 並相容打 iu 出候選），
       採用 H++ 1–8 調，相容 y- 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
@@ -303,6 +311,7 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: true
     description: >-
       廣東惠東大嶺話（泥來分立，收詞精簡），採用 H++ 1–8 調，全繁體詞庫，支援普通話反查。
 
@@ -336,5 +345,6 @@ dialects:
       has_oo: false
       has_ee: false
       enable_v_to_w: true
+      has_nl_distinction: false
     description: >-
       廣東惠陽淡水話（泥來合流、遇三讀 iu，收詞精簡），採用 H++ 1–8 調，全繁體詞庫，支援普通話反查。

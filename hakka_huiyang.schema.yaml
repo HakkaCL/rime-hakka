@@ -48,6 +48,8 @@ speller:
   alphabet: zyxwvutsrqponmlkjihgfedcba
   delimiter: " '"
   algebra:
+    # 泥來混同（單向 n- → l- 懶音，預設關閉；取消下行註釋或在 hakka_huiyang.custom.yaml 啟用後重新部署）
+    # - derive/^n([aeiou])/l$1/
     - derive/^i([aeou])/y$1/  # 相容齊齒零聲母 y- 拼寫（如 iu→yu, ia→ya, ien→yen）
     - derive/^i([bdgmn])/yi$1/  # 相容齊齒零聲母 yi- 拼寫（如 id→yid, in→yin）
     - derive/^i([0-8]?)$/yi$1/

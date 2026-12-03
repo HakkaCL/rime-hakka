@@ -48,6 +48,8 @@ speller:
   alphabet: zyxwvutsrqponmlkjihgfedcba
   delimiter: " '"
   algebra:
+    # 泥來混同（單向 n- → l- 懶音，預設關閉；取消下行註釋或在 hakka_dabu.custom.yaml 啟用後重新部署）
+    # - derive/^n([aeiou])/l$1/
     - derive/^([zcs]h?|rh)ii([0-8]?)$/$1i$2/  # 相容舌尖元音 ii 簡寫作 i
     - derive/ee/e/  # 相容大埔百侯 ee 簡寫作 e
     - derive/^([zcs])h/$1/  # 相容 zh/ch/sh 簡寫作 z/c/s
