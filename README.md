@@ -108,13 +108,13 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 | 東風破配方 | 方案 ID | 顯示名稱 | 調號 | 單字 | 詞彙 | 備註 |
 |---|---|---|---|---:|---:|---|
 | `recipes/meixian` | `hakka_meixian` | 客家話·梅縣腔 | `123578` | 2,886 | 4,087 | 相容 `em/en/eb/ed`、`ji/qi/xi`、`ii→i` |
-| `recipes/changting` | `hakka_changting` | 客家話·長汀腔 | `12356` | 4,714 | 16,120 | 五調無入聲；相容 `oo→o`、`zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/xingning` | `hakka_xingning` | 客家話·興寧腔 | `123578` | 7,241 | 5,774 | 相容 `zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/wuhua` | `hakka_wuhua` | 客家話·五華腔 | `123578` | 4,803 | 3,214 | 華城；相容 `zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
+| `recipes/changting` | `hakka_changting` | 客家話·長汀腔 | `12356` | 4,715 | 16,120 | 五調無入聲；相容 `oo→o`、`zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
+| `recipes/xingning` | `hakka_xingning` | 客家話·興寧腔 | `123578` | 7,246 | 5,774 | 相容 `zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
+| `recipes/wuhua` | `hakka_wuhua` | 客家話·五華腔 | `123578` | 4,805 | 3,214 | 華城；相容 `zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
 | `recipes/dabu` | `hakka_dabu` | 客家話·大埔百侯腔 | `123578` | 3,728 | 2,099 | 相容 `ee→e`、`zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/baoan` | `hakka_baoan` | 客家話·深圳寶安腔 | `123578` | 15,505 | 60,867 | 喉塞音 `'iu` 寫作 `iiu` 並相容 `iu` |
-| `recipes/hk` | `hakka_hk` | 客家話·香港新界腔 | `123578` | 9,828 | 26,634 | 喉塞音 `'iu` 寫作 `iiu` 並相容 `iu` |
-| `recipes/huidong` | `hakka_huidong` | 客家話·惠東大嶺腔 | `123578` | 966 | 760 | 地方土語精簡詞庫 |
+| `recipes/baoan` | `hakka_baoan` | 客家話·深圳寶安腔 | `123578` | 15,506 | 60,867 | 喉塞音 `'iu` 寫作 `iiu` 並相容 `iu` |
+| `recipes/hk` | `hakka_hk` | 客家話·香港新界腔 | `123578` | 9,833 | 26,634 | 喉塞音 `'iu` 寫作 `iiu` 並相容 `iu` |
+| `recipes/huidong` | `hakka_huidong` | 客家話·惠東大嶺腔 | `123578` | 967 | 760 | 地方土語精簡詞庫 |
 | `recipes/danshui` | `hakka_danshui` | 客家話·惠陽淡水腔 | `123578` | 790 | 607 | 地方土語精簡詞庫；相容 `ii→i` |
 
 ---

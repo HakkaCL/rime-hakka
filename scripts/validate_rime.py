@@ -267,6 +267,26 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             if top_ngai != "𠊎":
                 errors.append(f"{sid}: expected `𠊎` #1 for `ngai`, got {top_ngai!r}")
 
+        if slug == "meixian":
+            texts = {e[0] for e in entries}
+            for wrong in ("倕", "攸"):
+                if wrong in texts:
+                    errors.append(f"{sid}: superseded OCR glyph {wrong!r} remains in dictionary")
+            for q in ("n", "ngi"):
+                got = by_toneless.get(q, [("", 0, 0)])[0][0]
+                if got != "㚢":
+                    errors.append(f"{sid}: expected `㚢` #1 for {q!r}, got {got!r}")
+
+        if slug == "xingning":
+            if not any(e[0] == "𠊎" and e[1] == "ngai2" for e in entries):
+                errors.append(f"{sid}: missing human-verified `𠊎 ngai2`")
+            # 2026-12-05 用戶校對：`倕` 全部係 OCR 誤識（ŋai²→𠊎、nia¹→⿰亻惹、他→佢）；
+            # nia¹ 領屬格合音正字 ⿰亻惹 未有 Unicode 碼位，字表按同音字表借字形收錄。
+            if any(e[0] == "倕" for e in entries):
+                errors.append(f"{sid}: superseded OCR glyph `倕` remains in dictionary")
+            if not any(e[1] == "nia1" for e in entries):
+                errors.append(f"{sid}: missing distinct possessive contraction reading `nia1`")
+
         if sid == "hakka_huiyang":
             checks = [("he", "係"), ("m", "唔"), ("gi", "佢"), ("sid", "食"), ("ngin", "人")]
             for q, exp in checks:

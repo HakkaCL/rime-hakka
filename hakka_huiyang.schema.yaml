@@ -4,7 +4,7 @@
 schema:
   schema_id: hakka_huiyang
   name: 客家話·標準惠陽腔
-  version: "0.1.0"
+  version: "0.2.0"
   author:
     - 客家話計算語言學工作組 HakkaCL <https://github.com/HakkaCL>
   description: |

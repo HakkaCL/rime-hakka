@@ -1,0 +1,319 @@
+{
+  "dialect": "hakka_huiyang",
+  "description": "15 hand-verified Standard Huiyang gold-G2P diagnostic probes (16 clauses, 48 Traditional Han characters).",
+  "cases": [
+    {
+      "id": 1,
+      "input": "𠊎係客家人",
+      "gold": "𠊎係客家人",
+      "clauses": [
+        {
+          "gold": "𠊎係客家人",
+          "toned_syllables": [
+            "ngai2",
+            "he5",
+            "hag7",
+            "ga1",
+            "ngin2"
+          ],
+          "toneless_syllables": [
+            "ngai",
+            "he",
+            "hag",
+            "ga",
+            "ngin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "input": "日頭月光",
+      "gold": "日頭月光",
+      "clauses": [
+        {
+          "gold": "日頭月光",
+          "toned_syllables": [
+            "ngid7",
+            "teu2",
+            "ngied8",
+            "gong1"
+          ],
+          "toneless_syllables": [
+            "ngid",
+            "teu",
+            "ngied",
+            "gong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "input": "日頭，食飯！",
+      "gold": "日頭食飯",
+      "clauses": [
+        {
+          "gold": "日頭",
+          "toned_syllables": [
+            "ngid7",
+            "teu2"
+          ],
+          "toneless_syllables": [
+            "ngid",
+            "teu"
+          ]
+        },
+        {
+          "gold": "食飯",
+          "toned_syllables": [
+            "sid8",
+            "fan5"
+          ],
+          "toneless_syllables": [
+            "sid",
+            "fan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "input": "發夢",
+      "gold": "發夢",
+      "clauses": [
+        {
+          "gold": "發夢",
+          "toned_syllables": [
+            "bod7",
+            "mung5"
+          ],
+          "toneless_syllables": [
+            "bod",
+            "mung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "input": "發燒",
+      "gold": "發燒",
+      "clauses": [
+        {
+          "gold": "發燒",
+          "toned_syllables": [
+            "fad7",
+            "sau1"
+          ],
+          "toneless_syllables": [
+            "fad",
+            "sau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "input": "發",
+      "gold": "發",
+      "clauses": [
+        {
+          "gold": "發",
+          "toned_syllables": [
+            "fad7"
+          ],
+          "toneless_syllables": [
+            "fad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "input": "分數",
+      "gold": "分數",
+      "clauses": [
+        {
+          "gold": "分數",
+          "toned_syllables": [
+            "fun5",
+            "su5"
+          ],
+          "toneless_syllables": [
+            "fun",
+            "su"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "input": "分辨",
+      "gold": "分辨",
+      "clauses": [
+        {
+          "gold": "分辨",
+          "toned_syllables": [
+            "fun1",
+            "pien5"
+          ],
+          "toneless_syllables": [
+            "fun",
+            "pien"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "input": "分",
+      "gold": "分",
+      "clauses": [
+        {
+          "gold": "分",
+          "toned_syllables": [
+            "fun1"
+          ],
+          "toneless_syllables": [
+            "fun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "input": "歐洲",
+      "gold": "歐洲",
+      "clauses": [
+        {
+          "gold": "歐洲",
+          "toned_syllables": [
+            "eu1",
+            "ziu1"
+          ],
+          "toneless_syllables": [
+            "eu",
+            "ziu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "input": "唔好食",
+      "gold": "唔好食",
+      "clauses": [
+        {
+          "gold": "唔好食",
+          "toned_syllables": [
+            "m1",
+            "hau3",
+            "sid8"
+          ],
+          "toneless_syllables": [
+            "m",
+            "hau",
+            "sid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "input": "你聽我講",
+      "gold": "你聽我講",
+      "clauses": [
+        {
+          "gold": "你聽我講",
+          "toned_syllables": [
+            "ni3",
+            "tang5",
+            "ngo1",
+            "gong3"
+          ],
+          "toneless_syllables": [
+            "ni",
+            "tang",
+            "ngo",
+            "gong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "input": "腦袋老人藍天南面",
+      "gold": "腦袋老人藍天南面",
+      "clauses": [
+        {
+          "gold": "腦袋老人藍天南面",
+          "toned_syllables": [
+            "nau3",
+            "toi5",
+            "lau3",
+            "ngin2",
+            "lam2",
+            "tien1",
+            "nam2",
+            "mien5"
+          ],
+          "toneless_syllables": [
+            "nau",
+            "toi",
+            "lau",
+            "ngin",
+            "lam",
+            "tien",
+            "nam",
+            "mien"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "input": "豬書頭狗病",
+      "gold": "豬書頭狗病",
+      "clauses": [
+        {
+          "gold": "豬書頭狗病",
+          "toned_syllables": [
+            "zu1",
+            "su1",
+            "teu2",
+            "geu3",
+            "piang5"
+          ],
+          "toneless_syllables": [
+            "zu",
+            "su",
+            "teu",
+            "geu",
+            "piang"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "input": "Hello 客家話 123！",
+      "gold": "客家話",
+      "clauses": [
+        {
+          "gold": "客家話",
+          "toned_syllables": [
+            "hag7",
+            "ga1",
+            "va5"
+          ],
+          "toneless_syllables": [
+            "hag",
+            "ga",
+            "va"
+          ]
+        }
+      ]
+    }
+  ]
+}

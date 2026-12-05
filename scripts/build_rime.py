@@ -44,6 +44,7 @@ if str(SCRIPT_DIR) not in sys.path:
 from compute_weights import (  # noqa: E402
     CharRecord,
     WordRecord,
+    FUNCTIONAL_POOLS,
     compute_dialect_weights,
     load_common_chars,
     load_corpus_priors,
@@ -51,8 +52,8 @@ from compute_weights import (  # noqa: E402
 
 HANZI_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U000323af]")
 
-# Canonical Hakka 1SG character (`𠊎`) fallback per dialect when the source book
-# printed `倕` or `崖` instead of `𠊎`, mirroring `to-hakka/scripts/build_huiyang_lexicon.py`.
+# Canonical Hakka 1SG character (`𠊎`) fallback per dialect when the source
+# character table lacks the glyph; readings come from the dialect configuration.
 CANONICAL_1SG_BY_SLUG: dict[str, str] = {
     "huiyang": "ngai2",
     "meixian": "ngai2",
@@ -70,6 +71,9 @@ CANONICAL_1SG_BY_SLUG: dict[str, str] = {
 # inside compounds; when recovering standalone `哩` for Wuhua's char table, keep
 # only its true citation / sandhi-l reading (`li3`, `li1`).
 WUHUA_LI_ALLOWED: frozenset[str] = frozenset({"li3", "li1"})
+FUNCTIONAL_POOL_CHARS: frozenset[str] = frozenset(
+    ch for pool in FUNCTIONAL_POOLS for ch in pool.members
+)
 
 
 def encode_rime_syllable(raw_syl: str) -> str:
@@ -357,31 +361,38 @@ def load_core_dialect_records(
         syls = code.split()
         if len(han) == len(syls) and "合音" not in note and "同音借字" not in note:
             for ch, syl in zip(han, syls):
-                if ch not in present_chars:
+                if (ch, syl) not in seen_char_codes:
                     word_aligned_counts[ch][syl] += 1
 
-    # Recover Traditional characters attested in this dialect's own word table
+    # Recover Traditional characters and additional closed-class readings attested
+    # in this dialect's own word table. Existing functional characters require
+    # two aligned word attestations for a new reading; wholly missing characters
+    # keep the original single-attestation recovery rule. Other existing chars
+    # retain the original inventory behavior pending per-entry linguistic review.
     for ch, syl_counts in sorted(word_aligned_counts.items()):
-        if ch in present_chars:
+        is_new_char = ch not in present_chars
+        if not is_new_char and ch not in FUNCTIONAL_POOL_CHARS:
             continue
         # Special guard: Wuhua suffix `哩` undergoes progressive coda assimilation
         # (mi/ni/ngi/bi/di/gi); keep only base `li3`/`li1` as standalone readings.
         if slug == "wuhua" and ch == "哩":
-            for idx, syl in enumerate(("li3", "li1")):
-                if (ch, syl) not in seen_char_codes:
-                    seen_char_codes.add((ch, syl))
-                    char_records.append(
-                        CharRecord(
-                            char=ch,
-                            code=syl,
-                            raw_pron=syl,
-                            order_idx=idx,
-                            source="詞表補全（本音）",
-                            note="",
-                            from_word_recovery=True,
+            if is_new_char:
+                for syl in ("li3", "li1"):
+                    if (ch, syl) not in seen_char_codes:
+                        seen_char_codes.add((ch, syl))
+                        char_records.append(
+                            CharRecord(
+                                char=ch,
+                                code=syl,
+                                raw_pron=syl,
+                                order_idx=char_order[ch],
+                                source="詞表補全（本音）",
+                                note="",
+                                from_word_recovery=True,
+                            )
                         )
-                    )
-            present_chars.add(ch)
+                        char_order[ch] += 1
+                present_chars.add(ch)
             continue
 
         # Prefer aligned readings that are ALSO supported by the word table
@@ -393,13 +404,16 @@ def load_core_dialect_records(
             if fr.get("客拼", "").strip()
         }
         chosen: list[str] = []
+        min_count = 1 if is_new_char else 2
         for syl, cnt in syl_counts.most_common():
-            if syl in fallback_syls or cnt >= 1:
+            if (ch, syl) in seen_char_codes:
+                continue
+            if syl in fallback_syls or cnt >= min_count:
                 # Filter noisy one-off assimilated tokens if we have a dominant reading
                 if chosen and cnt == 1 and syl_counts[chosen[0]] >= 4 and syl not in fallback_syls:
                     continue
                 chosen.append(syl)
-        for idx, syl in enumerate(chosen):
+        for syl in chosen:
             if (ch, syl) not in seen_char_codes:
                 seen_char_codes.add((ch, syl))
                 char_records.append(
@@ -407,17 +421,18 @@ def load_core_dialect_records(
                         char=ch,
                         code=syl,
                         raw_pron=syl,
-                        order_idx=idx,
+                        order_idx=char_order[ch],
                         source="詞表對位補全",
                         note="",
                         from_word_recovery=True,
                     )
                 )
+                char_order[ch] += 1
         if chosen:
             present_chars.add(ch)
 
-    # Ensure canonical Hakka 1SG glyph `𠊎` is always typable with the dialect's
-    # verified 1SG reading (e.g. `ngai2` in Yue-Tai, `ngai1` in Changting).
+    # Ensure canonical Hakka 1SG glyph `𠊎` remains typable when absent from
+    # the source table, using the dialect's configured 1SG reading.
     if "𠊎" not in present_chars and slug in CANONICAL_1SG_BY_SLUG:
         syl = CANONICAL_1SG_BY_SLUG[slug]
         if ( "𠊎", syl) not in seen_char_codes:
