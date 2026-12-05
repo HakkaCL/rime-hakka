@@ -1830,8 +1830,8 @@ def run_parity_gate(
     }
     require(out["passed"], "parity_production_passed", str(out["totals"]))
     require(
-        total_char_entries == 60_333,
-        "parity_char_entries_60333",
+        total_char_entries == 60_331,
+        "parity_char_entries_60331",
         str(total_char_entries),
     )
     require(
@@ -1840,8 +1840,8 @@ def run_parity_gate(
         str(total_word_entries),
     )
     require(
-        total_char_entries + total_word_entries == 207_142,
-        "parity_entries_207142",
+        total_char_entries + total_word_entries == 207_140,
+        "parity_entries_207140",
         str(total_char_entries + total_word_entries),
     )
     require(
@@ -4458,7 +4458,7 @@ def build_report(results: dict[str, Any]) -> str:
         ("0 parity errors vs production", results["parity"]["totals"]["mismatches"] == 0),
         ("0 parity errors vs V2 on main priors", results["parity"]["v2_main_priors"]["mismatches"] == 0),
         ("0 test leakage", results["leakage"]["leaked_test_utterances"] == 0),
-        (f"{results['leakage']['test_utterances_checked']:,} decontaminated test utterances", results["leakage"]["test_utterances_checked"] == 6_730),
+        (f"{results['leakage']['test_utterances_checked']:,} decontaminated test utterances", results["leakage"]["test_utterances_checked"] == 6_720),
         ("all 14 ablation switches change >0 weights", all(v["total_changed"] > 0 for v in results["ablations"]["wiring"]["ablations"].values())),
         ("mu=0 bigram decoder 100% parity", results["bigram"]["parity"]["sequence_mismatches_total"] == 0),
         (
@@ -4520,13 +4520,13 @@ def run_all(*, write_report: bool = True) -> dict[str, Any]:
 
     leakage = RE.verify_zero_leakage(world, main_priors)
     require(
-        leakage["test_utterances_checked"] == 6_730,
-        "leakage_test_utterances_6730",
+        leakage["test_utterances_checked"] == 6_720,
+        "leakage_test_utterances_6720",
         str(leakage["test_utterances_checked"]),
     )
     require(
-        leakage["training_han_strings"] == 114_835,
-        "leakage_training_han_strings_114835",
+        leakage["training_han_strings"] == 114_844,
+        "leakage_training_han_strings_114844",
         str(leakage["training_han_strings"]),
     )
     require(

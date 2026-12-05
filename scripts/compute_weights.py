@@ -11,7 +11,7 @@ Six orthogonal linguistic signals:
      local source shrinks directly toward the Pan-Hakka prior with strength κ_d,
      plus phonologically guarded cross-dialect homograph isolation).
   3. Reading-guarded cross-orthography morpheme pooling (reunifies orthographic
-     variants of the same closed-class Hakka morpheme: 𠊎/倕/崖/涯, 你/㚢/爾/汝/攸,
+     variants of the same closed-class Hakka morpheme: 𠊎/涯/崖, 你/㚢/爾/汝,
      佢/渠, 唔/毋, 冇/無, 個/嘅 — plus vernacular anchors 係, 食 — strictly
      guarded by authentic phonological reflexes and within-pool match rank).
   4. Square-root-compressed character-reading allocation P(r | c, d) from
@@ -91,8 +91,8 @@ class MorphemePool:
 
 # Multi-orthography pools eligible for cross-dialect homograph isolation:
 # if a target dialect attests ZERO readings of a member character matching the
-# pool's phonological reflex (e.g., Huiyang/HK `渠 ki2`, HK/Bao'an `倕 sui2`,
-# Huiyang/HK/Bao'an `攸 iu2`, Huiyang/HK/Changting/Xingning `無 vu2`),
+# pool's phonological reflex (e.g., Huiyang/HK/Wuhua `渠 ki`, Bao'an `汝 i3`,
+# Xingning/Huiyang/HK/Bao'an `毋 vu1`, Changting/Xingning `無 vu2`),
 # cross-dialect Pan-Hakka pronoun/functional mass is blocked from leaking into
 # that character's unrelated lexical reading.
 MULTI_ORTHOGRAPHY_POOLS: frozenset[str] = frozenset(
@@ -108,20 +108,19 @@ MULTI_ORTHOGRAPHY_POOLS: frozenset[str] = frozenset(
 FUNCTIONAL_POOLS: tuple[MorphemePool, ...] = (
     MorphemePool(
         name="1SG",
-        members=("𠊎", "倕", "涯", "崖"),
+        members=("𠊎", "涯", "崖"),
         reading_re=re.compile(r"^(ngai|nga)[1235]?$"),
-        canonical_bonus={"𠊎": 1.35, "倕": 1.05, "涯": 0.45, "崖": 0.40},
+        canonical_bonus={"𠊎": 1.35, "涯": 0.45, "崖": 0.40},
         floor_ppm=6_000.0,
         dialect_prefer={
-            "changting": ("𠊎", "倕"),
             "wuhua": ("𠊎", "崖"),
         },
     ),
     MorphemePool(
         name="2SG",
-        members=("你", "㚢", "爾", "汝", "攸"),
+        members=("你", "㚢", "爾", "汝"),
         reading_re=re.compile(r"^(ngi|ni|li|n|hen)[1235]?$"),
-        canonical_bonus={"你": 1.25, "㚢": 1.15, "爾": 0.65, "汝": 0.55, "攸": 0.45},
+        canonical_bonus={"你": 1.25, "㚢": 1.15, "爾": 0.65, "汝": 0.55},
         floor_ppm=3_500.0,
         dialect_prefer={"meixian": ("㚢",)},
     ),
@@ -273,8 +272,8 @@ def dialect_smoothed_ppm(
     When ``isolate_homograph=True`` (for cross-dialect functional-variant
     characters that lack any matching functional reading in the target dialect),
     the Pan-Hakka prior is masked to 0 so external pronoun/functional mass does
-    not leak into an unrelated lexical reading (e.g., Huiyang/HK ``渠 ki2``,
-    HK/Bao'an ``倕 sui2``, Huiyang/HK/Bao'an ``攸 iu2``, literary ``無 vu2``).
+    not leak into an unrelated lexical reading (e.g., Huiyang/HK/Wuhua ``渠 ki``,
+    Bao'an ``汝 i3``, Xingning ``毋 vu1``, literary ``無 vu2``).
     """
     st = priors.get(token)
     if st is None or st.total_count <= 0:

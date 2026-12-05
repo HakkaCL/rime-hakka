@@ -17,12 +17,11 @@ columns:
 # 單字
 哩	li3	2464325
 哩	li1	2070418
-唔	m2	1626504
+唔	m2	1626506
 𠊎	ngai2	1563049
 一	id7	1490985
 頭	teu2	1444465
 崖	ngai2	1299176
-倕	ngai2	1192697
 無	mau2	1166754
 人	ngin2	1156902
 係	he5	1072174
@@ -54,14 +53,14 @@ columns:
 三	sam1	512447
 眼	ngan3	502620
 有	iu1	495911
-唔	m3	492624
+唔	m3	492622
 過	go5	479171
 落	log8	470145
 心	sim1	461406
 爾	ni1	457839
 年	nien2	449766
 發	bod7	443826
-兩	liong3	441331
+兩	liong3	441957
 豬	zhu1	429579
 嫲	ma2	425507
 面	mien5	419461
@@ -183,7 +182,7 @@ columns:
 滴	did7	185072
 妹	moi5	183973
 滿	man1	183671
-會	voi3	183349
+會	voi3	183346
 張	zhong1	183320
 使	sii3	182183
 皮	pi2	181932
@@ -475,16 +474,16 @@ columns:
 忒	ted7	78079
 珠	zhu1	77760
 又	iu3	77745
-會	fi3	77723
+會	fi3	77726
 哪	na3	77605
 墨	med8	77191
 肥	pi2	76958
 脝	pang1	76860
-兩	liong1	76842
 壁	biag7	76585
 瓦	nga3	76578
 清	cin1	76382
 果	go3	76307
+兩	liong1	76216
 鞋	hai2	76173
 翻	fan1	76135
 稈	gon3	75850
@@ -651,6 +650,7 @@ columns:
 腸	chong2	59857
 斤	gin1	59825
 體	ti3	59716
+儕	sa2	59651
 鳥	diau1	59512
 法	fab7	59465
 揞	ab7	59442
@@ -670,7 +670,6 @@ columns:
 澀	seb7	58795
 溜	liu1	58770
 掛	ga5	58762
-儕	sa2	58732
 熝	lug8	58649
 運	iun3	58619
 筷	kai5	58488
@@ -864,7 +863,6 @@ columns:
 灌	gon5	45174
 雙	sung1	45163
 質	zhid7	45150
-儕	ce2	45095
 弟	ti3	45036
 擔	dam5	44968
 穿	chon1	44888
@@ -875,6 +873,7 @@ columns:
 拜	bai5	44517
 舂	chun1	44344
 靈	lin2	44329
+儕	ce2	44176
 言	ngien2	44176
 攬	lam3	44048
 船	shon2	44044
@@ -4822,11 +4821,11 @@ columns:
 𠯆	ngam2	1
 
 # 詞彙
-唔曾	m3 men3	266030
+唔曾	m3 men3	265723
 一下	id7 ha3	251391
 番薯	fan1 shu2	182757
 做事	zo5 she3	156869
-自家	cii2 ga1	147439
+自家	cii2 ga1	147192
 往擺	vong1 bai3	143531
 牛欄	ngiu2 lan2	143244
 食煙	shid8 ien1	137935
@@ -4859,7 +4858,7 @@ columns:
 同陣	tung2 chin3	103316
 兩公婆	liong3 gung1 po2	102304
 駁腳嫲	bog7 giog7 ma2	102299
-唔會	m2 voi3	101271
+唔會	m2 voi3	101111
 阿公	a1 gung1	100497
 大家	tai3 ga1	100492
 老弟	lau3 tai1	99612
@@ -7626,9 +7625,10 @@ columns:
 猴哥	heu2 go1	6995
 右手	iu3 shiu3	6577
 泡茶	pau5 ca2	6215
-豬頭	zhu1 teu2	5593
+豬頭	zhu1 teu2	5615
 撮人	cod7 ngin2	5344
 滑哥	vad8 go1	4880
+𠊎兩儕	ngai2 liong3 sa2	4823
 黃糖	vong2 tong2	4788
 倚恃	i3 shi3	4721
 嶺崗	liang1 gong1	4583
@@ -7655,6 +7655,7 @@ columns:
 完日	von2 ngid7	2901
 嶺頂	liang1 dang3	2851
 隻半	zhag7 ban5	2846
+𠊎兜	ngai2 deu1	2795
 了得	liau1 ded7	2777
 嶺背	liang1 boi5	2668
 劏雞	tong1 gai1	2659
@@ -7689,7 +7690,7 @@ columns:
 今哺	gim1 bu1	1488
 撏毛	sien2 mau1	1482
 毛瓜	mau1 ga1	1478
-早哩	zau3 li3	1457
+早哩	zau3 li3	1463
 腳踏車	giog7 tab8 cha1	1428
 屎窟	shi3 fud7	1399
 抽煙	chiu1 ien1	1356
@@ -7715,14 +7716,14 @@ columns:
 巴掌生毛	ba1 zhong3 sang1 mau1	800
 齧唔動	ngad7 m2 tung1	794
 漢劇	hon5 kiag7	786
-咁哩	gan5 ni1	771
+咁哩	gan5 ni1	774
 高櫥	gau1 chu2	754
 煙斗	ien1 deu3	754
 麵條	mien3 tiau2	754
 冇穀	pang5 gug7	754
 招牌	zhau1 pai2	754
 邊唇	bien1 shun2	747
-坐頭	bog7 teu2	742
+坐頭	bog7 teu2	744
 千零隻	cien1 lang2 zhag7	739
 學是非	hog8 shi3 fi1	714
 莫拘禮	mog8 gi1 li1	679
@@ -7734,7 +7735,7 @@ columns:
 細心舅	se5 sim1 kiu1	606
 圓身	ien2 shin2	603
 屎胐	shi3 fud7	603
-冬哩	dung1 ngi3	592
+冬哩	dung1 ngi3	594
 坐監房	co1 gam1 fong2	587
 瞎眼狗	had7 ngan3 geu3	587
 吃吃	kid8 kid8	569
@@ -7746,10 +7747,9 @@ columns:
 野老公	ia1 lau3 gung1	552
 腳掌	giog7 zhong3	549
 命中注定	miang3 zhung1 zhu5 tin3	544
-咹哩	an2 ni1	534
+咹哩	an2 ni1	536
 簍婆	lui3 po2	531
 打幫你	da3 bong1 ngi2	445
-倕兜	ngai2 deu1	444
 拐人	gai3 ngin2	435
 冰人	ben1 ngin2	432
 壁背	biag7 boi5	432
@@ -7759,7 +7759,7 @@ columns:
 陪嫁	pi2 ga5	432
 大娘	tai3 niong2	432
 精穀	zin1 gug7	432
-椅哩	i3 li3	426
+椅哩	i3 li3	428
 放心唔下	fong5 sim1 m2 ha1	423
 飯勺哩	fan3 shog8 gi3	420
 趕夜工	gon3 ia3 gung1	416
@@ -7780,10 +7780,10 @@ columns:
 齋婆	zai1 po2	280
 炙酒	zhag7 ziu3	280
 子薑	zii2 giong1	280
-振哩	mag7 gi3	274
-晚哩	van1 ni3	267
-儷哩	lai5 li3	262
-娘哩	oi1 li3	254
+振哩	mag7 gi3	275
+晚哩	van1 ni3	268
+儷哩	lai5 li3	263
+娘哩	oi1 li3	255
 的確	did7 kog7	198
 風穀	fung1 gug7	198
 光洋	gong1 iong2	198
@@ -7791,11 +7791,11 @@ columns:
 這下	le2 ha3	198
 起𦢊	shi3 pug8	198
 桌唇	zog7 shun2	198
-湯雞	tong1 gai1	167
+湯雞	tong1 gai1	168
 巴不得	ba1 bud7 ded7	147
 賊牯佬	ced8 gu3 lau3	147
 打蹬蹬	da3 dang1 dang1	147
-氣痛	shi5 tung5	144
+氣痛	shi5 tung5	145
 暗邊	am5 bien1	117
 過妨	go5 fang5	114
 阿㜷	a1 mi1	110
@@ -7963,9 +7963,8 @@ columns:
 蹅禾稿	nag8 vo2 gau1	81
 恁瘥雞	nem5 so5 gai1	81
 瓦析雲	nga3 sag7 iun2	81
-倕登人	ngai2 den1 ngin2	81
-倕兜儕	ngai2 deu1 sa2	81
-倕兩儕	ngai2 liong3 sa2	81
+𠊎登人	ngai2 den1 ngin2	81
+𠊎兜儕	ngai2 deu1 sa2	81
 撅轉頭	ngau5 zhon3 teu2	81
 你登人	ngi2 den1 ngin2	81
 你兜儕	ngi2 deu1 sa2	81

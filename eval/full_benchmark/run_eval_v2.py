@@ -116,8 +116,8 @@ BOOTSTRAP_SEED = 123
 
 #: Exact orthographic-variant equivalence sets requested for `var_tol_acc`.
 VARIANT_SETS: tuple[frozenset[str], ...] = (
-    frozenset({"𠊎", "倕", "涯", "崖"}),
-    frozenset({"你", "㚢", "爾", "汝", "攸"}),
+    frozenset({"𠊎", "涯", "崖"}),
+    frozenset({"你", "㚢", "爾", "汝"}),
     frozenset({"佢", "渠"}),
     frozenset({"唔", "毋"}),
     frozenset({"冇", "無"}),
@@ -976,7 +976,7 @@ def run_parity_gate(world: RE.World, prod_priors: RE.Priors) -> dict[str, Any]:
         "mismatches": total_char_mismatches + total_word_mismatches,
     }
     assert out["passed"], "BIT-FOR-BIT PARITY ASSERTION FAILED"
-    assert total_char_entries == 60_333, total_char_entries
+    assert total_char_entries == 60_331, total_char_entries
     assert total_word_entries == 146_809, total_word_entries
     assert total_char_mismatches == 0 and total_word_mismatches == 0
     log(
@@ -988,8 +988,8 @@ def run_parity_gate(world: RE.World, prod_priors: RE.Priors) -> dict[str, Any]:
 
 def run_leakage_gate(world: RE.World, main_priors: RE.Priors) -> dict[str, Any]:
     out = RE.verify_zero_leakage(world, main_priors)
-    assert out["test_utterances_checked"] == 6_730, out["test_utterances_checked"]
-    assert out["training_han_strings"] == 114_835, out["training_han_strings"]
+    assert out["test_utterances_checked"] == 6_720, out["test_utterances_checked"]
+    assert out["training_han_strings"] == 114_844, out["training_han_strings"]
     assert out["leaked_test_utterances"] == 0
     return out
 
@@ -1897,11 +1897,11 @@ NEGATIVE_CONTROLS: tuple[tuple[str, str, str], ...] = (
     ("hakka_huiyang", "渠", "ki"),
     ("hakka_hk", "渠", "ki"),
     ("hakka_baoan", "渠", "ki"),
-    ("hakka_hk", "倕", "sui"),
-    ("hakka_baoan", "倕", "sui"),
+    ("hakka_wuhua", "渠", "ki"),
+    ("hakka_xingning", "毋", "vu"),
     ("hakka_huiyang", "食", "ci"),
     ("hakka_hk", "食", "ci"),
-    ("hakka_huiyang", "攸", "iu"),
+    ("hakka_baoan", "汝", "i"),
 )
 
 
@@ -3980,7 +3980,7 @@ def main() -> int:
         f"mismatches={parity['totals']['mismatches']}",
     )
     require(
-        parity["totals"]["char_entries"] == 60_333
+        parity["totals"]["char_entries"] == 60_331
         and parity["totals"]["word_entries"] == 146_809,
         "parity_entry_counts",
         str(parity["totals"]),
@@ -3990,8 +3990,8 @@ def main() -> int:
     leakage = run_leakage_gate(world, main_priors)
     require(
         leakage["leaked_test_utterances"] == 0
-        and leakage["test_utterances_checked"] == 6_730
-        and leakage["training_han_strings"] == 114_835,
+        and leakage["test_utterances_checked"] == 6_720
+        and leakage["training_han_strings"] == 114_844,
         "leakage_gate_passed",
         str({k: leakage[k] for k in ("test_utterances_checked", "training_han_strings", "leaked_test_utterances")}),
     )

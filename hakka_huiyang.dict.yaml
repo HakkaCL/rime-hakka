@@ -4193,6 +4193,7 @@ columns:
 扉	fui1	2969
 淤	i1	2969
 楹	in2	2969
+攸	iu2	2969
 儈	kai5	2969
 驪	li2	2969
 霾	mai2	2969
@@ -4641,7 +4642,6 @@ columns:
 詛	zu3	2673
 忪	zung1	2673
 鷝	bid7	2669
-攸	iu2	2668
 讒	cam2	2667
 噎	ed8	2649
 蓽	bid7	2640
@@ -8212,7 +8212,6 @@ columns:
 欶	sug7	12
 簌	sug7	12
 觫	sug7	12
-倕	sui2	12
 猻	sun1	12
 揗	sun2	12
 荀	sun2	12
@@ -9434,6 +9433,7 @@ columns:
 藚	sug8	9
 襩	sug8	9
 浽	sui1	9
+倕	sui2	9
 厜	sui2	9
 槥	sui5	9
 檖	sui5	9
@@ -9871,10 +9871,10 @@ columns:
 # 詞彙
 唔好	m1 hau3	290089
 東西	dung1 si1	175467
-唔曾	m1 cen2	155789
+唔曾	m1 cen2	155603
 人家	ngin2 ga1	138862
 一下	id7 ha5	124875
-自家	ci2 ga1	122423
+自家	ci2 ga1	122278
 唔使	m1 su3	110475
 今日	gim1 ngid7	110448
 番薯	fan1 su2	106227
@@ -9917,8 +9917,8 @@ columns:
 幾多	gid7 do1	64694
 右手	iu5 siu3	64287
 阿婆	a1 po2	64164
-唔係	m1 he5	64119
 後生仔	heu5 sang1 zai3	63920
+唔係	m1 he5	63918
 就係	ciu5 he5	62797
 妹子	moi5 zu1	62462
 鷯哥	liau5 go1	62325
@@ -10578,7 +10578,7 @@ columns:
 唱名	cong5 miang2	14216
 聽到	tang5 dau5	14216
 轉機	zon3 gi1	14216
-三頭	sam1 teu2	14206
+三頭	sam1 teu2	14207
 中學	zung1 hog8	14206
 蛇哥	sa2 go1	14201
 前年	cien2 ngien2	14200
@@ -16281,6 +16281,7 @@ columns:
 上個禮拜	song5 go5 li1 bai5	5439
 唱名	cong5 min2	5402
 轉機	zon5 gi1	5402
+食下	sid8 ha5	5389
 拗橫	au3 vang2	5388
 擺橫	bai3 vang2	5388
 搬兵	ban1 bin1	5388
@@ -16553,7 +16554,6 @@ columns:
 失落	sid7 log8	5388
 失調	sid7 tiau2	5388
 食醋	sid8 cu5	5388
-食下	sid8 ha5	5388
 食正	sid8 zang5	5388
 實質	sid8 zid7	5388
 鮮美	sien1 mui1	5388

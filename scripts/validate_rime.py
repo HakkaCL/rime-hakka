@@ -287,6 +287,11 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             if not any(e[1] == "nia1" for e in entries):
                 errors.append(f"{sid}: missing distinct possessive contraction reading `nia1`")
 
+        if slug in ("changting", "wuhua"):
+            # 2026-12-05 復核原書頁圖：第一人稱實為 `𠊎` (U+2028E)，原誤識為 `倕` 已全數修正。
+            if any(e[0] == "倕" for e in entries):
+                errors.append(f"{sid}: superseded OCR glyph `倕` remains in dictionary")
+
         if sid == "hakka_huiyang":
             checks = [("he", "係"), ("m", "唔"), ("gi", "佢"), ("sid", "食"), ("ngin", "人")]
             for q, exp in checks:

@@ -562,7 +562,7 @@ columns:
 論	lun5	89663
 華	fa5	89599
 要	iau1	89282
-曾	zen1	89056
+曾	zen1	89057
 英	in1	88742
 荷	ho2	88690
 冷	lang1	88685
@@ -911,7 +911,7 @@ columns:
 態	tai5	55209
 壞	fai5	55185
 參	sem1	55155
-曾	cen2	55147
+曾	cen2	55146
 箱	siong1	55120
 播	bo5	55081
 儀	ngi2	55010
@@ -3875,6 +3875,7 @@ columns:
 扉	fui1	3322
 淤	i1	3322
 楹	in2	3322
+攸	iu2	3322
 儈	kai5	3322
 驪	li2	3322
 聆	lin2	3322
@@ -4100,7 +4101,6 @@ columns:
 蠋	zug7	3232
 噌	cen1	3215
 告	gug7	3215
-攸	iu2	3213
 毋	vu1	3213
 飼	ci5	3208
 椹	sim5	3206
@@ -8183,7 +8183,6 @@ columns:
 欶	sug7	12
 簌	sug7	12
 觫	sug7	12
-倕	sui2	12
 猻	sun1	12
 揗	sun2	12
 荀	sun2	12
@@ -9404,6 +9403,7 @@ columns:
 藚	sug8	9
 襩	sug8	9
 浽	sui1	9
+倕	sui2	9
 厜	sui2	9
 槥	sui5	9
 檖	sui5	9
@@ -9853,7 +9853,7 @@ columns:
 唔好	m1 hau3	102461
 東西	dung1 si1	62804
 一下	id7 ha5	62054
-唔曾	m1 cen2	52260
+唔曾	m1 cen2	52183
 人家	ngin2 ga1	51211
 處處	cu3 cu3	41378
 處處	cu3 cu5	41378
@@ -9867,7 +9867,7 @@ columns:
 屋下	vug7 ka1	38433
 成日	sang2 ngid7	38163
 成日	sin2 ngid7	38163
-自家	ci2 ga1	36423
+自家	ci2 ga1	36362
 唔要	m1 iau5	35550
 就係	ciu5 he5	33396
 跌倒	ded7 dau3	32938
@@ -9891,8 +9891,8 @@ columns:
 做得	zo5 ded7	30625
 番薯	fan1 su2	30089
 幾多	gid7 do1	29464
-唔係	m1 he5	29334
 老婆	lau3 po2	29314
+唔係	m1 he5	29254
 上晝	song5 ziu5	29026
 齊整	ce2 zin1	28906
 齊整	ce2 zin3	28906

@@ -20,27 +20,27 @@ columns:
 個	ge5	3717578
 里	li3	3119973
 里	li1	2902498
-你	ni1	2390303
+你	ni1	2390186
 人	nin2	2307874
 渠	gi2	2189140
 嘅	gie5	2028924
 係	shii5	1856566
+𠊎	ngai2	1775705
 好	hau3	1764456
-𠊎	ngai2	1763733
 一	rhid7	1707259
 緊	gin3	1671702
 來	loi2	1573722
 佢	gi1	1518707
 呀	a1	1475347
-爾	ni1	1469854
+爾	ni1	1469782
 做	zo5	1302526
 只	zag7	1299307
 得	died7	1259590
-汝	ni1	1256251
+汝	ni1	1256190
 食	shid8	1232395
 多	do1	1121510
 介	gai5	1107674
-唔	m1	1079427
+唔	m1	1079428
 去	shii5	1074750
 到	dau5	1019465
 死	si3	1008405
@@ -69,14 +69,14 @@ columns:
 生	sang1	646492
 公	gung1	640318
 實	shid8	633406
-涯	ngai2	627970
+涯	ngai2	632232
 好	hau5	626810
 細	sie5	607018
 用	rhung5	604773
 講	gong3	602341
 話	va5	586451
 過	go5	573408
-崖	ngai2	562154
+崖	ngai2	565970
 成	chang2	560166
 阿	a1	552764
 今	giung1	538668
@@ -121,7 +121,7 @@ columns:
 上	shong1	333911
 路	lu5	331092
 還	fan2	329004
-你	ni2	327581
+你	ni2	327565
 肉	niug7	326160
 先	sien1	325155
 轉	zhon3	320433
@@ -7316,8 +7316,8 @@ columns:
 頭那	tio2 na2	155490
 雞春	gai1 cun1	154563
 唔曉	m2 shau3	153369
-里里	li1 li3	150977
 雞嫲	gai1 ma2	150976
+里里	li1 li3	150958
 里個	li3 gie5	145676
 唔啱	m2 ngan1	143033
 做人	zo5 nin2	139406
@@ -7384,7 +7384,7 @@ columns:
 雷公	lui2 gung1	95849
 家娘	ga1 niong2	94782
 膝頭	cid7 tio2	94413
-唔曾	m2 cien2	94171
+唔曾	m2 cien2	94062
 洗身	sie3 shin1	93986
 晨朝日	sin2 zha1 nid7	93359
 荷包	ho2 bau1	92041
@@ -7450,11 +7450,11 @@ columns:
 里下	li3 ha5	71679
 面盆	mien5 pun2	71636
 死人	si3 nin2	71582
-自家	cii5 ga1	71267
+自家	cii5 ga1	71183
 後背	hiu5 boi5	69700
 鎖匙	so3 sii2	69546
 中心	dung5 siung1	69415
-好人	hau3 nin2	69183
+好人	hau3 nin2	69174
 有兜	rhu1 diu1	69080
 屋背	vug7 boi5	69062
 噴香	pun5 shong1	69011
@@ -7474,7 +7474,7 @@ columns:
 褲頭	fu5 tio2	65791
 舌嫲	shed8 ma2	65689
 好事	hau3 sii5	64599
-唔多	m2 do1	64413
+唔多	m2 do1	64405
 唔像	m2 ciong5	64249
 大石頭	tai5 shag8 tio2	63204
 撻埃	dad7 ai1	62704
@@ -7522,9 +7522,9 @@ columns:
 鯉嫲	li1 ma2	57478
 火酒	fo3 ziu3	57431
 𠊎兜人	ngai2 diu1 nin2	56943
-人來	niug8 loi2	56374
+人來	niug8 loi2	56367
 書桌	shu1 zog7	55588
-唔到	m2 dau5	55568
+唔到	m2 dau5	55561
 賊古	cied8 gu3	55502
 話事	va5 shii5	54918
 月光	nied8 gong1	54643
@@ -7566,6 +7566,7 @@ columns:
 凳腳	dien5 giog7	52588
 佢兜	gi2 diu1	52581
 灰春	foi1 chun1	52562
+𠊎兜	ngai2 diu1	52329
 死佬	si3 lau3	51834
 後日	hiu5 nid7	51783
 牛欄	niu2 lan2	50758
@@ -7596,6 +7597,7 @@ columns:
 竹筒	zug7 tung2	46176
 天狗食日	tien1 giu3 shid8 nid7	46174
 等路	dien3 lu5	46048
+𠊎兩儕	ngai2 liong3 sa2	46026
 番茄	fan1 kia2	45980
 兩片	liong3 sag7	45925
 上背	shong5 boi5	45916
@@ -7613,7 +7615,6 @@ columns:
 盲使	mang2 sii3	45490
 醒氣	siang3 shii5	45486
 撈等	lau1 dien3	45468
-𠊎兜	ngai2 diu1	45468
 對上	dui5 shong1	45460
 鋪板	pu1 ban3	45460
 好眼界	hau3 ngan3 gai5	45445
@@ -7667,7 +7668,7 @@ columns:
 紙炮里	zii3 pau5 li3	43534
 㘃㘃杈杈	nia5 nia5 ca5 ca5	43529
 樹筒	shu5 tung2	43512
-介里	gai5 li1	43461
+介里	gai5 li1	43456
 入味	niug8 mi5	43361
 擔竿	dang5 gon1	43310
 火屎	fo3 shii3	43212
@@ -7815,7 +7816,6 @@ columns:
 天時	tien1 shii2	36019
 太過	tai5 go5	35258
 黃蜂	vong2 fung1	34269
-𠊎兩儕	ngai2 liong3 sa2	34172
 明朝	mun2 zhau1	34029
 揞等	ang3 dien3	34013
 火起	fo3 shii3	33952
@@ -8027,7 +8027,7 @@ columns:
 頂高	dang3 gau1	27035
 唔聲	m2 shang1	26999
 發死	bod7 si3	26978
-公里	gung1 li3	26914
+公里	gung1 li3	26911
 鉢頭	bad7 tio2	26796
 天弓	tien1 giung1	26752
 松毛	ciung2 mau1	26745
@@ -8051,12 +8051,12 @@ columns:
 大後日	tai5 hiu5 nid7	25801
 落手	log8 shu3	25799
 行運	hang2 rhun5	25794
-慣里	gan2 li1	25783
+慣里	gan2 li1	25780
 烏蠅屎	vu1 rhin2 shii3	25699
 天光日	tien1 gong1 nid7	25603
 腳眼仁	giog7 ngan3 rhin2	25528
 阿嫂	a1 sau3	25484
-好死	hau3 si3	25342
+好死	hau3 si3	25338
 正氣	zin5 shii5	25330
 高佬	gau1 lau3	25329
 叔婆	shug7 po2	25243
@@ -8598,7 +8598,7 @@ columns:
 盤錢	pan2 cien2	21458
 曬棚	sai5 pang2	21458
 酒靨	ziu3 niag7	21434
-生人	sang1 nin2	21144
+生人	sang1 nin2	21142
 今擺	gin1 bai3	21126
 幾大	gi3 tai5	21090
 地泥下	ti5 nai2 ha1	21049
@@ -8619,7 +8619,7 @@ columns:
 天色	tien1 sied7	20549
 泥磚	nai2 zon2	20533
 冇話	pang5 va5	20531
-去來	shii5 loi2	20493
+去來	shii5 loi2	20491
 精豬肉	ziang1 zhu1 niug7	20478
 隔日	gag7 nid7	20448
 頭路	tio2 lu5	20448
@@ -8840,7 +8840,7 @@ columns:
 拳頭古	kien2 tio2 gu3	19420
 竈下	za3 ha1	18956
 前幾日	cien2 gi3 nid7	18412
-里隻	li3 zhag7	18402
+里隻	li3 zhag7	18400
 坐嬲	co1 liau5	18216
 老成	lau3 shin2	17963
 火燒山	fo3 shau1 san1	17948
@@ -9257,7 +9257,7 @@ columns:
 精刁麻利	zin1 diau1 ma2 li5	16860
 唔曉得	m2 shau3 died7	16521
 背搭	boi5 lag7	13901
-食頭	shid8 tio2	13627
+食頭	shid8 tio2	13626
 矛慣大氣脈	mau2 gan5 tai5 sii5 mag7	13533
 莫亂	mog8 lon5	13513
 裝傻	zong1 so2	13254
@@ -9329,6 +9329,7 @@ columns:
 行轉來	hang2 zon3 loi2	12602
 唔過意	m2 go5 rhii5	12602
 唔該死	m2 goi1 si3	12602
+𠊎儕家	ngai2 cie2 ga1	12602
 一個對	rhid7 gie5 dui5	12602
 打空肚	da3 kung1 du3	12601
 單企人	dan1 ki1 nin2	12601
@@ -10137,7 +10138,6 @@ columns:
 瓦煲里	nga3 bau1 li3	12519
 哋哋條	ngag7 ngag7 diau2	12519
 嗝嗝條	ngag8 ngag8 tiau2	12519
-𠊎儕家	ngai2 cie2 ga1	12519
 眼枷里	ngan3 ga1 li3	12519
 眼挑針	ngan3 tiau1 zhung1	12519
 眼珠里	ngan3 zhu1 li3	12519
@@ -10741,13 +10741,13 @@ columns:
 啱啱嘅事里	ngan1 ngan1 gi5 sii5 li3	7256
 上天實得里	shong1 tien1 shid8 died7 li3	7256
 心五上五落	siung1 ng3 shong1 ng3 log8	7256
-老大	lau3 tai5	6607
 滾水	gun3 shui3	6606
+老大	lau3 tai5	6606
 盲曾	mang2 tien2	6524
 頓班生	dun3 ban1 sien1	6469
 花廳	fa1 tin1	6416
 紅包	fung2 bau1	6172
-好天	hau3 tien1	6106
+好天	hau3 tien1	6105
 里裏	li1 li2	5211
 多謝	do1 cia5	4929
 冬瓜	dung1 ga1	4922
@@ -10763,7 +10763,7 @@ columns:
 介隻	gai5 zhag7	4567
 下水	ha5 shui3	4310
 上頭	shong1 tio2	4256
-眼里	ngan3 li3	4126
+眼里	ngan3 li3	4125
 家官	ga1 gon1	3916
 豬牯	zu1 gu3	3758
 落腳	log8 giog7	3547
@@ -10775,7 +10775,7 @@ columns:
 算數	son5 si5	3086
 火頭	fo3 tio2	3084
 肚屎	du3 shii3	3067
-好命	hau3 miang5	3007
+好命	hau3 miang5	3006
 子嫂	zii3 sau3	2998
 豬紅	zu1 fung2	2933
 走路	ziu3 lu5	2822
@@ -10787,7 +10787,7 @@ columns:
 滿子	man1 zii3	2655
 姨丈	rhii2 chong1	2635
 目汁	mug7 zhug7	2592
-兩手	liong3 shu3	2338
+兩手	liong3 shu3	2337
 天狗食月	tien1 giu3 shid8 nied8	2269
 斷掌	ton1 zhong3	2254
 金罌	giung1 ang1	2225
@@ -10796,24 +10796,24 @@ columns:
 斷氣	ton1 shii5	2174
 尿桶	niau5 tung3	2162
 細隻	sie5 zhag7	2161
-腳魚	giog7 ng2	2143
 打幫	da3 bong1	2142
+腳魚	giog7 ng2	2142
 舊菜	kiu5 coi5	2093
 角落頭	gog7 log8 tio2	2085
-轉水	zon3 shui3	2085
+轉水	zon3 shui3	2084
 阿姊	a1 zi3	2043
 見功	gien5 gung1	2041
 學行	hog8 hang2	2030
 打橫	da3 van2	2012
 豬條	zu1 tiau2	1989
-大婆	tai5 po2	1954
+大婆	tai5 po2	1953
 貓牯	miau5 gu3	1910
 三牲	sang1 sang1	1895
 泥蛇	nai2 sha2	1891
 獨食	tug8 shid8	1847
 滑哥	vad8 go1	1823
 轉潤	zon3 rhun5	1816
-死裏	si3 li2	1811
+死裏	si3 li2	1810
 打醮	da3 ziau5	1806
 傻仔	so2 zai3	1802
 見笑	gien5 siau5	1759
@@ -10994,11 +10994,11 @@ columns:
 食祿痣	shid8 lug8 zhii5	736
 講衰人	gong3 soi1 nin2	732
 汆湯	con5 tong1	728
-講轉	gong3 zhon3	727
 麻衫	ma2 sang1	727
+講轉	gong3 zhon3	726
 電飯煲	tien5 fan5 bau1	724
 時菜	shii2 coi5	715
-地氣	ti5 shii5	713
+地氣	ti5 shii5	712
 古月粉	gu3 nied8 fun3	704
 下晝頭	ha1 zu5 tio2	704
 花面	fa1 mien5	697
@@ -11107,7 +11107,7 @@ columns:
 上肩	shong1 gien1	488
 電掣	tien5 zii5	488
 竹簡	zug7 gan3	488
-火色	fo3 sied7	483
+火色	fo3 sied7	482
 外江人	ngoi5 gong1 nin2	482
 滿叔婆	man1 shug7 po2	474
 斬雞頭	zang3 gai1 tio2	472

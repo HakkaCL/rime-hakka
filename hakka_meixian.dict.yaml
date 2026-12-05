@@ -21,22 +21,22 @@ columns:
 人	ngin2	2900967
 佢	gi2	2826438
 好	hau3	2806412
-𠊎	nga1	2412946
+𠊎	nga1	2420063
 去	hi5	2299472
 來	loi2	2046047
-㚢	n2	2035494
+㚢	n2	2035404
 一	id7	1909166
 欸	e2	1845247
 吤	ge3	1637743
 係	he5	1612371
 食	sed8	1416157
-爾	ni1	1389403
+爾	ni1	1389342
 做	zo5	1326238
 有	iu1	1286864
 無	mo2	1216592
 都	du1	1212211
 過	guo5	1209499
-汝	n2	1187492
+汝	n2	1187440
 愛	oi5	1173505
 就	ciu5	1162726
 家	ga1	1109550
@@ -47,12 +47,12 @@ columns:
 佢	gia1	990160
 日	ngid7	929964
 大	tai5	927249
-𠊎	ngai2	917722
+𠊎	ngai2	920344
 打	da3	863330
 頭	teu2	839430
 兩	liong3	814144
 下	ha1	764243
-㚢	ngi2	749690
+㚢	ngi2	749656
 屋	vug7	711468
 撇	ped7	706684
 同	tung2	703841
@@ -80,7 +80,7 @@ columns:
 學	hog8	506733
 公	gung1	503600
 講	gong3	501454
-等	den1	491546
+等	den1	491457
 脈	mag7	488678
 腳	giog7	488537
 買	mai1	480536
@@ -109,7 +109,7 @@ columns:
 門	mun2	384535
 衫	sam1	380173
 條	tiau2	377795
-等	den3	375359
+等	den3	375447
 擺	bai3	368485
 手	su3	366629
 路	lu5	357346
@@ -212,7 +212,7 @@ columns:
 紅	fung2	179039
 古	gu3	178662
 八	bad7	178458
-家	kua1	174967
+家	kua1	174968
 每	mi1	174548
 忒	tied7	174230
 情	cin2	173998
@@ -2910,7 +2910,7 @@ columns:
 往擺	vong1 bai3	728025
 細人欸	se5 ngin2 e3	715288
 今下	gim1 ha5	683021
-𠊎個	ngai2 ge5	673061
+𠊎個	ngai2 ge5	667747
 阿婆	a1 po2	623901
 中意	zung5 i5	619104
 阿爸	a1 ba1	618296
@@ -2927,11 +2927,11 @@ columns:
 咹久	an3 giu3	422174
 大齊家	tai5 ce2 ga1	420529
 個下	ge5 ha5	396450
-個個	ge5 ge5	370466
+個個	ge5 ge5	370475
 秋晡夜	ciu1 bu1 ia5	363742
 天時	tien1 sii2	361993
-𠊎等人	ngai2 den1 ngin2	357188
 行路	hang2 lu5	354609
+𠊎等人	ngai2 den1 ngin2	350621
 上晝	song5 zu5	348397
 睡目	soi5 mug7	323381
 唔使	m2 sii3	322808
@@ -2947,8 +2947,8 @@ columns:
 阿公	a1 gung1	271327
 今下	gin1 ha5	259548
 看倒	kon5 dau3	256386
-𠊎個	nga1 ge5	255763
-自家	cii2 ga1	251653
+𠊎個	nga1 ge5	253744
+自家	cii2 ga1	251591
 賊古	ced8 gu3	237174
 今晡日	gim1 bu1 ngid7	234341
 阿哥	a1 go1	232256
@@ -2956,8 +2956,8 @@ columns:
 夜晡頭	ia5 bu1 teu2	226226
 阿姆	a1 me1	226127
 阿叔	a1 sug7	217467
-𠊎個	nga1	217399
 瞞人	man3 ngin2	216292
+𠊎個	nga1	215682
 婦人家	fu5 ngin2 ga1	210808
 膝頭	cid7 teu2	208956
 眼珠	ngian3 zu1	197015
@@ -2991,7 +2991,7 @@ columns:
 幾好	gi3 hau3	145297
 㚢個	ngia1	144655
 㚢個	ngie1	144655
-唔曾	m2 tien2	144242
+唔曾	m2 tien2	144155
 蒔田	sii5 tien2	140962
 當晝	dong1 zu5	140267
 佢個	gia1	138902
@@ -3035,7 +3035,7 @@ columns:
 地泥	ti5 nai2	96676
 歡喜	fon1 hi3	96194
 兩兄弟	liong3 hiung1 ti5	95642
-自家	cii5 ga1	95628
+自家	cii5 ga1	95605
 見人	gian5 ngin2	94981
 兩子嫂	liong3 zii3 sau3	94711
 相打	siong1 da3	94428
@@ -3063,7 +3063,7 @@ columns:
 溝瀝	geu1 lag7	83839
 钁頭	giog7 teu2	83769
 蝦公	ha2 gung1	82306
-日欸	ngid7 e3	81805
+日欸	ngid7 e3	81806
 手指公	su3 zii3 gung1	81122
 老弟	lau3 tai1	79595
 聽講	tang1 gong3	79095
@@ -3150,7 +3150,7 @@ columns:
 食齋	siid8 zai1	54773
 背後	boi5 heu1	54635
 阿姨	a1 i2	54607
-屋欸	vug7 e3	54573
+屋欸	vug7 e3	54574
 頸莖	giang3 gin1	54356
 轉妹家	zon3 moi5 ga1	54202
 受倒風	su5 dau3 fung1	54130
@@ -3188,7 +3188,7 @@ columns:
 主固	zu3 gu5	49765
 三牲	sam1 sen1	49699
 圍身裙	vi2 siin1 ciun2	49369
-個滴	ge5 did7	48181
+個滴	ge5 did7	48182
 話事	va5 sii5	47312
 月光	ngiad8 guong1	47087
 家娘	ga1 ngiong2	46788
@@ -3321,12 +3321,12 @@ columns:
 畚箕	bun5 gi1	36522
 豬欄	zu1 lan2	36473
 唔當	m2 dong5	36337
-公欸	gung1 e3	36314
+公欸	gung1 e3	36315
 講價	gong3 ga5	36062
 斧頭	bu3 teu2	36029
 今下晝	gin1 ha1 zu5	35881
 粘米	zam1 mi3	35364
-腳欸	giog7 e3	35228
+腳欸	giog7 e3	35229
 唔怪得	m2 guai5 ded7	35201
 秤頭	ciin5 teu2	35180
 鬼畫符	gui3 fa5 fu2	35116
@@ -3356,7 +3356,7 @@ columns:
 高踭鞋	gau1 zang1 hai2	34374
 擂鉢	lui2 bad7	34317
 後生哥	heu5 sang1 go1	34288
-吤個	ge3 ge5	33743
+吤個	ge3 ge5	33744
 菜秧	coi5 iong1	33286
 做大	zo5 tai5	33135
 行動	hang2 tung1	32722
@@ -3561,7 +3561,7 @@ columns:
 姑丈	gu1 cong1	24114
 竈頭	zau5 teu2	24032
 伶俐	lang2 li5	23866
-個擺	ge5 bai3	23809
+個擺	ge5 bai3	23810
 鬧熱	nau5 ngiad8	23788
 姐公	zia3 gung1	23733
 牛嫲	ngiu2 ma2	23731
@@ -4092,7 +4092,7 @@ columns:
 飯勺蛇	fan5 sog8 sa2	17112
 走行江	zeu3 hang2 gong1	17112
 水衣	sui3 i1	17111
-面欸	mien5 e3	17105
+面欸	mien5 e3	17106
 反悔	fan3 fi5	17101
 過晝	guo5 zu5	17101
 映像	iang3 siong5	17101

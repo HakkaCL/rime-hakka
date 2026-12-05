@@ -22,7 +22,7 @@ columns:
 頭	tiu2	1302073
 佢	gi2	1274383
 無	mau2	1264159
-係	he5	1039885
+係	he5	1039886
 來	loi2	981066
 大	tai3	971611
 水	sui3	915081
@@ -44,7 +44,7 @@ columns:
 天	ten1	602636
 倒	dau3	598866
 做	zo5	590383
-唔	ng1	586190
+唔	ng1	586193
 時	si2	569624
 落	log8	568792
 下	ha3	568635
@@ -114,10 +114,10 @@ columns:
 情	cin2	285843
 然	ien2	283507
 五	ng3	278469
-唔	ng2	278183
+唔	ng2	278180
 牛	ngiu2	278149
 尾	mui1	277820
-事	su3	277179
+事	su3	277181
 知	di1	276269
 話	va3	272801
 手	siu3	271379
@@ -270,8 +270,8 @@ columns:
 血	hed7	154091
 痛	tung5	153758
 豆	tiu3	153566
-自	cu3	152823
 新	sin1	152820
+自	cu3	152789
 節	zed7	152338
 第	ti3	152137
 八	bad7	152067
@@ -338,7 +338,7 @@ columns:
 弄	lung3	124831
 養	iong1	124691
 夫	fu1	124640
-等	den3	123948
+等	den3	123945
 兵	bin1	123723
 朝	zau1	123519
 民	min2	123489
@@ -533,7 +533,7 @@ columns:
 脫	tod7	89057
 尖	ziam1	88898
 濕	sib7	88886
-事	se3	88824
+事	se3	88821
 街	gai1	88527
 響	hiong3	88514
 井	ziang3	88486
@@ -667,7 +667,7 @@ columns:
 班	ban1	73919
 飽	bau3	73838
 腸	cong2	73812
-等	ten5	73749
+等	ten5	73751
 頂	din3	73566
 罪	cui3	73552
 遊	iu2	73398
@@ -688,7 +688,7 @@ columns:
 脣	sun2	71895
 伯	bag7	71876
 醉	zui5	71359
-自	ci2	71177
+自	ci2	71212
 要	iau5	71083
 晨	sin2	70809
 還	an5	70763
@@ -4654,6 +4654,7 @@ columns:
 扉	fui1	5636
 淤	i1	5636
 楹	in2	5636
+攸	iu2	5636
 儈	kai5	5636
 婪	lam2	5636
 驪	li2	5636
@@ -4795,7 +4796,6 @@ columns:
 鬱	vud7	5599
 蹬	dem3	5598
 汝	i3	5597
-攸	iu2	5597
 冕	men1	5596
 喇	la2	5595
 纖	ciam1	5590
@@ -5498,7 +5498,7 @@ columns:
 黜	tud7	4009
 踹	cai2	4004
 坋	fun3	3992
-家	gu1	3991
+家	gu1	3990
 攆	len3	3989
 駱	log7	3989
 魏	ngui3	3989
@@ -10856,7 +10856,6 @@ columns:
 汜	su5	12
 裋	su5	12
 沭	sud8	12
-倕	sui2	12
 膗	sui2	12
 猻	sun1	12
 荀	sun2	12
@@ -12027,6 +12026,7 @@ columns:
 傃	su5	9
 愬	su5	9
 樕	sug7	9
+倕	sui2	9
 檖	sui5	9
 璲	sui5	9
 繸	sui5	9
@@ -15524,7 +15524,7 @@ columns:
 
 # 詞彙
 唔好	m1 hau3	466337
-唔曾	m1 men2	369738
+唔曾	m1 men2	369715
 可以	ko3 i1	197709
 唔好	m1 hau5	177208
 唔好	m1 mau3	177208
@@ -15536,12 +15536,12 @@ columns:
 唔知	m1 di1	160210
 唔得	m1 ded7	158812
 今日	gim1 ngid7	143784
-唔曾	ng1 men2	140500
+唔曾	ng1 men2	140492
 幾多	gid7 do1	139665
 地方	ti3 fong1	134797
 唔曉	m1 hiau3	125400
 太過	tai5 go5	123820
-唔係	m1 me5	118115
+唔係	m1 me5	118090
 唔使	m1 su3	117992
 乜介	mag7 gai5	117677
 人家	ngin2 ga1	116136
@@ -15574,7 +15574,7 @@ columns:
 做得	zo5 ded7	75085
 明朝日	min2 zau1 ngid7	72738
 符合	fu2 hab8	72580
-自家	ci2 ga1	72495
+自家	ci2 ga1	72475
 生意	sang1 i5	70648
 唔成	m1 sang2	70153
 唔定	m1 tin3	69374
@@ -15664,7 +15664,7 @@ columns:
 銀紙	ngiun2 zi3	45278
 竈頭	zau5 tiu2	45214
 老鼠	lau5 cu3	45102
-唔係	ng1 me5	44884
+唔係	ng1 me5	44874
 唔使	ng1 su3	44837
 在㖠	coi1 lai3	44476
 氐背肚	di1 boi5 du3	44467
@@ -17612,6 +17612,7 @@ columns:
 還在	han2 coi1	13772
 姑丈	gu1 cong1	13760
 捉倒	zug7 dau3	13760
+𠊎唔	ngai2 m1	13729
 到大	dau5 tai3	13700
 上去	song1 hi5	13680
 被單	pi1 dan1	13640
@@ -17636,7 +17637,6 @@ columns:
 應該	in5 goi1	13394
 冇用	mau2 iung3	13382
 已經	i1 gin1	13357
-𠊎唔	ngai2 m1	13357
 唱歌	cong5 go1	13328
 西裝	si1 zong1	13321
 腳盤	giog7 pan2	13317
@@ -21136,8 +21136,8 @@ columns:
 新屋	sin1 vug7	9345
 上當	song1 dong5	9338
 平時	pin2 si2	9333
-冇本事	mau2 bun3 su3	9329
 請客	ciang3 hag7	9321
+冇本事	mau2 bun3 su3	9310
 放假	fong5 ga5	9292
 洗衫	se3 sam1	9274
 難免	lan2 men1	9262
@@ -30479,9 +30479,9 @@ columns:
 逆耳	ngiag8 ngi3	4536
 標致	piau1 zi5	4520
 公司	gung1 su1	4491
+等人	ten5 ngin2	4381
 百姓	bag7 siang5	4377
 唔乖	ng1 gai1	4352
-等人	ten5 ngin2	4350
 洗淨	se3 ciang3	4313
 三嫂	sam1 sau3	4303
 生成	sang1 sin2	4290
@@ -46207,9 +46207,9 @@ columns:
 熬夜	ngau2 ia3	1678
 能幹	len2 gon5	1669
 醬油	ziong5 iu2	1669
+等人	den3 ngin2	1665
 大熱天	tai3 ngied8 ten1	1662
 豬腰	zu1 iau1	1655
-等人	den3 ngin2	1653
 尾巴	mui1 ba1	1651
 菸葉	ien1 iab8	1642
 捐款	gen1 kan3	1636
@@ -67673,6 +67673,7 @@ columns:
 一隻人	id7 zag7 ngin2	1087
 一到	id7 dau5	1077
 一陣	id7 cin3	1064
+𠊎唔	ngai2 ng1	1064
 唐詩三百首	tong2 si1 sam1 bag7 siu3	1045
 做一下	zo5 id7 ha3	1044
 好戲在後頭	hau3 hi5 cai3 hiu3 tiu2	1043
@@ -67682,6 +67683,7 @@ columns:
 累贅	lui3 cui5	1020
 𠊎話	ngai2 va3	1020
 討老婆	tau3 lau3 po2	1014
+𠊎兜	ngai2 diu1	999
 茶几	ca2 gi3	972
 戶檻	fu1 kiam1	949
 憐惜	lin2 sid7	942
@@ -67689,11 +67691,9 @@ columns:
 癩瘡	lai3 cong1	936
 毛手毛腳	mau1 siu3 mau1 giog7	936
 壽終正寢	siu3 zung1 zin5 cim3	936
-𠊎唔	ngai2 ng1	930
 彳亍	cid7 cug7	929
 雕像	tiau1 siong5	929
 折壽	zed7 siu3	927
-𠊎兜	ngai2 diu1	910
 把錢搋起來	ba3 cen2 cai1 hi3 loi2	907
 把錢掖在懷裏	ba3 cen2 id8 cai3 fai2 li3	907
 把東西拿來	ba3 dung1 si1 la1 loi2	907
@@ -72464,6 +72464,7 @@ columns:
 一陣間	id7 cin3 gan1	207
 一劑藥	id7 zi5 iog8	207
 唔在乎	ng2 cai3 fu2	207
+𠊎自家	ngai2 ci2 ga1	207
 時不時	si2 bud7 si2	207
 頭那殼	tiu2 la1 hog7	207
 一杯茶	id7 bui1 ca2	205
@@ -72515,7 +72516,6 @@ columns:
 一口飯	id7 hiu3 fan3	155
 一口酒	id7 kiu3 siu3	155
 一條蛇	id7 tiau2 sa2	155
-𠊎自家	ngai2 ci2 ga1	155
 同𠊎去	tung2 ngai2 hi5	155
 一身衫	id7 sin1 sam1	153
 一隻老鼠	id7 zag7 lau3 cu3	150

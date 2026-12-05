@@ -164,7 +164,7 @@ def main() -> int:
         assert len(ww) == exp["word_entries"], f"{sid}: word count {len(ww)} != {exp['word_entries']}"
         assert int(round(dec.W)) == int(round(exp["W_d"])), f"{sid}: mass {dec.W} != {exp['W_d']}"
         print(f"  {sid:16s}  chars={len(cw):6,d}  words={len(ww):6,d}  W_d={int(dec.W):12,d}  OK")
-    assert total_chars == 60_333 and total_words == 146_809
+    assert total_chars == 60_331 and total_words == 146_809
     print(f"  TOTAL: {total_chars:,d} char + {total_words:,d} word = {total_chars + total_words:,d} entries  [PASS]\n")
 
     print("=== 2. Ten-Dialect x Eight-Pool Functional Regression Check (n=75) ===")

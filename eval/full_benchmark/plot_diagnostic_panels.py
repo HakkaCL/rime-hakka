@@ -90,9 +90,9 @@ def build_figure(results: dict) -> plt.Figure:
         dial = control["dialect"].removeprefix("hakka_").upper()
         description = {
             ("渠", "ki"): "canal",
-            ("倕", "sui"): "archaic",
+            ("毋", "vu"): "literary neg",
             ("食", "ci"): "archaic eat",
-            ("攸", "iu"): "literary",
+            ("汝", "i"): "literary",
         }[(control["char"], control["reading"])]
         ylabels.append(f"{dial} {control['reading']} ({description})")
         for j, (name, label, color, marker) in enumerate(system_specs):
