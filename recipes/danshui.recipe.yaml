@@ -4,7 +4,9 @@ recipe:
   Rx: recipes/danshui
   args:
   description: >-
-    客家話·惠陽淡水腔 Rime 輸入方案（全繁體、H++ 1–8 調、支援普通話反查）
+    客家話·惠陽淡水腔 Rime 輸入方案 v0.2.0（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）
 install_files: >-
   hakka_danshui.schema.yaml
   hakka_danshui.dict.yaml
+  hakka_danshui_common.dict.yaml
+  hakka_danshui.gram

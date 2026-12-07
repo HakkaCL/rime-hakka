@@ -35,7 +35,7 @@ jobs:
       - name: Compile all 10 Hakka schemas with rime_deployer
         run: |
           mkdir -p /tmp/rime-test-user
-          cp hakka_*.schema.yaml hakka_*.dict.yaml /tmp/rime-test-user/
+          cp hakka_*.schema.yaml hakka_*.dict.yaml hakka_*.gram /tmp/rime-test-user/
           cat > /tmp/rime-test-user/default.custom.yaml <<'EOF'
           patch:
             schema_list:
@@ -65,7 +65,7 @@ jobs:
       - name: Verify optional n->l lazy-sound patch with rime_deployer
         run: |
           mkdir -p /tmp/rime-test-nl
-          cp hakka_huiyang.schema.yaml hakka_huiyang.dict.yaml hakka_nl_fuzzy.yaml /tmp/rime-test-nl/
+          cp hakka_huiyang.schema.yaml hakka_huiyang.dict.yaml hakka_huiyang_common.dict.yaml hakka_huiyang.gram hakka_nl_fuzzy.yaml /tmp/rime-test-nl/
           cat > /tmp/rime-test-nl/default.custom.yaml <<'EOF'
           patch:
             schema_list:

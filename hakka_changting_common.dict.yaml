@@ -1,0 +1,8776 @@
+# Rime dictionary
+# encoding: utf-8
+# 客家話·長汀腔 現代常用詞增補表（可於 hakka_changting.custom.yaml 關閉；中古音樞紐＋聲調類 G2P 與防劫持校準）
+# https://github.com/HakkaCL/rime-hakka
+
+---
+name: hakka_changting_common
+version: "0.2.0"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+
+真係	zheng1 he6	811
+如果	i2 go3	768
+之後	zhii1 heu6	665
+其他	qi2 ta1	598
+今日	zheng1 ni2	538
+記者	ji5 zha3	448
+今次	zheng1 cii5	432
+發現	fai2 xing6	418
+英國	ieng1 gue2	395
+香港人	xioong1 goong3 neng2	368
+接受	ze2 sheu6	361
+需要	si1 ioo5	352
+市民	shii5 meng2	344
+其中	qi2 zhong1	338
+另一	leng6 i1	329
+然後	ing2 heu6	321
+另外	leng6 ngue6	319
+警方	zheng3 foong1	318
+下午	ha6 ung3	313
+活動	hue2 tong6	312
+成爲	shang2 ve2	308
+知道	zhii1 too6	308
+一齊	i1 ci2	305
+球員	qiu2 ing2	298
+感覺	gang3 go2	292
+部份	pu6 feng6	285
+內地	ne5 ti6	284
+大陸	tai6 deu6	277
+任何	ieng6 ho2	276
+甚至	song3 zhii5	276
+申請	sheng1 ciang3	272
+直接	chii6 ze2	271
+同時	tong2 shii2	269
+進行	zeng5 heng2	266
+開心	kue1 seng1	263
+同埋	tong2 me2	262
+成日	chang2 ni2	257
+調查	tioo6 ca2	257
+議員	ni6 ing2	255
+方面	foong1 ming6	254
+提供	ti2 jiong5	253
+去年	he5 ning2	248
+能力	neng2 di1	245
+未來	vi6 lai2	243
+方法	foong1 fa2	241
+民主	meng2 zhu3	241
+外國	ngue6 gue2	236
+目標	mu2 bioo1	236
+現在	xing6 cai6	234
+被告	pi6 goo5	231
+非常	fi1 shoong2	226
+回應	fe2 ieng5	225
+以及	i3 qi6	222
+現場	xing6 choong2	222
+離開	li2 kue1	220
+原因	ing2 ieng1	218
+目前	mu2 cing2	218
+使用	sii3 iong6	215
+指出	zhii3 che2	215
+不斷	be2 tung1	212
+獨立	tu6 li6	212
+全球	cing2 qiu2	209
+當中	doong1 zhong1	209
+暫時	cang6 shii2	207
+試過	shii5 go5	207
+甚麼	song3 mu2	206
+同一	tong2 i1	204
+小時	sioo3 shii2	204
+所謂	su3 vi6	204
+懷疑	fai2 ni2	203
+最終	zue5 zhong1	202
+未必	vi6 bi2	202
+更加	geng5 ga1	200
+遇到	i6 doo5	199
+反應	fang3 ieng5	198
+歐洲	eu1 zheu1	198
+英超	ieng1 choo1	198
+了解	lioo3 gai3	195
+基金	ji1 zheng1	195
+即使	zi2 sii3	194
+因此	ieng1 cii3	194
+美元	me3 ing2	194
+加入	ga1 ne6	193
+最高	zue5 goo1	193
+傳媒	chung2 mue2	190
+巴士	ba1 sii6	190
+投訴	teu2 su5	190
+改變	gue3 bing5	190
+法國	fa2 gue2	190
+聯賽	ling2 sai5	190
+訪問	foong3 meng5	190
+集團	zi2 tung2	190
+報道	boo5 too6	189
+早前	zoo3 cing2	189
+價值	ga5 chii6	188
+提出	ti2 che2	188
+附近	fu6 keng1	188
+成員	shang2 ing2	186
+竟然	zheng5 ing2	186
+至少	zhii5 shoo3	186
+同樣	tong2 nioong6	185
+示威	shii5 ve1	185
+警員	zheng3 ing2	185
+今晚	zheng1 uang3	184
+內容	ne5 iong2	184
+透過	teu5 go5	184
+韓國	hung2 gue2	184
+始終	shii3 zhong1	183
+德國	de2 gue2	183
+放棄	foong5 qi5	183
+除了	chu2 lioo3	183
+風險	fong1 xing3	183
+當地	doong1 ti6	181
+系統	xi5 tong3	180
+人員	neng2 ing2	179
+機場	ji1 choong2	179
+舉行	ji3 heng2	179
+中場	zhong1 choong2	178
+受到	sheu6 doo5	178
+律師	li6 sii1	178
+主場	zhu3 choong2	176
+慢慢	mang6 mang6	176
+出席	che2 si6	175
+小朋友	sioo3 peng2 iu3	175
+直播	chii6 bo1	175
+改善	gue3 xing6	174
+有得	iu1 de2	174
+球迷	qiu2 mi2	174
+大量	tai6 lioong6	172
+強調	qioong2 tioo6	172
+空間	kong1 gang1	172
+觀衆	gung1 zhong5	172
+透露	teu5 lu5	172
+餐廳	cang1 teng1	172
+必須	bi2 si1	171
+成交	shang2 goo1	171
+紀錄	ji3 deu6	171
+相關	sioong1 guang1	170
+大部份	tai6 pu6 feng6	169
+數據	su5 ji5	169
+明白	meng2 pa6	169
+推介	tue1 gai5	167
+日前	ni2 cing2	167
+無論	vu2 leng6	167
+爭取	zeng1 ci3	167
+總統	zong3 tong3	167
+關注	guang1 zhu5	167
+地區	ti6 qi1	166
+拒絕	ji5 ce6	166
+委員會	ve3 ing2 fe6	165
+感到	gang3 doo5	165
+留言	liu2 ing2	165
+真正	zheng1 zheng5	165
+管理	gung3 li3	165
+唯一	ve2 i1	163
+意外	i5 ngue6	163
+爲了	vi6 lioo3	163
+移民	i2 meng2	163
+穩定	veng3 teng6	163
+企業	qi1 ne6	162
+估計	gu3 ji5	162
+來自	lai2 cii6	162
+元朗	ing2 loong3	162
+抗爭	hoong5 zeng1	162
+質素	zhii2 su5	162
+近日	keng1 ni2	162
+他人	ta1 neng2	161
+取消	ci3 sioo1	161
+擁有	iong3 iu1	161
+職員	zhii2 ing2	161
+被捕	pi6 pu3	161
+事實	she6 shii6	160
+至今	zhii5 zheng1	160
+上升	shoong6 sheng1	158
+主角	zhu3 go2	158
+信心	seng5 seng1	158
+分享	feng1 xioong3	158
+前鋒	cing2 fong1	158
+方式	foong1 shii2	158
+決賽	je2 sai5	158
+立即	li6 zi2	158
+一切	i1 ce2	157
+將會	zioong1 fe6	157
+拍拖	po2 to1	157
+案件	ung5 qing6	157
+預期	i6 qi2	157
+之外	zhii1 ngue6	156
+女友	ni3 iu3	156
+上網	shoong6 mioong3	155
+作出	zo2 che2	155
+旺角	voong6 go2	155
+消費	sioo1 fe5	155
+立法	li6 fa2	155
+系列	xi5 le6	155
+自殺	cii6 sai2	155
+起碼	xi3 ma1	155
+食物	shii6 ve2	155
+以下	i3 ha6	153
+程度	chang2 tu6	153
+資產	zii1 cang3	153
+似乎	sii1 fu1	152
+個案	go1 ung5	152
+攻擊	gong1 ji2	152
+網民	mioong3 meng2	152
+二手	ni6 sheu3	151
+人數	neng2 su5	151
+增長	zeng5 zhoong3	151
+導致	too6 zhii5	151
+男友	nang2 iu3	151
+病毒	piang6 tu6	151
+今天	zheng1 ting1	149
+地點	ti6 ding3	149
+女仔	ni3 zai3	149
+拍攝	po2 ne2	149
+接近	ze2 keng1	149
+攝影	ne2 iang3	149
+條例	tioo2 le6	149
+股價	gu3 ga5	149
+利用	li6 iong6	148
+印度	ieng5 tu6	148
+球會	qiu2 fe6	148
+質疑	zhii2 ni2	148
+跟住	geng1 chu6	148
+九龍	jiu3 dong2	147
+挑戰	tioo1 jing5	147
+聯絡	ling2 lo6	147
+認同	neng6 tong2	147
+不可	be2 ko3	146
+前線	cing2 sing5	146
+半場	bang5 choong2	146
+形容	sheng2 iong2	146
+成立	shang2 li6	146
+指數	zhii3 su5	146
+最佳	zue5 ga1	146
+狀態	coong6 tai5	146
+好彩	hoo3 cai3	144
+樓價	leu2 ga5	144
+身邊	sheng1 bing1	144
+不滿	be2 mang3	143
+中環	zhong1 fang2	143
+事後	she6 heu6	143
+否則	feu3 ze2	143
+喜歡	xi3 hung1	143
+方向	foong1 xioong5	143
+緊張	zheng3 zhoong1	143
+預計	i6 ji5	143
+不停	be2 teng2	142
+公衆	gong1 zhong5	142
+制度	zhii5 tu6	142
+聖誕	sheng5 dang5	142
+上市	shoong6 shii5	140
+合約	ho6 io2	140
+尤其	iu2 qi2	140
+深圳	sheng1 zheng5	140
+現實	xing6 shii6	140
+上次	shoong6 cii5	139
+作客	zo2 ka2	139
+協助	she2 cu6	139
+因素	ieng1 su5	139
+基本上	ji1 beng3 shoong6	139
+數字	su5 cii6	139
+針對	zheng1 due5	139
+再次	zai5 cii5	138
+地產	ti6 cang3	138
+失去	shii2 he5	138
+失敗	shii2 pai6	138
+官員	gung1 ing2	138
+官方	gung1 foong1	138
+心情	seng1 ceng2	138
+欣賞	sheng1 shoong3	138
+近期	keng1 qi2	138
+除非	chu2 fi1	138
+女性	ni3 siang5	137
+媒體	mue2 ti3	137
+巴塞	ba1 se2	137
+感染	gang3 ning6	137
+星期六	seng1 qi2 deu2	137
+暴力	poo6 di1	137
+美股	me3 gu3	137
+說話	sho2 fa6	137
+賽事	sai5 she6	137
+防守	foong2 sheu3	137
+並非	beng5 fi1	135
+事主	she6 zhu3	135
+入場	ne6 choong2	135
+其後	qi2 heu6	135
+凌晨	leng2 sheng2	135
+平臺	peng2 tai2	135
+感受	gang3 sheu6	135
+措施	co5 shii5	135
+突破	tu2 po5	135
+全世界	cing2 shii5 gai5	134
+全面	cing2 ming6	134
+地鐵	ti6 te2	134
+奧運	oo5 ieng6	134
+導演	too6 ing3	134
+拘捕	ji1 pu3	134
+沙田	sa1 ting2	134
+法官	fa2 gung1	134
+西班牙	si1 bang1 nga2	134
+過程	go5 chang2	134
+隊友	due5 iu3	134
+上年	shoong6 ning2	133
+依然	i1 ing2	133
+做法	zo5 fa2	133
+加拿大	ga1 na1 tai6	133
+反彈	fang3 tang2	133
+立場	li6 choong2	133
+限制	hang6 zhii5	133
+作品	zo2 peng3	132
+優惠	iu1 fe5	132
+少女	shoo5 ni3	132
+幾乎	ji1 fu1	132
+持有	chii2 iu1	132
+日後	ni2 heu6	132
+武器	vu3 qi5	132
+海外	hue3 ngue6	132
+爆發	boo5 fai2	132
+物業	ve2 ne6	132
+證據	zheng5 ji5	132
+品牌	peng3 pe2	130
+東京	dong1 zheng1	130
+法庭	fa2 teng2	130
+涉及	she2 qi6	130
+溝通	geu1 tong1	130
+畫面	fa6 ming6	130
+發表	fai2 bioo3	130
+願意	ing6 i5	130
+首次	sheu3 cii5	130
+一向	i1 xioong5	129
+人類	neng2 lue6	129
+性格	siang5 ga2	129
+意大利	i5 tai6 li6	129
+投資者	teu2 zii1 zha3	129
+整體	zheng3 ti3	129
+日期	ni2 qi2	129
+梗係	geng3 he6	129
+爲主	ve2 zhu3	129
+瘋狂	fong1 koong2	129
+藝人	ni6 neng2	129
+言論	ing2 leng6	129
+首先	sheu3 sing1	129
+黑色	he2 se2	129
+但是	dang5 shii6	128
+依家	i1 ga1	128
+回歸	fe2 gue1	128
+新加坡	seng1 ga1 bo1	128
+泰國	tai5 gue2	128
+測試	ce2 shii5	128
+理想	li3 sioong3	128
+皇馬	foong2 ma1	128
+證實	zheng5 shii6	128
+讀者	tu6 zha3	128
+下次	ha6 cii5	126
+全港	cing2 goong3	126
+出口	che2 keu3	126
+可是	ko3 shii6	126
+巴西	ba1 si1	126
+期望	qi2 mong6	126
+本土	beng3 tu3	126
+正在	zheng5 cai6	126
+環保	fang2 boo3	126
+等等	deng3 deng3	126
+網站	mioong3 zang5	126
+超級	choo1 ji2	126
+速度	su2 tu6	126
+金融	zheng1 iong2	126
+集會	zi2 fe6	126
+面積	ming6 zi2	126
+中大	zhong1 tai6	125
+乘客	cheng5 ka2	125
+俄羅斯	ngo2 lo2 sii1	125
+入境	ne6 jiang5	125
+刺激	cii5 ji2	125
+力量	di1 lioong6	125
+否認	feu3 neng6	125
+失望	shii2 mong6	125
+將來	zioong1 lai2	125
+有點	iu1 ding3	125
+歌手	go1 sheu3	125
+生命	seng1 miang6	125
+類似	lue6 sii1	125
+事實上	she6 shii6 shoong6	124
+享受	xioong3 sheu6	124
+新界	seng1 gai5	124
+明年	meng2 ning2	124
+晚上	uang3 shoong6	124
+角度	go2 tu6	124
+購買	geu5 me1	124
+進一步	zeng5 i1 pu6	124
+阿仙奴	o1 sing1 nu2	124
+普選	pu3 sing3	123
+正選	zheng5 sing3	123
+演唱會	ing3 choong5 fe6	123
+花園	fa1 ing2	123
+足夠	zu2 geu5	123
+高達	goo1 da2	123
+共產黨	chong6 cang3 doong3	120
+發言人	fai2 ing2 neng2	116
+銅鑼灣	tong2 lo2 vang1	115
+記者會	ji5 zha3 fe6	114
+星期一	seng1 qi2 i1	109
+基本法	ji1 beng3 fa2	106
+信用卡	seng5 iong6 ka2	102
+屋企人	vu2 qi1 neng2	102
+廣東話	goong3 dong1 fa6	102
+建制派	jing5 zhii5 pai5	102
+就真	ciu6 zheng1	101
+國安法	gue2 ung1 fa2	100
+好多時	hoo3 do1 shii2	98
+電視臺	ding5 shii5 tai2	98
+發展商	fai2 jing3 shoong1	93
+差不多	ca1 be2 do1	92
+英格蘭	ieng1 ga2 lang2	92
+大學生	tai6 ho6 seng1	91
+天水圍	ting1 shu3 vi2	91
+候選人	heu6 sing3 neng2	89
+星期五	seng1 qi2 ung3	89
+車路士	cha1 lu6 sii6	89
+朱古力	zhu1 gu3 di1	87
+真係好	zheng1 he6 hoo3	86
+只不過	zhii2 be2 go5	84
+一次過	i1 cii5 go5	82
+分分鐘	feng1 feng1 zhong1	80
+區議員	qi1 ni6 ing2	80
+私家車	sii1 ga1 cha1	80
+黑社會	he2 sha1 fe6	80
+中聯辦	zhong1 ling2 pang6	79
+外國人	ngue6 gue2 neng2	79
+解放軍	gai3 foong5 zheng1	79
+阿根廷	o1 geng1 teng2	79
+停車場	teng2 cha1 choong2	78
+管理層	gung3 li3 ceng2	78
+國民黨	gue2 meng2 doong3	72
+消費者	sioo1 fe5 zha3	72
+經理人	zheng1 li3 neng2	72
+聯合國	ling2 ho6 gue2	72
+可以話	ko3 i3 fa6	70
+律政司	li6 zheng5 sii1	70
+迪士尼	di5 sii6 ni2	70
+討論區	too3 leng6 qi1	69
+可能性	ko3 neng2 siang5	68
+電單車	ding5 dang1 cha1	68
+八達通	ba2 da2 tong1	66
+菲律賓	fi1 li6 beng1	66
+例子	le6 zii3	64
+支持者	zhii1 chii2 zha3	64
+爲甚麼	vi6 song3 mu2	64
+裁判官	cue2 pung5 gung1	64
+影響力	iang3 xioong3 di1	63
+消防員	sioo1 foong2 ing2	63
+以色列	i3 se2 le6	61
+出黎	che2 le2	60
+受害人	sheu6 hue6 neng2	60
+幼稚園	iu5 chii2 ing2	60
+提昇	te2 sheng1	60
+一方面	i1 foong1 ming6	57
+受歡迎	sheu6 hung1 niang2	57
+另一半	leng6 i1 bang5	57
+就業	ciu6 ne6	57
+自己人	cii6 ji3 neng2	57
+黃大仙	voong2 tai6 sing1	57
+一一	i1 i1	56
+星期二	seng1 qi2 ni6	56
+互聯網	fu2 ling2 mioong3	55
+做運動	zo5 ieng6 tong6	55
+受害者	sheu6 hue6 zha3	55
+大律師	tai6 li6 sii1	55
+葡萄牙	pu2 too2 nga2	55
+醫管局	i1 gung3 qiu6	55
+土耳其	tu3 ni3 qi2	54
+墨西哥	me6 si1 go1	54
+天文臺	ting1 veng2 tai2	54
+大規模	tai6 gue1 mu2	52
+教育局	goo5 iu2 qiu6	52
+路透社	lu6 teu5 sha1	52
+馬德里	ma1 de2 li3	52
+一部份	i1 pu6 feng6	51
+共和黨	chong6 vo2 doong3	51
+博物館	bo2 ve2 gung3	51
+吸引力	xi2 ieng3 di1	51
+打工仔	da3 gong1 zai3	51
+星期四	seng1 qi2 si5	51
+科學家	ko1 ho6 ga1	51
+精神病	ziang1 sheng2 piang6	51
+九龍灣	jiu3 dong2 vang1	49
+價值觀	ga5 chii6 gung1	49
+好似係	hoo3 sii1 he6	49
+後生仔	heu6 seng1 zai3	49
+情人節	ceng2 neng2 ze2	49
+比利時	bi3 li6 shii2	49
+英國人	ieng1 gue2 neng2	49
+青少年	ceng1 shoo5 ning2	49
+五毛	ung3 moo1	47
+新世界	seng1 shii5 gai5	47
+李嘉誠	li3 ga1 cheng2	47
+圖書館	tu2 shu1 gung3	46
+學生會	ho6 seng1 fe6	46
+尖沙嘴	zing1 sa1 zhue5	46
+東南亞	dong1 nang2 a5	46
+理論上	li3 leng6 shoong6	46
+馬鞍山	ma1 ung1 sang1	46
+和理非	vo2 li3 fi1	45
+國務院	gue2 vu6 ing6	45
+地鐵站	ti6 te2 zang5	45
+好易	hoo3 i6	45
+新一代	seng1 i1 tue6	45
+烏克蘭	vu1 ke2 lang2	45
+直升機	chii6 sheng1 ji1	45
+聖誕節	sheng5 dang5 ze2	43
+設計師	she2 ji5 sii1	43
+九龍城	jiu3 dong2 shang2	42
+供應商	jiong5 ieng5 shoong1	42
+就讀	ciu6 tu6	42
+成交價	shang2 goo1 ga5	42
+救護員	jiu5 fu2 ing2	42
+電視劇	ding5 shii5 xi5	42
+工程師	gong1 chang2 sii1	41
+得以	de2 i3	41
+得意	de2 i5	41
+攝影師	ne2 iang3 sii1	41
+民進黨	meng2 zeng5 doong3	41
+油麻地	iu2 ma2 ti6	41
+現階段	xing6 gai1 tung6	41
+貿易戰	meu6 i6 jing5	41
+金管局	zheng1 gung3 qiu6	41
+麥當勞	ma6 doong1 loo2	41
+一時間	i1 shii2 gang1	40
+一般人	i1 bang1 neng2	40
+九龍塘	jiu3 dong2 toong2	40
+今個月	zheng1 go1 ie3	40
+好朋友	hoo3 peng2 iu3	40
+手續費	sheu3 su6 fe5	40
+法例	fa2 le6	40
+阿富汗	o1 fu5 hung6	40
+香港地	xioong1 goong3 ti6	40
+黑人	he2 neng2	40
+友人	iu3 neng2	38
+工聯會	gong1 ling2 fe6	38
+市中心	shii5 zhong1 seng1	38
+建築物	jing5 zhu2 ve2	38
+應該係	ieng5 gue1 he6	38
+華盛頓	fa2 sheng6 deng5	38
+世界級	shii5 gai5 ji2	37
+副作用	fu5 zo2 iong6	37
+外交部	ngue6 goo1 pu6	37
+第三者	ti6 sang1 zha3	37
+老實講	loo3 shii6 goong3	37
+辦事處	pang6 she6 chu5	37
+一號	i1 hoo6	36
+不得不	be2 de2 be2	36
+世界上	shii5 gai5 shoong6	36
+中秋	zhong1 ciu1	36
+係因爲	he6 ieng1 vi6	36
+強積金	qioong2 zi2 zheng1	36
+忍不住	neng1 be2 chu6	36
+房地產	foong2 ti6 cang3	36
+當事人	doong1 she6 neng2	36
+粉紅色	feng3 fong2 se2	36
+蔡英文	cai5 ieng1 veng2	36
+長沙灣	choong2 sa1 vang1	36
+領事館	diang1 she6 gung3	36
+一係	i1 he6	34
+上個月	shoong6 go1 ie3	34
+下個月	ha6 go1 ie3	34
+便利店	ping6 li6 ding5	34
+北海道	be2 hue3 too6	34
+同路人	tong2 lu6 neng2	34
+太平洋	tai5 peng2 ioong2	34
+模特兒	mu2 te2 lu2	34
+茶餐廳	ca2 cang1 teng1	34
+之所以	zhii1 su3 i3	33
+代言人	tue6 ing2 neng2	33
+共和國	chong6 vo2 gue2	33
+同性戀	tong2 siang5 ling2	33
+基督教	ji1 du2 goo5	33
+奧斯卡	oo5 sii1 ka2	33
+換言之	vung6 ing2 zhii1	33
+有如	iu1 i2	33
+猶如	iu2 i2	33
+蘇格蘭	su1 ga2 lang2	33
+講大話	goong3 tai6 fa6	33
+集中營	zi2 zhong1 iang2	33
+垃圾桶	la1 sa2 tong3	32
+寫字樓	sia3 cii6 leu2	32
+更衣室	gang1 i1 shii2	32
+聯儲局	ling2 shu2 qiu6	32
+西九龍	si1 jiu3 dong2	32
+連登仔	ling2 deng1 zai3	32
+一系列	i1 xi5 le6	31
+不一定	be2 i1 teng6	31
+主客和	zhu3 ka2 vo2	31
+做手術	zo5 sheu3 shu6	31
+外圍賽	ngue6 vi2 sai5	31
+天主教	ting1 zhu3 goo5	31
+季後賽	ji5 heu6 sai5	31
+安全感	ung1 cing2 gang3	31
+得益	de2 i2	31
+意欲	i5 iu5	31
+申請人	sheng1 ciang3 neng2	31
+精神科	ziang1 sheng2 ko1	31
+行人路	heng2 neng2 lu6	31
+衛生署	ve5 seng1 shu5	31
+賣廣告	me6 goong3 goo5	31
+阿拉伯	o1 la1 ba2	31
+馬體會	ma1 ti3 fe6	31
+一如	i1 i2	29
+主持人	zhu3 chii2 neng2	29
+主題曲	zhu3 ti2 qiu2	29
+交易所	goo1 i6 su3	29
+分別爲	feng1 pe6 ve2	29
+升降機	sheng1 gang5 ji1	29
+小圈子	sioo3 qing1 zii3	29
+就知	ciu6 zhii1	29
+巴士站	ba1 sii6 zang5	29
+時間表	shii2 gang5 bioo3	29
+法案	fa2 ung5	29
+百分點	ba2 feng6 ding3	29
+競爭力	zheng5 zeng1 di1	29
+第一次	ti6 i1 cii5	29
+管理局	gung3 li3 qiu6	29
+電視機	ding5 shii5 ji1	29
+一定係	i1 teng6 he6	28
+三文魚	sang1 veng2 nge2	28
+印象中	ieng5 sioong6 zhong1	28
+大自然	tai6 cii6 ing2	28
+如果你	i2 go3 ni3	28
+實驗室	shii6 ning6 shii2	28
+小學雞	sioo3 ho6 je1	28
+左翼	zo3 i6	28
+幾多錢	ji3 do1 cing2	28
+想問下	sioong3 meng5 ha6	28
+旅行社	li3 heng2 sha1	28
+有機會	iu1 ji1 fe6	28
+案例	ung5 le6	28
+火車站	fo3 cha1 zang5	28
+無所謂	vu2 su3 vi6	28
+百分之	ba2 feng6 zhii1	28
+事務局	she6 vu6 qiu6	27
+勞工處	loo2 gong1 chu5	27
+十一月	shii6 i1 ie3	27
+友好	iu3 hoo3	27
+右翼	iu6 i6	27
+各有各	go2 iu1 go2	27
+土瓜灣	tu3 gua1 vang1	27
+外星人	ngue6 seng1 neng2	27
+就正	ciu6 zheng5	27
+急症室	ji2 zheng5 shii2	27
+旅遊業	li3 iu2 ne6	27
+有好多	iu1 hoo3 do1	27
+有效	iu1 hoo6	27
+本土派	beng3 tu3 pai5	27
+牛仔褲	ngeu2 zai3 fu5	27
+犯案	fang6 ung5	27
+管理費	gung3 li3 fe5	27
+紀錄片	ji3 deu6 ping5	27
+經濟學	zheng1 zi5 ho6	27
+舞臺劇	vu3 tai2 xi5	27
+蛋白質	tang6 pa6 zhii2	27
+食環署	shii6 fang2 shu5	27
+倒不如	doo3 be2 i2	26
+入場費	ne6 choong2 fe5	26
+其實係	qi2 shii6 he6	26
+其實我	qi2 shii6 ngo3	26
+回到	fe2 doo5	26
+塔利班	ta2 li6 bang1	26
+大中華	tai6 zhong1 fa2	26
+大家樂	tai6 ga1 lo6	26
+好容易	hoo3 iong2 i6	26
+指揮官	zhii3 fi1 gung1	26
+母公司	mu3 gong1 sii1	26
+猶太人	iu2 tai5 neng2	26
+真係有	zheng1 he6 iu1	26
+自動波	cii6 tong6 bo1	26
+自己友	cii6 ji3 iu3	26
+董事長	dong3 she6 zhoong3	26
+香港仔	xioong1 goong3 zai3	26
+中位數	zhong1 vi6 su5	24
+何文田	ho2 veng2 ting2	24
+傳染病	chung2 ning6 piang6	24
+召集人	zhoo1 zi2 neng2	24
+大使館	tai6 sii3 gung3	24
+奧地利	oo5 ti6 li6	24
+專門店	zhung1 meng2 ding5	24
+對不起	due5 be2 xi3	24
+新西蘭	seng1 si1 lang2	24
+知名度	zhii1 miang2 tu6	24
+突然間	tu2 ing2 gang1	24
+莫斯科	mo6 sii1 ko1	24
+表面上	bioo3 ming6 shoong6	24
+造就	coo6 ciu6	24
+達人	da2 neng2	24
+重要性	chong1 ioo5 siang5	24
+開放式	kue1 foong5 shii2	24
+音樂會	ieng1 lo6 fe6	24
+馬拉松	ma1 la1 song1	24
+不知幾	be2 zhii1 ji3	23
+全部都	cing2 pu6 du1	23
+其實都	qi2 shii6 du1	23
+出問題	che2 meng5 ti2	23
+去到	he5 doo5	23
+單方面	dang1 foong1 ming6	23
+大球場	tai6 qiu2 choong2	23
+性騷擾	siang5 soo1 ioo3	23
+所以我	su3 i3 ngo3	23
+打邊爐	da3 bing1 lu2	23
+擂臺	le2 tai2	23
+會計師	fe6 ji5 sii1	23
+有問題	iu1 meng5 ti2	23
+某程度	meu3 chang2 tu6	23
+洗黑錢	se3 he2 cing2	23
+留學生	liu2 ho6 seng1	23
+禁制令	zheng5 zhii5 leng6	23
+積累	zi2 le6	23
+累積	le6 zi2	23
+荔枝角	li6 zhii1 go2	23
+證監會	zheng5 gang1 fe6	23
+議案	ni6 ung5	23
+跑馬地	poo3 ma1 ti6	23
+踩單車	cai3 dang1 cha1	23
+運動場	ieng6 tong6 choong2	23
+陪審團	pe2 sheng3 tung2	23
+預算案	i6 sung5 ung5	23
+一開始	i1 kue1 shii3	22
+事務所	she6 vu6 su3	22
+列出	le6 che2	22
+列車	le6 cha1	22
+嘉年華	ga1 ning2 fa2	22
+基督徒	ji1 du2 tu2	22
+多元化	do1 ing2 fa5	22
+如果係	i2 go3 he6	22
+小時候	sioo3 shii2 heu6	22
+尖沙咀	zing1 sa1 zi3	22
+得自己	de2 cii6 ji3	22
+復活節	fu2 hue2 ze2	22
+收到風	sheu1 doo5 fong1	22
+教科書	goo5 ko1 shu1	22
+旅行團	li3 heng2 tung2	22
+案底	ung5 de3	22
+滋擾	zii1 ioo3	22
+私有化	sii1 iu1 fa5	22
+自由黨	cii6 iu2 doong3	22
+荷李活	ho2 li3 hue2	22
+董事會	dong3 she6 fe6	22
+覺得好	go2 de2 hoo3	22
+說服力	sho2 fu6 di1	22
+陰謀論	ieng1 meu2 leng6	22
+高峯期	goo1 fong1 qi2	22
+不過我	be2 go5 ngo3	20
+中國人	zhong1 gue2 neng2	20
+係可以	he6 ko3 i3	20
+做功課	zo5 gong1 ko5	20
+分析師	feng1 si2 sii1	20
+只需要	zhii2 si1 ioo5	20
+因爲我	ieng1 vi6 ngo3	20
+多倫多	do1 leng2 do1	20
+就真係	ciu6 zheng1 he6	20
+帽子	moo6 zii3	20
+性行爲	siang5 heng2 ve2	20
+感覺上	gang3 go2 shoong6	20
+抗生素	hoong5 seng1 su5	20
+接班人	ze2 bang1 neng2	20
+有心人	iu1 seng1 neng2	20
+法拉利	fa2 la1 li6	20
+無端端	vu2 dung1 dung1	20
+獵人	le6 neng2	20
+真係要	zheng1 he6 ioo5	20
+自己都	cii6 ji3 du1	20
+返大陸	fang3 tai6 deu6	20
+體育館	ti3 iu2 gung3	20
+點解要	ding3 gai3 ioo5	20
+點都好	ding3 du1 hoo3	20
+一面倒	i1 ming6 doo3	19
+下午茶	ha6 ung3 ca2	19
+中小企	zhong1 sioo3 qi1	19
+低下	de1 ha6	19
+使用者	sii3 iong6 zha3	19
+先可以	sing1 ko3 i3	19
+公信力	gong1 seng5 di1	19
+兵工廠	beng1 gong1 choong3	19
+出版社	che2 bang3 sha1	19
+動物園	tong6 ve2 ing2	19
+原居民	ing2 ji1 meng2	19
+可以做	ko3 i3 zo5	19
+可以用	ko3 i3 iong6	19
+可能係	ko3 neng2 he6	19
+大件事	tai6 qing6 she6	19
+好正	hoo3 zhang5	19
+平安夜	peng2 ung1 ia6	19
+平方米	peng2 foong1 mi3	19
+應該都	ieng5 gue1 du1	19
+打飛機	da3 fi1 ji1	19
+摩納哥	mo2 na6 go1	19
+新鮮感	seng1 sing1 gang3	19
+旅遊巴	li3 iu2 ba1	19
+本地人	beng3 ti6 neng2	19
+本就	beng3 ciu6	19
+正能量	zheng5 neng2 lioong6	19
+殺傷力	sai2 shoong1 di1	19
+注意力	zhu5 i5 di1	19
+洗手間	se3 sheu3 gang1	19
+洗衣機	se3 i1 ji1	19
+涉案	she2 ung5	19
+爲自己	vi6 cii6 ji3	19
+老人院	loo3 neng2 ing6	19
+自助餐	cii6 cu6 cang1	19
+財政司	cue2 zheng5 sii1	19
+遊樂場	iu2 lo6 choong2	19
+遷就	cing1 ciu6	19
+一連串	i1 ling2 cho5	18
+交易日	goo1 i6 ni2	18
+以示	i3 shii5	18
+原材料	ing2 cue2 lioo6	18
+又會	iu3 fe6	18
+問題係	meng5 ti2 he6	18
+大大聲	tai6 tai6 shang1	18
+天然氣	ting1 ing2 qi5	18
+太空人	tai5 kong1 neng2	18
+如果有	i2 go3 iu1	18
+情緒病	ceng2 si6 piang6	18
+意識	i5 shii2	18
+應該會	ieng5 gue1 fe6	18
+持有人	chii2 iu1 neng2	18
+效能	hoo6 neng2	18
+會覺得	fe6 go2 de2	18
+有意思	iu1 i5 sii1	18
+母親節	mu3 ceng1 ze2	18
+浴室	i6 shii2	18
+港產片	goong3 cang3 ping5	18
+發展局	fai2 jing3 qiu6	18
+百分百	ba2 feng6 ba2	18
+目擊者	mu2 ji2 zha3	18
+示意	shii5 i5	18
+細細個	se5 se5 go1	18
+細路仔	se5 lu6 zai3	18
+自己係	cii6 ji3 he6	18
+萬聖節	vang6 sheng5 ze2	18
+補地價	bu3 ti6 ga5	18
+話時話	fa6 shii2 fa6	18
+過來人	go5 lai2 neng2	18
+錄得	deu6 de2	18
+錦標賽	zheng3 bioo1 sai5	18
+三文治	sang1 veng2 chii6	17
+下游	ha6 iu2	17
+之後就	zhii1 heu6 ciu6	17
+代表作	tue6 bioo3 zo2	17
+低能	de1 neng2	17
+係覺得	he6 go2 de2	17
+冷氣機	leng1 qi5 ji1	17
+出入口	che2 ne6 keu3	17
+十二碼	shii6 ni6 ma1	17
+名古屋	miang2 gu3 vu2	17
+回答	fe2 da2	17
+堆填區	due1 ting2 qi1	17
+大結局	tai6 je2 qiu6	17
+大部分	tai6 pu6 feng6	17
+天花板	ting1 fa1 bang3	17
+太陽能	tai5 ioong2 neng2	17
+好似好	hoo3 sii1 hoo3	17
+安全帶	ung1 cing2 dai5	17
+富二代	fu5 ni6 tue6	17
+就住	ciu6 chu6	17
+差人	cai1 neng2	17
+心理學	seng1 li3 ho6	17
+快餐店	kue5 cang1 ding5	17
+成日都	chang2 ni2 du1	17
+搞清楚	goo3 ciang1 cu3	17
+最緊要	zue5 zheng3 ioo5	17
+有少少	iu1 shoo3 shoo3	17
+根本就	geng1 beng3 ciu6	17
+汽油彈	qi5 iu2 tang2	17
+法國人	fa2 gue2 neng2	17
+消防處	sioo1 foong2 chu5	17
+溫哥華	veng1 go1 fa2	17
+獅子山	sii1 zii3 sang1	17
+示威者	shii5 ve1 zha3	17
+私底下	sii1 de3 ha6	17
+穆斯林	mu2 sii1 leng2	17
+管理員	gung3 li3 ing2	17
+自以爲	cii6 i3 ve2	17
+華人	fa2 neng2	17
+董事局	dong3 she6 qiu6	17
+認出	neng6 che2	17
+返轉頭	fang3 zhung5 teu2	17
+透明度	teu5 meng2 tu6	17
+遊戲機	iu2 xi5 ji1	17
+髮型師	be2 sheng2 sii1	17
+一直都	i1 chii6 du1	15
+一點點	i1 ding3 ding3	15
+三角形	sang1 go2 sheng2	15
+不信任	be2 seng5 ieng6	15
+例牌	le6 pe2	15
+個世界	go1 shii5 gai5	15
+先例	sing1 le6	15
+列入	le6 ne6	15
+到達	doo5 da2	15
+加以	ga1 i3	15
+午夜	ung3 ia6	15
+卡路里	ka2 lu6 li3	15
+又可以	iu3 ko3 i3	15
+另一個	leng6 i1 go1	15
+可能會	ko3 neng2 fe6	15
+同我講	tong2 ngo3 goong3	15
+埋一份	me2 i1 feng6	15
+夜總會	ia6 zong3 fe6	15
+大快活	tai6 kue5 hue2	15
+奧運會	oo5 ieng6 fe6	15
+安心	ung1 seng1	15
+工作室	gong1 zo2 shii2	15
+廣東歌	goong3 dong1 go1	15
+愛滋病	ue5 zii1 piang6	15
+收音機	sheu1 ieng1 ji1	15
+日本仔	ni2 beng3 zai3	15
+有組織	iu1 zu3 zhii2	15
+溢價	i2 ga5	15
+滿足感	mang3 zu2 gang3	15
+火車頭	fo3 cha1 teu2	15
+無條件	vu2 tioo2 qing6	15
+熱烈	ne6 le6	15
+牛頭角	ngeu2 teu2 go2	15
+現金流	xing6 zheng1 liu2	15
+生產力	seng1 cang3 di1	15
+病例	piang6 le6	15
+破裂	po5 le6	15
+笑笑口	sioo5 sioo5 keu3	15
+筲箕灣	soo2 ji1 vang1	15
+管理處	gung3 li3 chu5	15
+簡體字	gang3 ti3 cii6	15
+練馬師	ling6 ma1 sii1	15
+藝術品	ni6 shu6 peng3	15
+處理器	chu5 li3 qi5	15
+資料庫	zii1 lioo6 ku5	15
+過山車	go5 sang1 cha1	15
+鑽石山	zung5 sha6 sang1	15
+飲食業	ieng3 shii6 ne6	15
+一出	i1 che2	14
+上訴庭	shoong6 su5 teng2	14
+下下	ha6 ha6	14
+乞人憎	qi2 neng2 ceng5	14
+休班警	siu1 bang1 zheng3	14
+依法	i1 fa2	14
+依賴	i1 lai6	14
+係真係	he6 zheng1 he6	14
+個女仔	go1 ni3 zai3	14
+全球化	cing2 qiu2 fa5	14
+冒出	moo6 che2	14
+出入境	che2 ne6 jiang5	14
+出到	che2 doo5	14
+半導體	bang5 too6 ti3	14
+只可以	zhii2 ko3 i3	14
+可以係	ko3 i3 he6	14
+可以點	ko3 i3 ding3	14
+合理化	ho6 li3 fa5	14
+同一個	tong2 i1 go1	14
+大陸人	tai6 deu6 neng2	14
+失憶	shii2 i5	14
+失效	shii2 hoo6	14
+如果我	i2 go3 ngo3	14
+威尼斯	ve1 ni2 sii1	14
+安全套	ung1 cing2 too5	14
+就好似	ciu6 hoo3 sii1	14
+幾個月	ji3 go1 ie3	14
+想當年	sioong3 doong1 ning2	14
+應該有	ieng5 gue1 iu1	14
+應該要	ieng5 gue1 ioo5	14
+撕裂	sii1 le6	14
+方程式	foong1 chang2 shii2	14
+明點解	meng2 ding3 gai3	14
+有可能	iu1 ko3 neng2	14
+有興趣	iu1 sheng5 ci5	14
+有錢佬	iu1 cing2 loo3	14
+服務員	fu6 vu6 ing2	14
+檢察官	jing3 ca2 gung1	14
+正所謂	zheng5 su3 vi6	14
+獎學金	zioong3 ho6 zheng1	14
+生產線	seng1 cang3 sing5	14
+由得	iu2 de2	14
+第一個	ti6 i1 go1	14
+腰帶	ioo1 dai5	14
+自己有	cii6 ji3 iu1	14
+芝加哥	zhii1 ga1 go1	14
+英女皇	ieng1 ni3 foong2	14
+處女座	chu5 ni3 co6	14
+西灣河	si1 vang1 ho2	14
+見到有	jing5 doo5 iu1	14
+覺得係	go2 de2 he6	14
+評論員	peng2 leng6 ing2	14
+詩人	shii1 neng2	14
+語法	i3 fa2	14
+識人	shii2 neng2	14
+連鎖店	ling2 so3 ding5	14
+都應該	du1 ieng5 gue1	14
+首要	sheu3 ioo5	14
+點解會	ding3 gai3 fe6	14
+中秋節	zhong1 ciu1 ze2	13
+中間人	zhong1 gang1 neng2	13
+代表隊	tue6 bioo3 due5	13
+係垃圾	he6 la1 sa2	13
+保守黨	boo3 sheu3 doong3	13
+倫敦金	leng2 deng1 zheng1	13
+全天候	cing2 ting1 heu6	13
+全方位	cing2 foong1 vi6	13
+其實有	qi2 shii6 iu1	13
+出獄	che2 iu2	13
+列明	le6 meng2	13
+劣勢	le6 shii5	13
+原來係	ing2 lai2 he6	13
+可以去	ko3 i3 he5	13
+可以有	ko3 i3 iu1	13
+吸血鬼	xi2 fe2 ji3	13
+因爲你	ieng1 vi6 ni3	13
+國際化	gue2 zi5 fa5	13
+地中海	ti6 zhong1 hue3	13
+大可以	tai6 ko3 i3	13
+大把人	tai6 ba3 neng2	13
+好明顯	hoo3 meng2 xing3	13
+委任證	ve3 ieng6 zheng5	13
+學生妹	ho6 seng1 mue5	13
+寫真集	sia3 zheng1 zi2	13
+平常心	peng2 shoong2 seng1	13
+得失	de2 shii2	13
+感興趣	gang3 sheng5 ci5	13
+拉人	la1 neng2	13
+搖滾	ioo2 gueng3	13
+摩洛哥	mo2 lo1 go1	13
+撈底	loo2 de3	13
+政治化	zheng5 chii6 fa5	13
+最重要	zue5 chong1 ioo5	13
+會有人	fe6 iu1 neng2	13
+有今日	iu1 zheng1 ni2	13
+有益	iu1 i2	13
+本身都	beng3 sheng1 du1	13
+核實	fe6 shii6	13
+次次都	cii5 cii5 du1	13
+法醫	fa2 i1	13
+淘汰賽	too2 tai5 sai5	13
+準決賽	zheng3 je2 sai5	13
+漢人	hung5 neng2	13
+猛烈	meng3 le6	13
+真係會	zheng1 he6 fe6	13
+真面目	zheng1 ming6 mu2	13
+禽流感	cheng2 liu2 gang3	13
+紀念品	ji3 ning6 peng3	13
+經濟體	zheng1 zi5 ti3	13
+習大大	si2 tai6 tai6	13
+補習社	bu3 si2 sha1	13
+誤以爲	vu6 i3 ve2	13
+說不定	sho2 be2 teng6	13
+講到尾	goong3 doo5 me1	13
+賽馬會	sai5 ma1 fe6	13
+跌勢	de2 shii5	13
+跌市	de2 shii5	13
+都好似	du1 hoo3 sii1	13
+重災區	chong2 zai1 qi1	13
+頭號	teu2 hoo6	13
+黎明	le2 meng2	13
+黑名單	he2 miang2 dang1	13
+黑夜	he2 ia6	13
+一係就	i1 he6 ciu6	11
+一哥	i1 go1	11
+一條龍	i1 tioo2 dong2	11
+上連登	shoong6 ling2 deng1	11
+中西區	zhong1 si1 qi1	11
+之前有	zhii1 cing2 iu1	11
+交通燈	goo1 tong1 deng1	11
+人日	neng2 ni2	11
+但係我	dang5 he6 ngo3	11
+但其實	dang5 qi2 shii6	11
+但如果	dang5 i2 go3	11
+係好多	he6 hoo3 do1	11
+係講緊	he6 goong3 zheng3	11
+係識	he6 shii2	11
+係邊個	he6 bing1 go1	11
+健身室	qing6 sheng1 shii2	11
+入伍	ne6 ung3	11
+其實你	qi2 shii6 ni3	11
+到依家	doo5 i1 ga1	11
+到最後	doo5 zue5 heu6	11
+劃一	fa6 i1	11
+劇烈	xi5 le6	11
+十足十	shii6 zu2 shii6	11
+午市	ung3 shii5	11
+午飯	ung3 pung6	11
+去世	he5 shii5	11
+又真係	iu3 zheng1 he6	11
+可以講	ko3 i3 goong3	11
+可持續	ko3 chii2 su6	11
+可能有	ko3 neng2 iu1	11
+合法化	ho6 fa2 fa5	11
+吉祥物	ji2 sioong2 ve2	11
+同你講	tong2 ni3 goong3	11
+哈薩克	ha1 sai2 ke2	11
+在下	cai6 ha6	11
+垃圾車	la1 sa2 cha1	11
+壓低	a2 de1	11
+外交官	ngue6 goo1 gung1	11
+多得	do1 de2	11
+大家姐	tai6 ga1 zia3	11
+大隻佬	tai6 zha2 loo3	11
+好正常	hoo3 zheng5 shoong2	11
+好開心	hoo3 kue1 seng1	11
+安眠藥	ung1 meng2 io6	11
+實係	shii6 he6	11
+對得住	due5 de2 chu6	11
+小動作	sioo3 tong6 zo2	11
+小孩子	sioo3 ha2 zii3	11
+小西灣	sioo3 si1 vang1	11
+就任	ciu6 ieng6	11
+就黎	ciu6 le2	11
+建築師	jing5 zhu2 sii1	11
+律師信	li6 sii1 seng5	11
+從業員	cong2 ne6 ing2	11
+懸崖	ving6 ngai2	11
+成績表	shang2 zi2 bioo3	11
+戴眼鏡	dai5 ngang3 jiang5	11
+承建商	sheng2 jing5 shoong1	11
+攻擊力	gong1 ji2 di1	11
+日益	ni2 i2	11
+曬太陽	sai5 tai5 ioong2	11
+有人話	iu1 neng2 fa6	11
+有料到	iu1 lioo6 doo5	11
+未婚妻	vi6 feng1 ci1	11
+止蝕位	zhii3 she6 vi6	11
+水炮車	shu3 poo5 cha1	11
+油尖旺	iu2 zing1 voong6	11
+洗頭水	se3 teu2 shu3	11
+淨係識	ciang6 he6 shii2	11
+清真寺	ciang1 zheng1 cii6	11
+漢堡包	hung5 boo3 boo1	11
+狗仔隊	geu3 zai3 due5	11
+現代化	xing6 tue6 fa5	11
+真係幾	zheng1 he6 ji3	11
+秀茂坪	siu5 meu6 piang2	11
+稱得上	cheng1 de2 shoong6	11
+米芝蓮	mi3 zhii1 ling2	11
+綠帽	deu6 moo6	11
+罪案	cue6 ung5	11
+聖保羅	sheng5 boo3 lo2	11
+聽人講	teng1 neng2 goong3	11
+自己做	cii6 ji3 zo5	11
+華語	fa2 i3	11
+落案	lo6 ung5	11
+西安	si1 ung1	11
+覺得有	go2 de2 iu1	11
+記憶體	ji5 i5 ti3	11
+識到	shii2 doo5	11
+豪華	hoo2 fa2	11
+買入價	me1 ne6 ga5	11
+退休金	tue5 siu1 zheng1	11
+都係得	du1 he6 de2	11
+都只係	du1 zhii2 he6	11
+都有人	du1 iu1 neng2	11
+重口味	chong2 keu3 vi6	11
+間公司	gang1 gong1 sii1	11
+零用錢	leng2 iong6 cing2	11
+食花生	shii6 fa1 seng1	11
+高血壓	goo1 fe2 a2	11
+黎巴嫩	le2 ba1 neng6	11
+點解你	ding3 gai3 ni3	11
+點解我	ding3 gai3 ngo3	11
+一星期	i1 seng1 qi2	10
+一腳踢	i1 jio2 te2	10
+一輩子	i1 be5 zii3	10
+下星期	ha6 seng1 qi2	10
+下雨	ha6 i3	10
+不外乎	be2 ngue6 fu1	10
+不知名	be2 zhii1 miang2	10
+不過係	be2 go5 he6	10
+並列	beng5 le6	10
+中文字	zhong1 veng2 cii6	10
+之前都	zhii1 cing2 du1	10
+乳頭	i3 teu2	10
+人世	neng2 shii5	10
+以爲係	i3 ve2 he6	10
+低價	de1 ga5	10
+來回	lai2 fe2	10
+例外	le6 ngue6	10
+係好難	he6 hoo3 nang2	10
+免疫力	ming3 vi2 di1	10
+冒犯	moo6 fang6	10
+冒起	moo6 xi3	10
+午餐肉	ung3 cang1 niu2	10
+去旅行	he5 li3 heng2	10
+又試	iu3 shii5	10
+反效果	fang3 hoo6 go3	10
+反過來	fang3 go5 lai2	10
+可以幫	ko3 i3 boong1	10
+唐人街	toong2 neng2 je1	10
+回家	fe2 ga1	10
+坐定定	co1 teng6 teng6	10
+坐飛機	co1 fi1 ji1	10
+壓倒	a2 doo3	10
+多利亞	do1 li6 a5	10
+大會堂	tai6 fe6 toong2	10
+大本營	tai6 beng3 iang2	10
+大機會	tai6 ji1 fe6	10
+大男人	tai6 nang2 neng2	10
+大肚婆	tai6 du3 po2	10
+大龍鳳	tai6 dong2 fong6	10
+好似都	hoo3 sii1 du1	10
+好返	hoo3 fang3	10
+威士忌	ve1 sii6 qi6	10
+學生哥	ho6 seng1 go1	10
+安息	ung1 si2	10
+客貨車	ka2 fo5 cha1	10
+室友	shii2 iu3	10
+實有	shii6 iu1	10
+導火線	too6 fo3 sing5	10
+就叫	ciu6 jioo5	10
+就應該	ciu6 ieng5 gue1	10
+就職	ciu6 zhii2	10
+就覺得	ciu6 go2 de2	10
+巴打你	ba1 da3 ni3	10
+年初一	ning2 cu1 i1	10
+幾時先	ji3 shii2 sing1	10
+建設性	jing5 she2 siang5	10
+形容詞	sheng2 iong2 cii2	10
+律師樓	li6 sii1 leu2	10
+德語	de2 i3	10
+性價比	siang5 ga5 bi3	10
+情意結	ceng2 i5 je2	10
+情況下	ceng2 kuang5 ha6	10
+想像力	sioong3 sioong5 di1	10
+所以先	su3 i3 sing1	10
+打低	da3 de1	10
+抵抗力	di3 hoong5 di1	10
+拍得住	po2 de2 chu6	10
+排列	pe2 le6	10
+收益	sheu1 i2	10
+政治犯	zheng5 chii6 fang6	10
+效法	hoo6 fa2	10
+救生員	jiu5 seng1 ing2	10
+文憑試	veng2 peng2 shii5	10
+新蒲崗	seng1 pu2 goong1	10
+日用品	ni2 iong6 peng3	10
+日語	ni2 i3	10
+易手	i6 sheu3	10
+春秋	cheng1 ciu1	10
+普通法	pu3 tong1 fa2	10
+最後都	zue5 heu6 du1	10
+有交易	iu1 goo1 i6	10
+櫃員機	qi6 ing2 ji1	10
+比卡超	bi3 ka2 choo1	10
+比堅尼	bi3 jing1 ni2	10
+活生生	hue2 seng1 seng1	10
+清一色	ciang1 i1 se2	10
+無差別	vu2 ca1 pe6	10
+營養師	iang2 ioong3 sii1	10
+爲香港	vi6 xioong1 goong3	10
+玻璃心	bo1 li2 seng1	10
+生日會	seng1 ni2 fe6	10
+申請表	sheng1 ciang3 bioo3	10
+示好	shii5 hoo3	10
+稱之爲	cheng1 zhii1 ve2	10
+聽證會	teng1 zheng5 fe6	10
+能成爲	neng2 shang2 ve2	10
+自信心	cii6 seng5 seng1	10
+自由身	cii6 iu2 sheng1	10
+花費	fa1 fe5	10
+落馬洲	lo6 ma1 zheu1	10
+西遊記	si1 iu2 ji5	10
+西雅圖	si1 ngua3 tu2	10
+要脅	ioo5 she2	10
+要返	ioo5 fang3	10
+覺得你	go2 de2 ni3	10
+說明書	sho2 meng2 shu1	10
+超聲波	choo1 sheng1 bo1	10
+轉個頭	zhung5 go1 teu2	10
+農產品	nong2 cang3 peng3	10
+迷人	mi2 neng2	10
+都係要	du1 he6 ioo5	10
+都會有	du1 fe6 iu1	10
+都未必	du1 vi6 bi2	10
+金字塔	zheng1 cii6 ta2	10
+金手指	zheng1 sheu3 zhii3	10
+雖然我	sue2 ing2 ngo3	10
+非常之	fi1 shoong2 zhii1	10
+顯示卡	xing3 shii5 ka2	10
+香港有	xioong1 goong3 iu1	10
+鼻敏感	pi6 meng3 gang3	10
+一事	i1 she6	9
+一集	i1 zi2	9
+上午	shoong6 ung3	9
+不單止	be2 dang1 zhii3	9
+世界觀	shii5 gai5 gung1	9
+中南海	zhong1 nang2 hue3	9
+中國籍	zhong1 gue2 si6	9
+主要係	zhu3 ioo5 he6	9
+之不過	zhii1 be2 go5	9
+之列	zhii1 le6	9
+交學費	goo1 ho6 fe5	9
+人妖	neng2 ioo1	9
+人情味	neng2 ceng2 vi6	9
+人設	neng2 she2	9
+人選	neng2 sing3	9
+人際	neng2 zi5	9
+以你	i3 ni3	9
+企定定	qi1 teng6 teng6	9
+來不及	lai2 be2 qi6	9
+依家都	i1 ga1 du1	9
+係好正	he6 hoo3 zhang5	9
+係應該	he6 ieng5 gue1	9
+係時候	he6 shii2 heu6	9
+保良局	boo3 lioong2 qiu6	9
+優化	iu1 fa5	9
+兩個都	dioong1 go1 du1	9
+公開試	gong1 kue1 shii5	9
+共同體	chong6 tong2 ti3	9
+出口術	che2 keu3 shu6	9
+出發點	che2 fai2 ding3	9
+出資	che2 zii1	9
+到目前	doo5 mu2 cing2	9
+加油	ga1 iu2	9
+十號	shii6 hoo6	9
+卡通片	ka2 tong1 ping5	9
+原住民	ing2 chu6 meng2	9
+又得	iu3 de2	9
+可以再	ko3 i3 zai5	9
+可以打	ko3 i3 da3	9
+可以試	ko3 i3 shii5	9
+吞拿魚	teng1 na1 nge2	9
+命案	miang6 ung5	9
+回鄉證	fe2 xioong1 zheng5	9
+因爲有	ieng1 vi6 iu1	9
+國際法	gue2 zi5 fa2	9
+在案	cai6 ung5	9
+基本功	ji1 beng3 gong1	9
+報平安	boo5 peng2 ung1	9
+大前提	tai6 cing2 ti2	9
+大問題	tai6 meng5 ti2	9
+大小姐	tai6 sioo3 zia3	9
+大意	tai6 i5	9
+大滿貫	tai6 mang3 gung5	9
+失意	shii2 i5	9
+女人味	ni3 neng2 vi6	9
+好似話	hoo3 sii1 fa6	9
+好奇心	hoo5 qi2 seng1	9
+好重要	hoo3 chong1 ioo5	9
+如實	i2 shii6	9
+婚外情	feng1 ngue6 ceng2	9
+存在感	ceng2 cai6 gang3	9
+孟加拉	meng3 ga1 la1	9
+安好	ung1 hoo3	9
+安檢	ung1 jing3	9
+容忍	iong2 neng1	9
+容貌	iong2 moo6	9
+寄生蟲	ji5 seng1 chong2	9
+寓意	i6 i5	9
+小提琴	sioo3 ti2 cheng2	9
+就手	ciu6 sheu3	9
+巴拿馬	ba1 na1 ma1	9
+希望你	xi1 mong6 ni3	9
+平安鐘	peng2 ung1 zhong1	9
+幾年前	ji3 ning2 cing2	9
+底價	de3 ga5	9
+廣東人	goong3 dong1 neng2	9
+待遇	tai6 i6	9
+律師行	li6 sii1 hoong2	9
+後樓梯	heu6 leu2 tue1	9
+得幾好	de2 ji3 hoo3	9
+得番	de2 fang1	9
+得返	de2 fang3	9
+心水清	seng1 shu3 ciang1	9
+意思係	i5 sii1 he6	9
+成件事	shang2 qing6 she6	9
+成日話	chang2 ni2 fa6	9
+成本價	shang2 beng3 ga5	9
+所有人	su3 iu1 neng2	9
+打出	da3 che2	9
+打擾	da3 ioo3	9
+按金	ung5 zheng1	9
+排長龍	pe2 choong2 dong2	9
+摩天輪	mo2 ting1 leng2	9
+擺到明	bai3 doo5 meng2	9
+攝影機	ne2 iang3 ji1	9
+放大鏡	foong5 tai6 jiang5	9
+救世主	jiu5 shii5 zhu3	9
+文革	veng2 ge2	9
+日本人	ni2 beng3 neng2	9
+有加	iu1 ga1	9
+有效期	iu1 hoo6 qi2	9
+有時間	iu1 shii2 gang5	9
+未夠班	vi6 geu5 bang1	9
+未婚夫	vi6 feng1 fu1	9
+未見過	vi6 jing5 go5	9
+未試過	vi6 shii5 go5	9
+本能	beng3 neng2	9
+本身就	beng3 sheng1 ciu6	9
+根本係	geng1 beng3 he6	9
+棟篤笑	dong5 du2 sioo5	9
+死全家	si3 cing2 ga1	9
+每個人	me3 go1 neng2	9
+民主黨	meng2 zhu3 doong3	9
+永遠都	ieng3 ing3 du1	9
+波士頓	bo1 sii6 deng5	9
+活躍	hue2 ioo3	9
+派出所	pai5 che2 su3	9
+消防局	sioo1 foong2 qiu6	9
+淺水灣	cing3 shu3 vang1	9
+清水灣	ciang1 shu3 vang1	9
+激烈	ji2 le6	9
+無意	vu2 i5	9
+無意中	vu2 i5 zhong1	9
+無線電	vu2 sing5 ding5	9
+父親節	fu1 ceng1 ze2	9
+班仆街	bang1 pu2 je1	9
+甚至乎	song3 zhii5 fu1	9
+疲累	pi2 le6	9
+百分比	ba2 feng6 bi3	9
+皮革	pi2 ge2	9
+真係想	zheng1 he6 sioong3	9
+石油氣	sha6 iu2 qi5	9
+私生活	sii1 seng1 hue2	9
+空手道	kong1 sheu3 too6	9
+第二朝	ti6 ni6 zhoo1	9
+簽名會	cing1 miang2 fe6	9
+紐西蘭	neu3 si1 lang2	9
+累計	le6 ji5	9
+細細粒	se5 se5 di2	9
+綜合症	zong1 ho6 zheng5	9
+線人	sing5 neng2	9
+總公司	zong3 gong1 sii1	9
+聖公會	sheng5 gong1 fe6	9
+聖誕樹	sheng5 dang5 shu6	9
+能用	neng2 iong6	9
+腰間	ioo1 gang1	9
+花生友	fa1 seng1 iu3	9
+薄扶林	po6 pu2 leng2	9
+藥劑師	io6 zi5 sii1	9
+被譽爲	pi6 i6 ve2	9
+裝甲車	zoong1 ga2 cha1	9
+西營盤	si1 iang2 pang2	9
+見到你	jing5 doo5 ni3	9
+視作	shii5 zo2	9
+覺得我	go2 de2 ngo3	9
+觀衆席	gung1 zhong5 si6	9
+解像度	gai3 sioong5 tu6	9
+記憶力	ji5 i5 di1	9
+試下	shii5 ha6	9
+認輸	neng6 shu1	9
+調味料	tioo2 vi6 lioo6	9
+調景嶺	tioo2 zheng3 diang1	9
+識做	shii2 zo5	9
+趕時間	gang3 shii2 gang5	9
+返到	fang3 doo5	9
+返回	fang3 fe2	9
+逐一	ziu2 i1	9
+通常都	tong1 shoong2 du1	9
+連身裙	ling2 sheng1 cheng2	9
+遊人	iu2 neng2	9
+都一樣	du1 i1 nioong6	9
+都好過	du1 hoo3 go5	9
+都幾好	du1 ji3 hoo3	9
+重點係	chong1 ding3 he6	9
+長袖	choong2 ciu6	9
+除非你	chu2 fi1 ni3	9
+際遇	zi5 i6	9
+雨傘	i3 sang3	9
+面貌	ming6 moo6	9
+高跟鞋	goo1 geng1 hai2	9
+魔術師	mo2 shu6 sii1	9
+麻麻地	ma2 ma2 ti6	9
+黃竹坑	voong2 zhu2 hang1	9
+一星	i1 seng1	8
+人龍	neng2 dong2	8
+低落	de1 lo6	8
+何以	ho2 i3	8
+作價	zo2 ga5	8
+作家	zo2 ga1	8
+作畫	zo2 fa6	8
+佳作	ga1 zo2	8
+佳能	ga1 neng2	8
+例行	le6 heng2	8
+倒戈	doo3 go1	8
+喜好	xi3 hoo5	8
+回落	fe2 lo6	8
+在世	cai6 shii5	8
+好受	hoo3 sheu6	8
+好天	hoo3 ting1	8
+安危	ung1 ngue2	8
+安定	ung1 teng6	8
+安穩	ung1 veng3	8
+安裝	ung1 zoong1	8
+差佬	cai1 loo3	8
+序列	si6 le6	8
+得手	de2 sheu3	8
+御用	i6 iong6	8
+心意	seng1 i5	8
+意念	i5 ning6	8
+感人	gang3 neng2	8
+收得	sheu1 de2	8
+文案	veng2 ung5	8
+新意	seng1 i5	8
+比喻	bi3 i6	8
+毫米	hoo2 mi3	8
+爺爺	ia2 ia2	8
+用意	iong6 i5	8
+用語	iong6 i3	8
+畫作	fa6 zo2	8
+紅人	fong2 neng2	8
+草案	coo3 ung5	8
+裂痕	le6 heng2	8
+議會	ni6 fe6	8
+貌似	moo6 sii1	8
+返去	fang3 he5	8
+須要	si1 ioo5	8
+預先	i6 sing1	8
+一戰	i1 jing5	6
+一間	i1 gang1	6
+三號	sang1 hoo6	6
+中午	zhong1 ung3	6
+五官	ung3 gung1	6
+人氣	neng2 qi5	6
+人肉	neng2 niu2	6
+人質	neng2 zhii2	6
+以免	i3 ming3	6
+以內	i3 ne5	6
+低迷	de1 mi2	6
+佛山	fe6 sang1	6
+修例	siu1 le6	6
+倒臺	doo3 tai2	6
+先好	sing1 hoo3	6
+先得	sing1 de2	6
+內衣	ne5 i1	6
+出示	che2 shii5	6
+刀手	doo1 sheu3	6
+勒索	le2 so2	6
+協會	she2 fe6	6
+受惠	sheu6 fe5	6
+名譽	miang2 i6	6
+回事	fe2 she6	6
+回收	fe2 sheu1	6
+圖案	tu2 ung5	6
+墊底	ting6 de3	6
+多達	do1 da2	6
+多野	do1 ia3	6
+大會	tai6 fe6	6
+女優	ni3 iu1	6
+安利	ung1 di6	6
+少人	shoo3 neng2	6
+巴黎	ba1 le2	6
+年底	ning2 de3	6
+幼女	iu5 ni3	6
+底線	de3 sing5	6
+座椅	co6 i3	6
+徹底	cha1 de3	6
+或許	fe2 xi3	6
+戰衣	jing5 i1	6
+手遊	sheu3 iu2	6
+才能	cue2 neng2	6
+打壓	da3 a2	6
+技能	qi6 neng2	6
+擾民	ioo3 meng2	6
+效用	hoo6 iong6	6
+有女	iu1 ni3	6
+有落	iu1 lo6	6
+核武	fe6 vu3	6
+案情	ung5 ceng2	6
+樣貌	nioong6 moo6	6
+毫無	hoo2 vu2	6
+法語	fa2 i3	6
+泰勒	tai5 le2	6
+洗底	se3 de3	6
+消耗	sioo1 hoo5	6
+無悔	vu2 fe3	6
+無效	vu2 hoo6	6
+爆裂	boo5 le6	6
+牛一	ngeu2 i1	6
+生效	seng1 hoo6	6
+白人	pa6 neng2	6
+緊要	zheng3 ioo5	6
+蝕底	she6 de3	6
+西人	si1 neng2	6
+要麼	ioo5 mu2	6
+規例	gue1 le6	6
+視野	shii5 ia3	6
+認知	neng6 zhii1	6
+認罪	neng6 cue6	6
+認購	neng6 geu5	6
+費事	fe5 she6	6
+遇見	i6 jing5	6
+遊樂	iu2 lo6	6
+金毛	zheng1 moo1	6
+閣下	go2 ha6	6
+預感	i6 gang3	6
+預見	i6 jing5	6
+馬鞍	ma1 ung1	6
+黑幫	he2 boong1	6
+一致	i1 zhii5	5
+上衣	shoong6 i1	5
+下落	ha6 lo6	5
+世家	shii5 ga1	5
+亞視	a5 shii5	5
+人力	neng2 di1	5
+人均	neng2 zheng1	5
+人身	neng2 sheng1	5
+以至	i3 zhii5	5
+以致	i3 zhii5	5
+侮辱	vu1 iu2	5
+倒閉	doo3 bi5	5
+優先	iu1 sing1	5
+先係	sing1 he6	5
+先會	sing1 fe6	5
+先有	sing1 iu1	5
+全能	cing2 neng2	5
+公認	gong1 neng6	5
+其一	qi2 i1	5
+出返	che2 fang3	5
+分裂	feng1 le6	5
+列強	le6 qioong2	5
+列爲	le6 ve2	5
+動搖	tong6 ioo2	5
+去信	he5 seng5	5
+呃人	e2 neng2	5
+唱好	choong5 hoo3	5
+商人	shoong1 neng2	5
+回勇	fe2 iong3	5
+回合	fe2 ho6	5
+回本	fe2 beng3	5
+回水	fe2 shu3	5
+國安	gue2 ung1	5
+坐低	co1 de1	5
+報案	boo5 ung5	5
+夏天	ha6 ting1	5
+夏日	ha6 ni2	5
+外貌	ngue6 moo6	5
+多時	do1 shii2	5
+大作	tai6 zo2	5
+天佑	ting1 iu6	5
+失實	shii2 shii6	5
+女孩	ni3 ha2	5
+好感	hoo3 gang3	5
+如常	i2 shoong2	5
+如期	i2 qi2	5
+實施	shii6 shii5	5
+實時	shii6 shii2	5
+巡遊	seng2 iu2	5
+市價	shii5 ga5	5
+常人	shoong2 neng2	5
+干擾	gung1 ioo3	5
+年幼	ning2 iu5	5
+年費	ning2 fe5	5
+底薪	de3 seng1	5
+強烈	qioong2 le6	5
+心底	seng1 de3	5
+心血	seng1 fe2	5
+性能	siang5 neng2	5
+惡劣	o2 le6	5
+意志	i5 zhii5	5
+憂心	iu1 seng1	5
+懂得	dong3 de2	5
+手下	sheu3 ha6	5
+手作	sheu3 zo2	5
+打女	da3 ni3	5
+提案	ti2 ung5	5
+損毀	seng3 fe3	5
+擾亂	ioo3 lung6	5
+敵人	di2 neng2	5
+新低	seng1 de1	5
+新會	seng1 fe6	5
+新血	seng1 fe2	5
+施壓	shii5 a2	5
+旨意	zhii3 i5	5
+時勢	shii2 shii5	5
+時時	shii2 shii2	5
+會合	fe6 ho6	5
+會心	fe6 seng1	5
+會比	fe6 bi3	5
+有待	iu1 tai6	5
+有損	iu1 seng3	5
+有線	iu1 sing5	5
+李寧	di3 neng2	5
+查案	ca2 ung5	5
+核心	fe6 seng1	5
+格式	ga2 shii2	5
+案發	ung5 fai2	5
+正如	zheng5 i2	5
+民意	meng2 i5	5
+浴缸	i6 goong1	5
+海底	hue3 de3	5
+渠道	ge1 too6	5
+爲例	ve2 le6	5
+牌費	pe2 fe5	5
+猶太	iu2 tai5	5
+獵物	le6 ve2	5
+真人	zheng1 neng2	5
+稀有	xi1 iu1	5
+紅底	fong2 de3	5
+老化	loo3 fa5	5
+老家	loo3 ga1	5
+老豆	loo3 teu6	5
+花式	fa1 shii2	5
+萬人	vang6 neng2	5
+萬能	vang6 neng2	5
+行列	hoong2 le6	5
+衣櫃	i1 qi6	5
+被人	pi6 neng2	5
+西醫	si1 i1	5
+要素	ioo5 su5	5
+見底	jing5 de3	5
+設有	she2 iu1	5
+試試	shii5 shii5	5
+認證	neng6 zheng5	5
+語氣	i3 qi5	5
+證人	zheng5 neng2	5
+走人	zeu3 neng2	5
+車費	cha1 fe5	5
+軍人	zheng1 neng2	5
+追打	zhue1 da3	5
+透視	teu5 shii5	5
+遇上	i6 shoong6	5
+遊客	iu2 ka2	5
+違例	ve2 le6	5
+銷毀	sioo1 fe3	5
+門人	meng2 neng2	5
+雙人	soong1 neng2	5
+雞翼	je1 i6	5
+預知	i6 zhii1	5
+預警	i6 zheng3	5
+驗血	ning6 fe2	5
+鮮血	sing1 fe2	5
+黑客	he2 ka2	5
+黑心	he2 seng1	5
+一同	i1 tong2	4
+一季	i1 ji5	4
+一隊	i1 due5	4
+下年	ha6 ning2	4
+下旬	ha6 seng2	4
+下限	ha6 hang6	4
+下風	ha6 fong1	4
+不安	be2 ung1	4
+也許	ia3 xi3	4
+人中	neng2 zhong1	4
+人仔	neng2 zai3	4
+人妻	neng2 ci1	4
+人文	neng2 veng2	4
+人等	neng2 deng3	4
+人脈	neng2 ma2	4
+人造	neng2 coo6	4
+人馬	neng2 ma1	4
+以外	i3 ngue6	4
+但要	dang5 ioo5	4
+低質	de1 zhii2	4
+佔有	jing5 iu1	4
+作戰	zo2 jing5	4
+作風	zo2 fong1	4
+使得	sii3 de2	4
+使費	sii3 fe5	4
+依據	i1 ji5	4
+個勢	go1 shii5	4
+個市	go1 shii5	4
+做錯	zo5 co5	4
+價格	ga5 ga2	4
+優質	iu1 zhii2	4
+免得	ming3 de2	4
+入到	ne6 doo5	4
+入會	ne6 fe6	4
+入油	ne6 iu2	4
+入獄	ne6 iu2	4
+公寓	gong1 i6	4
+公益	gong1 i2	4
+出山	che2 sang1	4
+出臺	che2 tai2	4
+出色	che2 se2	4
+列表	le6 bioo3	4
+剛好	goong1 hoo3	4
+功效	gong1 hoo6	4
+加價	ga1 ga5	4
+加多	ga1 do1	4
+加納	ga1 na6	4
+動人	tong6 neng2	4
+午餐	ung3 cang1	4
+去街	he5 je1	4
+只得	zhii2 de2	4
+各式	go2 shii2	4
+同人	tong2 neng2	4
+名作	miang2 zo2	4
+唐人	toong2 neng2	4
+問好	meng5 hoo3	4
+問號	meng5 hoo6	4
+啓德	qi3 de2	4
+回氣	fe2 qi5	4
+回購	fe2 geu5	4
+在即	cai6 zi2	4
+在線	cai6 sing5	4
+執到	zhii2 doo5	4
+培育	pe2 iu2	4
+壓價	a2 ga5	4
+外語	ngue6 i3	4
+太子	tai5 zii3	4
+失落	shii2 lo6	4
+好勁	hoo3 zheng5	4
+好奇	hoo5 qi2	4
+好少	hoo3 shoo3	4
+好景	hoo3 zheng3	4
+好氣	hoo3 qi5	4
+好玩	hoo3 vang2	4
+如同	i2 tong2	4
+寓所	i6 su3	4
+寧靜	neng2 ceng6	4
+專人	zhung1 neng2	4
+小孩	sioo3 ha2	4
+山寨	sang1 cai6	4
+干預	gung1 i6	4
+年資	ning2 zii1	4
+彩色	cai3 se2	4
+得主	de2 zhu3	4
+得悉	de2 si2	4
+得知	de2 zhii1	4
+忍痛	neng1 tong5	4
+忍者	neng1 zha3	4
+悠閒	iu2 hang2	4
+情人	ceng2 neng2	4
+愛人	ue5 neng2	4
+慣例	guang5 le6	4
+戰友	jing5 iu3	4
+手掣	sheu3 che2	4
+才會	cue2 fe6	4
+按鈕	ung5 neu3	4
+捐血	jing1 fe2	4
+摧毀	cue1 fe3	4
+收錄	sheu1 deu6	4
+效力	hoo6 di1	4
+數以	su5 i3	4
+文人	veng2 neng2	4
+新作	seng1 zo2	4
+日夜	ni2 ia6	4
+智慧	zhii5 fe5	4
+暗黑	oong5 he2	4
+最低	zue5 de1	4
+最有	zue5 iu1	4
+會場	fe6 choong2	4
+會知	fe6 zhii1	4
+會買	fe6 me1	4
+會長	fe6 zhoong3	4
+有之	iu1 zhii1	4
+有別	iu1 pe6	4
+有害	iu1 hue6	4
+有指	iu1 zhii3	4
+有限	iu1 hang6	4
+果實	go3 shii6	4
+格價	ga2 ga5	4
+機能	ji1 neng2	4
+機遇	ji1 i6	4
+止血	zhii3 fe2	4
+毀滅	fe3 me5	4
+毅力	i2 di1	4
+毅進	i2 zeng5	4
+母語	mu3 i3	4
+毛孔	moo1 kong3	4
+油脂	iu2 zhii1	4
+減低	gang3 de1	4
+熱血	ne6 fe2	4
+牙醫	nga2 i1	4
+牛油	ngeu2 iu2	4
+特意	te2 i5	4
+狗會	geu3 fe6	4
+玩意	vang2 i5	4
+畫家	fa6 ga1	4
+相認	sioong1 neng6	4
+相遇	sioong1 i6	4
+瞭解	loo5 gai3	4
+知友	zhii1 iu3	4
+示範	shii5 fang6	4
+移交	i2 goo1	4
+移動	i2 tong6	4
+移居	i2 ji1	4
+等如	deng3 i2	4
+粵語	ie3 i3	4
+素人	su5 neng2	4
+紫色	zii3 se2	4
+統一	tong3 i1	4
+絲毫	sii1 hoo2	4
+綠卡	deu6 ka2	4
+線下	sing5 ha1	4
+編號	bing1 hoo6	4
+總能	zong3 neng2	4
+美好	me3 hoo3	4
+老手	loo3 sheu3	4
+老翻	loo3 fang1	4
+聲譽	sheng1 i6	4
+能否	neng2 feu3	4
+色彩	se2 cai3	4
+萬一	vang6 i1	4
+落實	lo6 shii6	4
+融資	iong2 zii1	4
+裂口	le6 keu3	4
+要點	ioo5 ding3	4
+視覺	shii5 go2	4
+視角	shii5 go2	4
+解答	gai3 da2	4
+詩歌	shii1 go1	4
+認定	neng6 teng6	4
+變到	bing5 doo5	4
+豪門	hoo2 meng2	4
+輕易	qiang1 i6	4
+追加	zhue1 ga1	4
+途人	tu2 neng2	4
+造人	coo6 neng2	4
+適宜	shii5 ni2	4
+遭遇	zoo1 i6	4
+邊到	bing1 doo5	4
+邊會	bing1 fe6	4
+配有	pe5 iu1	4
+鐵人	te2 neng2	4
+降低	gang5 de1	4
+預備	i6 pi6	4
+預告	i6 goo5	4
+預定	i6 teng6	4
+預早	i6 zoo3	4
+預測	i6 ce2	4
+預訂	i6 deng1	4
+食環	shii6 fang2	4
+騙案	ping5 ung5	4
+騷擾	soo1 ioo3	4
+黑暗	he2 oong5	4
+黑面	he2 ming6	4
+齊人	ci2 neng2	4
+一共	i1 chong6	3
+一再	i1 zai5	3
+一姐	i1 zia3	3
+一度	i1 tu6	3
+一改	i1 gue3	3
+一旦	i1 dang5	3
+一概	i1 kai3	3
+一流	i1 liu2	3
+一衆	i1 zhong5	3
+一體	i1 ti3	3
+三甲	sang1 ga2	3
+上到	shoong6 doo5	3
+上會	shoong6 fe6	3
+下場	ha6 choong2	3
+下降	ha6 gang5	3
+不忍	be2 neng1	3
+世事	shii5 she6	3
+中一	zhong1 i1	3
+之下	zhii1 ha6	3
+乳房	i3 foong2	3
+乳癌	i3 ngang2	3
+了得	lioo3 de2	3
+事隔	she6 ga2	3
+亞太	a5 tai5	3
+交友	goo1 iu3	3
+亦都	i5 du1	3
+人權	neng2 qing2	3
+人次	neng2 cii5	3
+人治	neng2 chii6	3
+人流	neng2 liu2	3
+人道	neng2 too6	3
+人體	neng2 ti3	3
+令到	leng6 doo5	3
+以便	i3 ping6	3
+以往	i3 voong3	3
+任意	ieng6 i5	3
+份人	feng6 neng2	3
+仿佛	foong3 fe6	3
+仿效	foong3 hoo6	3
+似係	sii1 he6	3
+低溫	de1 veng1	3
+低級	de1 ji2	3
+低調	de1 tioo6	3
+何時	ho2 shii2	3
+作主	zo2 zhu3	3
+作準	zo2 zheng3	3
+作證	zo2 zheng5	3
+佳績	ga1 zi2	3
+使出	sii3 che2	3
+依照	i1 zhoo5	3
+依靠	i1 koo5	3
+係勁	he6 zheng5	3
+係幾	he6 ji3	3
+係買	he6 me1	3
+係鬼	he6 ji3	3
+倒塌	doo3 ta2	3
+倒數	doo5 su3	3
+做主	zo5 zhu3	3
+做埋	zo5 me2	3
+做節	zo5 ze2	3
+做緊	zo5 zheng3	3
+做雞	zo5 je1	3
+偷笑	teu1 sioo5	3
+備有	pi6 iu1	3
+優勝	iu1 sheng5	3
+優越	iu1 ie6	3
+充裕	chong1 i6	3
+先出	sing1 che2	3
+兒時	lu2 shii2	3
+內在	ne5 cai6	3
+內陸	ne5 deu6	3
+八號	ba2 hoo6	3
+六四	deu2 si5	3
+具有	qi6 iu1	3
+冰室	beng1 shii2	3
+冰島	beng1 do3	3
+冷血	leng1 fe2	3
+凡事	fang2 she6	3
+出兵	che2 beng1	3
+出年	che2 ning2	3
+出戰	che2 jing5	3
+出書	che2 shu1	3
+出海	che2 hue3	3
+出爐	che2 lu2	3
+出生	che2 seng1	3
+出線	che2 sing5	3
+出貨	che2 fo5	3
+出路	che2 lu6	3
+出選	che2 sing3	3
+利好	li6 hoo3	3
+利誘	li6 iu5	3
+到訪	doo5 foong3	3
+到頂	doo5 deng3	3
+制作	zhii5 zo2	3
+剩低	sheng6 de1	3
+剩係	sheng6 he6	3
+劇透	xi5 teu5	3
+加劇	ga1 xi5	3
+加大	ga1 tai6	3
+加薪	ga1 seng1	3
+務實	vu6 shii6	3
+勢必	shii5 bi2	3
+化解	fa5 gai3	3
+化驗	fa5 ning6	3
+匯總	fe6 zong3	3
+去玩	he5 vang2	3
+去買	he5 me1	3
+去邊	he5 bing1	3
+又真	iu3 zheng1	3
+友邦	iu3 bang1	3
+反省	fang3 sang3	3
+古人	gu3 neng2	3
+句號	ji5 hoo6	3
+叫人	jioo5 neng2	3
+右側	iu6 ze2	3
+右邊	iu6 bing1	3
+合法	ho6 fa2	3
+合資	ho6 zii1	3
+同好	tong2 hoo5	3
+吸納	xi2 na6	3
+吸食	xi2 shii6	3
+商廈	shoong1 ha6	3
+商會	shoong1 fe6	3
+問下	meng5 ha6	3
+單一	dang1 i1	3
+單刀	dang1 doo1	3
+嘉賓	ga1 beng1	3
+嚴格	ning2 ga2	3
+四出	si5 che2	3
+回升	fe2 sheng1	3
+回想	fe2 sioong3	3
+回教	fe2 goo5	3
+回望	fe2 mong6	3
+回程	fe2 chang2	3
+國語	gue2 i3	3
+土豪	tu3 hoo2	3
+在內	cai6 ne5	3
+在場	cai6 choong2	3
+在心	cai6 seng1	3
+在職	cai6 zhii2	3
+型號	sheng2 hoo6	3
+埋去	me2 he5	3
+墮落	do2 lo6	3
+外匯	ngue6 fe6	3
+外遊	ngue6 iu2	3
+夜場	ia6 choong2	3
+夜間	ia6 gang1	3
+夠做	geu5 zo5	3
+大勢	tai6 shii5	3
+大市	tai6 shii5	3
+大法	tai6 fa2	3
+大漢	tai6 hung5	3
+大話	tai6 fa6	3
+大豆	tai6 teu6	3
+大額	tai6 na2	3
+天價	ting1 ga5	3
+天花	ting1 fa1	3
+太多	tai5 do1	3
+失守	shii2 sheu3	3
+失色	shii2 se2	3
+奪得	due2 de2	3
+女女	ni3 ni3	3
+好壞	hoo3 fai6	3
+好差	hoo3 ca1	3
+好幾	hoo3 ji3	3
+好清	hoo3 ciang1	3
+好重	hoo3 chong2	3
+好鬼	hoo3 ji3	3
+學家	ho6 ga1	3
+學識	ho6 shii2	3
+學額	ho6 na2	3
+守法	sheu3 fa2	3
+安徽	ung1 fi1	3
+宜家	ni2 ga1	3
+客串	ka2 cho5	3
+宣示	sing1 shii5	3
+容納	iong2 na6	3
+實事	shii6 she6	3
+實名	shii6 miang2	3
+實戰	shii6 jing5	3
+實驗	shii6 ning6	3
+審核	sheng3 fe6	3
+將要	zioong1 ioo5	3
+專一	zhung1 i1	3
+導人	too6 neng2	3
+小偷	sioo3 teu1	3
+小子	sioo3 zii3	3
+小島	sioo3 do3	3
+小花	sioo3 fa1	3
+尚有	shoong6 iu1	3
+屆時	gai5 shii2	3
+屌人	dioo3 neng2	3
+展出	jing3 che2	3
+展示	jing3 shii5	3
+山頭	sang1 teu2	3
+工友	gong1 iu3	3
+工廈	gong1 ha6	3
+左膠	zo3 goo1	3
+左邊	zo3 bing1	3
+市集	shii5 zi2	3
+幸好	heng6 hoo3	3
+幾有	ji3 iu1	3
+底板	de3 bang3	3
+強人	qioong2 neng2	3
+德文	de2 veng2	3
+心寒	seng1 hung2	3
+心頭	seng1 teu2	3
+志在	zhii5 cai6	3
+念頭	ning6 teu2	3
+惡意	o2 i5	3
+想有	sioong3 iu1	3
+意料	i5 lioo6	3
+意粉	i5 feng3	3
+憂慮	iu1 li6	3
+所得	su3 de2	3
+才子	cue2 zii3	3
+打仗	da3 choong6	3
+打卡	da3 ka2	3
+打埋	da3 me2	3
+打氣	da3 qi5	3
+打牌	da3 pe2	3
+打破	da3 po5	3
+打錯	da3 co5	3
+打風	da3 fong1	3
+找到	zoo3 doo5	3
+抬頭	tai2 teu2	3
+搞作	goo3 zo2	3
+搞得	goo3 de2	3
+搭建	da2 jing5	3
+操作	coo1 zo2	3
+攝錄	ne2 deu6	3
+支出	zhii1 che2	3
+收市	sheu1 shii5	3
+收納	sheu1 na6	3
+收視	sheu1 shii5	3
+放低	foong5 de1	3
+效忠	hoo6 zhong1	3
+教友	goo5 iu3	3
+教會	goo5 fe6	3
+文豪	veng2 hoo2	3
+新加	seng1 ga1	3
+新歡	seng1 hung1	3
+施展	shii5 jing3	3
+旗下	qi2 ha6	3
+旨在	zhii3 cai6	3
+時事	shii2 she6	3
+暗示	oong5 shii5	3
+暴雨	poo6 i3	3
+書法	shu1 fa2	3
+會令	fe6 leng6	3
+會再	fe6 zai5	3
+會同	fe6 tong2	3
+會否	fe6 feu3	3
+會所	fe6 su3	3
+會被	fe6 pi6	3
+會點	fe6 ding3	3
+月費	ie3 fe5	3
+有利	iu1 li6	3
+有型	iu1 sheng2	3
+有所	iu1 su3	3
+有找	iu1 zoo3	3
+有班	iu1 bang1	3
+有禮	iu1 li3	3
+有趣	iu1 ci5	3
+有隻	iu1 zha2	3
+期油	qi2 iu2	3
+架車	ga5 cha1	3
+柴油	cioo2 iu2	3
+校友	goo5 iu3	3
+核突	fe6 tu2	3
+核電	fe6 ding5	3
+檔案	doong3 ung5	3
+檢視	jing3 shii5	3
+次要	cii5 ioo5	3
+歌迷	go1 mi2	3
+歡心	hung1 seng1	3
+歡樂	hung1 lo6	3
+武漢	vu3 hung5	3
+毫升	hoo2 sheng1	3
+汗水	hung6 shu3	3
+油塘	iu2 toong2	3
+油門	iu2 meng2	3
+法學	fa2 ho6	3
+消化	sioo1 fa5	3
+消失	sioo1 shii2	3
+添加	ting1 ga1	3
+湖人	fu2 neng2	3
+湯底	toong1 de3	3
+溫柔	veng1 iu2	3
+滲透	seng5 teu5	3
+漆黑	ci2 he2	3
+火勢	fo3 shii5	3
+炒作	coo3 zo2	3
+烏鴉	vu1 a1	3
+無價	vu2 ga5	3
+無反	vu2 fang3	3
+無視	vu2 shii5	3
+無賴	vu2 lai6	3
+熊市	iong2 shii5	3
+熟識	shu6 shii2	3
+熟食	shu6 shii6	3
+特效	te2 hoo6	3
+狼人	loong2 neng2	3
+獸醫	cheu5 i1	3
+玩下	vang2 ha6	3
+玩到	vang2 doo5	3
+玩得	vang2 de2	3
+班友	bang1 iu3	3
+班底	bang1 de3	3
+理會	li3 fe6	3
+用家	iong6 ga1	3
+用法	iong6 fa2	3
+留醫	liu2 i1	3
+疑犯	ni2 fang6	3
+盒子	ho6 zii3	3
+盟友	meng2 iu3	3
+監視	gang1 shii5	3
+直認	chii6 neng6	3
+眉頭	mi2 teu2	3
+睡衣	shue6 i1	3
+石油	sha6 iu2	3
+確認	ko2 neng6	3
+私下	sii1 ha6	3
+私有	sii1 iu1	3
+筆試	bi2 shii5	3
+精子	ziang1 zii3	3
+精彩	ziang1 cai3	3
+精采	ziang1 cai3	3
+紅豆	fong2 teu6	3
+納米	na6 mi3	3
+素有	su5 iu1	3
+絕育	ce6 iu2	3
+絲打	sii1 da3	3
+綁架	boong3 ga5	3
+經由	zheng1 iu2	3
+經費	zheng1 fe5	3
+綠葉	deu6 ie5	3
+網易	mioong3 i6	3
+緩解	hung3 gai3	3
+美資	me3 zii1	3
+老細	loo3 se5	3
+耳環	ni3 fang2	3
+肥佬	pe2 loo3	3
+腰斬	ioo1 zang3	3
+自認	cii6 neng6	3
+舒適	shu1 shii5	3
+花生	fa1 seng1	3
+著作	zhu5 zo2	3
+薪資	seng1 zii1	3
+虛假	xi1 ga3	3
+號召	hoo6 zhoo1	3
+血管	fe2 gung3	3
+血統	fe2 tong3	3
+補血	bu3 fe2	3
+要不	ioo5 be2	3
+視線	shii5 sing5	3
+解畫	gai3 fa6	3
+計有	ji5 iu1	3
+設施	she2 shii5	3
+設法	she2 fa2	3
+許多	xi3 do1	3
+評核	peng2 fe6	3
+評語	peng2 i3	3
+試用	shii5 iong6	3
+認可	neng6 ko3	3
+語音	i3 ieng1	3
+講下	goong3 ha6	3
+謠言	ioo2 ing2	3
+識別	shii2 pe6	3
+議價	ni6 ga5	3
+變做	bing5 zo5	3
+豪宅	hoo2 zai2	3
+財爺	cue2 ia2	3
+買下	me1 ha6	3
+資本	zii1 beng3	3
+資質	zii1 zhii2	3
+踩場	cai3 choong2	3
+車頭	cha1 teu2	3
+較低	goo5 de1	3
+輪椅	leng2 i3	3
+輸出	shu1 che2	3
+轉移	zhung3 i2	3
+返臺	fang3 tai2	3
+迷失	mi2 shii2	3
+追逐	zhue1 ziu2	3
+逝世	she5 shii5	3
+連累	ling2 le6	3
+進去	zeng5 he5	3
+遊玩	iu2 vang2	3
+遊艇	iu2 teng3	3
+達致	da2 zhii5	3
+遙遠	ioo2 ing3	3
+適用	shii5 iong6	3
+適逢	shii5 fong2	3
+郵寄	iu2 ji5	3
+郵政	iu2 zheng5	3
+郵票	iu2 pioo5	3
+郵箱	iu2 sioong1	3
+醉駕	zi5 ga5	3
+醫藥	i1 io6	3
+野心	ia3 seng1	3
+錯失	co5 shii2	3
+長達	choong2 da2	3
+限時	hang6 shii2	3
+陸軍	deu6 zheng1	3
+離去	li2 he5	3
+難以	nang2 i3	3
+電費	ding5 fe5	3
+青衣	ceng1 i1	3
+預料	i6 lioo6	3
+預留	i6 liu2	3
+預算	i6 sung5	3
+預約	i6 io2	3
+食用	shii6 iong6	3
+馬會	ma1 fe6	3
+驗屍	ning6 shii1	3
+驚人	jiang1 neng2	3
+體能	ti3 neng2	3
+高下	goo1 ha6	3
+高效	goo1 hoo6	3
+鮮花	sing1 fa1	3
+黑工	he2 gong1	3
+黑洞	he2 tong6	3
+黑白	he2 pa6	3
+黑絲	he2 sii1	3
+黑警	he2 zheng3	3
+黑金	he2 zheng1	3
+黑錢	he2 cing2	3
+黑鬼	he2 ji3	3
+點會	ding3 fe6	3
+一位	i1 vi6	1
+一旁	i1 poong2	1
+一族	i1 cu6	1
+一晚	i1 uang3	1
+一球	i1 qiu2	1
+一連	i1 ling2	1
+丁屋	deng1 vu2	1
+七彩	ci2 cai3	1
+三國	sang1 gue2	1
+三思	sang1 sii1	1
+三月	sang1 ie3	1
+上位	shoong6 vi6	1
+上傳	shoong6 chung2	1
+上前	shoong6 cing2	1
+上司	shoong6 sii1	1
+上圍	shoong6 vi2	1
+上圖	shoong1 tu2	1
+上址	shoong6 zhii3	1
+上堂	shoong6 toong2	1
+上報	shoong6 boo5	1
+上場	shoong6 choong2	1
+上學	shoong6 ho6	1
+上岸	shoong6 ngang5	1
+上帝	shoong6 di5	1
+上庭	shoong6 teng2	1
+上揚	shoong6 ioong2	1
+上映	shoong6 iang3	1
+上月	shoong6 ie3	1
+上榜	shoong6 boong3	1
+上流	shoong6 liu2	1
+上演	shoong6 ing3	1
+上漲	shoong6 zhoong5	1
+上環	shoong6 fang2	1
+上畫	shoong6 fa6	1
+上盤	shoong6 pang2	1
+上空	shoong6 kong1	1
+上等	shoong6 deng3	1
+上線	shoong6 sing5	1
+上腦	shoong6 noo3	1
+上臺	shoong6 tai2	1
+上色	shoong6 se2	1
+上萬	shoong6 vang6	1
+上蓋	shoong6 gue5	1
+上訴	shoong6 su5	1
+上調	shoong6 tioo2	1
+上車	shoong6 cha1	1
+上載	shoong6 zai5	1
+上進	shoong6 zeng5	1
+上邊	shoong6 bing1	1
+上鏡	shoong6 jiang5	1
+上限	shoong6 hang6	1
+上陣	shoong6 cheng6	1
+上電	shoong6 ding5	1
+上香	shoong6 xioong1	1
+上馬	shoong6 ma1	1
+下令	ha6 leng6	1
+下單	ha6 dang1	1
+下圖	ha1 tu2	1
+下層	ha6 ceng2	1
+下巴	ha6 ba1	1
+下文	ha6 veng2	1
+下方	ha1 foong1	1
+下滑	ha6 vai6	1
+下調	ha6 tioo2	1
+下載	ha6 zai5	1
+下馬	ha6 ma1	1
+下體	ha6 ti3	1
+不一	be2 i1	1
+不下	be2 ha6	1
+不但	be2 dang5	1
+不住	be2 chu6	1
+不便	be2 ping6	1
+不俗	be2 su6	1
+不公	be2 gong1	1
+不再	be2 zai5	1
+不出	be2 che2	1
+不分	be2 feng1	1
+不利	be2 li6	1
+不力	be2 di1	1
+不勝	be2 sheng5	1
+不只	be2 zhii2	1
+不合	be2 ho6	1
+不和	be2 vo2	1
+不善	be2 xing6	1
+不單	be2 dang1	1
+不外	be2 ngue6	1
+不失	be2 shii2	1
+不妙	be2 mioo3	1
+不妨	be2 foong2	1
+不宜	be2 ni2	1
+不容	be2 iong2	1
+不實	be2 shii6	1
+不屑	be2 se2	1
+不平	be2 peng2	1
+不幸	be2 heng6	1
+不必	be2 bi2	1
+不惜	be2 sia2	1
+不慎	be2 sheng6	1
+不成	be2 shang2	1
+不支	be2 zhii1	1
+不敵	be2 di2	1
+不料	be2 lioo6	1
+不明	be2 meng2	1
+不智	be2 zhii5	1
+不止	be2 zhii3	1
+不治	be2 chii6	1
+不法	be2 fa2	1
+不甘	be2 goong1	1
+不留	be2 liu2	1
+不當	be2 doong5	1
+不盡	be2 ceng6	1
+不禁	be2 zheng5	1
+不符	be2 fu2	1
+不等	be2 deng3	1
+不絕	be2 ce6	1
+不良	be2 lioong2	1
+不覺	be2 go2	1
+不論	be2 leng6	1
+不適	be2 shii5	1
+不錯	be2 co5	1
+不雅	be2 ngua3	1
+不顧	be2 gu5	1
+世衛	shii5 ve5	1
+世貿	shii5 meu6	1
+並不	beng5 be2	1
+並且	beng5 cia1	1
+並無	beng5 vu2	1
+並用	beng5 iong6	1
+並重	beng5 chong1	1
+中上	zhong1 shoong6	1
+中中	zhong1 zhong1	1
+中伏	zhong5 fu6	1
+中出	zhong1 che2	1
+中原	zhong1 ing2	1
+中史	zhong1 sii3	1
+中同	zhong1 tong2	1
+中和	zhong1 vo2	1
+中型	zhong1 sheng2	1
+中堅	zhong1 jing1	1
+中外	zhong1 ngue6	1
+中女	zhong1 ni3	1
+中年	zhong1 ning2	1
+中式	zhong1 shii2	1
+中性	zhong1 siang5	1
+中招	zhong5 zhoo1	1
+中指	zhong1 zhii3	1
+中斷	zhong1 dung3	1
+中方	zhong1 foong1	1
+中期	zhong1 qi2	1
+中東	zhong1 dong1	1
+中槍	zhong5 cioong1	1
+中歐	zhong1 eu1	1
+中止	zhong1 zhii3	1
+中港	zhong1 goong3	1
+中游	zhong1 iu2	1
+中產	zhong1 cang3	1
+中立	zhong1 li6	1
+中等	zhong1 deng3	1
+中級	zhong1 ji2	1
+中線	zhong1 sing5	1
+中興	zhong1 sheng1	1
+中菜	zhong1 cue5	1
+中華	zhong1 fa2	1
+中計	zhong5 ji5	1
+中資	zhong1 zii1	1
+中路	zhong1 lu6	1
+中途	zhong1 tu2	1
+中部	zhong1 pu6	1
+中銀	zhong1 ngeng2	1
+中鋒	zhong1 fong1	1
+中電	zhong1 ding5	1
+串燒	cho5 shoo1	1
+串謀	cho5 meu2	1
+丹麥	dang1 ma6	1
+主力	zhu3 di1	1
+主唱	zhu3 choong5	1
+主因	zhu3 ieng1	1
+主婦	zhu3 bu5	1
+主子	zhu3 zii3	1
+主宰	zhu3 zai3	1
+主將	zhu3 zioong5	1
+主導	zhu3 too6	1
+主帥	zhu3 sai5	1
+主打	zhu3 da3	1
+主播	zhu3 bo1	1
+主攻	zhu3 gong1	1
+主教	zhu3 goo5	1
+主板	zhu3 bang3	1
+主機	zhu3 ji1	1
+主權	zhu3 qing2	1
+主流	zhu3 liu2	1
+主演	zhu3 ing3	1
+主管	zhu3 gung3	1
+主線	zhu3 sing5	1
+主菜	zhu3 cue5	1
+主觀	zhu3 gung1	1
+主講	zhu3 goong3	1
+主辦	zhu3 pang6	1
+主隊	zhu3 due5	1
+主音	zhu3 ieng1	1
+主題	zhu3 ti2	1
+主體	zhu3 ti3	1
+久違	jiu3 ve2	1
+之上	zhii1 shoong6	1
+之中	zhii1 zhong1	1
+之內	zhii1 ne5	1
+之際	zhii1 zi5	1
+之類	zhii1 lue6	1
+乖乖	gue1 gue1	1
+乘坐	cheng5 co1	1
+乘搭	cheng5 da2	1
+乘機	cheng5 ji1	1
+九七	jiu3 ci2	1
+九州	jiu3 zheu1	1
+九巴	jiu3 ba1	1
+九成	jiu3 shang2	1
+九鐵	jiu3 te2	1
+乞兒	qi2 lu2	1
+也不	ia3 be2	1
+乾淨	gung1 ceng6	1
+乾燥	gung1 zoo1	1
+乾貨	gung1 fo5	1
+亂世	lung6 shii5	1
+亂倫	lung6 leng2	1
+亂講	lung6 goong3	1
+事前	she6 cing2	1
+事務	she6 vu6	1
+事宜	she6 ni2	1
+事態	she6 tai5	1
+事業	she6 ne6	1
+事物	she6 ve2	1
+事緣	she6 ing2	1
+事項	she6 hoong6	1
+二奶	ni6 nai3	1
+二戰	ni6 jing5	1
+互助	fu2 cu6	1
+互動	fu2 tong6	1
+互換	fu2 vung6	1
+些少	sia1 shoo3	1
+亞軍	a5 zheng1	1
+交互	goo1 fu2	1
+交出	goo1 che2	1
+交叉	goo1 ca1	1
+交手	goo1 sheu3	1
+交投	goo1 teu2	1
+交接	goo1 ze2	1
+交收	goo1 sheu1	1
+交涉	goo1 she2	1
+交界	goo1 gai5	1
+交談	goo1 tang2	1
+交配	goo1 pe5	1
+交鋒	goo1 fong1	1
+享有	xioong3 iu1	1
+享用	xioong3 iong6	1
+京東	zheng1 dong1	1
+京都	zheng1 du1	1
+亮相	lioong6 sioong5	1
+人渣	neng2 za1	1
+人潮	neng2 choo2	1
+人羣	neng2 cheng2	1
+仆街	pu2 je1	1
+仇恨	cheu2 heng6	1
+今場	zheng1 choong2	1
+今季	zheng1 ji5	1
+今早	zheng1 zoo3	1
+今晨	zheng1 sheng2	1
+今朝	zheng1 zhoo1	1
+今期	zheng1 qi2	1
+今集	zheng1 zi2	1
+介乎	gai5 fu1	1
+介入	gai5 ne6	1
+介面	gai5 ming6	1
+仔仔	zii3 zai3	1
+仔女	zai3 ni3	1
+他日	ta1 ni2	1
+付出	fu5 che2	1
+代價	tue6 ga5	1
+代替	tue6 te5	1
+代步	tue6 pu6	1
+代爲	tue6 ve2	1
+代理	tue6 li3	1
+代碼	tue6 ma1	1
+代號	tue6 hoo6	1
+代言	tue6 ing2	1
+代購	tue6 geu5	1
+令你	leng6 ni3	1
+令我	leng6 ngo3	1
+件事	qing6 she6	1
+任內	ieng6 ne5	1
+任命	ieng6 miang6	1
+任性	ieng6 siang5	1
+任教	ieng6 goo5	1
+任期	ieng6 qi2	1
+任由	ieng6 iu2	1
+任職	ieng6 zhii2	1
+任食	ieng6 shii6	1
+份量	feng6 lioong6	1
+企位	qi1 vi6	1
+企圖	qi1 tu2	1
+企硬	qi1 ngang6	1
+企鵝	qi1 ngo2	1
+休假	siu1 ga5	1
+休閒	siu1 hang2	1
+伙伴	fo3 pang1	1
+伙記	fo3 ji5	1
+伯伯	ba2 ba2	1
+伯母	ba2 mu3	1
+估值	gu3 chii6	1
+估價	gu3 ga5	1
+估到	gu3 doo5	1
+估算	gu3 sung5	1
+伴隨	pang6 sue2	1
+伸手	sheng1 sheu3	1
+伸縮	sheng1 su2	1
+似你	sii1 ni3	1
+似樣	sii1 ioong3	1
+似足	sii1 zu2	1
+但你	dang5 ni3	1
+但我	dang5 ngo3	1
+但有	dang5 iu1	1
+但願	dang5 ing6	1
+位數	vi6 su5	1
+低估	de1 gu3	1
+低位	de1 vi6	1
+低潮	de1 choo2	1
+低胸	de1 shong1	1
+低音	de1 ieng1	1
+住址	chu6 zhii3	1
+住宅	chu6 zai2	1
+住客	chu6 ka2	1
+住宿	chu6 su2	1
+住戶	chu6 fu6	1
+住所	chu6 su3	1
+佔地	jing5 ti6	1
+佔比	jing5 bi3	1
+佔用	jing5 iong6	1
+佔領	jing5 diang1	1
+何不	ho2 be2	1
+何來	ho2 lai2	1
+何其	ho2 qi2	1
+何處	ho2 chu5	1
+何解	ho2 gai3	1
+何謂	ho2 vi6	1
+作供	zo2 jiong5	1
+作嘔	zo2 eu3	1
+作曲	zo2 qiu2	1
+作者	zo2 zha3	1
+佩戴	pe5 dai5	1
+佩服	pe5 fu6	1
+佳麗	ga1 li6	1
+使命	sii3 miang6	1
+使錢	sii3 cing2	1
+使館	sii3 gung3	1
+來源	lai2 ing2	1
+來臨	lai2 deng2	1
+來電	lai2 ding5	1
+侍應	shii6 ieng5	1
+供樓	jiong5 leu2	1
+供款	jiong5 kung3	1
+供求	jiong5 qiu2	1
+供稱	jiong5 cheng1	1
+供電	jiong5 ding5	1
+依舊	i1 qiu6	1
+便服	ping6 fu6	1
+便當	ping6 doong5	1
+係我	he6 ngo3	1
+係都	he6 du1	1
+係靠	he6 koo5	1
+係點	he6 ding3	1
+促使	cu2 sii3	1
+促成	cu2 shang2	1
+促請	cu2 ciang3	1
+促進	cu2 zeng5	1
+俄國	ngo2 gue2	1
+俗稱	su6 cheng1	1
+保住	boo3 chu6	1
+保值	boo3 chii6	1
+保命	boo3 miang6	1
+保單	boo3 dang1	1
+保守	boo3 sheu3	1
+保暖	boo3 nung1	1
+保母	boo3 mu3	1
+保留	boo3 liu2	1
+保研	boo3 ning3	1
+保管	boo3 gung3	1
+保羅	boo3 lo2	1
+保育	boo3 iu2	1
+保費	boo3 fe5	1
+保重	boo3 chong1	1
+保障	boo3 zhoong5	1
+保額	boo3 na2	1
+保養	boo3 ioong3	1
+信仰	seng5 nioong3	1
+信件	seng5 qing6	1
+信任	seng5 ieng6	1
+信奉	seng5 fong6	1
+信徒	seng5 tu2	1
+信念	seng5 ning6	1
+信箱	seng5 sioong1	1
+修女	siu1 ni3	1
+修改	siu1 gue3	1
+修正	siu1 zheng5	1
+修理	siu1 li3	1
+修補	siu1 bu3	1
+修訂	siu1 deng1	1
+修養	siu1 ioong3	1
+個仔	go1 zai3	1
+個別	go1 pe6	1
+個唱	go1 choong5	1
+個場	go1 choong2	1
+個幾	go1 ji3	1
+個波	go1 bo1	1
+個腦	go1 noo3	1
+個體	go1 ti3	1
+倍增	be5 zeng5	1
+倍數	be5 su5	1
+倒退	doo3 tue5	1
+倘若	toong1 io6	1
+候選	heu6 sing3	1
+借助	zia2 cu6	1
+借機	zia2 ji1	1
+借用	zia2 iong6	1
+借鑑	zia2 gang5	1
+倫敦	leng2 deng1	1
+倫理	leng2 li3	1
+假扮	ga3 bang5	1
+假期	ga5 qi2	1
+假若	ga3 io6	1
+假裝	ga3 zoong1	1
+假象	ga3 sioong6	1
+假髮	ga3 be2	1
+偉哥	ve3 go1	1
+偉大	ve3 tai6	1
+偏僻	ping1 pi2	1
+偏好	ping1 hoo3	1
+偏差	ping1 ca1	1
+偏幫	ping1 boong1	1
+偏見	ping1 jing5	1
+偏遠	ping1 ing3	1
+偏離	ping1 li2	1
+做完	zo5 vung2	1
+做愛	zo5 ue5	1
+停工	teng2 gong1	1
+停手	teng2 sheu3	1
+停業	teng2 ne6	1
+停止	teng2 zhii3	1
+停泊	teng2 po6	1
+停牌	teng2 pe2	1
+停產	teng2 cang3	1
+停留	teng2 liu2	1
+停職	teng2 zhii2	1
+停課	teng2 ko5	1
+停賽	teng2 sai5	1
+停頓	teng2 deng5	1
+健全	qing6 cing2	1
+健美	qing6 me3	1
+健身	qing6 sheng1	1
+側邊	ze2 bing1	1
+偶像	ngeu3 sioong5	1
+偶然	ngeu3 ing2	1
+偷拍	teu1 po2	1
+偷步	teu1 pu6	1
+偷渡	teu1 tu6	1
+偷走	teu1 zeu3	1
+偷雞	teu1 je1	1
+傍晚	poong6 uang3	1
+傑克	qe6 ke2	1
+傑出	qe6 che2	1
+備份	pi6 feng6	1
+備受	pi6 sheu6	1
+備戰	pi6 jing5	1
+備注	pi6 zhu5	1
+備用	pi6 iong6	1
+備考	pi6 koo3	1
+催眠	cue1 meng2	1
+傳中	chung2 zhong1	1
+傳人	chung2 neng2	1
+傳出	chung2 che2	1
+傳召	chung2 zhoo1	1
+傳奇	chung6 qi2	1
+傳播	chung2 bo1	1
+傳染	chung2 ning6	1
+傳球	chung2 qiu2	1
+傳真	chung2 zheng1	1
+傳言	chung2 ing2	1
+傳送	chung2 song5	1
+傳銷	chung2 sioo1	1
+債務	zai5 vu6	1
+傷亡	shoong1 moong2	1
+傷勢	shoong1 shii5	1
+傷及	shoong1 qi6	1
+傷害	shoong1 hue6	1
+傷患	shoong1 fang6	1
+傷感	shoong1 gang3	1
+傷殘	shoong1 cang2	1
+傷痕	shoong1 heng2	1
+傷痛	shoong1 tong5	1
+傷者	shoong1 zha3	1
+傷風	shoong1 fong1	1
+傻仔	sa1 zai3	1
+傻鳩	sa1 geu1	1
+像素	sioong5 su5	1
+僥倖	jioo3 sheng5	1
+僱主	gu5 zhu3	1
+僱傭	gu5 iong6	1
+僱員	gu5 ing2	1
+價位	ga5 vi6	1
+儀器	ni2 qi5	1
+億元	i5 ing2	1
+償還	shoong2 fang2	1
+優雅	iu1 ngua3	1
+優點	iu1 ding3	1
+儲備	shu2 pi6	1
+儲存	shu2 ceng2	1
+儲蓄	shu2 qiu2	1
+儲錢	shu2 cing2	1
+允許	ieng3 xi3	1
+元素	ing2 su5	1
+元老	ing2 loo3	1
+元首	ing2 sheu3	1
+兄妹	xiang1 mue5	1
+兄長	xiang1 zhoong3	1
+充份	chong1 feng6	1
+充值	chong1 chii6	1
+充公	chong1 gong1	1
+充分	chong1 feng6	1
+充實	chong1 shii6	1
+充斥	chong1 cia2	1
+充滿	chong1 mang3	1
+充當	chong1 doong1	1
+充電	chong1 ding5	1
+先兆	sing1 shoo6	1
+先入	sing1 ne6	1
+先叫	sing1 jioo5	1
+先后	sing1 heu6	1
+先天	sing1 ting1	1
+先至	sing1 zhii5	1
+先鋒	sing1 fong1	1
+光圈	goong1 qing1	1
+光學	goong1 ho6	1
+光明	goong1 meng2	1
+光環	goong1 fang2	1
+光碟	goong1 te6	1
+光線	goong1 sing5	1
+光芒	goong1 moong2	1
+光輝	goong1 fi1	1
+光顧	goong1 gu5	1
+克制	ke2 zhii5	1
+克服	ke2 fu6	1
+免疫	ming3 vi2	1
+免簽	ming3 cing1	1
+兒女	lu2 ni3	1
+兒戲	lu2 xi5	1
+兒科	lu2 ko1	1
+兔仔	tu5 zai3	1
+入世	ne6 shii5	1
+入主	ne6 zhu3	1
+入伙	ne6 fo3	1
+入圍	ne6 vi2	1
+入坑	ne6 hang1	1
+入局	ne6 qiu6	1
+入市	ne6 shii5	1
+入座	ne6 co6	1
+入息	ne6 si2	1
+入手	ne6 sheu3	1
+入波	ne6 bo1	1
+入球	ne6 qiu2	1
+入睡	ne6 shue6	1
+入籍	ne6 si6	1
+入紙	ne6 zhii3	1
+入職	ne6 zhii2	1
+入肉	ne6 niu2	1
+入股	ne6 gu3	1
+入行	ne6 hoong2	1
+入讀	ne6 tu6	1
+入貨	ne6 fo5	1
+入選	ne6 sing3	1
+入邊	ne6 bing1	1
+入閘	ne6 za2	1
+入院	ne6 ing6	1
+內向	ne5 xioong5	1
+內外	ne5 ngue6	1
+內存	nue6 ceng2	1
+內定	ne5 teng6	1
+內幕	ne5 mu5	1
+內心	ne5 seng1	1
+內情	ne5 ceng2	1
+內戰	ne5 jing5	1
+內政	ne5 zheng5	1
+內文	ne5 veng2	1
+內核	nue6 fe6	1
+內涵	ne5 hoong2	1
+內科	ne5 ko1	1
+內線	ne5 sing5	1
+內置	ne5 zhii5	1
+內褲	ne5 fu5	1
+內訌	ne5 gong5	1
+內部	ne5 pu6	1
+內閣	ne5 go2	1
+內需	ne5 si1	1
+全中	cing2 zhong5	1
+全力	cing2 di1	1
+全取	cing2 ci3	1
+全名	cing2 miang2	1
+全場	cing2 choong2	1
+全市	cing2 shii5	1
+全年	cing2 ning2	1
+全數	cing2 su5	1
+全文	cing2 veng2	1
+全新	cing2 seng1	1
+全日	cing2 ni2	1
+全民	cing2 meng2	1
+全無	cing2 vu2	1
+全盛	cing2 sheng6	1
+全盤	cing2 pang2	1
+全省	cing2 sang3	1
+全程	cing2 chang2	1
+全線	cing2 sing5	1
+全職	cing2 zhii2	1
+全體	cing2 ti3	1
+兩份	dioong1 feng6	1
+兩地	dioong1 ti6	1
+兩場	dioong1 choong2	1
+兩旁	dioong1 poong2	1
+兩次	dioong1 cii5	1
+兩粒	dioong1 di2	1
+兩老	dioong1 loo3	1
+八卦	ba2 gua5	1
+八婆	ba2 po2	1
+八強	ba2 qioong2	1
+八鄉	ba2 xioong1	1
+公仔	gong1 zai3	1
+公升	gong1 sheng1	1
+公告	gong1 goo5	1
+公報	gong1 boo5	1
+公墓	gong1 mu5	1
+公審	gong1 sheng3	1
+公布	gong1 bu5	1
+公式	gong1 shii2	1
+公投	gong1 teu2	1
+公斤	gong1 geng1	1
+公正	gong1 zheng5	1
+公民	gong1 meng2	1
+公海	gong1 hue3	1
+公演	gong1 ing3	1
+公然	gong1 ing2	1
+公營	gong1 iang2	1
+公牛	gong1 ngeu2	1
+公用	gong1 iong6	1
+公立	gong1 li6	1
+公約	gong1 io2	1
+公署	gong1 shu5	1
+公義	gong1 ni6	1
+公職	gong1 zhii2	1
+公關	gong1 guang1	1
+共享	chong6 xioong3	1
+共存	chong6 ceng2	1
+共有	chong6 iu1	1
+共產	chong6 cang3	1
+共用	chong6 iong6	1
+共識	chong6 shii2	1
+共通	chong6 tong1	1
+共鳴	chong6 meng2	1
+兵力	beng1 di1	1
+兵團	beng1 tung2	1
+其次	qi2 cii5	1
+其間	qi2 gang1	1
+具體	qi6 ti3	1
+典禮	ding3 li3	1
+典範	ding3 fang6	1
+兼且	jing1 cia1	1
+兼任	jing1 ieng6	1
+兼備	jing1 pi6	1
+兼職	jing1 zhii2	1
+兼顧	jing1 gu5	1
+再三	zai5 sang1	1
+再作	zai5 zo2	1
+再出	zai5 che2	1
+再度	zai5 tu6	1
+再生	zai5 seng1	1
+再者	zai5 zha3	1
+再見	zai5 jing5	1
+再試	zai5 shii5	1
+再說	zai5 sho2	1
+冬天	dong1 ting1	1
+冬季	dong1 ji5	1
+冰封	beng1 fong1	1
+冷凍	leng1 dong5	1
+冷感	leng1 gang3	1
+冷戰	leng1 jing5	1
+冷清	leng1 ciang1	1
+冷門	leng1 meng2	1
+冷靜	leng1 ceng6	1
+凌厲	leng2 li6	1
+凌駕	leng2 ga5	1
+凍結	dong5 je2	1
+凝聚	keng6 zi5	1
+凶宅	shong1 zai2	1
+出任	che2 ieng6	1
+出位	che2 vi6	1
+出品	che2 peng3	1
+出境	che2 jiang5	1
+出局	che2 qiu6	1
+出庭	che2 teng2	1
+出征	che2 zheng1	1
+出招	che2 zhoo1	1
+出擊	che2 ji2	1
+出機	che2 ji1	1
+出沒	che2 me5	1
+出版	che2 bang3	1
+出發	che2 fai2	1
+出碟	che2 te6	1
+出租	che2 zu1	1
+出糧	che2 dioong2	1
+出聲	che2 shang1	1
+出自	che2 cii6	1
+出衆	che2 zhong5	1
+出賣	che2 me6	1
+出賽	che2 sai5	1
+出走	che2 zeu3	1
+出鏡	che2 jiang5	1
+出閘	che2 za2	1
+出馬	che2 ma1	1
+分割	feng1 gue2	1
+分化	feng1 fa5	1
+分區	feng1 qi1	1
+分居	feng1 ji1	1
+分工	feng1 gong1	1
+分店	feng1 ding5	1
+分心	feng1 seng1	1
+分成	feng1 shang2	1
+分拆	feng1 ca2	1
+分擔	feng1 dang1	1
+分支	feng1 zhii1	1
+分散	feng1 sang3	1
+分明	feng1 meng2	1
+分期	feng1 qi2	1
+分校	feng1 goo5	1
+分歧	feng1 qi2	1
+分段	feng1 tung6	1
+分泌	feng1 bi2	1
+分流	feng1 liu2	1
+分爲	feng1 ve2	1
+分發	feng1 fai2	1
+分紅	feng1 fong2	1
+分組	feng1 zu3	1
+分行	feng1 hoong2	1
+分解	feng1 gai3	1
+分身	feng1 sheng1	1
+分辨	feng1 ping6	1
+分部	feng1 pu6	1
+分隔	feng1 ga2	1
+分離	feng1 li2	1
+切割	ce2 gue2	1
+切實	ce2 shii6	1
+切忌	ce2 qi6	1
+切換	ce2 vung6	1
+切斷	ce2 dung3	1
+刊物	kang1 ve2	1
+刊登	kang1 deng1	1
+刑事	sheng2 she6	1
+刑期	sheng2 qi2	1
+刑罰	sheng2 fai6	1
+初初	cu1 cu1	1
+初心	cu1 seng1	1
+初戀	cu1 ling2	1
+初時	cu1 shii2	1
+初期	cu1 qi2	1
+初次	cu1 cii5	1
+初步	cu1 pu6	1
+初級	cu1 ji2	1
+初選	cu1 sing3	1
+初頭	cu1 teu2	1
+判刑	pung5 sheng2	1
+判定	pung5 teng6	1
+判斷	pung5 tung1	1
+判監	pung5 gang1	1
+判處	pung5 chu5	1
+判頭	pung5 teu2	1
+利申	li6 sheng1	1
+刪除	sang1 chu2	1
+到任	doo5 ieng6	1
+制定	zhii5 teng6	1
+制止	zhii5 zhii3	1
+制衡	zhii5 heng2	1
+制裁	zhii5 cue2	1
+制訂	zhii5 deng1	1
+刷新	sue2 seng1	1
+刷題	sue2 ti2	1
+刺客	cii5 ka2	1
+刺身	cii5 sheng1	1
+刻意	ke2 i5	1
+削弱	sio2 nio6	1
+削減	sio2 gang3	1
+前任	cing2 ieng6	1
+前傳	cing2 chung6	1
+前因	cing2 ieng1	1
+前天	cing2 ting1	1
+前夫	cing2 fu1	1
+前妻	cing2 ci1	1
+前度	cing2 tu6	1
+前往	cing2 voong3	1
+前排	cing2 pe2	1
+前提	cing2 ti2	1
+前方	cing2 foong1	1
+前晚	cing2 uang3	1
+前景	cing2 zheng3	1
+前期	cing2 qi2	1
+前科	cing2 ko1	1
+前端	cing2 dung1	1
+前者	cing2 zha3	1
+前路	cing2 lu6	1
+前身	cing2 sheng1	1
+前途	cing2 tu2	1
+前面	cing2 ming6	1
+剛剛	goong1 goong1	1
+剛才	goong1 cue2	1
+剝削	bo2 sio2	1
+剝奪	bo2 due2	1
+剪接	zing3 ze2	1
+剪片	zing3 ping5	1
+副手	fu5 sheu3	1
+副本	fu5 beng3	1
+割席	gue2 si6	1
+劃分	fa6 feng1	1
+劇場	xi5 choong2	1
+劇情	xi5 ceng2	1
+劇本	xi5 beng3	1
+劇院	xi5 ing6	1
+劇集	xi5 zi2	1
+劈價	pia2 ga5	1
+劉備	deu2 pi6	1
+劉邦	deu2 bang1	1
+劍擊	jing5 ji2	1
+劑量	zi5 lioong6	1
+力度	di1 tu6	1
+力抗	di1 hoong5	1
+力氣	di1 qi5	1
+功力	gong1 di1	1
+功臣	gong1 cheng2	1
+加倍	ga1 be5	1
+加國	ga1 gue2	1
+加埋	ga1 me2	1
+加密	ga1 me6	1
+加州	ga1 zheu1	1
+加幅	ga1 fu2	1
+加快	ga1 kue5	1
+加息	ga1 si2	1
+加持	ga1 chii2	1
+加插	ga1 ca2	1
+加料	ga1 lioo6	1
+加注	ga1 zhu5	1
+加深	ga1 sheng1	1
+加熱	ga1 ne6	1
+加盟	ga1 meng2	1
+加碼	ga1 ma1	1
+加租	ga1 zu1	1
+加緊	ga1 zheng3	1
+加速	ga1 su2	1
+加重	ga1 chong2	1
+加錢	ga1 cing2	1
+助手	cu6 sheu3	1
+助攻	cu6 gong1	1
+助教	cu6 goo5	1
+助選	cu6 sing3	1
+助長	cu6 zhoong3	1
+勁多	zheng5 do1	1
+勁旅	zheng5 li3	1
+勁過	zheng5 go5	1
+勇士	iong3 sii6	1
+勇奪	iong3 due2	1
+勇武	iong3 vu3	1
+勇氣	iong3 qi5	1
+勇者	iong3 zha3	1
+動力	tong6 di1	1
+動向	tong6 xioong5	1
+動感	tong6 gang3	1
+動態	tong6 tai5	1
+動機	tong6 ji1	1
+動用	tong6 iong6	1
+動盪	tong6 loong1	1
+動詞	tong6 cii2	1
+動議	tong6 ni6	1
+動靜	tong6 ceng6	1
+務求	vu6 qiu2	1
+勝出	sheng5 che2	1
+勝利	sheng5 li6	1
+勝在	sheng5 cai6	1
+勝算	sheng5 sung5	1
+勝負	sheng5 fu5	1
+勞工	loo2 gong1	1
+勞氣	loo2 qi5	1
+勤力	cheng2 di1	1
+勵志	li6 zhii5	1
+勸喻	qing5 i6	1
+勸退	qing5 tue5	1
+勾結	geu1 je2	1
+勾起	geu1 xi3	1
+包住	boo1 chu6	1
+包容	boo1 iong2	1
+包尾	boo1 me1	1
+包機	boo1 ji1	1
+包皮	boo1 pi2	1
+包裹	boo1 go3	1
+包辦	boo1 pang6	1
+匆匆	cong1 cong1	1
+化名	fa5 miang2	1
+化工	fa5 gong1	1
+化爲	fa5 ve2	1
+化石	fa5 sha6	1
+化身	fa5 sheng1	1
+北上	be2 shoong6	1
+北區	be2 qi1	1
+北大	be2 tai1	1
+北歐	be2 eu1	1
+北水	be2 shu3	1
+北海	be2 hue3	1
+北約	be2 io2	1
+北美	be2 me3	1
+北角	be2 go2	1
+北韓	be2 hung2	1
+匯報	fe6 boo5	1
+匹配	pi2 pe5	1
+區內	qi1 ne5	1
+區區	qi1 qi1	1
+區間	eu3 gang1	1
+十幾	shii6 ji3	1
+千幾	cing1 ji3	1
+千祈	cing1 qi2	1
+升值	sheng1 chii6	1
+升學	sheng1 ho6	1
+升幅	sheng1 fu2	1
+升空	sheng1 kong1	1
+升職	sheng1 zhii2	1
+升降	sheng1 gang5	1
+升高	sheng1 goo1	1
+半價	bang5 ga5	1
+半天	bang5 ting1	1
+半山	bang5 sang1	1
+半島	bang5 do3	1
+半數	bang5 su5	1
+半日	bang5 ni2	1
+半身	bang5 sheng1	1
+協商	she2 shoong1	1
+協定	she2 teng6	1
+協調	she2 tioo2	1
+協議	she2 ni6	1
+南亞	nang2 a5	1
+南京	nang2 zheng1	1
+南區	nang2 qi1	1
+南極	nang2 qi6	1
+南海	nang2 hue3	1
+南瓜	nang2 gua1	1
+南美	nang2 me3	1
+南華	nang2 fa2	1
+南非	nang2 fi1	1
+南韓	nang2 hung2	1
+博客	bo2 ka2	1
+博彩	bo2 cai3	1
+卡住	ka2 chu6	1
+卡數	ka2 su5	1
+卡片	ka2 ping5	1
+卡通	ka2 tong1	1
+印傭	ieng5 iong6	1
+印尼	ieng5 ni2	1
+危害	ngue2 hue6	1
+危急	ngue2 ji2	1
+危機	ngue2 ji1	1
+即場	zi2 choong2	1
+即將	zi2 zioong1	1
+即日	zi2 ni2	1
+即棄	zi2 qi5	1
+即管	zi2 gung3	1
+即興	zi2 sheng5	1
+卸任	sia6 ieng6	1
+厚度	heu1 tu6	1
+原作	ing2 zo2	1
+原價	ing2 ga5	1
+原告	ing2 goo5	1
+原味	ing2 vi6	1
+原地	ing2 ti6	1
+原型	ing2 sheng2	1
+原子	ing2 zii3	1
+原定	ing2 teng6	1
+原廠	ing2 choong3	1
+原意	ing2 i5	1
+原文	ing2 veng2	1
+原料	ing2 lioo6	1
+原有	ing2 iu1	1
+原油	ing2 iu2	1
+原版	ing2 bang3	1
+原理	ing2 li3	1
+原神	ing2 sheng2	1
+原罪	ing2 cue6	1
+原著	ing2 zhu5	1
+原裝	ing2 zoong1	1
+原諒	ing2 lioong6	1
+厭倦	ing5 qing3	1
+厭惡	ing5 vu5	1
+去留	he5 liu2	1
+去除	he5 chu2	1
+去飲	he5 ieng3	1
+去馬	he5 ma1	1
+參差	cang1 cii1	1
+參戰	cang1 jing5	1
+參數	cang1 su5	1
+參演	cang1 ing3	1
+參觀	cang1 gung1	1
+參賽	cang1 sai5	1
+參選	cang1 sing3	1
+又再	iu3 zai5	1
+又點	iu3 ding3	1
+叉燒	ca1 shoo1	1
+叉電	ca1 ding5	1
+及時	qi6 shii2	1
+及第	qi6 ti6	1
+友善	iu3 xing6	1
+友情	iu3 ceng2	1
+反之	fang3 zhii1	1
+反光	fang3 goong1	1
+反共	fang3 chong6	1
+反叛	fang3 pung5	1
+反口	fang3 keu3	1
+反射	fang3 sha6	1
+反差	fang3 ca1	1
+反復	fang3 fu2	1
+反思	fang3 sii1	1
+反恐	fang3 kong3	1
+反感	fang3 gang3	1
+反抗	fang3 hoong5	1
+反擊	fang3 ji2	1
+反攻	fang3 gong1	1
+反智	fang3 zhii5	1
+反觀	fang3 gung1	1
+反轉	fang3 zhung5	1
+反駁	fang3 bo2	1
+取代	ci3 tue6	1
+取勝	ci3 sheng5	1
+取向	ci3 xioong5	1
+取態	ci3 tai5	1
+取景	ci3 zheng3	1
+取暖	ci3 nung1	1
+取締	ci3 di5	1
+取錄	ci3 deu6	1
+受制	sheu6 zhii5	1
+受害	sheu6 hue6	1
+受審	sheu6 sheng3	1
+受損	sheu6 seng3	1
+受理	sheu6 li3	1
+受落	sheu6 lo6	1
+受衆	sheu6 zhong5	1
+受訓	sheu6 sheng5	1
+受訪	sheu6 foong3	1
+受阻	sheu6 zu3	1
+受騙	sheu6 ping5	1
+受驚	sheu6 jiang1	1
+口交	keu3 goo1	1
+口供	keu3 jiong5	1
+口岸	keu3 ngang5	1
+口感	keu3 gang3	1
+口水	keu3 shu3	1
+口碑	keu3 bi1	1
+口腔	keu3 qioong1	1
+口臭	keu3 cheu5	1
+口角	keu3 go2	1
+口音	keu3 ieng1	1
+古典	gu3 ding3	1
+古巴	gu3 ba1	1
+古裝	gu3 zoong1	1
+句子	ji5 zii3	1
+另加	leng6 ga1	1
+另計	leng6 ji5	1
+另類	leng6 lue6	1
+只可	zhii2 ko3	1
+只差	zhii2 ca1	1
+只用	zhii2 iong6	1
+只限	zhii2 hang6	1
+只需	zhii2 si1	1
+叫你	jioo5 ni3	1
+叫做	jioo5 zo5	1
+叫停	jioo5 teng2	1
+叫價	jioo5 ga5	1
+叫我	jioo5 ngo3	1
+叫聲	jioo5 shang1	1
+叫醒	jioo5 ciang3	1
+叫雞	jioo5 je1	1
+召開	zhoo1 kue1	1
+召集	zhoo1 zi2	1
+可信	ko3 seng5	1
+可取	ko3 ci3	1
+可可	ko3 ko3	1
+可否	ko3 feu3	1
+可恥	ko3 chii3	1
+可悲	ko3 be1	1
+可樂	ko3 lo6	1
+可比	ko3 bi3	1
+可用	ko3 iong6	1
+可疑	ko3 ni2	1
+可笑	ko3 sioo5	1
+可行	ko3 heng2	1
+可觀	ko3 gung1	1
+可謂	ko3 vi6	1
+可靠	ko3 koo5	1
+右派	iu6 pai5	1
+司令	sii1 leng6	1
+司儀	sii1 ni2	1
+司徒	sii1 tu2	1
+司法	sii1 fa2	1
+司長	sii1 zhoong3	1
+司馬	sii1 ma1	1
+各樣	go2 nioong6	1
+合乎	ho6 fu1	1
+合共	ho6 chong6	1
+合力	ho6 di1	1
+合唱	ho6 choong5	1
+合成	ho6 shang2	1
+合拍	ho6 po2	1
+合演	ho6 ing3	1
+合照	ho6 zhoo5	1
+合計	ho6 ji5	1
+合金	ho6 zheng1	1
+合體	ho6 ti3	1
+吉利	ji2 li6	1
+吉祥	ji2 sioong2	1
+吊頸	dioo5 jiang3	1
+同上	tong2 shoong6	1
+同伴	tong2 pang6	1
+同住	tong2 chu6	1
+同你	tong2 ni3	1
+同居	tong2 ji1	1
+同屋	tong2 vu2	1
+同性	tong2 siang5	1
+同感	tong2 gang3	1
+同我	tong2 ngo3	1
+同日	tong2 ni2	1
+同期	tong2 qi2	1
+同業	tong2 ne6	1
+同步	tong2 pu6	1
+同爲	tong2 ve2	1
+同班	tong2 bang1	1
+同理	tong2 li3	1
+同盟	tong2 meng2	1
+同等	tong2 deng3	1
+同聲	tong2 sheng1	1
+同行	tong2 heng2	1
+同袍	tong2 poo2	1
+同路	tong2 lu6	1
+同門	tong2 meng2	1
+同黨	tong2 doong3	1
+名叫	miang2 jioo5	1
+名單	miang2 dang1	1
+名家	miang2 ga1	1
+名宿	miang2 su2	1
+名將	miang2 zioong5	1
+名師	miang2 sii1	1
+名店	miang2 ding5	1
+名校	miang2 goo5	1
+名次	miang2 cii5	1
+名氣	miang2 qi5	1
+名爲	miang2 ve2	1
+名稱	miang2 cheng1	1
+名義	miang2 ni6	1
+名言	miang2 ing2	1
+名詞	miang2 cii2	1
+名貴	miang2 ji5	1
+吐槽	tu5 coo2	1
+向來	xioong5 lai2	1
+君主	zheng1 zhu3	1
+否決	feu3 je2	1
+吵架	coo2 ga5	1
+吶喊	na2 hang5	1
+吸取	xi2 ci3	1
+吸收	xi2 sheu1	1
+吸毒	xi2 tu6	1
+吸煙	xi2 ing1	1
+吹奏	chue1 zeu5	1
+吹水	chue1 shu3	1
+吹雞	chue1 je1	1
+呃錢	e2 cing2	1
+呈現	chang2 xing6	1
+告別	goo5 pe6	1
+告急	goo5 ji2	1
+告知	goo5 zhii1	1
+告示	goo5 shii5	1
+告終	goo5 zhong1	1
+周刊	zheu1 kang1	1
+周到	zheu1 doo5	1
+周圍	zheu1 vi2	1
+周期	zheu1 qi2	1
+周末	zheu1 mai6	1
+周街	zheu1 je1	1
+周身	zheu1 sheng1	1
+周邊	zheu1 bing1	1
+味精	vi6 ziang1	1
+呼叫	fu1 jioo5	1
+呼應	fu1 ieng5	1
+呼聲	fu1 sheng1	1
+命中	miang6 zhong5	1
+命令	miang6 leng6	1
+命名	miang6 miang2	1
+命題	miang6 ti2	1
+和味	vo2 vi6	1
+和好	vo2 hoo3	1
+和應	vo6 ieng5	1
+和服	vo2 fu6	1
+和牛	vo2 ngeu2	1
+和解	vo2 gai3	1
+咬住	ngoo1 chu6	1
+品味	peng3 vi6	1
+品格	peng3 ga2	1
+品質	peng3 zhii2	1
+品類	peng3 lue6	1
+唐樓	toong2 leu2	1
+唐狗	toong2 geu3	1
+唯有	ve2 iu1	1
+唯獨	ve2 tu6	1
+唱功	choong5 gong1	1
+唱片	choong5 ping5	1
+唱衰	choong5 sue1	1
+商務	shoong1 vu6	1
+商家	shoong1 ga1	1
+商戶	shoong1 fu6	1
+商標	shoong1 bioo1	1
+商機	shoong1 ji1	1
+商用	shoong1 iong6	1
+商界	shoong1 gai5	1
+商科	shoong1 ko1	1
+商議	shoong1 ni6	1
+問卷	meng5 jing3	1
+問我	meng5 ngo3	1
+問話	meng5 fa6	1
+問責	meng5 ze2	1
+啓用	qi3 iong6	1
+啓示	qi3 shii5	1
+啤梨	pi2 di2	1
+善事	xing6 she6	1
+善心	xing6 seng1	1
+善意	xing6 i5	1
+善款	xing6 kung3	1
+善用	xing6 iong6	1
+善長	xing6 zhoong3	1
+喉舌	heu2 she6	1
+喜劇	xi3 xi5	1
+喜愛	xi3 ue5	1
+喝酒	hue2 ziu3	1
+喪屍	soong1 shii1	1
+喪禮	soong1 li3	1
+喬丹	qioo2 dang1	1
+單係	dang1 he6	1
+單元	dang1 ing2	1
+單反	dang1 fang3	1
+單單	dang1 dang1	1
+單張	dang1 zhoong1	1
+單憑	dang1 peng2	1
+單手	dang1 sheu3	1
+單打	dang1 da3	1
+單拖	dang1 to1	1
+單挑	dang1 tioo1	1
+單程	dang1 chang2	1
+單純	dang1 sheng2	1
+單親	dang1 ceng1	1
+單詞	dang1 cii2	1
+單調	dang1 tioo6	1
+單身	dang1 sheng1	1
+單邊	dang1 bing1	1
+單靠	dang1 koo5	1
+嘔吐	eu3 tu5	1
+嘔心	eu3 seng1	1
+嘗試	shoong2 shii5	1
+嘲笑	choo1 sioo5	1
+嘴巴	zhue5 ba1	1
+嘴脣	zhue5 cheng2	1
+嘴裏	zhue5 di1	1
+器官	qi5 gung1	1
+器材	qi5 cue2	1
+噩夢	ngo6 mong6	1
+噪音	zoo5 ieng1	1
+噴射	peng5 sha6	1
+噴霧	peng5 vu5	1
+嚇親	ha2 ceng1	1
+嚴厲	ning2 li6	1
+嚴密	ning2 me6	1
+嚴峻	ning2 zeng5	1
+嚴正	ning2 zheng5	1
+嚴禁	ning2 zheng5	1
+嚴肅	ning2 su2	1
+嚴謹	ning2 zheng3	1
+囚犯	siu2 fang6	1
+囚禁	siu2 zheng5	1
+四周	si5 zheu1	1
+四圍	si5 vi2	1
+四季	si5 ji5	1
+四強	si5 qioong2	1
+四散	si5 sang5	1
+四條	si5 tioo2	1
+四肢	si5 zhii1	1
+四處	si5 chu5	1
+回味	fe2 vi6	1
+回國	fe2 gue2	1
+回報	fe2 boo5	1
+回復	fe2 fu2	1
+回流	fe2 liu2	1
+回顧	fe2 gu5	1
+因應	ieng1 ieng5	1
+因果	ieng1 go3	1
+困境	kueng5 jiang5	1
+困局	kueng5 qiu6	1
+困擾	kueng5 ioo3	1
+固執	gu5 zhii2	1
+固然	gu5 ing2	1
+圈子	qing1 zii3	1
+國企	gue2 qi1	1
+國債	gue2 zai5	1
+國內	gue2 ne5	1
+國力	gue2 di1	1
+國土	gue2 tu3	1
+國外	gue2 ngue6	1
+國學	gue2 ho6	1
+國寶	gue2 boo3	1
+國度	gue2 tu6	1
+國情	gue2 ceng2	1
+國政	gue2 zheng5	1
+國教	gue2 goo5	1
+國文	gue2 veng2	1
+國會	gue2 fe6	1
+國有	gue2 iu1	1
+國歌	gue2 go1	1
+國民	gue2 meng2	1
+國王	gue2 voong2	1
+國產	gue2 cang3	1
+國立	gue2 li6	1
+國策	gue2 ca2	1
+國籍	gue2 si6	1
+國腳	gue2 jio2	1
+國貨	gue2 fo5	1
+國軍	gue2 zheng1	1
+國防	gue2 foong2	1
+圍城	vi2 shang2	1
+圍堵	vi2 du3	1
+圍捕	vi2 pu3	1
+圍攻	vi2 gong1	1
+圍村	vi2 ceng1	1
+圍欄	vi2 lang2	1
+圍毆	vi2 eu3	1
+圍爐	vi2 lu2	1
+圍繞	vi2 loo1	1
+圍觀	vi2 gung1	1
+圓形	ing2 sheng2	1
+圖中	tu2 zhong1	1
+圖像	tu2 sioong5	1
+圖形	tu2 sheng2	1
+圖標	tu2 bioo1	1
+圖片	tu2 ping5	1
+圖表	tu2 bioo3	1
+團友	tung2 iu3	1
+團員	tung2 ing2	1
+團結	tung2 je2	1
+團聚	tung2 zi5	1
+團購	tung2 geu5	1
+團隊	tung2 due5	1
+團體	tung2 ti3	1
+土共	tu3 chong6	1
+土豆	tu3 teu6	1
+在乎	cai6 fu1	1
+在任	cai6 ieng6	1
+在位	cai6 vi6	1
+在旁	cai6 poong2	1
+在望	cai6 mong6	1
+在校	cai6 goo5	1
+地主	ti6 zhu3	1
+地位	ti6 vi6	1
+地利	ti6 li6	1
+地勤	ti6 cheng2	1
+地圖	ti6 tu2	1
+地址	ti6 zhii3	1
+地帶	ti6 dai5	1
+地底	ti6 de3	1
+地庫	ti6 ku5	1
+地形	ti6 sheng2	1
+地板	ti6 bang3	1
+地標	ti6 bioo1	1
+地段	ti6 tung6	1
+地獄	ti6 iu2	1
+地盤	ti6 pang2	1
+地臺	ti6 tai2	1
+地表	ti6 bioo3	1
+地道	ti6 too6	1
+地雷	ti6 lue2	1
+地頭	ti6 teu2	1
+均勻	zheng1 ieng2	1
+均衡	zheng1 heng2	1
+坊間	foong1 gang1	1
+坐擁	co6 iong3	1
+坐監	co1 gang1	1
+坐車	co1 cha1	1
+坦克	tang3 ke2	1
+坦承	tang3 sheng2	1
+坦白	tang3 pa6	1
+型格	sheng2 ga2	1
+埃及	ai1 qi6	1
+埋伏	me2 fu6	1
+埋位	me2 vi6	1
+埋單	me2 dang1	1
+埋怨	me2 ving5	1
+埋手	me2 sheu3	1
+埋身	me2 sheng1	1
+城堡	shang2 boo3	1
+城大	shang2 tai6	1
+城巴	shang2 ba1	1
+城鎮	shang2 zheng5	1
+執勤	zhii2 cheng2	1
+執導	zhii2 too6	1
+執政	zhii2 zheng5	1
+執教	zhii2 goo5	1
+執業	zhii2 ne6	1
+執法	zhii2 fa2	1
+執着	zhii2 cho1	1
+執笠	zhii2 di2	1
+基佬	ji1 loo3	1
+基因	ji1 ieng1	1
+基地	ji1 ti6	1
+基數	ji1 su5	1
+基準	ji1 zheng3	1
+基石	ji1 sha6	1
+堂堂	toong2 toong2	1
+堂食	toong2 shii6	1
+堅信	jing1 seng5	1
+堅守	jing1 sheu3	1
+堅定	jing1 teng6	1
+堅強	jing1 qioong2	1
+堅稱	jing1 cheng1	1
+報仇	boo5 cheu2	1
+報價	boo5 ga5	1
+報到	boo5 doo5	1
+報名	boo5 miang2	1
+報喜	boo5 xi3	1
+報失	boo5 shii2	1
+報導	boo5 too6	1
+報復	boo5 fu2	1
+報應	boo5 ieng5	1
+報料	boo5 lioo6	1
+報稱	boo5 cheng1	1
+報章	boo5 zhoong1	1
+報考	boo5 koo3	1
+報讀	boo5 tu6	1
+報酬	boo5 cheu2	1
+報銷	boo5 sioo1	1
+場場	choong2 choong2	1
+場景	choong2 zheng3	1
+場館	choong2 gung3	1
+堵塞	du3 se2	1
+塑膠	su5 goo1	1
+塑造	su5 coo6	1
+塗鴉	tu2 a1	1
+塞車	se2 cha1	1
+填寫	ting2 sia3	1
+填詞	ting2 cii2	1
+境內	jiang5 ne5	1
+境外	jiang5 ngue6	1
+境界	jiang5 gai5	1
+增值	zeng5 chii6	1
+增多	zeng5 do1	1
+增幅	zeng5 fu2	1
+增強	zeng5 qioong2	1
+增援	zeng5 ing3	1
+增添	zeng5 ting1	1
+墮樓	do2 leu2	1
+墮胎	do2 tue1	1
+墳場	feng2 choong2	1
+壓制	a2 zhii5	1
+壓根	a2 geng1	1
+壓縮	a2 su2	1
+壓迫	a2 pe2	1
+壞處	fai6 chu5	1
+壟斷	long2 tung1	1
+士兵	sii6 beng1	1
+士多	sii6 do1	1
+士氣	sii6 qi5	1
+壯大	zoong5 tai6	1
+壯觀	zoong5 gung1	1
+壽司	sheu6 sii1	1
+壽命	sheu6 miang6	1
+夏季	ha6 ji5	1
+外交	ngue6 goo1	1
+外來	ngue6 lai2	1
+外借	ngue6 zia2	1
+外傭	ngue6 iong6	1
+外傳	ngue6 chung2	1
+外公	ngue6 gong1	1
+外判	ngue6 pung5	1
+外勞	ngue6 loo2	1
+外包	ngue6 boo1	1
+外圍	ngue6 vi2	1
+外在	ngue6 cai6	1
+外型	ngue6 sheng2	1
+外套	ngue6 too5	1
+外婆	ngue6 po2	1
+外媒	ngue6 mue2	1
+外形	ngue6 sheng2	1
+外掛	ngue6 gua5	1
+外援	ngue6 ing3	1
+外星	ngue6 seng1	1
+外景	ngue6 zheng3	1
+外殼	ngue6 ho2	1
+外母	ngue6 mu3	1
+外流	ngue6 liu2	1
+外父	ngue6 fu1	1
+外牆	ngue6 cioong2	1
+外界	ngue6 gai5	1
+外科	ngue6 ko1	1
+外籍	ngue6 si6	1
+外置	ngue6 zhii5	1
+外表	ngue6 bioo3	1
+外觀	ngue6 gung1	1
+外貿	ngue6 meu6	1
+外資	ngue6 zii1	1
+外賣	ngue6 me6	1
+外部	ngue6 pu6	1
+外間	ngue6 gang1	1
+外電	ngue6 ding5	1
+多久	do1 jiu3	1
+多位	do1 vi6	1
+多元	do1 ing2	1
+多士	do1 sii6	1
+多情	do1 ceng2	1
+多次	do1 cii5	1
+多錢	do1 cing2	1
+多麼	do1 mu2	1
+夜店	ia6 ding5	1
+夜晚	ia6 uang3	1
+夜景	ia6 zheng3	1
+夠力	geu5 di1	1
+夠膽	geu5 dang3	1
+夠鐘	geu5 zhong1	1
+夢境	mong6 jiang5	1
+夢想	mong6 sioong3	1
+夢見	mong6 jing5	1
+夢遊	mong6 iu2	1
+大亂	tai6 lung6	1
+大仔	tai6 zai3	1
+大件	tai6 qing6	1
+大使	tai6 sii3	1
+大俠	tai6 jia2	1
+大全	tai6 cing2	1
+大半	tai6 bang5	1
+大叫	tai6 jioo5	1
+大和	tai6 vo2	1
+大單	tai6 dang1	1
+大圍	tai6 vi2	1
+大坑	tai6 hang1	1
+大媽	tai6 ma1	1
+大字	tai6 cii6	1
+大專	tai6 zhung1	1
+大少	tai6 shoo5	1
+大局	tai6 qiu6	1
+大帝	tai6 di5	1
+大師	tai6 sii1	1
+大幅	tai6 fu2	1
+大廚	tai6 chu2	1
+大廠	tai1 choong3	1
+大廳	tai6 teng1	1
+大愛	tai6 ue5	1
+大戰	tai6 jing5	1
+大批	tai6 pe1	1
+大把	tai6 ba3	1
+大摩	tai6 mo2	1
+大波	tai6 bo1	1
+大牛	tai6 ngeu2	1
+大狀	tai6 coong6	1
+大班	tai6 bang1	1
+大球	tai6 qiu2	1
+大碟	tai6 te6	1
+大禮	tai6 li3	1
+大粒	tai6 di2	1
+大綱	tai6 goong1	1
+大臣	tai6 cheng2	1
+大致	tai6 zhii5	1
+大臺	tai6 tai2	1
+大舉	tai6 ji3	1
+大計	tai6 ji5	1
+大象	tai6 sioong6	1
+大賣	tai6 me6	1
+大賽	tai6 sai5	1
+大車	tai6 cha1	1
+大連	tai6 ling2	1
+大道	tai6 too6	1
+大選	tai6 sing3	1
+大電	tai6 ding5	1
+大題	tai1 ti2	1
+大飛	tai6 fi1	1
+大餐	tai6 cang1	1
+大馬	tai6 ma1	1
+大髀	tai6 bi3	1
+大魚	tai6 nge2	1
+大鱷	tai6 ngo6	1
+大麻	tai6 ma2	1
+天主	ting1 zhu3	1
+天份	ting1 feng6	1
+天使	ting1 sii3	1
+天堂	ting1 toong2	1
+天天	ting1 ting1	1
+天性	ting1 siang5	1
+天才	ting1 cue2	1
+天文	ting1 veng2	1
+天津	ting1 zeng1	1
+天然	ting1 ing2	1
+天王	ting1 voong2	1
+天皇	ting1 foong2	1
+天真	ting1 zheng1	1
+天秤	ting1 cheng5	1
+天空	ting1 kong1	1
+天線	ting1 sing5	1
+天臺	ting1 tai2	1
+天貓	ting1 mioo5	1
+天鵝	ting1 ngo2	1
+太和	tai5 vo2	1
+太大	tai5 tai6	1
+太監	tai5 gang5	1
+太空	tai5 kong1	1
+夫婦	fu1 bu5	1
+央行	ioong1 hoong2	1
+失分	shii2 feng1	1
+失利	shii2 li6	1
+失常	shii2 shoong2	1
+失明	shii2 meng2	1
+失業	shii2 ne6	1
+失波	shii2 bo1	1
+失準	shii2 zheng3	1
+失當	shii2 doong5	1
+失眠	shii2 meng2	1
+失禮	shii2 li3	1
+失職	shii2 zhii2	1
+失衡	shii2 heng2	1
+失調	shii2 tioo2	1
+失蹤	shii2 zong1	1
+失靈	shii2 leng2	1
+夾住	ga2 chu6	1
+夾埋	ga2 me2	1
+夾擊	ga2 ji2	1
+夾硬	ga2 ngang6	1
+夾錢	ga2 cing2	1
+奇妙	qi2 mioo3	1
+奇跡	qi2 zia2	1
+奉勸	fong6 qing5	1
+奉行	fong6 heng2	1
+契仔	ke5 zai3	1
+契媽	ke5 ma1	1
+契弟	ke5 ti6	1
+契機	ke5 ji1	1
+契約	ke5 io2	1
+套戲	too5 xi5	1
+套現	too5 xing6	1
+套用	too5 iong6	1
+套票	too5 pioo5	1
+套路	too5 lu6	1
+套餐	too5 cang1	1
+奪冠	due2 gung5	1
+奪取	due2 ci3	1
+奪命	due2 miang6	1
+女主	ni3 zhu3	1
+女單	ni3 dang1	1
+女團	ni3 tung2	1
+女士	ni3 sii6	1
+女婿	ni3 se5	1
+女巫	ni3 mu2	1
+女星	ni3 seng1	1
+女校	ni3 goo5	1
+女權	ni3 qing2	1
+女皇	ni3 foong2	1
+女童	ni3 tong2	1
+女裝	ni3 zoong1	1
+女足	ni3 zu2	1
+女郎	ni3 loong2	1
+奴才	nu2 cue2	1
+奶粉	nai3 feng3	1
+奸角	jing1 go2	1
+好波	hoo3 bo1	1
+好看	hoo3 kang5	1
+好聲	hoo3 shang1	1
+好運	hoo3 ieng6	1
+好驚	hoo3 jiang1	1
+妄想	moong5 sioong3	1
+妓女	qi6 ni3	1
+妥協	to3 she2	1
+妥善	to3 xing6	1
+妹仔	mue5 zai3	1
+妻兒	ci1 lu2	1
+妻子	ci1 zii3	1
+始發	shii3 fai2	1
+始祖	shii3 zu3	1
+姐係	zia3 he6	1
+姑娘	gu1 nioong2	1
+姓名	siang5 miang2	1
+委屈	ve3 qi2	1
+威力	ve1 di1	1
+威嚇	ve1 ha2	1
+威威	ve1 ve1	1
+威水	ve1 shu3	1
+婚前	feng1 cing2	1
+婚宴	feng1 ing5	1
+婚紗	feng1 sa1	1
+嫲嫲	ma2 ma2	1
+子宮	zii3 gong1	1
+孔子	kong3 zii3	1
+孕婦	ieng6 bu5	1
+字典	cii6 ding3	1
+字句	cii6 ji5	1
+字幕	cii6 mu5	1
+字樓	cii6 leu2	1
+字樣	cii6 ioong3	1
+字母	cii6 mu3	1
+字眼	cii6 ngang3	1
+字頭	cii6 teu2	1
+字體	cii6 ti3	1
+存儲	ceng2 shu2	1
+存入	ceng2 ne6	1
+存放	ceng2 foong5	1
+存有	ceng2 iu1	1
+存款	ceng2 kung3	1
+存活	ceng2 hue2	1
+存貨	ceng2 fo5	1
+季尾	ji5 me1	1
+季度	ji5 tu6	1
+季軍	ji5 zheng1	1
+孤兒	gu1 lu2	1
+孤寒	gu1 hung2	1
+孤獨	gu1 tu6	1
+孤立	gu1 li6	1
+孫權	seng1 qing2	1
+學位	ho6 vi6	1
+學員	ho6 ing2	1
+學士	ho6 sii6	1
+學姐	ho6 zia3	1
+學年	ho6 ning2	1
+學業	ho6 ne6	1
+學界	ho6 gai5	1
+學科	ho6 ko1	1
+學童	ho6 tong2	1
+學系	ho6 xi5	1
+學者	ho6 zha3	1
+學術	ho6 shu6	1
+學運	ho6 ieng6	1
+學長	ho6 choong2	1
+學霸	ho6 ba5	1
+宅男	zai2 nang2	1
+守候	sheu3 heu6	1
+守則	sheu3 ze2	1
+守護	sheu3 fu2	1
+完勝	vung2 sheng5	1
+完善	vung2 xing6	1
+完場	vung2 choong2	1
+完整	vung2 zheng3	1
+完畢	vung2 bi2	1
+完結	vung2 je2	1
+完美	vung2 me3	1
+宏觀	fong2 gung1	1
+宗師	zong1 sii1	1
+宗教	zong1 goo5	1
+宗旨	zong1 zhii3	1
+官僚	gung1 lioo2	1
+官場	gung1 choong2	1
+官媒	gung1 mue2	1
+官網	gung1 mioong3	1
+定下	teng6 ha6	1
+定位	teng6 vi6	1
+定價	teng6 ga5	1
+定出	teng6 che2	1
+定居	teng6 ji1	1
+定律	teng6 li6	1
+定必	teng6 bi2	1
+定性	teng6 siang5	1
+定投	teng6 teu2	1
+定時	teng6 shii2	1
+定期	teng6 qi2	1
+定罪	teng6 cue6	1
+定義	teng6 ni6	1
+定論	teng6 leng6	1
+定點	teng6 ding3	1
+客場	ka2 choong2	1
+客服	ka2 fu6	1
+客機	ka2 ji1	1
+客觀	ka2 gung1	1
+客運	ka2 ieng6	1
+客隊	ka2 due5	1
+宣判	sing1 pung5	1
+宣告	sing1 goo5	1
+宣布	sing1 bu5	1
+宣戰	sing1 jing5	1
+宣揚	sing1 ioong2	1
+宣稱	sing1 cheng1	1
+宣言	sing1 ing2	1
+室外	shii2 ngue6	1
+害怕	hue6 pa5	1
+害羞	hue6 siu1	1
+宴會	ing5 fe6	1
+宵禁	sioo1 zheng5	1
+家中	ga1 zhong1	1
+家公	ga1 gong1	1
+家具	ga1 qi6	1
+家園	ga1 ing2	1
+家姐	ga1 zia3	1
+家居	ga1 ji1	1
+家政	ga1 zheng5	1
+家暴	ga1 poo6	1
+家產	ga1 cang3	1
+家當	ga1 doong5	1
+家裏	ga1 di1	1
+家陣	ga1 cheng6	1
+家電	ga1 ding5	1
+容許	iong2 xi3	1
+容量	iong2 lioong6	1
+宿命	su2 miang6	1
+宿敵	su2 di2	1
+寄望	ji5 mong6	1
+寄生	ji5 seng1	1
+密切	me6 ce2	1
+密室	me6 shii2	1
+密密	me6 me6	1
+密實	me6 shii6	1
+密封	me6 fong1	1
+密度	me6 tu6	1
+密碼	me6 ma1	1
+密集	me6 zi2	1
+富商	fu5 shoong1	1
+富有	fu5 iu1	1
+富翁	fu5 vong1	1
+富裕	fu5 i6	1
+富豪	fu5 hoo2	1
+富貴	fu5 ji5	1
+寒冬	hung2 dong1	1
+寒冷	hung2 leng1	1
+察覺	ca2 go2	1
+實地	shii6 ti6	1
+實彈	shii6 tang2	1
+實情	shii6 ceng2	1
+實業	shii6 ne6	1
+實況	shii6 kuang5	1
+實物	shii6 ve2	1
+實現	shii6 xing6	1
+實行	shii6 heng2	1
+實證	shii6 zheng5	1
+實質	shii6 zhii2	1
+實踐	shii6 zioong2	1
+實體	shii6 ti3	1
+寧願	neng2 ing6	1
+審判	sheng3 pung5	1
+審慎	sheng3 sheng6	1
+審批	sheng3 pe1	1
+審查	sheng3 ca2	1
+審理	sheng3 li3	1
+審美	sheng3 me3	1
+審視	sheng3 shii5	1
+審計	sheng3 ji5	1
+審議	sheng3 ni6	1
+寫信	sia3 seng5	1
+寫實	sia3 shii6	1
+寫明	sia3 meng2	1
+寫真	sia3 zheng1	1
+寬頻	kung1 peng2	1
+寬鬆	kung1 song1	1
+寵物	chong3 ve2	1
+寶座	boo3 co6	1
+寶石	boo3 sha6	1
+寶藏	boo3 coong6	1
+寶馬	boo3 ma1	1
+封城	fong1 shang2	1
+封殺	fong1 sai2	1
+封王	fong1 voong2	1
+封盤	fong1 pang2	1
+封路	fong1 lu6	1
+封鎖	fong1 so3	1
+封閉	fong1 bi5	1
+封關	fong1 guang1	1
+封面	fong1 ming6	1
+射中	sha6 zhong5	1
+射手	sha6 sheu3	1
+射波	sha6 bo1	1
+射程	sha6 chang2	1
+射精	sha6 ziang1	1
+射門	sha6 meng2	1
+將至	zioong1 zhii5	1
+將近	zioong1 keng1	1
+將領	zioong5 diang1	1
+專利	zhung1 li6	1
+專制	zhung1 zhii5	1
+專員	zhung1 ing2	1
+專才	zhung1 cue2	1
+專政	zhung1 zheng5	1
+專欄	zhung1 lang2	1
+專注	zhung1 zhu5	1
+專用	zhung1 iong6	1
+專登	zhung1 deng1	1
+專科	zhung1 ko1	1
+專程	zhung1 chang2	1
+專訪	zhung1 foong3	1
+專責	zhung1 ze2	1
+專長	zhung1 choong2	1
+專頁	zhung1 ie6	1
+專題	zhung1 ti2	1
+尊嚴	zeng1 ning2	1
+尊敬	zeng1 zheng5	1
+尋常	ceng2 shoong2	1
+尋找	ceng2 zoo3	1
+尋求	ceng2 qiu2	1
+對上	due5 shoong6	1
+對付	due5 fu5	1
+對住	due5 chu6	1
+對你	due5 ni3	1
+對內	due5 ne5	1
+對出	due5 che2	1
+對外	due5 ngue6	1
+對待	due5 tai6	1
+對應	due5 ieng5	1
+對我	due5 ngo3	1
+對戰	due5 jing5	1
+對打	due5 da3	1
+對抗	due5 hoong5	1
+對比	due5 bi3	1
+對沖	due5 cong2	1
+對準	due5 zheng3	1
+對焦	due5 zioo1	1
+對照	due5 zhoo5	1
+對白	due5 pa6	1
+對立	due5 li6	1
+對等	due5 deng3	1
+對策	due5 ca2	1
+對臺	due5 tai2	1
+對話	due5 fa6	1
+對象	due5 sioong6	1
+對陣	due5 cheng6	1
+導入	too6 ne6	1
+導師	too6 sii1	1
+導彈	too6 tang2	1
+導航	too6 hoong2	1
+導遊	too6 iu2	1
+小丑	sioo3 cheu3	1
+小兒	sioo3 lu2	1
+小區	sioo3 eu3	1
+小器	sioo3 qi5	1
+小型	sioo3 sheng2	1
+小女	sioo3 ni3	1
+小巴	sioo3 ba1	1
+小弟	sioo3 ti6	1
+小手	sioo3 sheu3	1
+小白	sioo3 pa3	1
+小童	sioo3 tong2	1
+小腿	sioo3 tue3	1
+小衆	sioo3 zhong5	1
+小販	sioo3 fang5	1
+小量	sioo3 lioong6	1
+少數	shoo3 su5	1
+少林	shoo5 leng2	1
+少許	shoo3 xi3	1
+少量	shoo3 lioong6	1
+尖叫	zing1 jioo5	1
+尖東	zing1 dong1	1
+尚未	shoong6 vi6	1
+尺度	cha2 tu6	1
+尼康	ni1 koong1	1
+尾二	me1 ni6	1
+尾場	me1 choong2	1
+尾聲	me1 sheng1	1
+尾隨	me1 sue2	1
+尿袋	nioo6 tue1	1
+局勢	qiu6 shii5	1
+局方	qiu6 foong1	1
+局部	qiu6 pu6	1
+局限	qiu6 hang6	1
+局面	qiu6 ming6	1
+屁股	pi5 gu3	1
+居住	ji1 chu6	1
+居多	ji1 do1	1
+居屋	ji1 vu2	1
+居所	ji1 su3	1
+居然	ji1 ing2	1
+居留	ji1 liu2	1
+屆滿	gai5 mang3	1
+屈服	qi2 fu6	1
+屈機	qi2 ji1	1
+屋主	vu2 zhu3	1
+屋頂	vu2 deng3	1
+屌到	dioo3 doo5	1
+屌我	dioo3 ngo3	1
+屌鳩	dioo3 geu1	1
+屍體	shii1 ti3	1
+屎忽	shii3 fu2	1
+展品	jing3 peng3	1
+展望	jing3 mong6	1
+展現	jing3 xing6	1
+展覽	jing3 lang3	1
+展開	jing3 kue1	1
+屠殺	tu2 sai2	1
+層次	ceng2 cii5	1
+層面	ceng2 ming6	1
+履行	li3 heng2	1
+山坡	sang1 bo1	1
+山竹	sang1 zhu2	1
+山頂	sang1 deng3	1
+岸邊	ngang5 bing1	1
+崗位	goong1 vi6	1
+崩壞	beng1 fai6	1
+嶺南	diang1 nang2	1
+州長	zheu1 zhoong3	1
+巡查	seng2 ca2	1
+工仔	gong1 zai3	1
+工傷	gong1 shoong1	1
+工具	gong1 qi6	1
+工場	gong1 choong2	1
+工夫	gong1 fu1	1
+工序	gong1 si6	1
+工時	gong1 shii2	1
+工種	gong1 zhong3	1
+工藝	gong1 ni6	1
+工黨	gong1 doong3	1
+左派	zo3 pai5	1
+巧合	qioo3 ho6	1
+巫師	mu2 sii1	1
+差價	ca1 ga5	1
+差別	ca1 pe6	1
+差勁	ca1 zheng5	1
+差餉	cai1 xioong3	1
+差館	cai1 gung3	1
+差點	ca1 ding3	1
+巴打	ba1 da3	1
+巴林	ba1 leng2	1
+巴絲	ba1 sii1	1
+巴薩	ba1 sai2	1
+巴閉	ba1 bi5	1
+市值	shii5 chii6	1
+市區	shii5 qi1	1
+市政	shii5 zheng5	1
+市況	shii5 kuang5	1
+市道	shii5 too6	1
+市長	shii5 zhoong3	1
+市面	shii5 ming6	1
+布局	bu5 qiu6	1
+布料	bu5 lioo6	1
+希臘	xi1 la6	1
+帖子	te2 zii3	1
+帝國	di5 gue2	1
+帝王	di5 voong2	1
+帥哥	sai5 go1	1
+師兄	sii1 xiang1	1
+師奶	sii1 nai3	1
+師妹	sii1 mue5	1
+師姐	sii1 zia3	1
+師弟	sii1 ti6	1
+師父	sii1 fu1	1
+師生	sii1 seng1	1
+席位	si6 vi6	1
+帳篷	zhoong5 pong2	1
+帶動	dai5 tong6	1
+帶起	dai5 xi3	1
+帶路	dai5 lu6	1
+帶領	dai5 diang1	1
+常任	shoong2 ieng6	1
+常客	shoong2 ka2	1
+常常	shoong2 shoong2	1
+常理	shoong2 li3	1
+常規	shoong2 gue1	1
+幅度	fu2 tu6	1
+幕前	mu5 cing2	1
+幕後	mu5 heu6	1
+幫忙	boong1 moong2	1
+幫我	boong1 ngo3	1
+幫拖	boong1 to1	1
+幫補	boong1 bu3	1
+幫襯	boong1 ceng5	1
+干涉	gung1 she2	1
+干犯	gung1 fang6	1
+平倉	peng2 coong1	1
+平價	peng2 ga5	1
+平凡	peng2 fang2	1
+平反	peng2 fang3	1
+平地	peng2 ti6	1
+平復	peng2 fu2	1
+平息	peng2 si2	1
+平日	peng2 ni2	1
+平權	peng2 qing2	1
+平民	peng2 meng2	1
+平淡	peng2 tang1	1
+平等	peng2 deng3	1
+平行	peng2 heng2	1
+平衡	peng2 heng2	1
+平靜	peng2 ceng6	1
+平面	peng2 ming6	1
+年份	ning2 feng6	1
+年內	ning2 ne5	1
+年報	ning2 boo5	1
+年宵	ning2 sioo1	1
+年少	ning2 shoo5	1
+年尾	ning2 me1	1
+年度	ning2 tu6	1
+年期	ning2 qi2	1
+年糕	ning2 goo1	1
+年金	ning2 zheng1	1
+年青	ning2 ceng1	1
+幸運	heng6 ieng6	1
+幹事	gung5 she6	1
+幹活	gung5 hue2	1
+幹線	gung5 sing5	1
+幾分	ji3 feng1	1
+幾場	ji3 choong2	1
+幾度	ji1 tu6	1
+幾次	ji3 cii5	1
+幾正	ji3 zhang5	1
+幾步	ji3 pu6	1
+幾經	ji3 zheng1	1
+幾耐	ji3 nai6	1
+幾萬	ji3 vang6	1
+幾蚊	ji3 meng1	1
+幾錢	ji3 cing2	1
+幾隻	ji3 zha2	1
+幾點	ji3 ding3	1
+底褲	de3 fu5	1
+底部	de3 pu6	1
+店員	ding5 ing2	1
+店長	ding5 zhoong3	1
+度假	tu6 ga5	1
+度過	tu6 go5	1
+度高	tu6 goo1	1
+庭上	teng2 shoong6	1
+康樂	koong1 lo6	1
+廉價	ling2 ga5	1
+廉政	ling2 zheng5	1
+廉署	ling2 shu5	1
+廉航	ling2 hoong2	1
+廚藝	chu2 ni6	1
+廠商	choong3 shoong1	1
+廠家	choong3 ga1	1
+廠房	choong3 foong2	1
+廢柴	fi5 cioo2	1
+廢氣	fi5 qi5	1
+廢物	fi5 ve2	1
+廢紙	fi5 zhii3	1
+廢老	fi5 loo3	1
+廢話	fi5 fa6	1
+廢鐵	fi5 te2	1
+廢除	fi5 chu2	1
+廢青	fi5 ceng1	1
+廣傳	goong3 chung2	1
+廣大	goong3 tai6	1
+廣島	goong3 do3	1
+廣州	goong3 zheu1	1
+廣泛	goong3 fang5	1
+廣西	goong3 si1	1
+廣闊	goong3 kue2	1
+延伸	ing2 sheng1	1
+延期	ing2 qi2	1
+延續	ing2 su6	1
+延誤	ing2 vu6	1
+延遲	ing2 chii2	1
+延長	ing2 choong2	1
+建交	jing5 goo1	1
+建功	jing5 gong1	1
+建國	jing5 gue2	1
+建模	jing5 mu1	1
+建立	jing5 li6	1
+建造	jing5 coo6	1
+引入	ieng3 ne6	1
+引力	ieng3 di1	1
+引導	ieng3 too6	1
+引擎	ieng3 qiang2	1
+引流	ieng3 liu2	1
+引渡	ieng3 tu6	1
+引爆	ieng3 boo5	1
+引用	ieng3 iong6	1
+引致	ieng3 zhii5	1
+引誘	ieng3 iu5	1
+引退	ieng3 tue5	1
+引進	ieng3 zeng5	1
+弟弟	ti6 ti6	1
+弱勢	nio6 shii5	1
+弱智	nio6 zhii5	1
+弱者	nio6 zha3	1
+弱點	nio6 ding3	1
+張圖	zhoong1 tu2	1
+張揚	zhoong1 ioong2	1
+張相	zhoong1 sioong1	1
+張貼	zhoong1 te2	1
+強制	qioong2 zhii5	1
+強力	qioong2 di1	1
+強勁	qioong2 zheng5	1
+強化	qioong2 fa5	1
+強國	qioong2 gue2	1
+強大	qioong2 tai6	1
+強度	qioong2 tu6	1
+強推	qioong2 tue1	1
+強攻	qioong2 gong1	1
+強權	qioong2 qing2	1
+強硬	qioong2 ngang6	1
+強者	qioong2 zha3	1
+強行	qioong2 heng2	1
+強迫	qioong2 pe2	1
+強項	qioong2 hoong6	1
+彈藥	tang2 io6	1
+彈開	tang2 kue1	1
+彌補	mi2 bu3	1
+形態	sheng2 tai5	1
+形成	sheng2 shang2	1
+形狀	sheng2 coong6	1
+彩虹	cai3 goong5	1
+影像	iang3 sioong5	1
+影印	iang3 ieng5	1
+影后	iang3 heu6	1
+影子	iang3 zii3	1
+影展	iang3 jing3	1
+影帝	iang3 di5	1
+影星	iang3 seng1	1
+影相	iang3 sioong1	1
+影視	iang3 shii5	1
+影評	iang3 peng2	1
+影迷	iang3 mi2	1
+影院	iang3 ing6	1
+影音	iang3 ieng1	1
+彼此	pi3 cii3	1
+往事	voong3 she6	1
+往後	voong3 heu6	1
+往返	voong3 fang3	1
+征服	zheng1 fu6	1
+律政	li6 zheng5	1
+後便	heu6 ping6	1
+後備	heu6 pi6	1
+後塵	heu6 cheng2	1
+後天	heu6 ting1	1
+後尾	heu6 me1	1
+後市	heu6 shii5	1
+後座	heu6 co6	1
+後方	heu6 foong1	1
+後期	heu6 qi2	1
+後果	heu6 go3	1
+後繼	heu6 ji5	1
+後續	heu6 su6	1
+後者	heu6 zha3	1
+後衛	heu6 ve5	1
+後記	heu6 ji5	1
+後話	heu6 fa6	1
+後退	heu6 tue5	1
+後防	heu6 foong2	1
+後面	heu6 ming6	1
+徒手	tu2 sheu3	1
+得分	de2 feng1	1
+得我	de2 ngo3	1
+得掂	de2 diang5	1
+得救	de2 jiu5	1
+得滯	de2 chii1	1
+得獎	de2 zioong3	1
+得體	de2 ti3	1
+從不	cong2 be2	1
+從中	cong2 zhong1	1
+從事	cong2 she6	1
+從小	cong2 sioo3	1
+從政	cong2 zheng5	1
+從未	cong2 vi6	1
+從此	cong2 cii3	1
+復仇	fu2 cheu2	1
+復出	fu2 che2	1
+復刻	fu2 ke2	1
+復原	fu2 ing2	1
+復合	fu2 ho6	1
+復工	fu2 gong1	1
+復旦	fu2 dang5	1
+復活	fu2 hue2	1
+復發	fu2 fai2	1
+復習	fu2 si2	1
+復蘇	fu2 su1	1
+復課	fu2 ko5	1
+微博	vi1 bo2	1
+微微	vi1 vi1	1
+微笑	vi1 sioo5	1
+微軟	vi1 ing1	1
+德州	de2 zheu1	1
+心中	seng1 zhong1	1
+心儀	seng1 ni2	1
+心力	seng1 di1	1
+心動	seng1 tong6	1
+心口	seng1 keu3	1
+心境	seng1 jiang5	1
+心思	seng1 sii1	1
+心急	seng1 ji2	1
+心愛	seng1 ue5	1
+心態	seng1 tai5	1
+心機	seng1 ji1	1
+心水	seng1 shu3	1
+心痛	seng1 tong5	1
+心聲	seng1 sheng1	1
+心跳	seng1 tioo5	1
+心軟	seng1 ing1	1
+心酸	seng1 sung1	1
+心願	seng1 ing6	1
+必備	bi2 pi6	1
+必勝	bi2 sheng5	1
+必定	bi2 teng6	1
+必然	bi2 ing2	1
+忌廉	qi6 ling2	1
+忍耐	neng1 nai6	1
+忘記	voong2 ji5	1
+忙碌	moong2 lu1	1
+忠實	zhong1 shii6	1
+忠心	zhong1 seng1	1
+忠誠	zhong1 cheng2	1
+快感	kue5 gang3	1
+快活	kue5 hue2	1
+快線	kue5 sing5	1
+快艇	kue5 teng3	1
+快速	kue5 su2	1
+快門	kue5 meng2	1
+快閃	kue5 xing3	1
+快餐	kue5 cang1	1
+忽悠	fu2 iu2	1
+忽然	fu2 ing2	1
+忽略	fu2 lio6	1
+忽視	fu2 shii5	1
+怒火	nu5 fo3	1
+思念	sii1 ning6	1
+思維	sii1 ve2	1
+思考	sii1 koo3	1
+思路	sii1 lu6	1
+急凍	ji2 dong5	1
+急急	ji2 ji2	1
+急性	ji2 siang5	1
+急救	ji2 jiu5	1
+急症	ji2 zheng5	1
+急速	ji2 su2	1
+急需	ji2 si1	1
+性交	siang5 goo1	1
+性別	siang5 pe6	1
+性命	siang5 miang6	1
+性愛	siang5 ue5	1
+性感	siang5 gang3	1
+性病	siang5 piang6	1
+性質	siang5 zhii2	1
+怨婦	ving5 bu5	1
+怨氣	ving5 qi5	1
+怪物	gue5 ve2	1
+怪獸	gue5 cheu5	1
+怪責	gue5 ze2	1
+恆星	heng2 seng1	1
+恐嚇	kong3 ha2	1
+恐慌	kong3 foong1	1
+恐龍	kong3 dong2	1
+恒大	heng2 tai6	1
+恥辱	chii3 iu2	1
+恩怨	eng1 ving5	1
+息口	si2 keu3	1
+恰當	qia2 doong5	1
+悉尼	si2 ni2	1
+悟空	vu6 kong1	1
+患病	fang6 piang6	1
+悲傷	be1 shoong1	1
+悲劇	be1 xi5	1
+悲觀	be1 gung1	1
+情報	ceng2 boo5	1
+情婦	ceng2 bu5	1
+情形	ceng2 sheng2	1
+情感	ceng2 gang3	1
+情懷	ceng2 fai2	1
+情景	ceng2 zheng3	1
+情歌	ceng2 go1	1
+情節	ceng2 ze2	1
+情趣	ceng2 ci5	1
+惟有	ve2 iu1	1
+惡化	o2 fa5	1
+惡心	o2 seng1	1
+惡性	o2 siang5	1
+惡搞	o2 goo3	1
+惡行	o2 hang2	1
+惡魔	o2 mo2	1
+想像	sioong3 sioong5	1
+想問	sioong3 meng5	1
+想想	sioong3 sioong3	1
+想法	sioong3 fa2	1
+想玩	sioong3 vang2	1
+想知	sioong3 zhii1	1
+想講	sioong3 goong3	1
+想象	sioong3 sioong5	1
+想點	sioong3 ding3	1
+意向	i5 xioong5	1
+意味	i5 vi6	1
+意願	i5 ing6	1
+愕然	ngo5 ing2	1
+愚蠢	i2 cheng3	1
+愛你	ue5 ni3	1
+愛國	ue5 gue2	1
+愛將	ue5 zioong5	1
+愛滋	ue5 zii1	1
+愛隊	ue5 due5	1
+感動	gang3 tong6	1
+感化	gang3 fa5	1
+感嘆	gang3 tang5	1
+感性	gang3 siang5	1
+感想	gang3 sioong3	1
+感慨	gang3 kai5	1
+感應	gang3 ieng5	1
+感知	gang3 zhii1	1
+感觸	gang3 chu2	1
+慢性	mang6 siang5	1
+慢線	mang6 sing5	1
+慣性	guang5 siang5	1
+慶幸	cheng5 heng6	1
+憎恨	ceng5 heng6	1
+憑借	peng2 zia2	1
+憤怒	feng5 nu5	1
+憲制	xing5 zhii5	1
+憲法	xing5 fa2	1
+應付	ieng5 fu5	1
+應否	ieng5 feu3	1
+應對	ieng5 due5	1
+應屆	ieng5 gai5	1
+應急	ieng5 ji2	1
+應戰	ieng5 jing5	1
+應承	ieng5 sheng2	1
+應用	ieng5 iong6	1
+應聲	ieng5 sheng1	1
+應變	ieng5 bing5	1
+應酬	ieng5 cheu2	1
+懶理	lang1 li3	1
+懷抱	fai2 poo1	1
+懷舊	fai2 qiu6	1
+懸掛	ving6 gua5	1
+懸殊	ving6 zhu1	1
+戀人	ling2 neng2	1
+戀情	ling2 ceng2	1
+成世	chang2 shii5	1
+成份	shang2 feng6	1
+成全	shang2 cing2	1
+成分	shang2 feng6	1
+成品	shang2 peng3	1
+成因	shang2 ieng1	1
+成年	shang2 ning2	1
+成效	shang2 hoo6	1
+成數	shang2 su5	1
+成晚	chang2 uang3	1
+成果	shang2 go3	1
+成班	chang2 bang1	1
+成長	shang2 zhoong3	1
+成隊	shang2 due5	1
+我國	ngo3 gue2	1
+戒備	gai5 pi6	1
+戒嚴	gai5 ning2	1
+戒心	gai5 seng1	1
+戒煙	gai5 ing1	1
+截停	ce6 teng2	1
+截圖	ce6 tu2	1
+截查	ce6 ca2	1
+截至	ce6 zhii5	1
+戰事	jing5 she6	1
+戰力	jing5 di1	1
+戰勝	jing5 sheng5	1
+戰國	jing5 gue2	1
+戰場	jing5 choong2	1
+戰士	jing5 sii6	1
+戰役	jing5 vi2	1
+戰果	jing5 go3	1
+戰機	jing5 ji1	1
+戰況	jing5 kuang5	1
+戰爭	jing5 zeng1	1
+戰略	jing5 lio6	1
+戰神	jing5 sheng2	1
+戰線	jing5 sing5	1
+戰績	jing5 zi2	1
+戰車	jing5 cha1	1
+戰隊	jing5 due5	1
+戲份	xi5 feng6	1
+戲劇	xi5 xi5	1
+戲碼	xi5 ma1	1
+戲院	xi5 ing6	1
+戴上	dai5 shoong6	1
+戶外	fu6 ngue6	1
+房價	foong2 ga5	1
+房車	foong2 cha1	1
+所在	su3 cai6	1
+所爲	su3 ve2	1
+所致	su3 zhii5	1
+所見	su3 jing5	1
+所需	su3 si1	1
+手中	sheu3 zhong1	1
+手冊	sheu3 ca2	1
+手寫	sheu3 sia3	1
+手帶	sheu3 dai5	1
+手感	sheu3 gang3	1
+手持	sheu3 chii2	1
+手掌	sheu3 zhoong3	1
+手槍	sheu3 cioong1	1
+手段	sheu3 tung6	1
+手球	sheu3 qiu2	1
+手袋	sheu3 tue1	1
+手裏	sheu3 di1	1
+手足	sheu3 zu2	1
+手軟	sheu3 ing1	1
+才華	cue2 fa2	1
+才行	cue2 hang2	1
+打亂	da3 lung6	1
+打交	da3 goo1	1
+打動	da3 tong6	1
+打和	da3 vo2	1
+打字	da3 cii6	1
+打完	da3 vung2	1
+打尖	da3 zing1	1
+打拳	da3 qing2	1
+打擊	da3 ji2	1
+打救	da3 jiu5	1
+打機	da3 ji1	1
+打殘	da3 cang2	1
+打波	da3 bo1	1
+打理	da3 li3	1
+打聽	da3 teng1	1
+打通	da3 tong1	1
+打飛	da3 fi1	1
+扣查	keu5 ca2	1
+扣留	keu5 liu2	1
+扣除	keu5 chu2	1
+扭曲	neu3 qiu2	1
+扭計	neu3 ji5	1
+扭轉	neu3 zhung3	1
+扮演	bang5 ing3	1
+扮靚	bang5 ziang1	1
+扯上	cha3 shoong6	1
+批判	pe1 pung5	1
+扼殺	e2 sai2	1
+找尋	zoo3 ceng2	1
+找數	zoo3 su5	1
+承辦	sheng2 pang6	1
+技工	qi6 gong1	1
+抄牌	coo1 pe2	1
+把口	ba3 keu3	1
+把手	ba3 sheu3	1
+把聲	ba3 sheng1	1
+把關	ba3 guang1	1
+抓住	zoo3 chu6	1
+投保	teu2 boo3	1
+投射	teu2 sha6	1
+投擲	teu2 zhii2	1
+投放	teu2 foong5	1
+投注	teu2 zhu5	1
+投稿	teu2 goo3	1
+投籃	teu2 lang2	1
+投胎	teu2 tue1	1
+投行	teu2 hoong2	1
+投身	teu2 sheng1	1
+投降	teu2 hoong2	1
+抖音	deu3 ieng1	1
+抗拒	hoong5 ji5	1
+抗疫	hoong5 vi2	1
+抗衡	hoong5 heng2	1
+抗議	hoong5 ni6	1
+抗體	hoong5 ti3	1
+折扣	je2 keu5	1
+折磨	je2 mo2	1
+折讓	je2 nioong6	1
+折返	je2 fang3	1
+折騰	je2 teng2	1
+抨擊	peng1 ji2	1
+披甲	pi1 ga2	1
+披露	pi1 lu5	1
+抬高	tai2 goo1	1
+抱怨	poo1 ving5	1
+抵制	di3 zhii5	1
+抵抗	di3 hoong5	1
+抵押	di3 a2	1
+抵死	di3 si3	1
+抵買	di3 me1	1
+抵達	di3 da2	1
+抵銷	di3 sioo1	1
+抵食	di3 shii6	1
+抹黑	ma2 he2	1
+押後	a2 heu6	1
+抽中	cheu1 zhong5	1
+抽取	cheu1 ci3	1
+抽獎	cheu1 zioong3	1
+抽血	cheu1 fe2	1
+抽象	cheu1 sioong6	1
+抽離	cheu1 li2	1
+拆息	ca2 si2	1
+拆除	ca2 chu2	1
+拉丁	la1 deng1	1
+拉伸	la1 sheng1	1
+拉布	la1 bu5	1
+拉攏	la1 long3	1
+拉票	la1 pioo5	1
+拉開	la1 kue1	1
+拉隊	la1 due5	1
+拋棄	poo1 qi5	1
+拋離	poo1 li2	1
+拍劇	po2 xi5	1
+拍戲	po2 xi5	1
+拍檔	po2 doong3	1
+拍照	po2 zhoo5	1
+拍片	po2 ping5	1
+拍賣	po2 me6	1
+拖延	to1 ing2	1
+拖慢	to1 mang6	1
+拖手	to1 sheu3	1
+拖欠	to1 qing5	1
+拘留	ji1 liu2	1
+招募	zhoo1 mu5	1
+招式	zhoo1 shii2	1
+招攬	zhoo1 lang3	1
+招牌	zhoo1 pe2	1
+招聘	zhoo1 peng5	1
+招股	zhoo1 gu3	1
+拜仁	be5 ieng2	1
+拜拜	be5 be5	1
+拜神	be5 sheng2	1
+拯救	zheng3 jiu5	1
+拳手	qing2 sheu3	1
+拳王	qing2 voong2	1
+拼命	peng1 miang6	1
+拼音	peng5 ieng1	1
+指事	zhii3 she6	1
+指令	zhii3 leng6	1
+指住	zhii3 chu6	1
+指南	zhii3 nang2	1
+指向	zhii3 xioong5	1
+指定	zhii3 teng6	1
+指引	zhii3 ieng3	1
+指摘	zhii3 za2	1
+指教	zhii3 goo5	1
+指明	zhii3 meng2	1
+指標	zhii3 bioo1	1
+指正	zhii3 zheng5	1
+指紋	zhii3 veng2	1
+指證	zhii3 zheng5	1
+指責	zhii3 ze2	1
+指點	zhii3 ding3	1
+挑機	tioo1 ji1	1
+挑選	tioo1 sing3	1
+挪威	no2 ve1	1
+挫折	co5 je2	1
+振興	zheng3 sheng1	1
+挺身	teng3 sheng1	1
+挽回	vung3 fe2	1
+挽救	vung3 jiu5	1
+挽留	vung3 liu2	1
+捉住	zo2 chu6	1
+捉鬼	zo2 ji3	1
+捕捉	pu3 zo2	1
+捧場	bong3 choong2	1
+捲入	jing1 ne6	1
+掀起	ving1 xi3	1
+掃描	soo5 mioo2	1
+掃蕩	soo5 toong5	1
+掃貨	soo5 fo5	1
+授權	sheu6 qing2	1
+授課	sheu6 ko5	1
+掉落	dioo1 lo6	1
+掉轉	dioo1 zhung5	1
+掉頭	dioo1 teu2	1
+掌握	zhoong3 ngo2	1
+掌權	zhoong3 qing2	1
+掌聲	zhoong3 sheng1	1
+掏出	too2 che2	1
+排位	pe2 vi6	1
+排名	pe2 miang2	1
+排序	pe2 si6	1
+排放	pe2 foong5	1
+排斥	pe2 cia2	1
+排期	pe2 qi2	1
+排版	pe2 bang3	1
+排除	pe2 chu2	1
+掙扎	zeng1 za2	1
+掛住	gua5 chu6	1
+掛牌	gua5 pe2	1
+掛靴	gua5 xio1	1
+探員	tang1 ing2	1
+探望	tang1 mong6	1
+探測	tang1 ce2	1
+探索	tang1 so2	1
+探討	tang1 too3	1
+探訪	tang1 foong3	1
+探險	tang1 xing3	1
+接任	ze2 ieng6	1
+接力	ze2 di1	1
+接口	ze2 keu3	1
+接報	ze2 boo5	1
+接應	ze2 ieng5	1
+接手	ze2 sheu3	1
+接收	ze2 sheu1	1
+接替	ze2 te5	1
+接機	ze2 ji1	1
+接班	ze2 bang1	1
+接着	ze2 cho1	1
+接種	ze2 zhong5	1
+接管	ze2 gung3	1
+接納	ze2 na6	1
+接聽	ze2 teng1	1
+接見	ze2 jing5	1
+接載	ze2 zai5	1
+接送	ze2 song5	1
+接連	ze2 ling2	1
+推倒	tue1 doo3	1
+推到	tue1 doo5	1
+推廣	tue1 goong3	1
+推撞	tue1 cang6	1
+推斷	tue1 tung1	1
+推測	tue1 ce2	1
+推理	tue1 li3	1
+推算	tue1 sung5	1
+推翻	tue1 fang1	1
+推薦	tue1 zing5	1
+推論	tue1 leng6	1
+推車	tue1 cha1	1
+推送	tue1 song5	1
+推進	tue1 zeng5	1
+推遲	tue1 chii2	1
+掩蓋	ing1 gue5	1
+掩護	ing1 fu2	1
+揀樓	jing3 leu2	1
+揀選	jing3 sing3	1
+描寫	mioo2 sia3	1
+提交	ti2 goo1	1
+提及	ti2 qi6	1
+提取	ti2 ci3	1
+提名	ti2 miang2	1
+提問	ti2 meng5	1
+提堂	ti2 toong2	1
+提子	ti2 zii3	1
+提早	ti2 zoo3	1
+提款	ti2 kung3	1
+提示	ti2 shii5	1
+提議	ti2 ni6	1
+提防	ti2 foong2	1
+提高	ti2 goo1	1
+提點	ti2 ding3	1
+插手	ca2 sheu3	1
+插水	ca2 shu3	1
+插畫	ca2 fa6	1
+揚威	ioong2 ve1	1
+換取	vung6 ci3	1
+換成	vung6 shang2	1
+換領	vung6 diang1	1
+揭幕	je2 mu5	1
+揭曉	je2 xioo3	1
+揭開	je2 kue1	1
+揮手	fi1 sheu3	1
+援交	ing3 goo1	1
+援助	ing3 cu6	1
+援手	ing3 sheu3	1
+揶揄	ia2 vong1	1
+損傷	seng3 shoong1	1
+損害	seng3 hue6	1
+損手	seng3 sheu3	1
+搏命	bo2 miang6	1
+搜出	seu1 che2	1
+搜尋	seu1 ceng2	1
+搜捕	seu1 pu3	1
+搜救	seu1 jiu5	1
+搜查	seu1 ca2	1
+搜索	seu1 so2	1
+搜證	seu1 zheng5	1
+搜身	seu1 sheng1	1
+搜集	seu1 zi2	1
+搞亂	goo3 lung6	1
+搞事	goo3 she6	1
+搞大	goo3 tai6	1
+搞定	goo3 teng6	1
+搞掂	goo3 diang5	1
+搞錯	goo3 co5	1
+搶先	cioong3 sing1	1
+搶手	cioong3 sheu3	1
+搶眼	cioong3 ngang3	1
+搶購	cioong3 geu5	1
+搶鏡	cioong3 jiang5	1
+撇除	pe2 chu2	1
+撐場	cang5 choong2	1
+撞擊	cang6 ji2	1
+撞正	cang6 zhang5	1
+撞車	cang6 cha1	1
+撤出	qe2 che2	1
+撤回	qe2 fe2	1
+撤資	qe2 zii1	1
+撤走	qe2 zeu3	1
+撤銷	qe2 sioo1	1
+撤離	qe2 li2	1
+播出	bo1 che2	1
+播放	bo1 foong5	1
+播映	bo1 iang3	1
+擁抱	iong3 poo1	1
+擁護	iong3 fu2	1
+擊敗	ji2 pai6	1
+擊退	ji2 tue5	1
+操守	coo1 sheu3	1
+操練	coo1 ling6	1
+擔任	dang1 ieng6	1
+擔保	dang1 boo3	1
+擔憂	dang1 iu1	1
+擔正	dang1 zhang5	1
+據報	ji5 boo5	1
+據悉	ji5 si2	1
+據稱	ji5 cheng1	1
+據說	ji5 sho2	1
+據點	ji5 ding3	1
+擦鞋	cai2 hai2	1
+擱置	go2 zhii5	1
+擴充	ko2 chong1	1
+擴大	ko2 tai6	1
+擴展	ko2 jing3	1
+擴建	ko2 jing5	1
+擴張	ko2 zhoong1	1
+擴散	ko2 sang5	1
+擴闊	ko2 kue2	1
+擺放	bai3 foong5	1
+擺明	bai3 meng2	1
+擺脫	bai3 tue2	1
+擺酒	bai3 ziu3	1
+攀升	pang1 sheng1	1
+攜手	she2 sheu3	1
+攝入	ne2 ne6	1
+攝取	ne2 ci3	1
+攝氏	ne2 shii5	1
+攤位	tang1 vi6	1
+攤檔	tang1 doong3	1
+攬炒	lang3 coo3	1
+支撐	zhii1 cang1	1
+支架	zhii1 ga5	1
+支柱	zhii1 chu1	1
+支票	zhii1 pioo5	1
+支線	zhii1 sing5	1
+支配	zhii1 pe5	1
+收割	sheu1 gue2	1
+收取	sheu1 ci3	1
+收受	sheu1 sheu6	1
+收埋	sheu1 me2	1
+收報	sheu1 boo5	1
+收場	sheu1 choong2	1
+收復	sheu1 fu2	1
+收息	sheu1 si2	1
+收成	sheu1 shang2	1
+收手	sheu1 sheu3	1
+收據	sheu1 ji5	1
+收斂	sheu1 ling3	1
+收檔	sheu1 doong3	1
+收留	sheu1 liu2	1
+收皮	sheu1 pi2	1
+收看	sheu1 kang5	1
+收緊	sheu1 zheng3	1
+收縮	sheu1 su2	1
+收聲	sheu1 shang1	1
+收貨	sheu1 fo5	1
+收買	sheu1 me1	1
+收銀	sheu1 ngeng2	1
+收錢	sheu1 cing2	1
+收集	sheu1 zi2	1
+收音	sheu1 ieng1	1
+改動	gue3 tong6	1
+改圖	gue3 tu2	1
+改寫	gue3 sia3	1
+改建	gue3 jing5	1
+改成	gue3 shang2	1
+改爲	gue3 ve2	1
+改用	gue3 iong6	1
+改編	gue3 bing1	1
+改裝	gue3 zoong1	1
+改觀	gue3 gung1	1
+改進	gue3 zeng5	1
+攻勢	gong1 shii5	1
+攻打	gong1 da3	1
+攻略	gong1 lio6	1
+攻破	gong1 po5	1
+放大	foong5 tai6	1
+放慢	foong5 mang6	1
+放手	foong5 sheu3	1
+放映	foong5 iang3	1
+放榜	foong5 boong3	1
+放狗	foong5 geu3	1
+放盤	foong5 pang2	1
+放緩	foong5 nung1	1
+放置	foong5 zhii5	1
+放蛇	foong5 sha2	1
+放行	foong5 heng2	1
+放題	foong5 ti2	1
+政制	zheng5 zhii5	1
+政務	zheng5 vu6	1
+政壇	zheng5 tang2	1
+政客	zheng5 ka2	1
+政局	zheng5 qiu6	1
+政改	zheng5 gue3	1
+政界	zheng5 gai5	1
+政綱	zheng5 goong1	1
+政績	zheng5 zi2	1
+政見	zheng5 jing5	1
+政變	zheng5 bing5	1
+政黨	zheng5 doong3	1
+故宮	gu5 gong1	1
+故意	gu5 i5	1
+故此	gu5 cii3	1
+故障	gu5 zhoong5	1
+效應	hoo6 ieng5	1
+救出	jiu5 che2	1
+救援	jiu5 ing3	1
+救治	jiu5 chii6	1
+救火	jiu5 fo3	1
+救災	jiu5 zai1	1
+敗走	pai6 zeu3	1
+教主	goo5 zhu3	1
+教仔	goo5 zai3	1
+教區	goo5 qi1	1
+教堂	goo5 toong2	1
+教大	goo5 tai6	1
+教宗	goo5 zong1	1
+教導	goo5 too6	1
+教父	goo5 fu1	1
+教程	goo1 chang2	1
+教路	goo5 lu6	1
+教頭	goo5 teu2	1
+敢言	goong3 ing2	1
+散工	sang3 gong1	1
+散戶	sang3 fu6	1
+散播	sang5 bo1	1
+散水	sang5 shu3	1
+散熱	sang5 ne6	1
+散發	sang5 fai2	1
+散貨	sang3 fo5	1
+敦促	deng1 cu2	1
+整合	zheng3 ho6	1
+整天	zheng3 ting1	1
+整容	zheng3 iong2	1
+整整	zheng3 zheng3	1
+整理	zheng3 li3	1
+整頓	zheng3 deng5	1
+整齊	zheng3 ci2	1
+敵對	di2 due5	1
+數值	su5 chii6	1
+數碼	su5 ma1	1
+數量	su5 lioong6	1
+文中	veng2 zhong1	1
+文具	veng2 qi6	1
+文員	veng2 ing2	1
+文字	veng2 cii6	1
+文宣	veng2 sing1	1
+文憑	veng2 peng2	1
+文書	veng2 shu1	1
+文本	veng2 beng3	1
+文檔	veng2 doong3	1
+文法	veng2 fa2	1
+文獻	veng2 xing5	1
+文盲	veng2 moong2	1
+文科	veng2 ko1	1
+文筆	veng2 bi2	1
+文職	veng2 zhii2	1
+文青	veng2 ceng1	1
+料及	lioo6 qi6	1
+斜路	cia5 lu6	1
+斥責	cia2 ze2	1
+斥資	cia2 zii1	1
+新仔	seng1 zai3	1
+新任	seng1 ieng6	1
+新地	seng1 ti6	1
+新型	seng1 sheng2	1
+新增	seng1 zeng5	1
+新奇	seng1 qi2	1
+新女	seng1 ni3	1
+新娘	seng1 nioong2	1
+新婚	seng1 feng1	1
+新居	seng1 ji1	1
+新巴	seng1 ba1	1
+新抱	seng1 poo1	1
+新教	seng1 goo5	1
+新春	seng1 cheng1	1
+新淨	seng1 ceng6	1
+新生	seng1 seng1	1
+新秀	seng1 siu5	1
+新郎	seng1 loong2	1
+新高	seng1 goo1	1
+斷估	dung5 gu3	1
+斷正	dung3 zhang5	1
+斷線	dung3 sing5	1
+方針	foong1 zheng1	1
+施放	shii5 foong5	1
+施政	shii5 zheng5	1
+旁聽	poong2 teng1	1
+旁觀	poong2 gung1	1
+旁邊	poong2 bing1	1
+旅客	li3 ka2	1
+旅程	li3 chang2	1
+旅館	li3 gung3	1
+旋即	sing2 zi2	1
+旋律	sing2 li6	1
+旋風	sing2 fong1	1
+旗手	qi2 sheu3	1
+日光	ni2 goong1	1
+日內	ni2 ne5	1
+日圓	ni2 ing2	1
+日報	ni2 boo5	1
+日文	ni2 veng2	1
+日更	ni2 gang1	1
+日產	ni2 cang3	1
+日用	ni2 iong6	1
+日間	ni2 gang1	1
+早上	zoo3 shoong6	1
+早排	zoo3 pe2	1
+早日	zoo3 ni2	1
+早晚	zoo3 uang3	1
+早期	zoo3 qi2	1
+早知	zoo3 zhii1	1
+旺季	voong6 ji5	1
+昂貴	ngang2 ji5	1
+昆蟲	kueng1 chong2	1
+明天	meng2 ting1	1
+明日	meng2 ni2	1
+明星	meng2 seng1	1
+明智	meng2 zhii5	1
+明月	meng2 ie3	1
+明朗	meng2 loong3	1
+明朝	meng2 choo2	1
+明珠	meng2 zhu1	1
+明知	meng2 zhii1	1
+明言	meng2 ing2	1
+昏迷	feng1 mi2	1
+星座	seng1 co6	1
+星球	seng1 qiu2	1
+星空	seng1 kong1	1
+星際	seng1 zi5	1
+春節	cheng1 ze2	1
+是非	shii6 fi1	1
+時任	shii2 ieng6	1
+時光	shii2 goong1	1
+時分	shii2 feng6	1
+時差	shii2 ca1	1
+時政	shii2 zheng5	1
+時機	shii2 ji1	1
+時段	shii2 tung6	1
+時空	shii2 kong1	1
+時裝	shii2 zoong1	1
+時速	shii2 su2	1
+時鐘	shii2 zhong1	1
+時長	shii2 choong2	1
+晉級	zeng5 ji2	1
+晉身	zeng5 sheng1	1
+晚安	uang3 ung1	1
+晚宴	uang3 ing5	1
+晚市	uang3 shii5	1
+晚年	uang3 ning2	1
+晚間	uang3 gang1	1
+晚飯	uang3 pung6	1
+晨早	sheng2 zoo3	1
+普世	pu3 shii5	1
+普及	pu3 qi6	1
+普羅	pu3 lo2	1
+普遍	pu3 bing5	1
+景點	zheng3 ding3	1
+晶片	zeng1 ping5	1
+智利	zhii5 li6	1
+智力	zhii5 di1	1
+智商	zhii5 shoong1	1
+智庫	zhii5 ku5	1
+智障	zhii5 zhoong5	1
+暑期	shu5 qi2	1
+暖流	nung1 liu2	1
+暗中	oong5 zhong1	1
+暗戀	oong5 ling2	1
+暗殺	oong5 sai2	1
+暗瘡	oong5 coong1	1
+暗盤	oong5 pang2	1
+暫停	cang6 teng2	1
+暫定	cang6 teng6	1
+暫緩	cang6 hung3	1
+暴亂	poo6 lung6	1
+暴動	poo6 tong6	1
+暴徒	poo6 tu2	1
+暴政	poo6 zheng5	1
+暴行	poo6 hang2	1
+暴走	poo6 zeu3	1
+暴雪	boo5 se2	1
+暴露	poo6 lu5	1
+暴風	poo6 fong1	1
+暴龍	poo6 dong2	1
+曲奇	qiu2 qi2	1
+曲子	qiu2 zii3	1
+曲線	qiu2 sing5	1
+更換	gang1 vung6	1
+更改	gang1 gue3	1
+更正	gang1 zheng5	1
+更生	gang1 seng1	1
+書中	shu1 zhong1	1
+書寫	shu1 sia3	1
+書展	shu1 jing3	1
+書店	shu1 ding5	1
+書本	shu1 beng3	1
+書籍	shu1 si6	1
+書面	shu1 ming6	1
+替代	te5 tue6	1
+替換	te5 vung6	1
+替身	te5 sheng1	1
+最初	zue5 cu1	1
+最尾	zue5 me1	1
+最愛	zue5 ue5	1
+最新	zue5 seng1	1
+最爲	zue5 ve2	1
+最重	zue5 chong2	1
+會員	fe6 ing2	1
+會考	fe6 koo3	1
+會談	fe6 tang2	1
+月亮	ie3 lioong6	1
+月份	ie3 feng6	1
+月供	ie3 jiong5	1
+月入	ie3 ne6	1
+月內	ie3 ne5	1
+月大	ie3 tai6	1
+月後	ie3 heu6	1
+月球	ie3 qiu2	1
+月經	ie3 zheng1	1
+月臺	ie3 tai2	1
+月薪	ie3 seng1	1
+月餅	ie3 biang3	1
+有助	iu1 cu6	1
+有否	iu1 feu3	1
+有平	iu1 peng2	1
+有幸	iu1 heng6	1
+有影	iu1 iang3	1
+有我	iu1 ngo3	1
+有料	iu1 lioo6	1
+有望	iu1 mong6	1
+有條	iu1 tioo2	1
+有次	iu1 cii5	1
+有爲	iu1 ve2	1
+有種	iu1 zhong3	1
+有空	iu1 kong1	1
+有突	iu1 tu2	1
+有聲	iu1 shang1	1
+有腦	iu1 noo3	1
+有違	iu1 ve2	1
+服刑	fu6 sheng2	1
+服役	fu6 vi2	1
+服從	fu6 cong2	1
+服用	fu6 iong6	1
+服藥	fu6 io6	1
+望下	mong6 ha6	1
+望住	mong6 chu6	1
+望你	mong6 ni3	1
+朝鮮	choo2 sing1	1
+期刊	qi2 kang1	1
+期待	qi2 tai6	1
+期指	qi2 zhii3	1
+期權	qi2 qing2	1
+期貨	qi2 fo5	1
+期限	qi2 hang6	1
+未免	vi6 ming3	1
+未出	vi6 che2	1
+未到	vi6 doo5	1
+未嘗	vi6 shoong2	1
+未夠	vi6 geu5	1
+未婚	vi6 feng1	1
+未定	vi6 teng6	1
+未幾	vi6 ji3	1
+未曾	vi6 ceng2	1
+未有	vi6 iu1	1
+未知	vi6 zhii1	1
+未算	vi6 sung5	1
+未經	vi6 zheng1	1
+未見	vi6 jing5	1
+未試	vi6 shii5	1
+未開	vi6 kue1	1
+末日	mai6 ni2	1
+末期	mai6 qi2	1
+末段	mai6 tung6	1
+本性	beng3 siang5	1
+本應	beng3 ieng5	1
+本文	beng3 veng2	1
+本科	beng3 ko1	1
+本網	beng3 mioong3	1
+本質	beng3 zhii2	1
+本金	beng3 zheng1	1
+李白	li3 pa6	1
+材質	cue2 zhii2	1
+村屋	ceng1 vu2	1
+村民	ceng1 meng2	1
+杭州	hoong2 zheu1	1
+杯葛	be1 gue2	1
+東主	dong1 zhu3	1
+東亞	dong1 a5	1
+東區	dong1 qi1	1
+東方	dong1 foong1	1
+東東	dong1 dong1	1
+東歐	dong1 eu1	1
+東海	dong1 hue3	1
+東鐵	dong1 te2	1
+東風	dong1 fong1	1
+松鼠	song1 shu3	1
+板塊	bang3 kue5	1
+林鄭	leng2 chang6	1
+果斷	go3 tung1	1
+果汁	go3 zhii2	1
+果然	go3 ing2	1
+果真	go3 zheng1	1
+架空	ga5 kong1	1
+柏林	ba2 leng2	1
+某某	meu3 meu3	1
+染上	ning6 shoong6	1
+染病	ning6 piang6	1
+柔軟	iu2 ing1	1
+查出	ca2 che2	1
+查實	ca2 shii6	1
+查看	ca2 kang5	1
+查證	ca2 zheng5	1
+柴灣	cioo2 vang1	1
+校區	goo5 eu3	1
+校園	goo5 ing2	1
+校巴	goo5 ba1	1
+校招	goo5 zhoo1	1
+校董	goo5 dong3	1
+核彈	fe6 tang2	1
+根源	geng1 ing2	1
+格仔	ga2 zai3	1
+格外	ga2 ngue6	1
+格局	ga2 qiu6	1
+桃園	too2 ing2	1
+框架	qioong1 ga5	1
+桌球	zo2 qiu2	1
+桑拿	soong1 na1	1
+梅西	me2 si1	1
+條仔	tioo2 zai3	1
+條友	tioo2 iu3	1
+條女	tioo2 ni3	1
+條文	tioo2 veng2	1
+條款	tioo2 kung3	1
+條片	tioo2 ping5	1
+條約	tioo2 io2	1
+條線	tioo2 sing5	1
+梳化	sii1 fa5	1
+梳理	sii1 li3	1
+棄置	qi5 zhii5	1
+棍波	gueng5 bo1	1
+森林	seng1 leng2	1
+業內	ne6 ne5	1
+業權	ne6 qing2	1
+業界	ne6 gai5	1
+極之	qi6 zhii1	1
+極其	qi6 qi2	1
+極具	qi6 qi6	1
+極力	qi6 di1	1
+極品	qi6 peng3	1
+極度	qi6 tu6	1
+極權	qi6 qing2	1
+極爲	qi6 ve2	1
+極端	qi6 dung1	1
+極限	qi6 hang6	1
+概念	kai3 ning6	1
+概括	kai3 gua2	1
+榜尾	boong3 me1	1
+榜樣	boong3 nioong6	1
+榜首	boong3 sheu3	1
+榮幸	iong2 heng6	1
+槍手	cioong1 sheu3	1
+槍擊	cioong1 ji2	1
+槍殺	cioong1 sai2	1
+槍聲	cioong1 shang1	1
+樂器	lo6 qi5	1
+樂園	lo6 ing2	1
+樂團	lo6 tung2	1
+樂壇	lo6 tang2	1
+樂天	lo6 ting1	1
+樂富	lo6 fu5	1
+樂觀	lo6 gung1	1
+樂趣	lo6 ci5	1
+樂迷	lo6 mi2	1
+樂隊	lo6 due5	1
+樓市	leu2 shii5	1
+樓花	leu2 fa1	1
+樓豬	leu2 zhu1	1
+樓面	leu2 ming6	1
+標榜	bioo1 boong3	1
+標注	bioo1 zhu5	1
+標示	bioo1 shii5	1
+標記	bioo1 ji5	1
+標題	bioo1 ti2	1
+模仿	mu2 foong3	1
+模型	mu2 sheng2	1
+模塊	mu1 kue5	1
+模式	mu2 shii2	1
+模板	mu1 bang3	1
+模樣	mu2 nioong6	1
+模糊	mu2 fu2	1
+樣子	nioong6 zii3	1
+樣本	nioong6 beng3	1
+樣衰	ioong3 sue1	1
+樹枝	shu6 zhii1	1
+橋底	qioo2 de3	1
+橋段	qioo2 tung6	1
+橙色	cheng2 se2	1
+機位	ji1 vi6	1
+機制	ji1 zhii5	1
+機動	ji1 tong6	1
+機型	ji1 sheng2	1
+機密	ji1 me6	1
+機師	ji1 sii1	1
+機票	ji1 pioo5	1
+機組	ji1 zu3	1
+機艙	ji1 coong1	1
+機身	ji1 sheng1	1
+機關	ji1 guang1	1
+機電	ji1 ding5	1
+橡膠	sioong6 goo1	1
+橫掂	vang2 diang5	1
+橫掃	vang2 soo5	1
+橫過	vang2 go5	1
+橫額	vang2 na2	1
+檔期	doong3 qi2	1
+檢察	jing3 ca2	1
+檢測	jing3 ce2	1
+檢疫	jing3 vi2	1
+檢索	jing3 so2	1
+檢討	jing3 too3	1
+檢驗	jing3 ning6	1
+櫻花	ieng1 fa1	1
+權利	qing2 li6	1
+權力	qing2 di1	1
+權威	qing2 ve1	1
+權益	qing2 i2	1
+權貴	qing2 ji5	1
+權重	qing2 chong1	1
+權限	qing2 hang6	1
+欖球	lang3 qiu2	1
+欠奉	qing5 fong6	1
+欠缺	qing5 qe2	1
+欠薪	qing5 seng1	1
+次序	cii5 si6	1
+次數	cii5 su5	1
+次日	cii5 ni2	1
+次次	cii5 cii5	1
+次選	cii5 sing3	1
+欲望	iu5 mong6	1
+欺凌	qi1 leng2	1
+欺壓	qi1 a2	1
+欺詐	qi1 za5	1
+欽點	cheng1 ding3	1
+款式	kung3 shii2	1
+款項	kung3 hoong6	1
+歌星	go1 seng1	1
+歌聲	go1 sheng1	1
+歌詞	go1 cii2	1
+歐元	eu1 ing2	1
+歐盟	eu1 meng2	1
+歐美	eu1 me3	1
+歐聯	eu1 ling2	1
+歐陽	eu1 ioong2	1
+歡呼	hung1 fu1	1
+止損	zhii3 seng3	1
+止步	zhii3 pu6	1
+正中	zheng5 zhong1	1
+正值	zheng5 chii6	1
+正傳	zheng5 chung6	1
+正名	zheng5 miang2	1
+正版	zheng5 bang3	1
+正牌	zheng5 pe2	1
+正確	zheng5 ko2	1
+正統	zheng5 tong3	1
+正義	zheng5 ni6	1
+正規	zheng5 gue1	1
+正視	zheng5 shii5	1
+正評	zheng5 peng2	1
+正路	zheng5 lu6	1
+正門	zheng5 meng2	1
+此刻	cii3 ke2	1
+此外	cii3 ngue6	1
+此後	cii3 heu6	1
+此舉	cii3 ji3	1
+步伐	pu6 fa2	1
+步入	pu6 ne6	1
+步槍	pu6 cioong1	1
+步行	pu6 heng2	1
+武俠	vu3 jia2	1
+武力	vu3 di1	1
+武功	vu3 gong1	1
+武士	vu3 sii6	1
+武將	vu3 zioong5	1
+武林	vu3 leng2	1
+武術	vu3 shu6	1
+武警	vu3 zheng3	1
+歪理	vai1 li3	1
+歲月	se5 ie3	1
+歷代	li6 tue6	1
+歷年	li6 ning2	1
+歷時	li6 shii2	1
+歷程	li6 chang2	1
+歸來	gue1 lai2	1
+死傷	si3 shoong1	1
+死刑	si3 sheng2	1
+死因	si3 ieng1	1
+死守	si3 sheu3	1
+死後	si3 heu6	1
+死心	si3 seng1	1
+死忠	si3 zhong1	1
+死撐	si3 cang5	1
+死敵	si3 di2	1
+死火	si3 fo3	1
+死神	si3 sheng2	1
+死線	si3 sing5	1
+殘廢	cang2 fi5	1
+殘忍	cang2 neng1	1
+殘留	cang2 liu2	1
+殘酷	cang2 ku2	1
+殘障	cang2 zhoong5	1
+殮房	ling6 foong2	1
+段落	tung6 lo6	1
+殺入	sai2 ne6	1
+殺到	sai2 doo5	1
+殺害	sai2 hue6	1
+殺手	sai2 sheu3	1
+殺死	sai2 si3	1
+毆打	eu3 da3	1
+母子	mu3 zii3	1
+母校	mu3 goo5	1
+每次	me3 cii5	1
+每當	me3 doong1	1
+毒男	tu6 nang2	1
+毒素	tu6 su5	1
+毒藥	tu6 io6	1
+毒販	tu6 fang5	1
+比分	bi3 feng1	1
+比數	bi3 su5	1
+比起	bi3 xi3	1
+比重	bi3 chong2	1
+毫不	hoo2 be2	1
+民事	meng2 she6	1
+民國	meng2 gue2	1
+民宿	meng2 su2	1
+民居	meng2 ji1	1
+民工	meng2 gong1	1
+民心	meng2 seng1	1
+民怨	meng2 ving5	1
+民情	meng2 ceng2	1
+民憤	meng2 feng5	1
+民政	meng2 zheng5	1
+民望	meng2 mong6	1
+民權	meng2 qing2	1
+民生	meng2 seng1	1
+民航	meng2 hoong2	1
+民調	meng2 tioo2	1
+民運	meng2 ieng6	1
+民選	meng2 sing3	1
+氛圍	feng1 vi2	1
+氣勢	qi5 shii5	1
+氣味	qi5 vi6	1
+氣泡	qi5 poo1	1
+氣流	qi5 liu2	1
+氣球	qi5 qiu2	1
+氣質	qi5 zhii2	1
+氣體	qi5 ti3	1
+氧化	ioong3 fa5	1
+氧氣	ioong3 qi5	1
+水份	shu3 feng6	1
+水位	shu3 vi6	1
+水喉	shu3 heu2	1
+水塘	shu3 toong2	1
+水手	shu3 sheu3	1
+水晶	shu3 zeng1	1
+水池	shu3 chii2	1
+水流	shu3 liu2	1
+水準	shu3 zheng3	1
+水溫	shu3 veng1	1
+水災	shu3 zai1	1
+水炮	shu3 poo5	1
+水煮	shu3 zhu3	1
+水警	shu3 zheng3	1
+水魚	shu3 nge2	1
+永不	ieng3 be2	1
+永恆	ieng3 heng2	1
+求其	qiu2 qi2	1
+求助	qiu2 cu6	1
+求婚	qiu2 feng1	1
+求學	qiu2 ho6	1
+求情	qiu2 ceng2	1
+求救	qiu2 jiu5	1
+求生	qiu2 seng1	1
+求職	qiu2 zhii2	1
+求診	qiu2 zheng3	1
+求證	qiu2 zheng5	1
+求醫	qiu2 i1	1
+江南	goong1 nang2	1
+江山	goong1 sang1	1
+江蘇	goong1 su1	1
+污染	vu1 ning6	1
+污糟	vu1 zoo1	1
+決勝	je2 sheng5	1
+決戰	je2 jing5	1
+決策	je2 ca2	1
+決議	je2 ni6	1
+汽水	qi5 shu3	1
+沉悶	cheng2 meng6	1
+沉船	cheng2 shung2	1
+沉迷	cheng2 mi2	1
+沉重	cheng2 chong1	1
+沖擊	cong2 ji2	1
+沖涼	cong2 dioong2	1
+沖繩	cong2 sheng2	1
+沙士	sa1 sii6	1
+沙律	sa1 li6	1
+沙拉	sa1 la1	1
+沙灘	sa1 tang1	1
+河南	ho2 nang2	1
+油站	iu2 zang5	1
+治國	chii6 gue2	1
+治理	chii6 li3	1
+沿岸	ing2 ngang5	1
+沿海	ing2 hue3	1
+沿用	ing2 iong6	1
+沿線	ing2 sing5	1
+沿途	ing2 tu2	1
+泊位	po6 vi6	1
+泊車	po6 cha1	1
+法令	fa2 leng6	1
+法制	fa2 zhii5	1
+法則	fa2 ze2	1
+法定	fa2 teng6	1
+法師	fa2 sii1	1
+法文	fa2 veng2	1
+法治	fa2 chii6	1
+法理	fa2 li3	1
+法網	fa2 mioong3	1
+法規	fa2 gue1	1
+泡菜	poo1 cue5	1
+波動	bo1 tong6	1
+波及	bo1 qi6	1
+波圖	bo1 tu2	1
+波子	bo1 zii3	1
+波幅	bo1 fu2	1
+波斯	bo1 sii1	1
+波箱	bo1 sioong1	1
+波經	bo1 zheng1	1
+波膽	bo1 dang3	1
+波臺	bo1 tai2	1
+波蘭	bo1 lang2	1
+波衫	bo1 sang1	1
+波鞋	bo1 hai2	1
+波音	bo1 ieng1	1
+泥土	ne2 tu3	1
+注入	zhu5 ne6	1
+注冊	zhu5 ca2	1
+注定	zhu5 teng6	1
+注明	zhu5 meng2	1
+注目	zhu5 mu2	1
+注視	zhu5 shii5	1
+注資	zhu5 zii1	1
+注重	zhu5 chong1	1
+泰山	tai5 sang1	1
+泰拳	tai5 qing2	1
+洋房	ioong2 foong2	1
+洗手	se3 sheu3	1
+洗澡	se3 zoo3	1
+洗版	se3 bang3	1
+洗牌	se3 pe2	1
+洗禮	se3 li3	1
+洗腦	se3 noo3	1
+洗錢	se3 cing2	1
+津貼	zeng1 te2	1
+洪水	fong2 shu3	1
+洲際	zheu1 zi5	1
+活力	hue2 di1	1
+活塞	hue2 se2	1
+活潑	hue2 pai2	1
+派員	pai5 ing2	1
+派對	pai5 due5	1
+派彩	pai5 cai3	1
+派息	pai5 si2	1
+派系	pai5 xi5	1
+流亡	liu2 moong2	1
+流傳	liu2 chung2	1
+流出	liu2 che2	1
+流利	liu2 li6	1
+流動	liu2 tong6	1
+流失	liu2 shii2	1
+流感	liu2 gang3	1
+流星	liu2 seng1	1
+流浪	liu2 loong6	1
+流產	liu2 cang3	1
+流程	liu2 chang2	1
+流行	liu2 heng2	1
+流量	liu2 lioong6	1
+流露	liu2 lu5	1
+浪潮	loong6 choo2	1
+浮動	feu2 tong6	1
+浮屍	feu2 shii1	1
+浮現	feu2 xing6	1
+浮誇	feu2 kua1	1
+海南	hue3 nang2	1
+海味	hue3 vi6	1
+海嘯	hue3 sioo5	1
+海報	hue3 boo5	1
+海岸	hue3 ngang5	1
+海景	hue3 zheng3	1
+海水	hue3 shu3	1
+海洋	hue3 ioong2	1
+海港	hue3 goong3	1
+海灘	hue3 tang1	1
+海灣	hue3 vang1	1
+海盜	hue3 too6	1
+海綿	hue3 ming2	1
+海膽	hue3 dang3	1
+海豹	hue3 boo5	1
+海軍	hue3 zheng1	1
+海邊	hue3 bing1	1
+海關	hue3 guang1	1
+浸大	zeng5 tai6	1
+消極	sioo1 qi6	1
+消毒	sioo1 tu6	1
+消滅	sioo1 me5	1
+消防	sioo1 foong2	1
+消除	sioo1 chu2	1
+涉嫌	she2 xing2	1
+涵蓋	hoong2 gue5	1
+淘寶	too2 boo3	1
+淡出	tang1 che2	1
+淡友	tang1 iu3	1
+淡定	tang1 teng6	1
+淡水	tang1 shu3	1
+淨化	ciang6 fa5	1
+淫照	ieng2 zhoo5	1
+深井	sheng1 ziang3	1
+深信	sheng1 seng5	1
+深入	sheng1 ne6	1
+深切	sheng1 ce2	1
+深厚	sheng1 heu1	1
+深受	sheng1 sheu6	1
+深夜	sheng1 ia6	1
+深層	sheng1 ceng2	1
+深度	sheng1 tu6	1
+深情	sheng1 ceng2	1
+深愛	sheng1 ue5	1
+深感	sheng1 gang3	1
+深海	sheng1 hue3	1
+深深	sheng1 sheng1	1
+深淵	sheng1 ing1	1
+深遠	sheng1 ing3	1
+混入	feng5 ne6	1
+混戰	feng5 jing5	1
+混血	feng5 fe2	1
+淺色	cing3 se2	1
+清倉	ciang1 coong1	1
+清光	ciang1 goong1	1
+清北	ceng1 be2	1
+清單	ciang1 dang1	1
+清場	ciang1 choong2	1
+清拆	ciang1 ca2	1
+清新	ciang1 seng1	1
+清晨	ciang1 sheng2	1
+清晰	ciang1 sia3	1
+清泉	ciang1 cing2	1
+清洗	ciang1 se3	1
+清淡	ciang1 tang1	1
+清潔	ciang1 je2	1
+清爽	ciang1 soong3	1
+清理	ciang1 li3	1
+清盤	ciang1 pang2	1
+清算	ciang1 sung5	1
+清純	ciang1 sheng2	1
+清華	ceng1 fa2	1
+清貨	ciang1 fo5	1
+清醒	ciang1 ciang3	1
+減刑	gang3 sheng2	1
+減壓	gang3 a2	1
+減弱	gang3 nio6	1
+減息	gang3 si2	1
+減慢	gang3 mang6	1
+減持	gang3 chii2	1
+減租	gang3 zu1	1
+減脂	gang3 zhii1	1
+減薪	gang3 seng1	1
+減輕	gang3 qiang1	1
+減退	gang3 tue5	1
+渡輪	tu6 leng2	1
+渣打	za1 da3	1
+測評	ce2 peng2	1
+測量	ce2 dioong2	1
+測驗	ce2 ning6	1
+港九	goong3 jiu3	1
+港口	goong3 keu3	1
+港女	goong3 ni3	1
+港姐	goong3 zia3	1
+港式	goong3 shii2	1
+港灣	goong3 vang1	1
+港獨	goong3 tu6	1
+港產	goong3 cang3	1
+港督	goong3 du2	1
+港紙	goong3 zhii3	1
+港臺	goong3 tai2	1
+港英	goong3 ieng1	1
+港豬	goong3 zhu1	1
+港銀	goong3 ngeng2	1
+港隊	goong3 due5	1
+渴望	hue2 mong6	1
+游說	iu2 sho2	1
+渾身	veng2 sheng1	1
+湊仔	ceu5 zai3	1
+湖南	fu2 nang2	1
+湧現	iong3 xing6	1
+源自	ing2 cii6	1
+源頭	ing2 teu2	1
+準則	zheng3 ze2	1
+準確	zheng3 ko2	1
+溫度	veng1 tu6	1
+溫暖	veng1 nung1	1
+溫書	veng1 shu1	1
+溫泉	veng1 cing2	1
+溫習	veng1 si2	1
+溫馨	veng1 sheng1	1
+滅亡	me5 moong2	1
+滅火	me5 fo3	1
+滅絕	me5 ce6	1
+滋味	zii1 vi6	1
+滋潤	zii1 ieng5	1
+滑板	vai6 bang3	1
+滑雪	vai6 se2	1
+滑鼠	vai6 shu3	1
+滯留	chii1 liu2	1
+滲入	seng5 ne6	1
+滿分	mang3 feng1	1
+滿足	mang3 zu2	1
+漁民	nge2 meng2	1
+漁船	nge2 shung2	1
+漂亮	pioo5 lioong6	1
+漏洞	leu6 tong6	1
+演化	ing3 fa5	1
+演唱	ing3 choong5	1
+演奏	ing3 zeu5	1
+演戲	ing3 xi5	1
+演技	ing3 qi6	1
+演習	ing3 si2	1
+演藝	ing3 ni6	1
+演說	ing3 sho2	1
+漢堡	hung5 boo3	1
+漢奸	hung5 jing1	1
+漢字	hung5 cii6	1
+潮文	choo2 veng2	1
+潮流	choo2 liu2	1
+激光	ji2 goong1	1
+激動	ji2 tong6	1
+激增	ji2 zeng5	1
+激情	ji2 ceng2	1
+激戰	ji2 jing5	1
+激活	ji2 hue2	1
+激發	ji2 fai2	1
+激起	ji2 xi3	1
+激進	ji2 zeng5	1
+濃厚	nong2 heu1	1
+濃度	nong2 tu6	1
+濫捕	lang6 pu3	1
+濫權	lang6 qing2	1
+濫用	lang6 iong6	1
+濾鏡	di6 jiang5	1
+瀑布	boo5 bu5	1
+瀟灑	sio5 sa3	1
+灌輸	gung5 shu1	1
+灣仔	vang1 zai3	1
+火力	fo3 di1	1
+火化	fo3 fa5	1
+火場	fo3 choong2	1
+火山	fo3 sang1	1
+火災	fo3 zai1	1
+火熱	fo3 ne6	1
+火牛	fo3 ngeu2	1
+火線	fo3 sing5	1
+火腿	fo3 tue3	1
+火花	fo3 fa1	1
+火警	fo3 zheng3	1
+火雞	fo3 je1	1
+灰心	hue1 seng1	1
+灰熊	hue1 iong2	1
+災區	zai1 qi1	1
+災民	zai1 meng2	1
+災難	zai1 nang6	1
+炒價	coo3 ga5	1
+炒家	coo3 ga1	1
+炒樓	coo3 leu2	1
+炒賣	coo3 me6	1
+炒起	coo3 xi3	1
+炒車	coo3 cha1	1
+炮轟	poo5 hong1	1
+炸彈	za5 tang2	1
+炸雞	za5 je1	1
+烏冬	vu1 dong1	1
+烏龍	vu1 dong2	1
+烤箱	koo3 sioong1	1
+烹調	beng5 tioo2	1
+焚燒	feng2 shoo1	1
+無上	vu2 shoong6	1
+無力	vu2 di1	1
+無助	vu2 cu6	1
+無奈	vu2 nai6	1
+無形	vu2 sheng2	1
+無從	vu2 cong2	1
+無心	vu2 seng1	1
+無恥	vu2 chii3	1
+無情	vu2 ceng2	1
+無故	vu2 gu5	1
+無敵	vu2 di2	1
+無數	vu2 su5	1
+無料	vu2 lioo6	1
+無望	vu2 mong6	1
+無期	vu2 qi2	1
+無機	vu2 ji1	1
+無比	vu2 bi3	1
+無牌	vu2 pe2	1
+無理	vu2 li3	1
+無用	vu2 iong6	1
+無疑	vu2 ni2	1
+無盡	vu2 ceng6	1
+無私	vu2 sii1	1
+無窮	vu2 chong2	1
+無線	vu2 sing5	1
+無良	vu2 lioong2	1
+無謂	vu2 vi6	1
+無邊	vu2 bing1	1
+無間	vu2 gang5	1
+無關	vu2 guang1	1
+無限	vu2 hang6	1
+無非	vu2 fi1	1
+焦慮	zioo1 li6	1
+焦點	zioo1 ding3	1
+煙花	ing1 fa1	1
+煞科	sai2 ko1	1
+煞車	sai2 cha1	1
+煤炭	mue2 tang5	1
+照射	zhoo5 sha6	1
+照常	zhoo5 shoong2	1
+照明	zhoo5 meng2	1
+照樣	zhoo5 ioong3	1
+照片	zhoo5 ping5	1
+照舊	zhoo5 qiu6	1
+照計	zhoo5 ji5	1
+煮食	zhu3 shii6	1
+煮飯	zhu3 pung6	1
+煲劇	boo3 xi5	1
+煲湯	boo3 toong1	1
+熊貓	iong2 mioo5	1
+熱帶	ne6 dai5	1
+熱度	ne6 tu6	1
+熱情	ne6 ceng2	1
+熱愛	ne6 ue5	1
+熱戀	ne6 ling2	1
+熱潮	ne6 choo2	1
+熱狗	ne6 geu3	1
+熱線	ne6 sing5	1
+熱褲	ne6 fu5	1
+熱誠	ne6 cheng2	1
+熱身	ne6 sheng1	1
+熱錢	ne6 cing2	1
+熱門	ne6 meng2	1
+熱點	ne6 ding3	1
+燃料	ing2 lioo6	1
+燃油	ing2 iu2	1
+燃燒	ing2 shoo1	1
+燈位	deng1 vi6	1
+燈柱	deng1 chu1	1
+燈神	deng1 sheng2	1
+燒傷	shoo1 shoong1	1
+燒味	shoo1 vi6	1
+燒肉	shoo1 niu2	1
+燒賣	shoo1 me6	1
+燒錢	shoo1 cing2	1
+燒鵝	shoo1 ngo2	1
+營商	iang2 shoong1	1
+營地	iang2 ti6	1
+營救	iang2 jiu5	1
+營造	iang2 coo6	1
+營運	iang2 ieng6	1
+燦爛	cang3 lang6	1
+燭光	zhu2 goong1	1
+爆冷	boo5 leng1	1
+爆料	boo5 lioo6	1
+爆機	boo5 ji1	1
+爆滿	boo5 mang3	1
+爆煲	boo5 boo3	1
+爆破	boo5 po5	1
+爆粗	boo5 cu1	1
+爆紅	boo5 fong2	1
+爆頭	boo5 teu2	1
+爛尾	lang6 me1	1
+爬山	pa2 sang1	1
+爬頭	pa2 teu2	1
+爭住	zeng1 chu6	1
+爭先	zeng1 sing1	1
+爭冠	zeng1 gung5	1
+爭勝	zeng1 sheng5	1
+爭吵	zeng1 coo2	1
+爭執	zeng1 zhii2	1
+爭奪	zeng1 due2	1
+爭拗	zeng1 oo3	1
+爭相	zeng1 sioong1	1
+爭論	zeng1 leng6	1
+爭議	zeng1 ni6	1
+爲之	ve2 zhii1	1
+爲何	vi6 ho2	1
+爲你	vi6 ni3	1
+爲意	ve2 i5	1
+爲數	ve2 su5	1
+爲時	ve2 shii2	1
+爲期	ve2 qi2	1
+爲本	ve2 beng3	1
+爲止	ve2 zhii3	1
+爲此	vi6 cii3	1
+爲準	ve2 zheng3	1
+爲重	ve2 chong1	1
+爲難	ve2 nang2	1
+爲食	vi6 shii6	1
+爲首	ve2 sheu3	1
+爵士	zio2 sii6	1
+父幹	fu1 gung5	1
+爸媽	ba5 ma1	1
+牆壁	cioong2 bia2	1
+片場	ping5 choong2	1
+片段	ping5 tung6	1
+片酬	ping5 cheu2	1
+版主	bang3 zhu3	1
+版圖	bang3 tu2	1
+版本	bang3 beng3	1
+版權	bang3 qing2	1
+版面	bang3 ming6	1
+牙刷	nga2 sue2	1
+牛丸	ngeu2 ing2	1
+牛扒	ngeu2 pa1	1
+牛頓	ngeu2 deng5	1
+物件	ve2 qing6	1
+物品	ve2 peng3	1
+物料	ve2 lioo6	1
+物流	ve2 liu2	1
+物種	ve2 zhong3	1
+物色	ve2 se2	1
+物語	ve2 i3	1
+物質	ve2 zhii2	1
+物體	ve2 ti3	1
+特務	te2 vu6	1
+特地	te2 ti6	1
+特定	te2 teng6	1
+特工	te2 gong1	1
+特性	te2 siang5	1
+特技	te2 qi6	1
+特權	te2 qing2	1
+特殊	te2 zhu1	1
+特登	te2 deng1	1
+特色	te2 se2	1
+特警	te2 zheng3	1
+特質	te2 zhii2	1
+特赦	te2 sha5	1
+特點	te2 ding3	1
+牽涉	qing1 she2	1
+牽連	qing1 ling2	1
+犀利	si1 li6	1
+犯罪	fang6 cue6	1
+犯規	fang6 gue1	1
+狀元	coong6 ing2	1
+狀況	coong6 kuang5	1
+狂人	koong2 neng2	1
+狂歡	koong2 hung1	1
+狂熱	koong2 ne6	1
+狗仔	geu3 zai3	1
+狗糧	geu3 dioong2	1
+狗隻	geu3 zha2	1
+狠狠	heng3 heng3	1
+猜測	cai1 ce2	1
+獎勵	zioong3 li6	1
+獎品	zioong3 peng3	1
+獎牌	zioong3 pe2	1
+獎賞	zioong3 shoong3	1
+獎項	zioong3 hoong6	1
+獨力	tu6 di1	1
+獨家	tu6 ga1	1
+獨居	tu6 ji1	1
+獨有	tu6 iu1	1
+獨自	tu6 cii6	1
+獨裁	tu6 cue2	1
+王國	voong2 gue2	1
+王子	voong2 zii3	1
+王室	voong2 shii2	1
+王朝	voong2 choo2	1
+王牌	voong2 pe2	1
+王者	voong2 zha3	1
+王道	voong2 too6	1
+玩命	vang2 miang6	1
+玩完	vang2 vung2	1
+玩家	vang2 ga1	1
+玩弄	vang2 long6	1
+玩死	vang2 si3	1
+玩殘	vang2 cang2	1
+玩法	vang2 fa2	1
+玩過	vang2 go5	1
+珊瑚	sang1 fu2	1
+珍珠	zheng1 zhu1	1
+珍藏	zheng1 coong2	1
+珍貴	zheng1 ji5	1
+珠海	zhu1 hue3	1
+班機	bang1 ji1	1
+班次	bang1 cii5	1
+班級	bang1 ji2	1
+現今	xing6 zheng1	1
+現任	xing6 ieng6	1
+現價	xing6 ga5	1
+現年	xing6 ning2	1
+現形	xing6 sheng2	1
+現役	xing6 vi2	1
+現成	xing6 shang2	1
+現有	xing6 iu1	1
+現況	xing6 kuang5	1
+現狀	xing6 coong6	1
+現職	xing6 zhii2	1
+現行	xing6 heng2	1
+現貨	xing6 fo5	1
+現身	xing6 sheng1	1
+球場	qiu2 choong2	1
+球壇	qiu2 tang2	1
+球季	qiu2 ji5	1
+球手	qiu2 sheu3	1
+球技	qiu2 qi6	1
+球衣	qiu2 i1	1
+球證	qiu2 zheng5	1
+理大	li3 tai6	1
+理工	li3 gong1	1
+理念	li3 ning6	1
+理性	li3 siang5	1
+理應	li3 ieng5	1
+理據	li3 ji5	1
+理智	li3 zhii5	1
+理科	li3 ko1	1
+理財	li3 cue2	1
+理賠	li3 pue2	1
+瑞典	shue6 ding3	1
+瑞士	shue6 sii6	1
+環球	fang2 qiu2	1
+環節	fang2 ze2	1
+瓦解	ngua3 gai3	1
+甘心	goong1 seng1	1
+甘願	goong1 ing6	1
+甜品	ting2 peng3	1
+甜美	ting2 me3	1
+甜蜜	ting2 mi6	1
+生仔	seng1 zai3	1
+生前	seng1 cing2	1
+生動	seng1 tong6	1
+生存	seng1 ceng2	1
+生態	seng1 tai5	1
+生成	seng1 shang2	1
+生果	seng1 go3	1
+生機	seng1 ji1	1
+生物	seng1 ve2	1
+生理	seng1 li3	1
+生蠔	seng1 o2	1
+生計	seng1 ji5	1
+生長	seng1 zhoong3	1
+產出	cang3 che2	1
+產地	cang3 ti6	1
+產後	cang3 heu6	1
+產權	cang3 qing2	1
+產物	cang3 ve2	1
+產生	cang3 seng1	1
+產能	cang3 neng2	1
+用卡	iong6 ka2	1
+用品	iong6 peng3	1
+用地	iong6 ti6	1
+用字	iong6 cii6	1
+用心	iong6 seng1	1
+用戶	iong6 fu6	1
+用料	iong6 lioo6	1
+用緊	iong6 zheng3	1
+用者	iong6 zha3	1
+用膳	iong6 xing1	1
+用藥	iong6 io6	1
+用詞	iong6 cii2	1
+用返	iong6 fang3	1
+用途	iong6 tu2	1
+用量	iong6 lioong6	1
+用餐	iong6 cang1	1
+甲方	ga2 foong1	1
+申報	sheng1 boo5	1
+申訴	sheng1 su5	1
+申領	sheng1 diang1	1
+男主	nang2 zhu3	1
+男仔	nang2 zai3	1
+男兒	nang2 lu2	1
+男單	nang2 dang1	1
+男團	nang2 tung2	1
+男士	nang2 sii6	1
+男性	nang2 siang5	1
+男星	nang2 seng1	1
+男神	nang2 sheng2	1
+男裝	nang2 zoong1	1
+界別	gai5 pe6	1
+界定	gai5 teng6	1
+界線	gai5 sing5	1
+界面	gai5 ming6	1
+留任	liu2 ieng6	1
+留低	liu2 de1	1
+留住	liu2 chu6	1
+留力	liu2 di1	1
+留名	liu2 miang2	1
+留學	liu2 ho6	1
+留念	liu2 ning6	1
+留返	liu2 fang3	1
+留院	liu2 ing6	1
+畢生	bi2 seng1	1
+略爲	lio6 ve2	1
+番工	fang1 gong1	1
+番茄	fang1 qio2	1
+畫質	fa6 zhii2	1
+畫風	fa6 fong1	1
+當今	doong1 zheng1	1
+當代	doong1 tue6	1
+當你	doong1 ni3	1
+當值	doong1 chii6	1
+當做	doong5 zo5	1
+當初	doong1 cu1	1
+當場	doong1 choong2	1
+當天	doong1 ting1	1
+當成	doong5 shang2	1
+當我	doong1 ngo3	1
+當打	doong1 da3	1
+當晚	doong1 uang3	1
+當正	doong5 zhang5	1
+當衆	doong1 zhong5	1
+當選	doong1 sing3	1
+疊加	te6 ga1	1
+疏散	su1 sang5	1
+疑似	ni2 sii1	1
+疑慮	ni2 li6	1
+疑點	ni2 ding3	1
+疫症	vi2 zheng5	1
+疲倦	pi2 qing3	1
+疲弱	pi2 nio6	1
+病假	piang6 ga5	1
+病患	piang6 fang6	1
+病情	piang6 ceng2	1
+病態	piang6 tai5	1
+病房	piang6 foong2	1
+病逝	piang6 she5	1
+症狀	zheng5 coong6	1
+痕跡	heng2 zia2	1
+痛哭	tong5 ku1	1
+痛心	tong5 seng1	1
+痛楚	tong5 cu3	1
+痛苦	tong5 ku3	1
+瘋傳	fong1 chung2	1
+瘟疫	veng1 vi2	1
+瘦身	seu5 sheng1	1
+療法	lioo2 fa2	1
+療程	lioo2 chang2	1
+登入	deng1 ne6	1
+登出	deng1 che2	1
+登基	deng1 ji1	1
+登報	deng1 boo5	1
+登場	deng1 choong2	1
+登山	deng1 sang1	1
+登機	deng1 ji1	1
+登記	deng1 ji5	1
+登錄	deng1 deu6	1
+登陸	deng1 deu6	1
+發信	fai2 seng5	1
+發光	fai2 goong1	1
+發力	fai2 di1	1
+發功	fai2 gong1	1
+發動	fai2 tong6	1
+發問	fai2 meng5	1
+發圍	fai2 vi2	1
+發射	fai2 sha6	1
+發布	fai2 bu5	1
+發掘	fai2 kui6	1
+發揮	fai2 fi1	1
+發放	fai2 foong5	1
+發明	fai2 meng2	1
+發熱	fai2 ne6	1
+發牌	fai2 pe2	1
+發票	fai2 pioo5	1
+發聲	fai2 sheng1	1
+發育	fai2 iu2	1
+發行	fai2 hoong2	1
+發覺	fai2 go2	1
+發送	fai2 song5	1
+發酵	fai2 goo5	1
+發難	fai2 nang6	1
+發音	fai2 ieng1	1
+白天	pa6 ting1	1
+白宮	pa6 gong1	1
+白滑	pa6 vai6	1
+白眼	pa6 ngang3	1
+白票	pa6 pioo5	1
+白色	pa6 se2	1
+白表	pa6 bioo3	1
+白車	pa6 cha1	1
+白金	pa6 zheng1	1
+白銀	pa3 ngeng2	1
+白領	pa6 diang1	1
+白鴿	pa6 go2	1
+百佳	ba2 ga1	1
+百幾	ba2 ji3	1
+百度	ba2 tu6	1
+百貨	ba2 fo5	1
+皆因	gai1 ieng1	1
+皇上	foong2 shoong6	1
+皇冠	foong2 gung1	1
+皇室	foong2 shii2	1
+皇宮	foong2 gong1	1
+皇家	foong2 ga1	1
+盛世	sheng6 shii5	1
+盛事	sheng6 she6	1
+盛傳	sheng6 chung2	1
+盛行	sheng6 heng2	1
+盜版	too6 bang3	1
+盜用	too6 iong6	1
+盟主	meng2 zhu3	1
+盡力	ceng6 di1	1
+盡快	ceng6 kue5	1
+盡情	ceng6 ceng2	1
+盡早	ceng6 zoo3	1
+盡量	ceng6 lioong6	1
+監測	gang1 ce2	1
+監禁	gang1 zheng5	1
+監管	gang1 gung3	1
+盤口	pang2 keu3	1
+盤問	pang2 meng5	1
+目光	mu2 goong1	1
+目擊	mu2 ji2	1
+目測	mu2 ce2	1
+盲人	moong2 neng2	1
+盲撐	moong2 cang5	1
+盲目	moong2 mu2	1
+盲點	moong2 ding3	1
+直入	chii6 ne6	1
+直到	chii6 doo5	1
+直指	chii6 zhii3	1
+直擊	chii6 ji2	1
+直線	chii6 sing5	1
+直至	chii6 zhii5	1
+直航	chii6 hoong2	1
+直落	chii6 lo6	1
+直覺	chii6 go2	1
+直觀	chii6 gung1	1
+直言	chii6 ing2	1
+直達	chii6 da2	1
+直選	chii6 sing3	1
+直頭	chii6 teu2	1
+相互	sioong1 fu2	1
+相似	sioong1 sii1	1
+相傳	sioong1 chung2	1
+相同	sioong1 tong2	1
+相差	sioong1 ca1	1
+相應	sioong1 ieng5	1
+相戀	sioong1 ling2	1
+相撞	sioong1 cang6	1
+相機	sioong1 ji1	1
+相比	sioong1 bi3	1
+相熟	sioong1 shu6	1
+相約	sioong1 io2	1
+相繼	sioong1 ji5	1
+相見	sioong1 jing5	1
+相識	sioong1 shii2	1
+相近	sioong1 keng1	1
+相連	sioong1 ling2	1
+相隔	sioong1 ga2	1
+看中	kang5 zhong5	1
+看似	kang5 sii1	1
+看來	kang5 lai2	1
+看到	kang5 doo5	1
+看待	kang5 tai6	1
+看更	kang5 gang1	1
+看法	kang5 fa2	1
+看看	kang5 kang5	1
+看管	kang5 gung3	1
+看臺	kang5 tai2	1
+看見	kang5 jing5	1
+真假	zheng1 ga3	1
+真實	zheng1 shii6	1
+真心	zheng1 seng1	1
+真情	zheng1 ceng2	1
+真理	zheng1 li3	1
+真相	zheng1 sioong5	1
+真真	zheng1 zheng1	1
+真空	zheng1 kong1	1
+真話	zheng1 fa6	1
+真誠	zheng1 cheng2	1
+眼中	ngang3 zhong1	1
+眼仔	ngang3 zai3	1
+眼光	ngang3 goong1	1
+眼影	ngang3 iang3	1
+眼球	ngang3 qiu2	1
+眼界	ngang3 gai5	1
+眼皮	ngang3 pi2	1
+眼看	ngang3 kang5	1
+眼神	ngang3 sheng2	1
+眼科	ngang3 ko1	1
+眼紅	ngang3 fong2	1
+眼罩	ngang3 zoo5	1
+眼裏	ngang3 di1	1
+眼見	ngang3 jing5	1
+眼角	ngang3 go2	1
+着數	cho1 su5	1
+着重	cho1 chong1	1
+睡房	shue6 foong2	1
+睡眠	shue6 meng2	1
+睡覺	shue6 cho2	1
+督察	du2 ca2	1
+矛頭	mioo2 teu2	1
+知名	zhii1 miang2	1
+知己	zhii1 ji3	1
+知悉	zhii1 si2	1
+知情	zhii1 ceng2	1
+知覺	zhii1 go2	1
+矩陣	ji3 cheng6	1
+短信	dung3 seng5	1
+短暫	dung3 cang6	1
+短期	dung3 qi2	1
+短炒	dung3 coo3	1
+短片	dung3 ping5	1
+短短	dung3 dung3	1
+短線	dung3 sing5	1
+短缺	dung3 qe2	1
+短途	dung3 tu2	1
+石屎	sha6 shii3	1
+砂糖	sa1 toong2	1
+研發	ning3 fai2	1
+破產	po5 cang3	1
+破解	po5 gai3	1
+硬件	ngang6 qing6	1
+硬係	ngang6 he6	1
+硬核	ngang6 fe6	1
+硬淨	ngang6 ceng6	1
+硬盤	ngang6 pang2	1
+硬碟	ngang6 te6	1
+硬食	ngang6 shii6	1
+碌卡	lu1 ka2	1
+碧咸	bi2 hang2	1
+碰上	pong6 shoong6	1
+確係	ko2 he6	1
+確保	ko2 boo3	1
+確實	ko2 shii6	1
+確立	ko2 li6	1
+確診	ko2 zheng3	1
+碼頭	ma1 teu2	1
+磚頭	zhung1 teu2	1
+磨合	mo2 ho6	1
+磨擦	mo2 cai2	1
+磨練	mo2 ling6	1
+礦工	koong3 gong1	1
+示愛	shii5 ue5	1
+社交	sha1 goo1	1
+社團	sha1 tung2	1
+社工	sha1 gong1	1
+社福	sha1 fu2	1
+社羣	sha1 cheng2	1
+社運	sha1 ieng6	1
+社長	sha1 zhoong3	1
+祈求	qi2 qiu2	1
+祈福	qi2 fu2	1
+祕密	bi5 me6	1
+祖先	zu3 sing1	1
+祖國	zu3 gue2	1
+祖母	zu3 mu3	1
+祝福	zhu2 fu2	1
+神器	sheng2 qi5	1
+神奇	sheng2 qi2	1
+神情	sheng2 ceng2	1
+神探	sheng2 tang1	1
+神父	sheng2 fu1	1
+神獸	sheng2 cheu5	1
+神社	sheng2 sha1	1
+神祕	sheng2 bi5	1
+神童	sheng2 tong2	1
+神級	sheng2 ji2	1
+神聖	sheng2 sheng5	1
+神色	sheng2 se2	1
+神話	sheng2 fa6	1
+票價	pioo5 ga5	1
+票房	pioo5 foong2	1
+票據	pioo5 ji5	1
+票數	pioo5 su5	1
+票站	pioo5 zang5	1
+禁令	zheng5 leng6	1
+禁制	zheng5 zhii5	1
+禁區	zheng5 qi1	1
+禁藥	zheng5 io6	1
+福袋	fu2 tue1	1
+福音	fu2 ieng1	1
+禮拜	li3 be5	1
+禮物	li3 ve2	1
+私信	sii1 seng5	1
+私家	sii1 ga1	1
+私樓	sii1 leu2	1
+私煙	sii1 ing1	1
+私營	sii1 iang2	1
+私隱	sii1 ieng3	1
+科大	ko1 tai6	1
+科普	ko1 pu3	1
+科比	ko1 bi3	1
+科目	ko1 mu2	1
+科研	ko1 ning3	1
+秒殺	mioo3 sai2	1
+租住	zu1 chu6	1
+租值	zu1 chii6	1
+租務	zu1 vu6	1
+租客	zu1 ka2	1
+租樓	zu1 leu2	1
+租用	zu1 iong6	1
+租約	zu1 io2	1
+租金	zu1 zheng1	1
+秦國	ceng2 gue2	1
+移位	i2 vi6	1
+稍後	soo1 heu6	1
+稍微	soo1 vi1	1
+稍爲	soo1 ve2	1
+種族	zhong3 cu6	1
+種票	zhong5 pioo5	1
+種種	zhong3 zhong3	1
+種類	zhong3 lue6	1
+稱爲	cheng1 ve2	1
+稱號	cheng1 hoo6	1
+穀歌	gu3 go1	1
+積分	zi2 feng1	1
+穩健	veng3 qing6	1
+穩固	veng3 gu5	1
+穩陣	veng3 cheng6	1
+空位	kong1 vi6	1
+空地	kong1 ti6	1
+空姐	kong1 zia3	1
+空白	kong1 pa6	1
+空缺	kong1 qe2	1
+空置	kong1 zhii5	1
+空虛	kong1 xi1	1
+空軍	kong1 zheng1	1
+空運	kong1 ieng6	1
+空降	kong1 gang5	1
+空難	kong1 nang6	1
+穿梭	chung1 so1	1
+穿着	chung1 cho1	1
+穿越	chung1 ie6	1
+突圍	tu2 vi2	1
+突擊	tu2 ji2	1
+突發	tu2 fai2	1
+突顯	tu2 xing3	1
+窗戶	cong1 fu6	1
+窗臺	cong1 tai2	1
+窩輪	vo1 leng2	1
+立刻	li6 ke2	1
+立時	li6 shii2	1
+立馬	li6 ma1	1
+立體	li6 ti3	1
+章節	zhoong1 ze2	1
+童年	tong2 ning2	1
+童話	tong2 fa6	1
+競技	zheng5 qi6	1
+競爭	zheng5 zeng1	1
+競逐	zheng5 ziu2	1
+競選	zheng5 sing3	1
+笑容	sioo5 iong2	1
+笑聲	sioo5 shang1	1
+第九	ti6 jiu3	1
+第日	ti6 ni2	1
+第時	ti6 shii2	1
+筆者	bi2 zha3	1
+等候	deng3 heu6	1
+等待	deng3 tai6	1
+等我	deng3 ngo3	1
+等級	deng3 ji2	1
+等緊	deng3 zheng3	1
+答主	da2 zhu3	1
+答辯	da2 ping6	1
+答題	da2 ti2	1
+策劃	ca2 fa6	1
+策騎	ca2 qi2	1
+算係	sung5 he6	1
+算法	sung5 fa2	1
+管治	gung3 chii6	1
+管轄	gung3 xia2	1
+管道	gung3 too6	1
+箭頭	zing5 teu2	1
+節奏	ze2 zeu5	1
+節日	ze2 ni2	1
+節省	ze2 seng3	1
+範圍	fang6 vi2	1
+篤灰	du2 hue1	1
+篩選	sai1 sing3	1
+簡介	gang3 gai5	1
+簡化	gang3 fa5	1
+簡歷	gang3 li6	1
+簡稱	gang3 cheng1	1
+簡約	gang3 io2	1
+簽名	cing1 miang2	1
+簽發	cing1 fai2	1
+簽約	cing1 io2	1
+簽署	cing1 shu5	1
+簽訂	cing1 deng1	1
+簽證	cing1 zheng5	1
+籃板	lang2 bang3	1
+籌備	cheu2 pi6	1
+籌款	cheu2 kung3	1
+籌碼	cheu2 ma1	1
+籌錢	cheu2 cing2	1
+籠罩	long2 zoo5	1
+米線	mi3 sing5	1
+米蘭	mi3 lang2	1
+米路	mi3 lu6	1
+粉嶺	feng3 diang1	1
+粉碎	feng3 sue5	1
+粉絲	feng3 sii1	1
+粒子	di2 zii3	1
+粒鐘	di2 zhong1	1
+粗口	cu1 keu3	1
+粗暴	cu1 poo6	1
+粟米	siu2 mi3	1
+粵劇	ie3 xi5	1
+精力	ziang1 di1	1
+精品	ziang1 peng3	1
+精心	ziang1 seng1	1
+精明	ziang1 meng2	1
+精準	ziang1 zheng3	1
+精英	ziang1 ieng1	1
+精華	ziang1 fa2	1
+精通	ziang1 tong1	1
+精選	ziang1 sing3	1
+精靈	ziang1 leng2	1
+糖果	toong2 go3	1
+糖水	toong2 shu3	1
+糞便	beng5 ping6	1
+糟糕	zoo1 goo1	1
+糾正	jiu1 zheng5	1
+糾結	jiu1 je2	1
+約定	io2 teng6	1
+約旦	io2 dang5	1
+約會	io2 fe6	1
+約見	io2 jing5	1
+紅牌	fong2 pe2	1
+紅磡	fong2 koong5	1
+紅腫	fong2 zhong3	1
+紅色	fong2 se2	1
+紅酒	fong2 ziu3	1
+紅館	fong2 gung3	1
+紋身	veng2 sheng1	1
+納入	na6 ne6	1
+納粹	na6 ci5	1
+紐約	neu3 io2	1
+純利	sheng2 li6	1
+純情	sheng2 ceng2	1
+純粹	sheng2 ci5	1
+紙皮	zhii3 pi2	1
+級別	ji2 pe6	1
+級數	ji2 su5	1
+紛爭	feng1 zeng1	1
+紛紛	feng1 feng1	1
+素材	su5 cue2	1
+素質	su5 zhii2	1
+素顏	su5 ngang2	1
+素食	su5 shii6	1
+索償	so2 shoong2	1
+索取	so2 ci3	1
+索尼	so2 ni1	1
+索引	so2 ieng3	1
+細小	se5 sioo3	1
+細看	se5 kang5	1
+細節	se5 ze2	1
+細粒	se5 di2	1
+細胞	se5 boo1	1
+細膩	se5 ni5	1
+細菌	se5 cheng1	1
+細蚊	se5 meng1	1
+細路	se5 lu6	1
+終年	zhong1 ning2	1
+終日	zhong1 ni2	1
+終極	zhong1 qi6	1
+終止	zhong1 zhii3	1
+終生	zhong1 seng1	1
+終結	zhong1 je2	1
+終身	zhong1 sheng1	1
+組別	zu3 pe6	1
+組團	zu3 tung2	1
+組成	zu3 shang2	1
+結尾	je2 me1	1
+結局	je2 qiu6	1
+結晶	je2 zeng1	1
+結業	je2 ne6	1
+結算	je2 sung5	1
+結論	je2 leng6	1
+結識	je2 shii2	1
+絕不	ce6 be2	1
+絕招	ce6 zhoo1	1
+絕望	ce6 mong6	1
+絕殺	ce6 sai2	1
+絕非	ce6 fi1	1
+絕食	ce6 shii6	1
+統戰	tong3 jing5	1
+統治	tong3 chii6	1
+統籌	tong3 cheu2	1
+統統	tong3 tong3	1
+絲帶	sii1 dai5	1
+絲襪	sii1 mai2	1
+綁定	boong3 teng6	1
+經典	zheng1 ding3	1
+經紀	zheng1 ji3	1
+綜上	zong1 shoong1	1
+綜合	zong1 ho6	1
+綜援	zong1 ing3	1
+綜藝	zong1 ni6	1
+綠表	deu6 bioo3	1
+維修	ve2 siu1	1
+維園	ve2 ing2	1
+維基	ve2 ji1	1
+維尼	ve2 ni2	1
+維度	ve2 tu6	1
+維權	ve2 qing2	1
+維港	ve2 goong3	1
+維穩	ve2 veng3	1
+維繫	ve2 he2	1
+維護	ve2 fu2	1
+網友	mioong3 iu3	1
+網址	mioong3 zhii3	1
+網媒	mioong3 mue2	1
+網店	mioong3 ding5	1
+網紅	mioong3 fong2	1
+網課	mioong3 ko5	1
+網路	mioong3 lu6	1
+網頁	mioong3 ie6	1
+緊密	zheng3 me6	1
+緊急	zheng3 ji2	1
+緊接	zheng3 ze2	1
+緊記	zheng3 ji5	1
+緊貼	zheng3 te2	1
+緊身	zheng3 sheng1	1
+線上	sing5 shoong6	1
+線條	sing5 tioo2	1
+線索	sing5 so2	1
+緣份	ing2 feng6	1
+編制	bing1 zhii5	1
+編劇	bing1 xi5	1
+編排	bing1 pe2	1
+編曲	bing1 qiu2	1
+編程	bing1 chang2	1
+緩刑	hung3 sheng2	1
+緩和	hung3 vo2	1
+緩慢	nung1 mang6	1
+縮小	su2 sioo3	1
+縮沙	su2 sa1	1
+縮減	su2 gang3	1
+縮短	su2 dung3	1
+總值	zong3 chii6	1
+總括	zong3 gua2	1
+總數	zong3 su5	1
+總理	zong3 li3	1
+總監	zong3 gang1	1
+總督	zong3 du2	1
+總站	zong3 zang5	1
+總裁	zong3 cue2	1
+總計	zong3 ji5	1
+總辭	zong3 cii2	1
+總部	zong3 pu6	1
+總額	zong3 na2	1
+總體	zong3 ti3	1
+繳交	jioo3 goo1	1
+繳付	jioo3 fu5	1
+繳納	jioo3 na6	1
+繼承	ji5 sheng2	1
+續約	su6 io2	1
+續航	su6 hoong2	1
+續集	su6 zi2	1
+缺口	qe2 keu3	1
+缺少	qe2 shoo3	1
+缺席	qe2 si6	1
+缺氧	qe2 ioong3	1
+缺點	qe2 ding3	1
+罔顧	mioong3 gu5	1
+罪名	cue6 miang2	1
+罪惡	cue6 o2	1
+罪成	cue6 shang2	1
+罪犯	cue6 fang6	1
+罪行	cue6 hang2	1
+置業	zhii5 ne6	1
+置身	zhii5 sheng1	1
+罰球	fai6 qiu2	1
+署理	shu5 li3	1
+署長	shu5 zhoong3	1
+罵戰	ma5 jing5	1
+罷免	ba3 ming3	1
+罷工	ba3 gong1	1
+罷課	ba3 ko5	1
+罷買	ba3 me1	1
+羅拔	lo2 ba2	1
+羅湖	lo2 fu2	1
+羅致	lo2 zhii5	1
+羅馬	lo2 ma1	1
+美化	me3 fa5	1
+美味	me3 vi6	1
+美團	me3 tung2	1
+美女	me3 ni3	1
+美學	me3 ho6	1
+美容	me3 iong2	1
+美感	me3 gang3	1
+美斯	me3 sii1	1
+美景	me3 zheng3	1
+美洲	me3 zheu1	1
+美觀	me3 gung1	1
+美金	me3 zheng1	1
+美食	me3 shii6	1
+羞恥	siu1 chii3	1
+羞辱	siu1 iu2	1
+羣裏	cheng2 di1	1
+羣體	cheng2 ti3	1
+義士	ni6 sii6	1
+義氣	ni6 qi5	1
+習俗	si2 su6	1
+翻唱	fang1 choong5	1
+翻版	fang1 bang3	1
+翻生	fang1 seng1	1
+翻轉	fang1 zhung5	1
+老千	loo3 cing1	1
+老味	loo3 vi6	1
+老套	loo3 too5	1
+老屈	loo3 qi2	1
+老板	loo3 bang3	1
+老死	loo3 si3	1
+老母	loo3 mu3	1
+老翁	loo3 vong1	1
+老麥	loo3 ma6	1
+考上	koo3 shoong1	1
+考前	koo3 cing2	1
+考古	koo3 gu3	1
+考場	koo3 choong2	1
+考官	koo3 gung1	1
+考核	koo3 fe6	1
+考牌	koo3 pe2	1
+考生	koo3 seng1	1
+考評	koo3 peng2	1
+考證	koo3 zheng5	1
+考驗	koo3 ning6	1
+耐力	nai6 di1	1
+耐性	nai6 siang5	1
+耐用	nai6 iong6	1
+耳仔	ni3 zai3	1
+耳機	ni3 ji1	1
+耳筒	ni3 tong2	1
+聊聊	lioo2 lioo2	1
+聖戰	sheng5 jing5	1
+聖母	sheng5 mu3	1
+聖火	sheng5 fo3	1
+聖經	sheng5 zheng1	1
+聘用	peng5 iong6	1
+聘請	peng5 ciang3	1
+聚焦	zi5 zioo1	1
+聚集	zi5 zi2	1
+聯合	ling2 ho6	1
+聯同	ling2 tong2	1
+聯名	ling2 miang2	1
+聯席	ling2 si6	1
+聯想	ling2 sioong3	1
+聯手	ling2 sheu3	1
+聯會	ling2 fe6	1
+聯盟	ling2 meng2	1
+聯網	ling2 mioong3	1
+聯繫	ling2 he2	1
+聯署	ling2 shu5	1
+聯軍	ling2 zheng1	1
+聯邦	ling2 bang1	1
+聲帶	shang1 dai5	1
+聲援	sheng1 ing3	1
+聲線	shang1 sing5	1
+聲言	sheng1 ing2	1
+聲討	sheng1 too3	1
+聲響	sheng1 xioong3	1
+職位	zhii2 vi6	1
+職務	zhii2 vu6	1
+職場	zhii2 choong2	1
+職責	zhii2 ze2	1
+聽取	teng1 ci3	1
+聽晚	teng1 uang3	1
+聽朝	teng1 zhoo1	1
+聽歌	teng1 go1	1
+聽衆	teng1 zhong5	1
+聽見	teng1 jing5	1
+聽說	teng1 sho2	1
+聽講	teng1 goong3	1
+肉眼	niu2 ngang3	1
+肉緊	niu2 zheng3	1
+肉質	niu2 zhii2	1
+肉酸	niu2 sung1	1
+肉體	niu2 ti3	1
+肖像	sioo5 sioong5	1
+肚子	du3 zii3	1
+肚痛	du3 tong5	1
+肚腩	du3 nang2	1
+肚餓	du3 ngo6	1
+肛交	goong1 goo1	1
+肛門	goong1 meng2	1
+股息	gu3 si2	1
+股本	gu3 beng3	1
+股東	gu3 dong1	1
+股權	gu3 qing2	1
+股民	gu3 meng2	1
+股災	gu3 zai1	1
+肢體	zhii1 ti3	1
+肥仔	pe2 zai3	1
+肥妹	pe2 mue5	1
+肥婆	pe2 po2	1
+肥料	pe2 lioo6	1
+肥胖	pe2 pang5	1
+肩膀	jing1 boong3	1
+胃口	vi6 keu3	1
+背包	be5 boo1	1
+背叛	be5 pung5	1
+背囊	be5 noong1	1
+背影	be5 iang3	1
+背後	be5 heu6	1
+背景	be5 zheng3	1
+背誦	bue5 song5	1
+背負	be5 fu5	1
+背面	be5 ming6	1
+胎兒	tue1 lu2	1
+胡亂	fu2 lung6	1
+胸口	shong1 keu3	1
+胸圍	shong1 vi2	1
+能源	neng2 ing2	1
+能量	neng2 lioong6	1
+脫離	tue2 li2	1
+腐爛	fu6 lang6	1
+腦子	noo3 zii3	1
+腦殘	noo3 cang2	1
+腦海	noo3 hue3	1
+腦袋	noo3 tue1	1
+腫瘤	zhong3 liu2	1
+腳本	jio2 beng3	1
+腳軟	jio2 ing1	1
+膝蓋	ci2 gue5	1
+膠袋	goo1 tue1	1
+臨場	deng2 choong2	1
+臨尾	deng2 me1	1
+臨牀	deng2 soong2	1
+臨近	deng2 keng1	1
+自主	cii6 zhu3	1
+自保	cii6 boo3	1
+自信	cii6 seng5	1
+自修	cii6 siu1	1
+自備	cii6 pi6	1
+自傳	cii6 chung6	1
+自助	cii6 cu6	1
+自卑	cii6 bi1	1
+自問	cii6 meng5	1
+自嘲	cii6 choo1	1
+自大	cii6 tai6	1
+自如	cii6 i2	1
+自學	cii6 ho6	1
+自尊	cii6 zeng1	1
+自強	cii6 qioong2	1
+自律	cii6 li6	1
+自我	cii6 ngo3	1
+自拍	cii6 po2	1
+自救	cii6 jiu5	1
+自此	cii6 cii3	1
+自殘	cii6 cang2	1
+自決	cii6 je2	1
+自治	cii6 chii6	1
+自焚	cii6 feng2	1
+自爆	cii6 boo5	1
+自用	cii6 iong6	1
+自發	cii6 fai2	1
+自私	cii6 sii1	1
+自稱	cii6 cheng1	1
+自考	cii6 koo3	1
+自行	cii6 heng2	1
+自覺	cii6 go2	1
+自豪	cii6 hoo2	1
+自責	cii6 ze2	1
+自費	cii6 fe5	1
+自身	cii6 sheng1	1
+自選	cii6 sing3	1
+自閉	cii6 bi5	1
+自願	cii6 ing6	1
+臭味	cheu5 vi6	1
+臭雞	cheu5 je1	1
+至上	zhii5 shoong6	1
+至尊	zhii5 zeng1	1
+致力	zhii5 di1	1
+致命	zhii5 miang6	1
+致富	zhii5 fu5	1
+致敬	zhii5 zheng5	1
+致死	zhii5 si3	1
+致癌	zhii5 ngang2	1
+致辭	zhii5 cii2	1
+致電	zhii5 ding5	1
+臺中	tai2 zhong1	1
+臺前	tai2 cing2	1
+臺北	tai2 be2	1
+臺南	tai2 nang2	1
+臺妹	tai2 mue5	1
+臺山	tai2 sang1	1
+臺獨	tai2 tu6	1
+臺詞	tai2 cii2	1
+舅父	qiu1 fu1	1
+興奮	sheng1 fing5	1
+興建	sheng1 jing5	1
+興起	sheng1 xi3	1
+舉動	ji3 tong6	1
+舉報	ji3 boo5	1
+舉手	ji3 sheu3	1
+舉起	ji3 xi3	1
+舉辦	ji3 pang6	1
+舊式	qiu6 shii2	1
+舊愛	qiu6 ue5	1
+舊時	qiu6 shii2	1
+舊款	qiu6 kung3	1
+舊生	qiu6 seng1	1
+舒緩	shu1 nung1	1
+舞臺	vu3 tai2	1
+航天	hoong2 ting1	1
+航拍	hoong2 po2	1
+航機	hoong2 ji1	1
+航班	hoong2 bang1	1
+航空	hoong2 kong1	1
+航線	hoong2 sing5	1
+船員	shung2 ing2	1
+船長	shung2 zhoong3	1
+良好	lioong2 hoo3	1
+良機	lioong2 ji1	1
+良知	lioong2 zhii1	1
+艱難	jing1 nang2	1
+色情	se2 ceng2	1
+色調	se2 tioo6	1
+色魔	se2 mo2	1
+芒果	moong2 go3	1
+芝士	zhii1 sii6	1
+芝麻	zhii1 ma2	1
+芬蘭	feng1 lang2	1
+花旗	fa1 qi2	1
+花絮	fa1 si5	1
+花膠	fa1 goo1	1
+花臣	fa1 cheng2	1
+若干	io6 gung1	1
+若果	io6 go3	1
+若然	io6 ing2	1
+若非	io6 fi1	1
+苦惱	ku3 noo3	1
+苦笑	ku3 sioo5	1
+苦練	ku3 ling6	1
+苦難	ku3 nang6	1
+英中	ieng1 zhong1	1
+英倫	ieng1 leng2	1
+英勇	ieng1 iong3	1
+茄汁	qio2 zhii2	1
+茶葉	ca2 ie5	1
+茶記	ca2 ji5	1
+草地	coo3 ti6	1
+荷蘭	ho2 lang2	1
+莫非	mo6 fi1	1
+菜單	cue5 dang1	1
+華南	fa2 nang2	1
+華府	fa2 fu3	1
+華文	fa2 veng2	1
+華爲	fa2 ve2	1
+華麗	fa2 li6	1
+菲傭	fi1 iong6	1
+菲林	fi1 leng2	1
+萬元	vang6 ing2	1
+萬分	vang6 feng1	1
+萬千	vang6 cing1	1
+萬歲	vang6 se5	1
+落入	lo6 ne6	1
+落力	lo6 di1	1
+落區	lo6 qi1	1
+落場	lo6 choong2	1
+落手	lo6 sheu3	1
+落敗	lo6 pai6	1
+落樓	lo6 leu2	1
+落機	lo6 ji1	1
+落空	lo6 kong1	1
+落網	lo6 mioong3	1
+落臺	lo6 tai2	1
+落街	lo6 je1	1
+落袋	lo6 tue1	1
+落選	lo6 sing3	1
+落閘	lo6 za2	1
+落馬	lo6 ma1	1
+葵芳	kui2 foong1	1
+葵青	kui2 ceng1	1
+蒙古	mong2 gu3	1
+蒲頭	pu2 teu2	1
+蒸氣	zheng1 qi5	1
+蒸發	zheng1 fai2	1
+蓄意	qiu2 i5	1
+蔬菜	su1 cue5	1
+薄弱	po6 nio6	1
+薪金	seng1 zheng1	1
+薯仔	shu2 zai3	1
+薯條	shu2 tioo2	1
+藉助	zia5 cu6	1
+藉口	zia5 keu3	1
+藉此	zia5 cii3	1
+藍天	lang2 ting1	1
+藍牙	lang2 nga2	1
+藍田	lang2 ting2	1
+藍籌	lang2 cheu2	1
+藍絲	lang2 sii1	1
+藍色	lang2 se2	1
+藍芽	lang2 nga2	1
+藏有	coong2 iu1	1
+藝員	ni6 ing2	1
+藥廠	io6 choong3	1
+藥房	io6 foong2	1
+藥物	io6 ve2	1
+蘇州	su1 zheu1	1
+蘇聯	su1 ling2	1
+虐兒	nio6 lu2	1
+虐打	nio6 da3	1
+處事	chu5 she6	1
+處境	chu5 jiang5	1
+處女	chu5 ni3	1
+處所	chu5 su3	1
+處方	chu5 foong1	1
+處男	chu5 nang2	1
+處置	chu5 zhii5	1
+處長	chu5 zhoong3	1
+虛報	xi1 boo5	1
+虛弱	xi1 nio6	1
+虛榮	xi1 iong2	1
+號稱	hoo6 cheng1	1
+蛇王	sha2 voong2	1
+蛋白	tang6 pa3	1
+蜜糖	mi6 toong2	1
+蜜蜂	mi6 fong1	1
+融入	iong2 ne6	1
+融合	iong2 ho6	1
+螢光	iang1 goong1	1
+螢幕	iang1 mu5	1
+蟹貨	hai3 fo5	1
+衆多	zhong5 do1	1
+衆籌	zhong5 cheu2	1
+行使	heng2 sii3	1
+行內	hoong2 ne5	1
+行埋	heng2 me2	1
+行家	hoong2 ga1	1
+行星	heng2 seng1	1
+行業	hoong2 ne6	1
+行貨	hoong2 fo5	1
+行蹤	heng2 zong1	1
+行車	heng2 cha1	1
+行頭	hoong2 teu2	1
+行駛	heng2 sii3	1
+衍生	ing1 seng1	1
+術後	shu6 heu6	1
+街坊	je1 foong1	1
+街場	je1 choong2	1
+街外	je1 ngue6	1
+街市	je1 shii5	1
+街站	je1 zang5	1
+街邊	je1 bing1	1
+街頭	je1 teu2	1
+衛星	ve5 seng1	1
+衝刺	chong1 cii5	1
+衝動	chong1 tong6	1
+衝擊	chong1 ji2	1
+衝破	chong1 po5	1
+衡量	heng2 lioong6	1
+衣服	i1 fu6	1
+衣物	i1 ve2	1
+表妹	bioo3 mue5	1
+表弟	bioo3 ti6	1
+表態	bioo3 tai5	1
+表明	bioo3 meng2	1
+表格	bioo3 ga2	1
+表白	bioo3 pa6	1
+衰竭	sue1 qe6	1
+衰退	sue1 tue5	1
+袋鼠	tue6 shu3	1
+被困	pi6 kueng5	1
+被殺	pi6 sai2	1
+被迫	pi6 pe2	1
+被逼	pi6 bi2	1
+裁員	cue2 ing2	1
+裁定	cue2 teng6	1
+裁決	cue2 je2	1
+裏面	li3 ming6	1
+裙底	cheng2 de3	1
+補上	bu3 shoong6	1
+補償	bu3 shoong2	1
+補充	bu3 chong1	1
+補救	bu3 jiu5	1
+補時	bu3 shii2	1
+補水	bu3 shu3	1
+補習	bu3 si2	1
+補貼	bu3 te2	1
+補選	bu3 sing3	1
+裝甲	zoong1 ga2	1
+裝置	zoong1 zhii5	1
+裝逼	zoong1 bi1	1
+西九	si1 jiu3	1
+西亞	si1 a5	1
+西南	si1 nang2	1
+西式	si1 shii2	1
+西方	si1 foong1	1
+西灣	si1 vang1	1
+西環	si1 fang2	1
+西貢	si1 gong5	1
+西部	si1 pu6	1
+西鐵	si1 te2	1
+西面	si1 ming6	1
+要我	ioo5 ngo3	1
+覆核	fu2 fe6	1
+覆診	fu2 zheng3	1
+見報	jing5 boo5	1
+見工	jing5 gong1	1
+見狀	jing5 coong6	1
+見紅	jing5 fong2	1
+見解	jing5 gai3	1
+見證	jing5 zheng5	1
+規格	gue1 ga2	1
+規模	gue1 mu2	1
+規管	gue1 gung3	1
+規範	gue1 fang6	1
+視乎	shii5 fu1	1
+視力	shii5 di1	1
+視察	shii5 ca2	1
+視爲	shii5 ve2	1
+視聽	shii5 teng1	1
+親中	ceng1 zhong1	1
+親切	ceng1 ce2	1
+親口	ceng1 keu3	1
+親子	ceng1 zii3	1
+親情	ceng1 ceng2	1
+親手	ceng1 sheu3	1
+親民	ceng1 meng2	1
+親熱	ceng1 ne6	1
+親王	ceng1 voong2	1
+親眼	ceng1 ngang3	1
+覺悟	go2 vu6	1
+觀光	gung1 goong1	1
+觀塘	gung1 toong2	1
+觀察	gung1 ca2	1
+觀念	gung1 ning6	1
+觀感	gung1 gang3	1
+觀望	gung1 mong6	1
+觀測	gung1 ce2	1
+觀看	gung1 kang5	1
+觀賞	gung1 shoong3	1
+角力	go2 di1	1
+角球	go2 qiu2	1
+角逐	go2 ziu2	1
+解僱	gai3 gu5	1
+解凍	gai3 dong5	1
+解圍	gai3 vi2	1
+解封	gai3 fong1	1
+解析	gai3 si2	1
+解禁	gai3 zheng5	1
+解約	gai3 io2	1
+解說	gai3 sho2	1
+解讀	gai3 tu6	1
+解鎖	gai3 so3	1
+解開	gai3 kue1	1
+解除	gai3 chu2	1
+解體	gai3 ti3	1
+觸動	chu2 tong6	1
+觸及	chu2 qi6	1
+觸犯	chu2 fang6	1
+觸發	chu2 fai2	1
+觸碰	chu2 pong6	1
+觸覺	chu2 go2	1
+言行	ing2 heng2	1
+訂單	deng1 dang1	1
+訂立	deng1 li6	1
+計時	ji5 shii2	1
+計畫	je5 fa6	1
+計落	ji5 lo6	1
+討好	too3 hoo3	1
+記住	ji5 chu6	1
+記招	ji5 zhoo1	1
+記起	ji5 xi3	1
+記載	ji5 zai5	1
+記錯	ji5 co5	1
+訪客	foong3 ka2	1
+設備	she2 pi6	1
+設定	she2 teng6	1
+設立	she2 li6	1
+設置	she2 zhii5	1
+許願	xi3 ing6	1
+訴求	su5 qiu2	1
+訴訟	su5 song1	1
+診所	zheng3 su3	1
+診斷	zheng3 tung1	1
+評估	peng2 gu3	1
+評價	peng2 ga5	1
+評分	peng2 feng1	1
+評判	peng2 pung5	1
+評審	peng2 sheng3	1
+評測	peng2 ce2	1
+評級	peng2 ji2	1
+評論	peng2 leng6	1
+詛咒	zu3 zheu5	1
+詞匯	cii2 fe6	1
+詞語	cii2 i3	1
+試問	shii5 meng5	1
+試圖	shii5 tu2	1
+試場	shii5 choong2	1
+試點	shii5 ding3	1
+話之	fa6 zhii1	1
+話我	fa6 ngo3	1
+話明	fa6 meng2	1
+話說	fa6 sho2	1
+話題	fa6 ti2	1
+話齋	fa6 zai1	1
+該會	gue1 fe6	1
+該有	gue1 iu1	1
+詳情	sioong2 ceng2	1
+詳盡	sioong2 ceng6	1
+誇大	kua1 tai6	1
+誕生	dang5 seng1	1
+誘因	iu5 ieng1	1
+誠信	cheng2 seng5	1
+誠意	cheng2 i5	1
+誤區	vu6 eu3	1
+誤導	vu6 too6	1
+誤殺	vu6 sai2	1
+誤解	vu6 gai3	1
+說服	sho2 fu6	1
+課室	ko5 shii2	1
+課本	ko5 beng3	1
+課程	ko5 chang2	1
+課金	ko5 zheng1	1
+課題	ko5 ti2	1
+調味	tioo2 vi6	1
+調校	tioo2 goo5	1
+調理	tioo2 li3	1
+調用	dioo5 iong6	1
+調節	tioo2 ze2	1
+調配	tioo6 pe5	1
+談判	tang2 pung5	1
+談及	tang2 qi6	1
+談話	tang2 fa6	1
+談談	tang2 tang2	1
+談論	tang2 leng6	1
+請問	ciang3 meng5	1
+請求	ciang3 qiu2	1
+請辭	ciang3 cii2	1
+請願	ciang3 ing6	1
+論壇	leng6 tang2	1
+論證	leng6 zheng5	1
+論點	leng6 ding3	1
+諸多	zhu1 do1	1
+諸葛	zhu1 gue2	1
+謀殺	meu2 sai2	1
+謊言	foong3 ing2	1
+講你	goong3 ni3	1
+講出	goong3 che2	1
+講句	goong3 ji5	1
+講完	goong3 vung2	1
+講師	goong3 sii1	1
+講數	goong3 su5	1
+講明	goong3 meng2	1
+講求	goong3 qiu2	1
+講法	goong3 fa2	1
+講波	goong3 bo1	1
+講真	goong3 zheng1	1
+講笑	goong3 sioo5	1
+講緊	goong3 zheng3	1
+講聲	goong3 shang1	1
+講解	goong3 gai3	1
+講過	goong3 go5	1
+謝邀	sia6 loo1	1
+證件	zheng5 qing6	1
+證供	zheng5 jiong5	1
+證物	zheng5 ve2	1
+識玩	shii2 vang2	1
+警力	zheng3 di1	1
+警務	zheng3 vu6	1
+警區	zheng3 qi1	1
+警司	zheng3 sii1	1
+警告	zheng3 goo5	1
+警局	zheng3 qiu6	1
+警戒	zheng3 gai5	1
+警棍	zheng3 gueng5	1
+警犬	zheng3 qing3	1
+警署	zheng3 shu5	1
+警覺	zheng3 go2	1
+警鐘	zheng3 zhong1	1
+警長	zheng3 zhoong3	1
+議事	ni6 she6	1
+議席	ni6 si6	1
+議程	ni6 chang2	1
+議長	ni6 zhoong3	1
+議院	ni6 ing6	1
+議題	ni6 ti2	1
+譴責	qing3 ze2	1
+護照	fu2 zhoo5	1
+護理	fu2 li3	1
+護航	fu2 hoong2	1
+護送	fu2 song5	1
+變形	bing5 sheng2	1
+變性	bing5 siang5	1
+變態	bing5 tai5	1
+變更	bing5 gang1	1
+變現	bing5 xing6	1
+變相	bing5 sioong5	1
+變種	bing5 zhong3	1
+變身	bing5 sheng1	1
+變量	bing5 lioong6	1
+變陣	bing5 cheng6	1
+讓步	nioong6 pu6	1
+谷底	gu2 de3	1
+谷歌	gu2 go1	1
+豐滿	fong1 mang3	1
+豐田	fong1 ting2	1
+豬仔	zhu1 zai3	1
+豬扒	zhu1 pa1	1
+負債	fu5 zai5	1
+負皮	fu5 pi2	1
+負荷	fu5 ho2	1
+負評	fu5 peng2	1
+負面	fu5 ming6	1
+財仔	cue2 zai3	1
+財力	cue2 di1	1
+財務	cue2 vu6	1
+財團	cue2 tung2	1
+財富	cue2 fu5	1
+財物	cue2 ve2	1
+財產	cue2 cang3	1
+財經	cue2 zheng1	1
+財運	cue2 ieng6	1
+貧困	peng2 kueng5	1
+貧富	peng2 fu5	1
+貧窮	peng2 chong2	1
+貨倉	fo5 coong1	1
+貨品	fo5 peng3	1
+貨尾	fo5 me1	1
+貨櫃	fo5 qi6	1
+貨物	fo5 ve2	1
+貨運	fo5 ieng6	1
+販毒	fang5 tu6	1
+販賣	fang5 me6	1
+貪官	tang1 gung1	1
+貪玩	tang1 vang2	1
+貪錢	tang1 cing2	1
+貫徹	gung5 cha1	1
+貴州	ji5 zheu1	1
+貴族	ji5 cu6	1
+貴爲	ji5 ve2	1
+貴賓	ji5 beng1	1
+貶值	bing3 chii6	1
+買入	me1 ne6	1
+買大	me1 tai6	1
+買家	me1 ga1	1
+買手	me1 sheu3	1
+買樓	me1 leu2	1
+買水	me1 shu3	1
+買起	me1 xi3	1
+貼上	te2 shoong6	1
+貼出	te2 che2	1
+貼切	te2 ce2	1
+貼地	te2 ti6	1
+貼士	te2 sii6	1
+貼心	te2 seng1	1
+貼紙	te2 zhii3	1
+貼身	te2 sheng1	1
+貼近	te2 keng1	1
+貼錢	te2 cing2	1
+貿易	meu6 i6	1
+貿然	meu6 ing2	1
+賀歲	ho6 se5	1
+資助	zii1 cu6	1
+資歷	zii1 li6	1
+資深	zii1 sheng1	1
+賓客	beng1 ka2	1
+賞識	shoong3 shii2	1
+賠錢	pue2 cing2	1
+賣家	me6 ga1	1
+賣淫	me6 ieng2	1
+賣點	me6 ding3	1
+賤賣	cing6 me6	1
+質問	zhii2 meng5	1
+質感	zhii2 gang3	1
+賬戶	zhoong5 fu6	1
+賬面	zhoong5 ming6	1
+賭仔	du3 zai3	1
+賭博	du3 bo2	1
+賭場	du3 choong2	1
+賭徒	du3 tu2	1
+賭波	du3 bo1	1
+賭王	du3 voong2	1
+賭錢	du3 cing2	1
+賭馬	du3 ma1	1
+賺取	cang6 ci3	1
+購入	geu5 ne6	1
+購票	geu5 pioo5	1
+賽制	sai5 zhii5	1
+賽場	sai5 choong2	1
+賽季	sai5 ji5	1
+賽會	sai5 fe6	1
+賽程	sai5 chang2	1
+賽車	sai5 cha1	1
+賽道	sai5 too6	1
+賽馬	sai5 ma1	1
+贊同	zang5 tong2	1
+贊成	zang5 shang2	1
+贏到	iang2 doo5	1
+贏面	iang2 ming6	1
+赤字	cha2 cii6	1
+赤柱	cha2 chu1	1
+走位	zeu3 vi6	1
+走佬	zeu3 loo3	1
+走光	zeu3 goong1	1
+走勢	zeu3 shii5	1
+走向	zeu3 xioong5	1
+走數	zeu3 su5	1
+走樣	zeu3 ioong3	1
+走狗	zeu3 geu3	1
+走私	zeu3 sii1	1
+走開	zeu3 kue1	1
+走音	zeu3 ieng1	1
+起伏	xi3 fu6	1
+起初	xi3 cu1	1
+起哄	xi3 fong6	1
+起因	xi3 ieng1	1
+起手	xi3 sheu3	1
+起樓	xi3 leu2	1
+起步	xi3 pu6	1
+起源	xi3 ing2	1
+起用	xi3 iong6	1
+起義	xi3 ni6	1
+起色	xi3 se2	1
+起薪	xi3 seng1	1
+起見	xi3 jing5	1
+起訴	xi3 su5	1
+起跑	xi3 poo3	1
+起身	xi3 sheng1	1
+起飛	xi3 fi1	1
+起點	xi3 ding3	1
+趁機	cheng5 ji1	1
+超人	choo1 neng2	1
+超值	choo1 chii6	1
+超出	choo1 che2	1
+超時	choo1 shii2	1
+超標	choo1 bioo1	1
+超班	choo1 bang1	1
+超越	choo1 ie6	1
+超速	choo1 su2	1
+超額	choo1 na2	1
+越位	ie6 vi6	1
+越南	ie6 nang2	1
+越戰	ie6 jing5	1
+趕上	gang3 shoong6	1
+趕住	gang3 chu6	1
+趕客	gang3 ka2	1
+趕緊	gang3 zheng3	1
+趕走	gang3 zeu3	1
+趣味	ci5 vi6	1
+趨勢	qi1 shii5	1
+足以	zu2 i3	1
+足本	zu2 beng3	1
+足總	zu2 zong3	1
+跌幅	de2 fu2	1
+跑車	poo3 cha1	1
+跑道	poo3 too6	1
+跟手	geng1 sheu3	1
+跟機	geng1 ji1	1
+跟足	geng1 zu2	1
+跟蹤	geng1 zong1	1
+跟車	geng1 cha1	1
+跟進	geng1 zeng5	1
+跟隨	geng1 sue2	1
+跟風	geng1 fong1	1
+跪低	kui6 de1	1
+跪地	kui6 ti6	1
+路牌	lu6 pe2	1
+路程	lu6 chang2	1
+路線	lu6 sing5	1
+路過	lu6 go5	1
+路障	lu6 zhoong5	1
+路面	lu6 ming6	1
+跳樓	tioo5 leu2	1
+跳水	tioo5 shu3	1
+跳海	tioo5 hue3	1
+跳船	tioo5 shung2	1
+踏入	ta6 ne6	1
+踏足	ta6 zu2	1
+踐踏	zioong2 ta6	1
+踢波	te2 bo1	1
+蹤影	zong1 iang3	1
+身世	sheng1 shii5	1
+身亡	sheng1 moong2	1
+身價	sheng1 ga5	1
+身兼	sheng1 jing1	1
+身家	sheng1 ga1	1
+身形	sheng1 sheng2	1
+身影	sheng1 iang3	1
+身後	sheng1 heu6	1
+身心	sheng1 seng1	1
+身手	sheng1 sheu3	1
+身旁	sheng1 poong2	1
+身爲	sheng1 ve2	1
+身處	sheng1 chu5	1
+車主	cha1 zhu3	1
+車仔	cha1 zai3	1
+車位	cha1 vi6	1
+車公	cha1 gong1	1
+車型	cha1 sheng2	1
+車尾	cha1 me1	1
+車廠	cha1 choong3	1
+車房	cha1 foong2	1
+車手	cha1 sheu3	1
+車票	cha1 pioo5	1
+車程	cha1 chang2	1
+車行	cha1 hoong2	1
+車身	cha1 sheng1	1
+車輪	cha1 leng2	1
+車速	cha1 su2	1
+車長	cha1 zhoong3	1
+車門	cha1 meng2	1
+車隊	cha1 due5	1
+車頂	cha1 deng3	1
+軍事	zheng1 she6	1
+軍力	zheng1 di1	1
+軍團	zheng1 tung2	1
+軍官	zheng1 gung1	1
+軍師	zheng1 sii1	1
+軍心	zheng1 seng1	1
+軍機	zheng1 ji1	1
+軍火	zheng1 fo3	1
+軍營	zheng1 iang2	1
+軍用	zheng1 iong6	1
+軍裝	zheng1 zoong1	1
+軍警	zheng1 zheng3	1
+軍隊	zheng1 due5	1
+軟化	ing1 fa5	1
+軟弱	ing1 nio6	1
+軟禁	ing1 zheng5	1
+較大	goo5 tai6	1
+較爲	goo5 ve2	1
+較高	goo5 goo1	1
+載客	zai5 ka2	1
+輕判	qiang1 pung5	1
+輕度	qiang1 tu6	1
+輕微	qiang1 vi1	1
+輕生	qiang1 seng1	1
+輕視	qiang1 shii5	1
+輕鐵	qiang1 te2	1
+輝煌	fi1 voong2	1
+輪住	leng2 chu6	1
+輪候	leng2 heu6	1
+輪廓	leng2 go2	1
+輪換	leng2 vung6	1
+輪胎	leng2 tue1	1
+輸入	shu1 ne6	1
+輸蝕	shu1 she6	1
+輸送	shu1 song5	1
+轄下	xia2 ha6	1
+轉乘	zhung3 cheng5	1
+轉交	zhung3 goo1	1
+轉介	zhung3 gai5	1
+轉動	zhung5 tong6	1
+轉化	zhung3 fa5	1
+轉向	zhung3 xioong5	1
+轉型	zhung3 sheng2	1
+轉工	zhung5 gong1	1
+轉左	zhung5 zo3	1
+轉戰	zhung5 jing5	1
+轉投	zhung3 teu2	1
+轉換	zhung3 vung6	1
+轉播	zhung3 bo1	1
+轉數	zhung5 su5	1
+轉機	zhung3 ji1	1
+轉發	zhung3 fai2	1
+轉眼	zhung3 ngang3	1
+轉職	zhung5 zhii2	1
+轉臺	zhung5 tai2	1
+轉讓	zhung3 nioong6	1
+轉車	zhung5 cha1	1
+轉載	zhung3 zai5	1
+轉頭	zhung5 teu2	1
+轟動	hong1 tong6	1
+轟炸	hong1 za5	1
+辦理	pang6 li3	1
+辨識	ping6 shii2	1
+辭去	cii2 he5	1
+辯方	ping6 foong1	1
+辯稱	ping6 cheng1	1
+辯解	ping6 gai3	1
+辯論	ping6 leng6	1
+辯護	ping6 fu2	1
+辱罵	iu2 ma5	1
+農地	nong2 ti6	1
+農場	nong2 choong2	1
+農夫	nong2 fu1	1
+迎合	niang2 ho6	1
+迎戰	niang2 jing5	1
+近乎	keng1 fu1	1
+近代	keng1 tue6	1
+近來	keng1 lai2	1
+近排	keng1 pe2	1
+近況	keng1 kuang5	1
+返港	fang3 goong3	1
+迫使	pe2 sii3	1
+迫害	pe2 hue6	1
+迷你	mi2 ni3	1
+迷宮	mi2 gong1	1
+迷惘	mi2 voong3	1
+迷戀	mi2 ling2	1
+迷茫	mi2 moong2	1
+追上	zhue1 shoong6	1
+追問	zhue1 meng5	1
+追夢	zhue1 mong6	1
+追尋	zhue1 ceng2	1
+追平	zhue1 peng2	1
+追捕	zhue1 pu3	1
+追捧	zhue1 bong3	1
+追擊	zhue1 ji2	1
+追數	zhue1 su5	1
+追星	zhue1 seng1	1
+追查	zhue1 ca2	1
+追殺	zhue1 sai2	1
+追求	zhue1 qiu2	1
+追討	zhue1 too3	1
+追趕	zhue1 gang3	1
+追蹤	zhue1 zong1	1
+追隨	zhue1 sue2	1
+退出	tue5 che2	1
+退化	tue5 fa5	1
+退學	tue5 ho6	1
+退役	tue5 vi2	1
+退後	tue5 heu6	1
+退款	tue5 kung3	1
+退步	tue5 pu6	1
+送貨	song5 fo5	1
+送院	song5 ing6	1
+逃亡	too2 moong2	1
+逃出	too2 che2	1
+逃犯	too2 fang6	1
+逃生	too2 seng1	1
+逃走	too2 zeu3	1
+逃避	too2 pi2	1
+逃離	too2 li2	1
+逆境	nia5 jiang5	1
+逆市	nia5 shii5	1
+逆轉	nia5 zhung3	1
+逐個	ziu2 go1	1
+逐步	ziu2 pu6	1
+途中	tu2 zhong1	1
+途經	tu2 zheng1	1
+逗留	leu5 liu2	1
+通俗	tong1 su6	1
+通信	tong1 seng5	1
+通告	tong1 goo5	1
+通報	tong1 boo5	1
+通往	tong1 voong3	1
+通緝	tong1 zia2	1
+通縮	tong1 su2	1
+通脹	tong1 zhoong5	1
+通行	tong1 heng2	1
+通街	tong1 je1	1
+通識	tong1 shii2	1
+通車	tong1 cha1	1
+通通	tong1 tong1	1
+通道	tong1 too6	1
+通關	tong1 guang1	1
+速遞	su2 te5	1
+造假	coo6 ga3	1
+造價	coo6 ga5	1
+造勢	coo6 shii5	1
+造型	coo6 sheng2	1
+連串	ling2 cho5	1
+連任	ling2 ieng6	1
+連同	ling2 tong2	1
+連埋	ling2 me2	1
+連帶	ling2 dai5	1
+連忙	ling2 moong2	1
+連接	ling2 ze2	1
+連日	ling2 ni2	1
+連環	ling2 fang2	1
+連番	ling2 fang1	1
+連登	ling2 deng1	1
+連結	ling2 je2	1
+連線	ling2 sing5	1
+連繫	ling2 he2	1
+連載	ling2 zai5	1
+連鎖	ling2 so3	1
+進來	zeng5 lai2	1
+進修	zeng5 siu1	1
+進出	zeng5 che2	1
+進化	zeng5 fa5	1
+進取	zeng5 ci3	1
+進口	zeng5 keu3	1
+進場	zeng5 choong2	1
+進展	zeng5 jing3	1
+進度	zeng5 tu6	1
+進攻	zeng5 gong1	1
+進球	zeng5 qiu2	1
+進發	zeng5 fai2	1
+進程	zeng5 chang2	1
+進軍	zeng5 zheng1	1
+進階	zeng5 gai1	1
+進食	zeng5 shii6	1
+進駐	zeng5 zhu5	1
+逼和	bi2 vo2	1
+逼近	bi2 keng1	1
+運作	ieng6 zo2	1
+運營	ieng6 iang2	1
+運用	ieng6 iong6	1
+運費	ieng6 fe5	1
+運送	ieng6 song5	1
+遍地	bing5 ti6	1
+過份	go5 feng6	1
+過問	go5 meng5	1
+過境	go5 jiang5	1
+過往	go5 voong3	1
+過後	go5 heu6	1
+過檔	go5 doong3	1
+過氣	go5 qi5	1
+過海	go5 hue3	1
+過濾	go5 di6	1
+過身	go5 sheng1	1
+過電	go5 ding5	1
+道具	too6 qi6	1
+道出	too6 che2	1
+道別	too6 pe6	1
+道路	too6 lu6	1
+達成	da2 shang2	1
+違憲	ve2 xing5	1
+違約	ve2 io2	1
+違背	ve2 be5	1
+違規	ve2 gue1	1
+遞交	te5 goo1	1
+遠征	ing3 zheng1	1
+遠東	ing3 dong1	1
+遠處	ing3 chu5	1
+遠離	ing3 li2	1
+遣返	qing3 fang3	1
+適應	shii5 ieng5	1
+適當	shii5 doong5	1
+適量	shii5 lioong6	1
+遭受	zoo1 sheu6	1
+遮掩	zha1 ing1	1
+遮擋	zha1 doong3	1
+遲早	chii2 zoo3	1
+遵從	zeng1 cong2	1
+選區	sing3 qi1	1
+選情	sing3 ceng2	1
+選手	sing3 sheu3	1
+選拔	sing3 ba2	1
+選民	sing3 meng2	1
+選用	sing3 iong6	1
+選票	sing3 pioo5	1
+選秀	sing3 siu5	1
+選美	sing3 me3	1
+選購	sing3 geu5	1
+選項	sing3 hoong6	1
+避孕	pi2 ieng6	1
+避忌	pi2 qi6	1
+避開	pi2 kue1	1
+避險	pi2 xing3	1
+避難	pi2 nang6	1
+邀請	loo1 ciang3	1
+還原	fang2 ing2	1
+還擊	fang2 ji2	1
+邊位	bing1 vi6	1
+邊境	bing1 jiang5	1
+邊緣	bing1 ing2	1
+邊間	bing1 gang1	1
+邊隻	bing1 zha2	1
+邪惡	sia2 o2	1
+邪教	sia2 goo5	1
+郊區	goo1 qi1	1
+郊野	goo1 ia3	1
+部位	pu6 vi6	1
+部分	pu6 feng6	1
+部機	pu6 ji1	1
+部署	pu6 shu5	1
+部落	pu6 lo6	1
+部長	pu6 zhoong3	1
+郵件	iu2 qing6	1
+郵局	iu2 qiu6	1
+郵輪	iu2 leng2	1
+都似	du1 sii1	1
+都叫	du1 jioo5	1
+都夠	du1 geu5	1
+都幾	du1 ji3	1
+都未	du1 vi6	1
+都知	du1 zhii1	1
+都算	du1 sung5	1
+都覺	du1 go2	1
+都識	du1 shii2	1
+鄉村	xioong1 ceng1	1
+鄙視	pi3 shii5	1
+鄭州	chang6 zheu1	1
+鄰國	deng2 gue2	1
+鄰居	deng2 ji1	1
+酌情	zho2 ceng2	1
+配上	pe5 shoong1	1
+配件	pe5 qing6	1
+配偶	pe5 ngeu3	1
+配備	pe5 pi6	1
+配套	pe5 too5	1
+配方	pe5 foong1	1
+配樂	pe5 lo6	1
+配置	pe5 zhii5	1
+配股	pe5 gu3	1
+配色	pe5 se2	1
+配角	pe5 go2	1
+配音	pe5 ieng1	1
+配額	pe5 na2	1
+酒樓	ziu3 leu2	1
+酒精	ziu3 ziang1	1
+酬金	cheu2 zheng1	1
+酷刑	ku2 sheng2	1
+醉酒	zi5 ziu3	1
+醒目	ciang3 mu2	1
+醒神	ciang3 sheng2	1
+醒覺	ciang3 go2	1
+醒起	ciang3 xi3	1
+醫治	i1 chii6	1
+醫護	i1 fu2	1
+醬汁	zioong5 zhii2	1
+釀成	ioong6 shang2	1
+里數	li3 su5	1
+重傷	chong2 shoong1	1
+重判	chong2 pung5	1
+重啓	chong2 qi3	1
+重型	chong2 sheng2	1
+重建	chong2 jing5	1
+重心	chong1 seng1	1
+重慶	chong2 cheng5	1
+重手	chong2 sheu3	1
+重拾	chong2 shii6	1
+重整	chong2 zheng3	1
+重溫	chong2 veng1	1
+重演	chong2 ing3	1
+重現	chong2 xing6	1
+重生	chong2 seng1	1
+重用	chong1 iong6	1
+重申	chong2 sheng1	1
+重磅	chong2 boong3	1
+重組	chong2 zu3	1
+重覆	chong2 fu2	1
+重視	chong1 shii5	1
+重返	chong2 fang3	1
+重重	chong2 chong2	1
+重量	chong2 lioong6	1
+重頭	chong2 teu2	1
+野外	ia3 ngue6	1
+野餐	ia3 cang1	1
+量化	lioong6 fa5	1
+量度	dioong2 tu6	1
+釐清	li2 ciang1	1
+釐米	li2 mi3	1
+金主	zheng1 zhu3	1
+金句	zheng1 ji5	1
+金山	zheng1 sang1	1
+金曲	zheng1 qiu2	1
+金牌	zheng1 pe2	1
+金牛	zheng1 ngeu2	1
+金獎	zheng1 zioong3	1
+金色	zheng1 se2	1
+金鐘	zheng1 zhong1	1
+金額	zheng1 na2	1
+金魚	zheng1 nge2	1
+金黃	zheng1 voong2	1
+釣魚	dioo5 nge2	1
+鈴聲	leng2 sheng1	1
+銀包	ngeng2 boo1	1
+銀幕	ngeng2 mu5	1
+銀河	ngeng2 ho2	1
+銀牌	ngeng2 pe2	1
+銀碼	ngeng2 ma1	1
+銀色	ngeng2 se2	1
+銅牌	tong2 pe2	1
+銷情	sioo1 ceng2	1
+銷量	sioo1 lioong6	1
+鋪墊	pu1 ting6	1
+鋪排	pu1 pe2	1
+鋪路	pu1 lu6	1
+鋼鐵	goong5 te2	1
+錄影	deu6 iang3	1
+錘子	chu2 zii1	1
+錢包	cing2 boo1	1
+錦標	zheng3 bioo1	1
+錯字	co5 cii6	1
+錯覺	co5 go2	1
+錯題	co5 ti2	1
+鍛煉	tung6 ling6	1
+鍵盤	qing6 pang2	1
+鎖定	so3 teng6	1
+鏈接	ling6 ze2	1
+鏗鏘	zheng5 jiang5	1
+鏡片	jiang5 ping5	1
+鐵路	te2 lu6	1
+鐵通	te2 tong1	1
+鐵閘	te2 za2	1
+鐵馬	te2 ma1	1
+鑑定	gang5 teng6	1
+鑽石	zung5 sha6	1
+鑽研	zung5 ning3	1
+長假	choong2 ga5	1
+長傳	choong2 chung2	1
+長城	choong2 shang2	1
+長官	choong2 gung1	1
+長年	choong2 ning2	1
+長度	choong2 tu6	1
+長時	choong2 shii2	1
+長江	choong2 goong1	1
+長沙	choong2 sa1	1
+長洲	choong2 zheu1	1
+長線	choong2 sing5	1
+長老	zhoong3 loo3	1
+長者	zhoong3 zha3	1
+長裙	choong2 cheng2	1
+長褲	choong2 fu5	1
+長跑	choong2 poo3	1
+長遠	choong2 ing3	1
+門將	meng2 zioong5	1
+門店	meng2 ding5	1
+門檻	meng2 shang6	1
+門票	meng2 pioo5	1
+門診	meng2 zheng3	1
+閃光	xing3 goong1	1
+閃避	xing3 pi2	1
+閃閃	xing3 xing3	1
+閉幕	bi5 mu5	1
+開倉	kue1 coong1	1
+開名	kue1 miang2	1
+開啓	kue1 qi3	1
+開審	kue1 sheng3	1
+開局	kue1 qiu6	1
+開幕	kue1 mu5	1
+開庭	kue1 teng2	1
+開戰	kue1 jing5	1
+開戶	kue1 fu6	1
+開拍	kue1 po2	1
+開揚	kue1 ioong2	1
+開支	kue1 zhii1	1
+開明	kue1 meng2	1
+開朗	kue1 loong3	1
+開業	kue1 ne6	1
+開槍	kue1 cioong1	1
+開波	kue1 bo1	1
+開火	kue1 fo3	1
+開班	kue1 bang1	1
+開發	kue1 fai2	1
+開盤	kue1 pang2	1
+開臺	kue1 tai2	1
+開設	kue1 she2	1
+開賽	kue1 sai5	1
+開辦	kue1 pang6	1
+開鑼	kue1 lo2	1
+開飯	kue1 pung6	1
+開餐	kue1 cang1	1
+開齋	kue1 zai1	1
+間中	gang5 zhong1	1
+間房	gang5 foong2	1
+間接	gang5 ze2	1
+閘口	za2 keu3	1
+關上	guang1 shoong6	1
+關乎	guang1 fu1	1
+關事	guang1 she6	1
+關卡	guang1 ka2	1
+關口	guang1 keu3	1
+關員	guang1 ing2	1
+關心	guang1 seng1	1
+關懷	guang1 fai2	1
+關聯	guang1 ling2	1
+關西	guang1 si1	1
+關連	guang1 ling2	1
+關閉	guang1 bi5	1
+關頭	guang1 teu2	1
+防彈	foong2 tang2	1
+防暴	foong2 poo6	1
+防曬	foong2 sai5	1
+防線	foong2 sing5	1
+防護	foong2 fu2	1
+阻力	zu3 di1	1
+阻嚇	zu3 ha2	1
+阻塞	zu3 se2	1
+阻擋	zu3 doong3	1
+阻止	zu3 zhii3	1
+阻礙	zu3 ngue6	1
+阿仔	o1 zai3	1
+阿伯	o1 ba2	1
+阿叔	o1 shu2	1
+阿妹	o1 mue5	1
+阿姐	o1 zia3	1
+阿婆	o1 po2	1
+阿媽	o1 ma1	1
+阿爸	o1 ba5	1
+阿爺	o1 ia2	1
+阿里	o1 di1	1
+附上	fu6 shoong6	1
+附件	fu6 qing6	1
+附加	fu6 ga1	1
+附和	fu6 vo6	1
+附送	fu6 song5	1
+降級	gang5 ji2	1
+降臨	gang5 deng2	1
+限定	hang6 teng6	1
+限度	hang6 tu6	1
+限期	hang6 qi2	1
+限量	hang6 lioong6	1
+限額	hang6 na2	1
+院友	ing6 iu3	1
+院校	ing6 goo5	1
+院舍	ing6 sha5	1
+院長	ing6 zhoong3	1
+陣地	cheng6 ti6	1
+陣容	cheng6 iong2	1
+陣式	cheng6 shii2	1
+陣營	cheng6 iang2	1
+陣線	cheng6 sing5	1
+陣腳	cheng6 jio2	1
+陣間	cheng6 gang1	1
+陣陣	cheng6 cheng6	1
+除外	chu2 ngue6	1
+除衫	chu2 sang1	1
+陪伴	pe2 pang6	1
+陪同	pe2 tong2	1
+陰影	ieng1 iang3	1
+陰性	ieng1 siang5	1
+陰莖	ieng1 qiang5	1
+陰謀	ieng1 meu2	1
+陰道	ieng1 too6	1
+陳詞	cheng2 cii2	1
+陳雲	cheng2 ieng2	1
+陶瓷	too2 cii2	1
+陸地	deu6 ti6	1
+陸續	deu6 su6	1
+陽具	ioong2 qi6	1
+陽性	ioong2 siang5	1
+隊員	due5 ing2	1
+隊波	due5 bo1	1
+階層	gai1 ceng2	1
+階段	gai1 tung6	1
+階級	gai1 ji2	1
+隔音	ga2 ieng1	1
+障礙	zhoong5 ngue6	1
+隨住	sue2 chu6	1
+隨即	sue2 zi2	1
+隨後	sue2 heu6	1
+隨手	sue2 sheu3	1
+隨機	sue2 ji1	1
+隨身	sue2 sheng1	1
+險勝	xing3 sheng5	1
+隱形	ieng3 sheng2	1
+隱憂	ieng3 iu1	1
+隱瞞	ieng3 mang2	1
+隱約	ieng3 io2	1
+隱藏	ieng3 coong2	1
+雄心	shong2 seng1	1
+雅典	ngua3 ding3	1
+雅思	ngua3 sii1	1
+集合	zi2 ho6	1
+集氣	zi2 qi5	1
+集結	zi2 je2	1
+集訓	zi2 sheng5	1
+集體	zi2 ti3	1
+雖則	sue2 ze2	1
+雖說	sue2 sho2	1
+雙倍	soong1 be5	1
+雙層	soong1 ceng2	1
+雙打	soong1 da3	1
+雙親	soong1 ceng1	1
+雙重	soong1 chong2	1
+雙非	soong1 fi1	1
+雜志	ca1 zhii5	1
+雜物	ca6 ve2	1
+雜費	ca6 fe5	1
+雞皮	je1 pi2	1
+離世	li2 shii5	1
+離任	li2 ieng6	1
+離地	li2 ti6	1
+離場	li2 choong2	1
+離境	li2 jiang5	1
+離奇	li2 qi2	1
+離岸	li2 ngang5	1
+離島	li2 do3	1
+離職	li2 zhii2	1
+離譜	li2 pu3	1
+離隊	li2 due5	1
+難做	nang2 zo5	1
+難度	nang2 tu6	1
+難忘	nang2 voong2	1
+難搞	nang2 goo3	1
+難民	nang6 meng2	1
+難爲	nang2 vi6	1
+難道	nang2 too6	1
+難關	nang2 guang1	1
+難頂	nang2 deng3	1
+難題	nang2 ti2	1
+雪山	se2 sang1	1
+雪櫃	se2 qi6	1
+雪糕	se2 goo1	1
+雪藏	se2 coong2	1
+雲南	ieng2 nang2	1
+雲吞	ieng2 teng1	1
+雲端	ieng2 dung1	1
+零件	leng2 qing6	1
+零食	leng2 shii6	1
+雷射	lue2 sha6	1
+雷達	lue2 da2	1
+電信	ding5 seng5	1
+電力	ding5 di1	1
+電商	ding5 shoong1	1
+電壓	ding5 a2	1
+電池	ding5 chii2	1
+電流	ding5 liu2	1
+電源	ding5 ing2	1
+電競	ding5 zheng5	1
+電臺	ding5 tai2	1
+電車	ding5 cha1	1
+電郵	ding5 iu2	1
+震動	zheng3 tong6	1
+震盪	zheng3 loong1	1
+震驚	zheng3 jiang1	1
+露天	lu5 ting1	1
+露宿	lu5 su2	1
+露營	lu5 iang2	1
+露臺	lu5 tai2	1
+露點	lu5 ding3	1
+霸佔	ba5 jing5	1
+霸權	ba5 qing2	1
+霸王	ba5 voong2	1
+霸道	ba5 too6	1
+靈堂	leng2 toong2	1
+靈感	leng2 gang3	1
+靈魂	leng2 feng2	1
+青島	ceng1 do3	1
+青春	ceng1 cheng1	1
+靚仔	ziang1 zai3	1
+靚女	ziang1 ni3	1
+靜坐	ceng6 co6	1
+非凡	fi1 fang2	1
+非洲	fi1 zheu1	1
+靠譜	koo5 pu3	1
+面世	ming6 shii5	1
+面具	ming6 qi6	1
+面向	ming6 xioong5	1
+面孔	ming6 kong3	1
+面容	ming6 iong2	1
+面料	ming5 lioo6	1
+面膜	ming6 mo6	1
+面臨	ming6 deng2	1
+面試	ming6 shii5	1
+面部	ming6 pu6	1
+鞏固	gong5 gu5	1
+韌帶	ieng6 dai5	1
+韓文	hung2 veng2	1
+音效	ieng1 hoo6	1
+音色	ieng1 se2	1
+音質	ieng1 zhii2	1
+音頻	ieng1 peng2	1
+響應	xioong3 ieng5	1
+響起	xioong3 xi3	1
+頂住	deng3 chu6	1
+頂多	deng3 do1	1
+頂尖	deng3 zing1	1
+頂樓	deng3 leu2	1
+頂級	deng3 ji2	1
+順便	sheng6 ping6	1
+順利	sheng6 li6	1
+順勢	sheng6 shii5	1
+順眼	sheng6 ngang3	1
+順道	sheng6 too6	1
+須知	si1 zhii1	1
+預言	i6 ing2	1
+頒獎	bang1 zioong3	1
+頒發	bang1 fai2	1
+頓時	deng5 shii2	1
+領事	diang1 she6	1
+領先	diang1 sing1	1
+領取	diang1 ci3	1
+領土	diang1 tu3	1
+領軍	diang1 zheng1	1
+領隊	diang1 due5	1
+領養	diang1 ioong3	1
+頭像	teu2 sioong5	1
+頭暈	teu2 ieng6	1
+頭條	teu2 tioo2	1
+頭槌	teu2 chu2	1
+頭版	teu2 bang3	1
+頭獎	teu2 zioong3	1
+頭痕	teu2 heng2	1
+頭痛	teu2 tong5	1
+頭部	teu2 pu6	1
+頭頂	teu2 deng3	1
+頭馬	teu2 ma1	1
+頸巾	jiang3 geng1	1
+頸鏈	jiang3 ling6	1
+頻密	peng2 me6	1
+頻繁	peng2 fang2	1
+頻道	peng2 too6	1
+頻頻	peng2 peng2	1
+題型	ti2 sheng2	1
+題材	ti2 cue2	1
+額外	na2 ngue6	1
+顏值	ngang2 chii6	1
+願望	ing6 mong6	1
+顛覆	ding1 fu2	1
+類別	lue6 pe6	1
+類型	lue6 sheng2	1
+顧及	gu5 qi6	1
+顧問	gu5 meng5	1
+顧慮	gu5 li6	1
+顯卡	xing3 ka2	1
+顯然	xing3 ing2	1
+顯著	xing3 zhu5	1
+風力	fong1 di1	1
+風向	fong1 xioong5	1
+風味	fong1 vi6	1
+風度	fong1 tu6	1
+風情	fong1 ceng2	1
+風暴	fong1 poo6	1
+風格	fong1 ga2	1
+風氣	fong1 qi5	1
+風波	fong1 bo1	1
+風流	fong1 liu2	1
+風球	fong1 qiu2	1
+風範	fong1 fang6	1
+風趣	fong1 ci5	1
+風雲	fong1 ieng2	1
+飄忽	pioo1 fu2	1
+飆升	bioo1 sheng1	1
+飛彈	fi1 tang2	1
+飛揚	fi1 ioong2	1
+飛船	be1 shung2	1
+飛行	fi1 heng2	1
+飛車	fi1 cha1	1
+食完	shii6 vung2	1
+食指	shii6 zhii3	1
+食糊	shii6 fu2	1
+食評	shii6 peng2	1
+食譜	shii6 pu3	1
+食雞	shii6 je1	1
+飯堂	pung6 toong2	1
+飯局	pung6 qiu6	1
+飯盒	pung6 ho6	1
+飲品	ieng3 peng3	1
+飲奶	ieng3 nai3	1
+飲得	ieng3 de2	1
+飲用	ieng3 iong6	1
+飲管	ieng3 gung3	1
+飲酒	ieng3 ziu3	1
+飼養	cii2 ioong3	1
+飽受	boo3 sheu6	1
+飽和	boo3 vo2	1
+養傷	ioong3 shoong1	1
+養大	ioong3 tai6	1
+養家	ioong3 ga1	1
+養老	ioong3 loo3	1
+餐具	cang1 qi6	1
+餐單	cang1 dang1	1
+餐牌	cang1 pe2	1
+餐館	cang1 gung3	1
+首名	sheu3 miang2	1
+首富	sheu3 fu5	1
+首席	sheu3 si6	1
+首推	sheu3 tue1	1
+首播	sheu3 bo1	1
+首映	sheu3 iang3	1
+首期	sheu3 qi2	1
+首發	sheu3 fai2	1
+首相	sheu3 sioong5	1
+首選	sheu3 sing3	1
+首都	sheu3 du1	1
+首長	sheu3 zhoong3	1
+首領	sheu3 diang1	1
+香味	xioong1 vi6	1
+香水	xioong1 shu3	1
+香煙	xioong1 ing1	1
+香草	xioong1 coo3	1
+馬上	ma1 shoong6	1
+馬主	ma1 zhu3	1
+馬仔	ma1 zai3	1
+馬力	ma1 di1	1
+馬匹	ma1 pi2	1
+馬場	ma1 choong2	1
+馬房	ma1 foong2	1
+馬拉	ma1 la1	1
+馬賽	ma1 sai5	1
+馬車	ma1 cha1	1
+馬迷	ma1 mi2	1
+馬達	ma1 da2	1
+馬里	ma1 li3	1
+馬雲	ma1 ieng2	1
+駁回	bo2 fe2	1
+駐守	zhu5 sheu3	1
+駕駛	ga5 sii3	1
+騎劫	qi2 je2	1
+騎士	qi2 sii6	1
+騎師	qi2 sii1	1
+騎馬	qi2 ma1	1
+騙局	ping5 qiu6	1
+騙徒	ping5 tu2	1
+騷亂	soo1 lung6	1
+驅使	qi1 sii3	1
+驅動	qi1 tong6	1
+驅散	qi1 sang5	1
+驅趕	qi1 gang3	1
+驅逐	qi1 ziu2	1
+驕傲	jioo1 ngoo5	1
+驗證	ning6 zheng5	1
+驚動	jiang1 tong6	1
+驚喜	jiang1 xi3	1
+驚嚇	jiang1 ha2	1
+驚慌	jiang1 foong1	1
+驚覺	jiang1 go2	1
+驚醒	jiang1 ciang3	1
+驚險	jiang1 xing3	1
+骨幹	gui2 gung5	1
+骨氣	gui2 qi5	1
+骨灰	gui2 hue1	1
+體內	ti3 ne5	1
+體制	ti3 zhii5	1
+體壇	ti3 tang2	1
+體會	ti3 fe6	1
+體檢	ti3 jing3	1
+體溫	ti3 veng1	1
+體現	ti3 xing6	1
+體積	ti3 zi2	1
+體系	ti3 xi5	1
+體貼	ti3 te2	1
+體量	ti3 dioong2	1
+體驗	ti3 ning6	1
+高企	goo1 qi1	1
+高估	goo1 gu3	1
+高位	goo1 vi6	1
+高佬	goo1 loo3	1
+高價	goo1 ga5	1
+高危	goo1 ngue2	1
+高呼	goo1 fu1	1
+高地	goo1 ti6	1
+高官	goo1 gung1	1
+高尚	goo1 shoong6	1
+高峯	goo1 fong1	1
+高度	goo1 tu6	1
+高昂	goo1 ngang2	1
+高明	goo1 meng2	1
+高校	goo1 goo5	1
+高清	goo1 ciang1	1
+高溫	goo1 veng1	1
+高漲	goo1 zhoong5	1
+高潮	goo1 choo2	1
+高球	goo1 qiu2	1
+高登	goo1 deng1	1
+高空	goo1 kong1	1
+高端	goo1 dung1	1
+高等	goo1 deng3	1
+高聲	goo1 sheng1	1
+高舉	goo1 ji3	1
+高薪	goo1 seng1	1
+高見	goo1 jing5	1
+高調	goo1 tioo6	1
+高貴	goo1 ji5	1
+高質	goo1 zhii2	1
+高速	goo1 su2	1
+高過	goo1 go5	1
+高鐵	goo1 te2	1
+高院	goo1 ing6	1
+高階	goo1 gai1	1
+高雄	goo1 shong2	1
+高音	goo1 ieng1	1
+高頻	goo1 peng2	1
+髮型	be2 sheng2	1
+鬆懈	song1 hai1	1
+鬧交	noo6 goo1	1
+鬧市	noo6 shii5	1
+鬧爆	noo6 boo5	1
+鬧鐘	noo6 zhong1	1
+鬼佬	ji3 loo3	1
+鬼屋	ji3 vu2	1
+鬼馬	ji3 ma1	1
+魔力	mo2 di1	1
+魔咒	mo2 zheu5	1
+魔女	mo2 ni3	1
+魔法	mo2 fa2	1
+魔術	mo2 shu6	1
+魔鬼	mo2 ji3	1
+魚生	nge2 seng1	1
+魚翅	nge2 chii5	1
+魚肉	nge2 niu2	1
+魚腩	nge2 nang2	1
+鮑魚	boo5 nge2	1
+鮮味	sing1 vi6	1
+鮮奶	sing1 nai3	1
+鮮明	sing1 meng2	1
+鰻魚	mang2 nge2	1
+鱷魚	ngo6 nge2	1
+鳳凰	fong6 foong2	1
+鳳姐	fong6 zia3	1
+鳴謝	meng2 sia6	1
+麥記	ma6 ji5	1
+麻木	ma2 mu2	1
+麻甩	ma2 sai3	1
+麻辣	ma2 lai5	1
+麻醉	ma2 zi5	1
+麻麻	ma2 ma2	1
+黃埔	voong2 bu5	1
+黃帝	voong2 di5	1
+黃昏	voong2 feng1	1
+黃牌	voong2 pe2	1
+黃絲	voong2 sii1	1
+黑仔	he2 zai3	1
+黑哨	he2 soo5	1
+黑店	he2 ding5	1
+黑超	he2 choo1	1
+黑馬	he2 ma1	1
+黑點	he2 ding3	1
+點係	ding3 he6	1
+點做	ding3 zo5	1
+點先	ding3 sing1	1
+點名	ding3 miang2	1
+點子	ding3 zii3	1
+點擊	ding3 ji2	1
+點收	ding3 sheu1	1
+點止	ding3 zhii3	1
+點票	ding3 pioo5	1
+點算	ding3 sung5	1
+點都	ding3 du1	1
+點頭	ding3 teu2	1
+黨員	doong3 ing2	1
+黨派	doong3 pai5	1
+黨鐵	doong3 te2	1
+黨魁	doong3 kue1	1
+鼓吹	gu3 chue1	1
+鼓舞	gu3 vu3	1
+鼠標	shu3 bioo1	1
+鼻子	pi6 zii3	1
+齊心	ci2 seng1	1
+齊齊	ci2 ci2	1
+龍尾	dong2 me1	1
+龐大	pang2 tai6	1
+龜縮	gui1 su2	1

@@ -4,7 +4,9 @@ recipe:
   Rx: HakkaCL/rime-hakka
   args:
   description: >-
-    客家話 Rime 輸入方案（預設標準惠陽腔；全繁體、H++ 1–8 調、支援普通話反查）
+    客家話 Rime 輸入方案 v0.2.0（預設標準惠陽腔；全繁體、H++ 1–8 調、含現代詞增補與 2.3 MB 客語語法模型、支援普通話反查）
 install_files: >-
   hakka_huiyang.schema.yaml
   hakka_huiyang.dict.yaml
+  hakka_huiyang_common.dict.yaml
+  hakka_huiyang.gram

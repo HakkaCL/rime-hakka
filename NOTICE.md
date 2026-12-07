@@ -16,6 +16,12 @@
 - **`data/common_chars.txt`**：取自 [`nk2028/commonly-used-chinese-characters-and-words`](https://github.com/nk2028/commonly-used-chinese-characters-and-words)（4,159 常用漢字表，[CC0 1.0 Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)）。
 - **`data/corpus_priors.tsv`**：由客家話語料彙總所得之純數字字詞頻次與跨來源離散度統計（嚴格限定於上述公開繁體字詞表之詞目範圍內，不含任何句子、釋義或原文）。
 
-## 3. 反查依賴
+## 3. 中古音樞紐、現代詞增補與語法模型
+
+- **`Hakka-TshetUinh`（`gwongzau.js`／《廣韻》中古音切韻表）**：用於跨方言同源先驗與三階段中古音樞紐 G2P（[MIT License](https://github.com/nk2028)）。
+- **[`TypeDuck-HK/schema`](https://github.com/TypeDuck-HK/schema)** 與 **Rime [`essay.txt`](https://github.com/rime/rime-essay)**：嚴格限定用於同源守衛先驗、三層 HPYLM Tier-0 平滑及獨立可開關的 `*_common.dict.yaml` 現代常用詞增補（不作客語核心詞頻預設）。
+- **`*.gram` 二進位語法模型**：依循 [`lotem/librime-octagram`](https://github.com/lotem/librime-octagram)（BSD-3-Clause）官方 `Rime::Grammar/1.0` 格式編譯，僅含彙總後之 PMI 統計量，不含任何原文句子。
+
+## 4. 反查依賴
 
 - 普通話反查功能依賴 Rime 朙月拼音方案（`luna_pinyin`，[`rime/rime-luna-pinyin`](https://github.com/rime/rime-luna-pinyin)，LGPL-3.0，由使用者本地 Rime 環境提供，本倉庫不分發其檔案）。

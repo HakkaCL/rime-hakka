@@ -93,7 +93,7 @@ def load_dict_entries(dict_path: Path) -> tuple[dict[str, Any], list[tuple[str, 
             raise ValueError(f"{dict_path.name} body line {lineno}: expected 3 TAB fields, got {len(parts)}: {line!r}")
         word, code, w_str = parts
         w = int(w_str)
-        if not (1 <= w <= 10_000_000):
+        if not (1 <= w <= 100_000_000):
             raise ValueError(f"{dict_path.name} body line {lineno}: weight out of range: {w}")
         entries.append((word, code, w))
     return meta, entries
@@ -117,6 +117,8 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
         slug = d["slug"]
         schema_path = repo_root / f"{sid}.schema.yaml"
         dict_path = repo_root / f"{sid}.dict.yaml"
+        common_path = repo_root / f"{sid}_common.dict.yaml"
+        gram_path = repo_root / f"{sid}.gram"
 
         if not schema_path.exists():
             errors.append(f"Missing schema: {schema_path.name}")
@@ -124,6 +126,14 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
         if not dict_path.exists():
             errors.append(f"Missing dict: {dict_path.name}")
             continue
+        if not common_path.exists():
+            errors.append(f"Missing common supplement dict: {common_path.name}")
+            continue
+        if not gram_path.exists():
+            errors.append(f"Missing binary grammar: {gram_path.name}")
+            continue
+        if gram_path.read_bytes()[:17] != b"Rime::Grammar/1.0":
+            errors.append(f"{sid}: invalid Rime::Grammar/1.0 header in {gram_path.name}")
 
         schema = yaml.safe_load(schema_path.read_text(encoding="utf-8"))
 
@@ -147,15 +157,28 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
         algebra: list[str] = schema.get("speller", {}).get("algebra", [])
         if "xform/[0-8]$//" not in algebra:
             errors.append(f"{sid}: missing toneless rule `xform/[0-8]$//`")
+        if schema.get("grammar", {}).get("language") != sid:
+            errors.append(f"{sid}: schema grammar.language must equal {sid!r}")
+        if schema.get("translator", {}).get("contextual_suggestions") is not True:
+            errors.append(f"{sid}: translator.contextual_suggestions must be true")
 
-        # 2. Dict structural checks
-        meta, entries = load_dict_entries(dict_path)
+        # 2. Dict structural checks (core + modular _common supplement)
+        meta, core_entries = load_dict_entries(dict_path)
         if meta.get("name") != sid:
             errors.append(f"{sid}: dict name mismatch: {meta.get('name')}")
         if meta.get("use_preset_vocabulary") is not False:
             errors.append(f"{sid}: use_preset_vocabulary must be false")
         if meta.get("sort") != "by_weight":
             errors.append(f"{sid}: dict sort must be by_weight")
+        if f"{sid}_common" not in (meta.get("import_tables") or []):
+            errors.append(f"{sid}: dict import_tables must include {sid}_common")
+
+        comm_meta, comm_entries = load_dict_entries(common_path)
+        if comm_meta.get("name") != f"{sid}_common":
+            errors.append(f"{sid}: common dict name mismatch: {comm_meta.get('name')}")
+        if comm_meta.get("use_preset_vocabulary") is not False:
+            errors.append(f"{sid}_common: use_preset_vocabulary must be false")
+        entries = core_entries + comm_entries
 
         seen_pairs: set[tuple[str, str]] = set()
         unique_syls: set[str] = set()
@@ -181,6 +204,9 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
                     errors.append(f"{sid}: malformed syllable {syl!r} in {word!r}")
             by_code[code].append((word, w))
             by_toneless[re.sub(r"[0-8]", "", code)].append((word, code, w))
+
+        if not (99_900_000 <= total_w <= 100_100_000):
+            errors.append(f"{sid}: total combined dict weight {total_w:,} drifted from librime W=1e8")
 
         # 3. PyHakka phonological validation
         if pyhakka_mod is not None:
@@ -337,9 +363,11 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
         if rf.name == "recipe.yaml" and install_files != [
             "hakka_huiyang.schema.yaml",
             "hakka_huiyang.dict.yaml",
+            "hakka_huiyang_common.dict.yaml",
+            "hakka_huiyang.gram",
         ]:
             errors.append(
-                f"recipe.yaml: default install must only include hakka_huiyang, got {install_files!r}"
+                f"recipe.yaml: default install must only include hakka_huiyang v0.2.0 files, got {install_files!r}"
             )
         for f in install_files:
             if not (repo_root / f).exists():

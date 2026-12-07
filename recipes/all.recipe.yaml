@@ -4,25 +4,45 @@ recipe:
   Rx: recipes/all
   args:
   description: >-
-    客家話全部方言點 Rime 輸入方案（含全部十個方言點）
+    客家話全部十個方言點 Rime 輸入方案 v0.2.0（含現代詞增補與客語語法模型）
 install_files: >-
   hakka_huiyang.schema.yaml
   hakka_huiyang.dict.yaml
+  hakka_huiyang_common.dict.yaml
+  hakka_huiyang.gram
   hakka_meixian.schema.yaml
   hakka_meixian.dict.yaml
+  hakka_meixian_common.dict.yaml
+  hakka_meixian.gram
   hakka_changting.schema.yaml
   hakka_changting.dict.yaml
+  hakka_changting_common.dict.yaml
+  hakka_changting.gram
   hakka_xingning.schema.yaml
   hakka_xingning.dict.yaml
+  hakka_xingning_common.dict.yaml
+  hakka_xingning.gram
   hakka_wuhua.schema.yaml
   hakka_wuhua.dict.yaml
+  hakka_wuhua_common.dict.yaml
+  hakka_wuhua.gram
   hakka_dabu.schema.yaml
   hakka_dabu.dict.yaml
+  hakka_dabu_common.dict.yaml
+  hakka_dabu.gram
   hakka_baoan.schema.yaml
   hakka_baoan.dict.yaml
+  hakka_baoan_common.dict.yaml
+  hakka_baoan.gram
   hakka_hk.schema.yaml
   hakka_hk.dict.yaml
+  hakka_hk_common.dict.yaml
+  hakka_hk.gram
   hakka_huidong.schema.yaml
   hakka_huidong.dict.yaml
+  hakka_huidong_common.dict.yaml
+  hakka_huidong.gram
   hakka_danshui.schema.yaml
   hakka_danshui.dict.yaml
+  hakka_danshui_common.dict.yaml
+  hakka_danshui.gram
