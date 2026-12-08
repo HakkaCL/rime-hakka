@@ -110,17 +110,19 @@ bash rime-install HakkaCL/rime-hakka:recipes/meixian
 bash rime-install HakkaCL/rime-hakka:recipes/all
 ```
 
-| 東風破配方 | 方案 ID | 顯示名稱 | 調號 | 單字 | 原生詞 | ＋現代詞 | `.gram` | 備註 |
-|---|---|---|---|---:|---:|---:|---:|---|
-| `recipes/meixian` | `hakka_meixian` | 客家話·梅縣腔 | `123578` | 2,886 | 4,087 | +6,433 | 2.40 MB | 相容 `em/en/eb/ed`、`ji/qi/xi`、`ii→i` |
-| `recipes/changting` | `hakka_changting` | 客家話·長汀腔 | `12356` | 4,714 | 16,120 | +8,760 | 2.45 MB | 五調無入聲；相容 `oo→o`、`zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/xingning` | `hakka_xingning` | 客家話·興寧腔 | `123578` | 7,251 | 5,787 | +11,179 | 2.40 MB | 相容 `zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/wuhua` | `hakka_wuhua` | 客家話·五華腔 | `123578` | 4,804 | 3,214 | +11,811 | 2.24 MB | 華城；相容 `zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/dabu` | `hakka_dabu` | 客家話·大埔百侯腔 | `123578` | 3,728 | 2,099 | +11,538 | 2.35 MB | 相容 `ee→e`、`zh/ch/sh→z/c/s`、`rh→r`、`ii→i` |
-| `recipes/baoan` | `hakka_baoan` | 客家話·深圳寶安腔 | `123578` | 15,506 | 60,867 | +6,760 | 2.25 MB | 喉塞音 `'iu` 寫作 `iiu` 並相容 `iu` |
-| `recipes/hk` | `hakka_hk` | 客家話·香港新界腔 | `123578` | 9,833 | 26,634 | +9,888 | 2.25 MB | 喉塞音 `'iu` 寫作 `iiu` 並相容 `iu` |
-| `recipes/huidong` | `hakka_huidong` | 客家話·惠東大嶺腔 | `123578` | 967 | 760 | +2,570 | 2.23 MB | 地方土語精簡詞庫 |
-| `recipes/danshui` | `hakka_danshui` | 客家話·惠陽淡水腔 | `123578` | 790 | 607 | +2,386 | 2.23 MB | 地方土語精簡詞庫；相容 `ii→i` |
+| 方言點 | 代碼 | 單字 | 原生詞 | 現代詞 | 相容與備註 |
+|---|---|---:|---:|---:|---|
+| **梅縣腔** | `meixian` | 2,886 | 4,087 | +6,433 | `em/en/eb/ed`、`ji/qi/xi`、`ii→i` |
+| **長汀腔** | `changting` | 4,714 | 16,120 | +8,760 | 五調；`oo→o`、`zh/ch/sh/rh`、`ii→i` |
+| **興寧腔** | `xingning` | 7,251 | 5,787 | +11,179 | `zh/ch/sh/rh`、`ii→i` |
+| **五華腔** | `wuhua` | 4,804 | 3,214 | +11,811 | 華城；`zh/ch/sh/rh`、`ii→i` |
+| **大埔百侯腔** | `dabu` | 3,728 | 2,099 | +11,538 | `ee→e`、`zh/ch/sh/rh`、`ii→i` |
+| **深圳寶安腔** | `baoan` | 15,506 | 60,867 | +6,760 | 喉塞音 `'iu`→`iiu`（相容 `iu`） |
+| **香港新界腔** | `hk` | 9,833 | 26,634 | +9,888 | 喉塞音 `'iu`→`iiu`（相容 `iu`） |
+| **惠東大嶺腔** | `huidong` | 967 | 760 | +2,570 | 地方土語精簡詞庫 |
+| **惠陽淡水腔** | `danshui` | 790 | 607 | +2,386 | 地方土語精簡詞庫；`ii→i` |
+
+> **說明**：東風破配方為 `recipes/<代碼>`，方案 ID 為 `hakka_<代碼>`，選單顯示名稱均為「客家話·\<方言點\>」。除長汀腔為五調無入聲（`12356`）外，其餘均為六調（`123578`），各附 2.23–2.45 MB `.gram` 語法模型；`zh/ch/sh/rh` 表示相容 `zh/ch/sh→z/c/s` 與 `rh→r`。
 
 ---
 
