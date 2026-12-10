@@ -48,7 +48,9 @@ speller:
   alphabet: zyxwvutsrqponmlkjihgfedcba
   delimiter: " '"
   algebra:
-    - derive/^i([aeou])/y$1/  # 相容齊齒零聲母 y- 拼寫（如 iu→yu, ia→ya, ien→yen）
+    - derive/^i([aeo])/y$1/  # 相容齊齒零聲母 y- 拼寫（如 ia→ya, ie→ye, ien→yen）
+    - derive/^iu([a-z])/yu$1/  # iu 帶韻尾時去 i：iun→yun, iung→yung, iud→yud, iug→yug, iui→yui
+    - derive/^iu([0-8]?)$/yiu$1/  # 單獨 iu 保留 i：iu→yiu
     - derive/^i([bdgmn])/yi$1/  # 相容齊齒零聲母 yi- 拼寫（如 id→yid, in→yin）
     - derive/^i([0-8]?)$/yi$1/
     - derive/^u([aeio])/w$1/  # 相容合口零聲母 w- 拼寫（如 ua→wa, ui→wi）

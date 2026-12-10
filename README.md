@@ -48,10 +48,12 @@ bash rime-install HakkaCL/rime-hakka
 
 | 習慣 | 規範寫法 | 相容輸入 |
 |---|---|---|
-| 齊齒／合口零聲母 | `i-` / `u-`（如 `id7`、`iu1`、`un1`） | `y-` / `yi-` / `w-` / `wu-`（`yid`、`yu`、`wun`） |
+| 齊齒／合口零聲母 | `i-` / `u-`（如 `id7`、`iu1`、`un1`） | `y-` / `yi-` / `w-` / `wu-`（`yid`、`yiu`、`yun`、`wun`；`ia` 作 `ya`） |
 | 入聲韻尾 | `-b` / `-d` / `-g` | `-p` / `-t` / `-k`（`sit`、`hak`、`yip`） |
 | 聲母 `v-` | `v-`（如 `va5`、`vug7`） | `w-`（`wa`、`wuk`） |
 | 簡拼 | 完整拼音 | 首字母或雙字母聲母 `ng` |
+
+> 單獨 `iu` 作 `yiu`；帶韻尾時去 `i`：`iun`→`yun`、`iung`→`yung`、`iud`→`yud`、`iug`→`yug`、`iui`→`yui`。`ia`/`ie`/`io` 系列作 `ya`/`ye`/`yo`（如 `iang`→`yang`），不作 `yia`/`yie`/`yio`。
 
 ### 3. 普通話反查
 

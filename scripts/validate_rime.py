@@ -12,7 +12,7 @@ Validates:
   4. Full Rime `Projection::Apply` algebra simulation on every unique syllable:
      - 0 invalid `-nk` keys (`ng` protection)
      - 0 invalid `w1/w3/w5` keys from Dabu syllabic `v`
-     - `iiu1` -> `iu1` & `iu` (compatible) while `iiu1` != `yu1`
+     - `iiu1` -> `iu1` & `iu` (compatible) while `iiu1` != `yiu1`
      - `ib7` -> `yip7` (`zero_initial` before `coda`)
      - Meixian `ziib7` -> `zep7` AND `zii1` -> `zi1` WITHOUT leaking into `ji1`
      - Xingning/Dabu `rhii` -> `ri`
@@ -260,12 +260,37 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
                         errors.append(f"{sid}: canonical iiu lost for {iiu_syl}: {ks}")
                     if "iu" not in ks:
                         errors.append(f"{sid}: {iiu_syl} failed to derive iu: {ks}")
-                    if "yu" in ks:
-                        errors.append(f"{sid}: order bug — {iiu_syl} leaked into yu: {ks}")
+                    if "yiu" in ks:
+                        errors.append(f"{sid}: order bug — {iiu_syl} leaked into yiu: {ks}")
 
         if slug == "huiyang" and "id7" in derived:
             if not {"id", "yid", "yit", "it"}.issubset(derived["id7"]):
                 errors.append(f"{sid}: zero-initial before coda failed on id7: {derived['id7']}")
+
+        # Zero-initial y- spelling contract: bare iu keeps the i (yiu), while
+        # iu + coda drops it (yun/yung/yud/yug/yui).  ia/ie/io drop the i.
+        for base, expected, forbidden in (
+            ("iu", "yiu", "yu"),
+            ("iun", "yun", "yiun"),
+            ("iung", "yung", "yiung"),
+            ("iud", "yud", "yiud"),
+            ("iug", "yug", "yiug"),
+            ("iui", "yui", "yiui"),
+            ("ia", "ya", "yia"),
+            ("iang", "yang", "yiang"),
+            ("ien", "yen", "yien"),
+            ("ie", "ye", "yie"),
+            ("io", "yo", "yio"),
+        ):
+            for tone in ("1", "2", "3", "5", "6", "7", "8"):
+                syl = f"{base}{tone}"
+                if syl not in derived:
+                    continue
+                keys = derived[syl]
+                if expected not in keys:
+                    errors.append(f"{sid}: {syl} failed to derive {expected}: {keys}")
+                if forbidden in keys:
+                    errors.append(f"{sid}: {syl} must not derive {forbidden}: {keys}")
 
         if slug == "meixian":
             if "ziib7" in derived and not {"ziib", "zeb", "zep", "ziip"}.issubset(derived["ziib7"]):

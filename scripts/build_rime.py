@@ -456,7 +456,7 @@ def build_algebra_lines(dialect: dict[str, Any]) -> list[tuple[str, str]]:
     """Build verified ordered Rime `speller/algebra` rules for `dialect`.
 
     Returns list of `(rule, comment)` tuples. Order strictly follows the
-    phonological audit to prevent `ng -> nk`, `iiu -> yu`, `v3 -> w3`, and
+    phonological audit to prevent `ng -> nk`, `iiu -> yiu`, `v3 -> w3`, and
     coda-before-zero-initial ordering bugs.
     """
     feat = dialect["features"]
@@ -502,7 +502,9 @@ def build_algebra_lines(dialect: dict[str, Any]) -> list[tuple[str, str]]:
         rules.append(("derive/^rh/r/", "相容 rh 簡寫作 r"))
 
     # 5. Zero-initial y-/w- habits (precedes checked-coda conversion and iiu->iu)
-    rules.append(("derive/^i([aeou])/y$1/", "相容齊齒零聲母 y- 拼寫（如 iu→yu, ia→ya, ien→yen）"))
+    rules.append(("derive/^i([aeo])/y$1/", "相容齊齒零聲母 y- 拼寫（如 ia→ya, ie→ye, ien→yen）"))
+    rules.append(("derive/^iu([a-z])/yu$1/", "iu 帶韻尾時去 i：iun→yun, iung→yung, iud→yud, iug→yug, iui→yui"))
+    rules.append(("derive/^iu([0-8]?)$/yiu$1/", "單獨 iu 保留 i：iu→yiu"))
     rules.append(("derive/^i([bdgmn])/yi$1/", "相容齊齒零聲母 yi- 拼寫（如 id→yid, in→yin）"))
     rules.append(("derive/^i([0-8]?)$/yi$1/", ""))
     rules.append(("derive/^u([aeio])/w$1/", "相容合口零聲母 w- 拼寫（如 ua→wa, ui→wi）"))
