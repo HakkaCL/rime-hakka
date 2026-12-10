@@ -5,7 +5,7 @@
 
 ---
 name: hakka_meixian_common
-version: "0.2.1"
+version: "0.2.2"
 sort: by_weight
 use_preset_vocabulary: false
 columns:

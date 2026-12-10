@@ -4,7 +4,7 @@
 schema:
   schema_id: hakka_baoan
   name: 客家話·深圳寶安腔
-  version: "0.2.1"
+  version: "0.2.2"
   author:
     - 客家話計算語言學工作組 HakkaCL <https://github.com/HakkaCL>
   description: |

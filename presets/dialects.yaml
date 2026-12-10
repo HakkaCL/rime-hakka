@@ -4,7 +4,7 @@
 # with `iu` input compatibility).
 
 schema_version: 1
-repo_version: "0.2.1"
+repo_version: "0.2.2"
 
 dialects:
   - id: hakka_huiyang

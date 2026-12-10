@@ -392,7 +392,7 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             "hakka_huiyang.gram",
         ]:
             errors.append(
-                f"recipe.yaml: default install must only include hakka_huiyang v0.2.1 files, got {install_files!r}"
+                f"recipe.yaml: default install must only include hakka_huiyang v{cfg.get('repo_version')} files, got {install_files!r}"
             )
         for f in install_files:
             if not (repo_root / f).exists():

@@ -50,6 +50,16 @@ jobs:
           done
           ls -lh dist/
 
+      - name: Export browser web data
+        run: |
+          python3 scripts/export_web_data.py \
+            --all \
+            --out dist/web-data \
+            --verify \
+            --fixtures
+          (cd dist/web-data && zip -r ../rime-hakka-web-data.zip .)
+          ls -lh dist/rime-hakka-web-data.zip
+
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v3
         with:

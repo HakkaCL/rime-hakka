@@ -4,7 +4,7 @@ recipe:
   Rx: recipes/all
   args:
   description: >-
-    客家話全部十個方言點 Rime 輸入方案 v0.2.1（含現代詞增補與客語語法模型）
+    客家話全部十個方言點 Rime 輸入方案 v0.2.2（含現代詞增補與客語語法模型）
 install_files: >-
   hakka_huiyang.schema.yaml
   hakka_huiyang.dict.yaml

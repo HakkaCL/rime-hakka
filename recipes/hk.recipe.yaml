@@ -4,7 +4,7 @@ recipe:
   Rx: recipes/hk
   args:
   description: >-
-    客家話·香港新界腔 Rime 輸入方案 v0.2.1（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）
+    客家話·香港新界腔 Rime 輸入方案 v0.2.2（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）
 install_files: >-
   hakka_hk.schema.yaml
   hakka_hk.dict.yaml
