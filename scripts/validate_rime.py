@@ -302,6 +302,10 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
                     errors.append(f"{sid}: Meixian order bug — zii1 leaked into ji: {derived['zii1']}")
             if "zi1" in derived and "ji" not in derived["zi1"]:
                 errors.append(f"{sid}: Meixian zi1 failed to derive ji: {derived['zi1']}")
+            if "ng2" in derived and not {"ng", "n"}.issubset(derived["ng2"]):
+                errors.append(f"{sid}: Meixian ng2 failed to derive ng/n: {derived['ng2']}")
+            if "ngai2" in derived and "nai" in derived["ngai2"]:
+                errors.append(f"{sid}: Meixian ng->n over-matched ngai2: {derived['ngai2']}")
 
         if slug in ("xingning", "dabu-baihou"):
             rhii_syls = [s for s in unique_syls if s.startswith("rhii")]
@@ -323,7 +327,7 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             for wrong in ("倕", "攸"):
                 if wrong in texts:
                     errors.append(f"{sid}: superseded OCR glyph {wrong!r} remains in dictionary")
-            for q in ("n", "ngi"):
+            for q in ("ng", "ngi"):
                 got = by_toneless.get(q, [("", 0, 0)])[0][0]
                 if got != "㚢":
                     errors.append(f"{sid}: expected `㚢` #1 for {q!r}, got {got!r}")

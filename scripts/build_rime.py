@@ -77,8 +77,8 @@ FUNCTIONAL_POOL_CHARS: frozenset[str] = frozenset(
 
 
 def encode_rime_syllable(raw_syl: str) -> str:
-    """Convert raw H++ syllable to Rime dict encoding (`'iu` -> `iiu`)."""
-    s = raw_syl.strip()
+    """Convert raw H++ syllable to Rime dict encoding (strip `*` sandhi, `'iu` -> `iiu`)."""
+    s = raw_syl.strip().split("*", 1)[0]
     if s.startswith("'iu"):
         return "iiu" + s[3:]
     if "'" in s:
@@ -357,10 +357,12 @@ def load_core_dialect_records(
                 note=note,
             )
         )
-        # Collect aligned readings for missing-char recovery (skip 合音 & 同音借字)
+        # Collect aligned readings for missing-char recovery (skip 合音, 同音借字 & 輕聲變讀 0 調)
         syls = code.split()
         if len(han) == len(syls) and "合音" not in note and "同音借字" not in note:
             for ch, syl in zip(han, syls):
+                if syl.endswith("0"):
+                    continue
                 if (ch, syl) not in seen_char_codes:
                     word_aligned_counts[ch][syl] += 1
 
@@ -475,6 +477,12 @@ def build_algebra_lines(dialect: dict[str, Any]) -> list[tuple[str, str]]:
         rules.append(("derive/^zi(?!i)/ji/", "相容梅縣廣東客拼 ji/qi/xi"))
         rules.append(("derive/^ci(?!i)/qi/", ""))
         rules.append(("derive/^si(?!i)/xi/", ""))
+
+    # 2b. Meixian Guangdong pinyin syllabic nasal ng -> n (anchored to protect ngai/ngin/-ng)
+    if feat.get("has_meixian_ng_to_n"):
+        rules.append(
+            ("derive/^ng([0-8]?)$/n$1/", "相容梅縣廣東客拼成音節鼻音 ng 寫作 n")
+        )
 
     # 3. Apical vowel ii -> i (covers z/c/s/zh/ch/sh/rh before rh->r)
     if feat.get("has_apical_ii"):

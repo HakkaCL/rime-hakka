@@ -8,7 +8,7 @@ schema:
   author:
     - 客家話計算語言學工作組 HakkaCL <https://github.com/HakkaCL>
   description: |
-    廣東梅縣梅城話（六調 44/11/31/52/1/5），採用 H++ 1–8 調，相容廣東客拼 em/en/eb/ed、ji/qi/xi、y- 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
+    廣東梅縣梅城話（六調 44/11/31/52/1/5），採用 H++ 1–8 調，相容廣東客拼 em/en/eb/ed、ji/qi/xi、成音節 ng→n、y- 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
   dependencies:
     - luna_pinyin
 
@@ -54,6 +54,7 @@ speller:
     - derive/^zi(?!i)/ji/  # 相容梅縣廣東客拼 ji/qi/xi
     - derive/^ci(?!i)/qi/
     - derive/^si(?!i)/xi/
+    - derive/^ng([0-8]?)$/n$1/  # 相容梅縣廣東客拼成音節鼻音 ng 寫作 n
     - derive/^([zcs])ii([0-8]?)$/$1i$2/  # 相容舌尖元音 ii 簡寫作 i
     - derive/^i([aeo])/y$1/  # 相容齊齒零聲母 y- 拼寫（如 ia→ya, ie→ye, ien→yen）
     - derive/^iu([a-z])/yu$1/  # iu 帶韻尾時去 i：iun→yun, iung→yung, iud→yud, iug→yug, iui→yui

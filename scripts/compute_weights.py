@@ -119,7 +119,7 @@ FUNCTIONAL_POOLS: tuple[MorphemePool, ...] = (
     MorphemePool(
         name="2SG",
         members=("你", "㚢", "爾", "汝"),
-        reading_re=re.compile(r"^(ngi|ni|li|n|hen)[1235]?$"),
+        reading_re=re.compile(r"^(ngi|ni|li|ng|n|hen)[1235]?$"),
         canonical_bonus={"你": 1.25, "㚢": 1.15, "爾": 0.65, "汝": 0.55},
         floor_ppm=3_500.0,
         dialect_prefer={"meixian": ("㚢",)},
@@ -163,7 +163,7 @@ FUNCTIONAL_POOLS: tuple[MorphemePool, ...] = (
     MorphemePool(
         name="CORE_EAT",
         members=("食",),
-        reading_re=re.compile(r"^(sid|shid|shii|sed)[5678]?$"),
+        reading_re=re.compile(r"^(sid|siid|shid|shii|sed)[5678]?$"),
         canonical_bonus={"食": 1.15},
         floor_ppm=3_600.0,
     ),

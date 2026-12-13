@@ -34,6 +34,7 @@ dialects:
       has_apical_ii: false
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: false
       has_rh: false
       has_oo: false
@@ -68,6 +69,7 @@ dialects:
       has_apical_ii: true
       has_meixian_iim: true
       has_meixian_jqx: true
+      has_meixian_ng_to_n: true
       has_zh_ch_sh: false
       has_rh: false
       has_oo: false
@@ -76,7 +78,7 @@ dialects:
       has_nl_distinction: true
     description: >-
       廣東梅縣梅城話（六調 44/11/31/52/1/5），採用 H++ 1–8 調，
-      相容廣東客拼 em/en/eb/ed、ji/qi/xi、y- 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
+      相容廣東客拼 em/en/eb/ed、ji/qi/xi、成音節 ng→n、y- 與 -p/-t/-k 拼寫習慣，全繁體詞庫，支援普通話反查。
 
   - id: hakka_changting
     slug: changting
@@ -101,6 +103,7 @@ dialects:
       has_apical_ii: true
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: true
       has_rh: false
       has_oo: true
@@ -135,6 +138,7 @@ dialects:
       has_apical_ii: true
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: true
       has_rh: true
       has_oo: false
@@ -169,6 +173,7 @@ dialects:
       has_apical_ii: true
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: true
       has_rh: false
       has_oo: false
@@ -203,6 +208,7 @@ dialects:
       has_apical_ii: true
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: true
       has_rh: true
       has_oo: false
@@ -237,6 +243,7 @@ dialects:
       has_apical_ii: false
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: false
       has_rh: false
       has_oo: false
@@ -271,6 +278,7 @@ dialects:
       has_apical_ii: false
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: false
       has_rh: false
       has_oo: false
@@ -306,6 +314,7 @@ dialects:
       has_apical_ii: false
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: false
       has_rh: false
       has_oo: false
@@ -340,6 +349,7 @@ dialects:
       has_apical_ii: true
       has_meixian_iim: false
       has_meixian_jqx: false
+      has_meixian_ng_to_n: false
       has_zh_ch_sh: false
       has_rh: false
       has_oo: false

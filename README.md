@@ -115,7 +115,7 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 
 | 方言點 | 代碼 | 單字 | 原生詞 | 現代詞 | 相容與備註 |
 |---|---|---:|---:|---:|---|
-| **梅縣腔** | `meixian` | 2,886 | 4,087 | +6,433 | `em/en/eb/ed`、`ji/qi/xi`、`ii→i` |
+| **梅縣腔** | `meixian` | 4,208 | 10,011 | +9,101 | `em/en/eb/ed`、`ji/qi/xi`、`ng→n`、`ii→i` |
 | **長汀腔** | `changting` | 4,714 | 16,120 | +8,760 | 五調；`oo→o`、`zh/ch/sh/rh`、`ii→i` |
 | **興寧腔** | `xingning` | 7,251 | 5,787 | +11,179 | `zh/ch/sh/rh`、`ii→i` |
 | **五華腔** | `wuhua` | 4,804 | 3,214 | +11,811 | 華城；`zh/ch/sh/rh`、`ii→i` |
