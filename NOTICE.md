@@ -20,7 +20,7 @@
 
 - **`Hakka-TshetUinh`（`gwongzau.js`／《廣韻》中古音切韻表）**：用於跨方言同源先驗與三階段中古音樞紐 G2P（[MIT License](https://github.com/nk2028)）。
 - **[`TypeDuck-HK/schema`](https://github.com/TypeDuck-HK/schema)** 與 **Rime [`essay.txt`](https://github.com/rime/rime-essay)**：嚴格限定用於同源守衛先驗、三層 HPYLM Tier-0 平滑及獨立可開關的 `*_common.dict.yaml` 現代常用詞增補（不作客語核心詞頻預設）。
-- **`*.gram` 二進位語法模型**：依循 [`lotem/librime-octagram`](https://github.com/lotem/librime-octagram)（BSD-3-Clause）官方 `Rime::Grammar/1.0` 格式編譯，僅含彙總後之 PMI 統計量，不含任何原文句子。
+- **`*.gram` 二進位語法模型**：依循 [`lotem/librime-octagram`](https://github.com/lotem/librime-octagram)（BSD-3-Clause）官方 `Rime::Grammar/1.0` 格式編譯，僅含彙總後之 PMI 統計量，不含任何原文句子。**v0.2.4** 在原有詞頻與 `<EOS>` 統計之上，額外以開放授權書面客語語料彙總句內（非 `<EOS>`）PMI 增補統計：**客家話維基百科**（`hak.wikipedia.org`，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）、**`i3thuan5/Elearning-Hakka`**（[MIT](https://github.com/i3thuan5/Elearning-Hakka)／臺灣政府資料開放授權條款 OGDL v1.0）及 **`moedict-data-tiengong`**（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）；嚴格排除 `CC BY-ND` 授權辭典例句於 `.gram` 編譯之外。
 
 ## 4. 反查依賴
 
