@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml/badge.svg)](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml)
 
-適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.4**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 原生詞彙，並附帶 9,880 條現代常用詞增補與 2.64 MB 官方客語語法模型）。
+適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.5**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 原生詞彙，並附帶 9,880 條現代常用詞增補與 2.64 MB 官方客語語法模型）。
 
 - **全繁體詞庫**：單字與詞彙均為繁體中文，不含簡體詞條。
 - **H++ 1–8 調詞典＋純字母無調輸入**：詞典完整保留 H++ 1–8 調（用於候選標調提示與普通話反查），日常直接無調連打，數字鍵 `1–9` 專心選詞。
@@ -138,7 +138,13 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 ```bash
 python3 scripts/build_rime.py      # 重新生成方案、詞典與 Plum 配方
 python3 scripts/validate_rime.py   # 執行方案、音節與排序校驗
+python3 scripts/build_predict_db.py --input <corpus.jsonl.gz> --out data/hakka_predict.tsv  # 重建聯想預測表
 ```
+
+### 附屬資料資源
+
+- **`data/hakka_predict.tsv`**：`librime-predict` 相容之 1–3 字聯想預測表（0.45 MiB，21,513 條上下文），可由 `scripts/build_predict_db.py` 由開放語料獨立重建。
+- **`data/review_candidates/`**：惠東大嶺腔與惠陽淡水腔之中古音＋泛粵台片優先人工審校候選表（獨立於已核驗 `.dict.yaml`，須經母語者確認後方可併入正式詞表）。
 
 ## 授權
 
