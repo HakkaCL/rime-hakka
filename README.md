@@ -148,5 +148,5 @@ python3 scripts/build_predict_db.py --input <corpus.jsonl.gz> --out data/hakka_p
 
 ## 授權
 
-- **方案設定、配方與腳本**：[MIT License](LICENSE)
+- **方案設定、配方與腳本**：[MITNC-1.1](LICENSE)（MIT + No Capture）
 - **資料來源與授權歸屬**：詳見 [NOTICE.md](NOTICE.md)

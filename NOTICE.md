@@ -1,6 +1,6 @@
 # 資料來源與授權聲明（NOTICE）
 
-`HakkaCL/rime-hakka` 的輸入方案設定檔（`*.schema.yaml`）、Plum 配方（`recipe.yaml`、`recipes/*.recipe.yaml`）與構建腳本（`scripts/`）以 [MIT License](LICENSE) 開源發佈。
+`HakkaCL/rime-hakka` 的輸入方案設定檔（`*.schema.yaml`）、Plum 配方（`recipe.yaml`、`recipes/*.recipe.yaml`）與構建腳本（`scripts/`）以 [MITNC-1.1](LICENSE)（MIT + No Capture）授權發佈。
 
 本倉庫產出的 Rime 詞典（`*.dict.yaml`）僅收錄**客觀「繁體字／詞—讀音—詞頻權重」對應事實**，不含任何原書釋義、普通話對譯、例句正文或書面版面，依各上游開源資料授權編譯：
 
@@ -8,7 +8,7 @@
 
 - **[`HakkaCL/Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)**（十點客家話字音表，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）
 - **[`HakkaCL/Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables)**（九點客家話詞音表，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）
-- **[`HakkaCL/to-hakka`](https://github.com/HakkaCL/to-hakka)**（標準惠陽腔字詞庫，[MIT](https://github.com/HakkaCL/to-hakka/blob/main/LICENSE)／[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）
+- **[`HakkaCL/to-hakka`](https://github.com/HakkaCL/to-hakka)**（標準惠陽腔字詞庫，[MITNC-1.1](https://github.com/HakkaCL/to-hakka/blob/main/LICENSE)／[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）
 - **香港本土語言保育協會 [`hkilang/TTS`](https://github.com/hkilang/TTS)**（香港新界客家話字詞表，[MIT License](https://github.com/hkilang/TTS)）
 
 ## 2. 詞頻統計先驗
