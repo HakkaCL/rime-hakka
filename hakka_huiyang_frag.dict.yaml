@@ -1,0 +1,91 @@
+# Rime dictionary
+# encoding: utf-8
+# 客家話·標準惠陽腔 語料挖掘解碼短語與片段層（可於 hakka_huiyang.dict.yaml 關閉；與田野核心詞典徹底分離，維持原生解碼精度）
+# https://github.com/HakkaCL/rime-hakka
+
+---
+name: hakka_huiyang_frag
+version: "0.2.6"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+
+頭仔	teu2 zai3	1514
+心舅	sim1 kiu1	1217
+阿姨	a1 i2	950
+子人	zu1 ngin2	772
+生意	sang1 i5	772
+竈下	zau5 ha5	742
+摒屎	bin5 si3	712
+嫁到	ga5 dau5	683
+蝨嫲	sid7 ma2	683
+辰頭	sin2 teu2	683
+大水	tai5 sui3	653
+晡墟	bu1 hi1	653
+阿姊	a1 zi3	653
+姜嫲	giong1 ma2	623
+秤頭	cin5 teu2	623
+販佬	fan5 lau3	594
+頭拿	teu2 na1	594
+情願	cin2 ngien5	564
+一造	id7 cau5	505
+四望	si5 mong5	505
+拳頭	kien2 teu2	505
+明朝	min2 cau2	505
+眼珠	ngan3 zu1	505
+造怕	cau5 pa5	505
+人婆	ngin1 po2	475
+朝晨	cau2 sin2	475
+瘌痢	lad8 li2	475
+阿舅	a1 kiu1	475
+願食	ngien5 sid8	475
+鬼嫲	gui3 ma2	475
+燦頭	can3 teu2	445
+角頭	gog7 teu2	445
+黃蟻	vong2 ni1	445
+別人	pied8 ngin2	416
+地生	ti5 sang1	416
+嬸仔	sim3 zai3	416
+家錢	ga1 cien2	416
+尺頭	cag7 teu2	416
+糞堆	bun5 doi1	416
+過冬	go5 dung1	416
+阿嬸	a1 sim3	416
+介晡	gai5 bu1	386
+八月	bad7 ngied8	386
+北風	bed7 fung1	386
+嘴講	zoi5 gong3	386
+番鬼	fan1 gui3	386
+癆嗽	lau2 cug7	386
+肚腹	du3 fug7	386
+釀邊	ngiong5 bien1	386
+出月	cud7 ngied8	356
+妹雨	moi5 i3	356
+妹頭	moi5 teu2	356
+滴仔	tid8 zai3	356
+發大	fad7 tai5	356
+唔窮	m1 kiung2	326
+屈尾	kiud7 mui1	326
+晨頭	sin2 teu2	326
+月十	ngied8 sib8	326
+開子	hoi1 zu3	326
+丈人	cong1 ngin1	297
+人佬	ngin1 lau3	297
+十四	sib8 si5	297
+堆頭	doi1 teu2	297
+契家	ke5 ga1	297
+媒人	moi2 ngin2	297
+嫁老	ga5 lau3	297
+手指	siu3 zi3	297
+指公	zi3 gung1	297
+痢頭	li2 teu2	297
+盤頭	pan2 teu2	297
+趾公	zi3 gung1	297
+食婆	sid8 po2	297
+鴨腳	ab7 giog7	297
+參晡	cam1 bu1	267
+晡日	bu1 ngid7	237

@@ -4,7 +4,7 @@
 The web engine does not use librime, YAML, or WASM at runtime.  This script
 performs the data-side compilation:
 
-  *.dict.yaml + *_common.dict.yaml + *.schema.yaml + *.gram
+  *.dict.yaml + *_common.dict.yaml + *_frag.dict.yaml + *.schema.yaml + *.gram
       -> manifest.json + hakka_<dialect>.bin
          + hakka_<dialect>.spellings.json (+ hakka_<dialect>.gram)
 
@@ -59,6 +59,7 @@ class SourceEntry:
     code: str
     weight: int
     is_common: bool = False
+    is_frag: bool = False
 
 
 @dataclass
@@ -68,6 +69,7 @@ class WebEntry:
     toneless_code: str
     weight: int
     is_common: bool = False
+    is_frag: bool = False
 
 
 @dataclass
@@ -99,7 +101,7 @@ def tone_of(syllable: str) -> str:
     return match.group(0) if match else "0"
 
 
-def parse_dict(path: Path, is_common: bool) -> list[SourceEntry]:
+def parse_dict(path: Path, is_common: bool, is_frag: bool = False) -> list[SourceEntry]:
     entries: list[SourceEntry] = []
     in_body = False
     for raw in path.read_text(encoding="utf-8").splitlines():
@@ -120,7 +122,7 @@ def parse_dict(path: Path, is_common: bool) -> list[SourceEntry]:
             continue
         if not text or not code:
             continue
-        entries.append(SourceEntry(text, code, weight, is_common))
+        entries.append(SourceEntry(text, code, weight, is_common, is_frag))
     return entries
 
 
@@ -131,11 +133,15 @@ def tone_pattern(code: str) -> str:
 def merge_entries(entries: Iterable[SourceEntry]) -> list[WebEntry]:
     source = list(entries)
     native_keys: set[tuple[str, str]] = set()
+    core_keys: set[tuple[str, str]] = set()
     for entry in source:
         if entry.is_common:
             continue
         toneless = " ".join(strip_tone(s) for s in entry.code.split())
-        native_keys.add((toneless, entry.text))
+        key = (toneless, entry.text)
+        native_keys.add(key)
+        if not entry.is_frag:
+            core_keys.add(key)
 
     best: dict[tuple[str, str], WebEntry] = {}
     for entry in source:
@@ -152,16 +158,18 @@ def merge_entries(entries: Iterable[SourceEntry]) -> list[WebEntry]:
             continue
         key = (toneless, entry.text)
         is_common = key not in native_keys
+        is_frag = (not is_common) and (key not in core_keys)
         previous = best.get(key)
         if previous is None:
             best[key] = WebEntry(
-                entry.text, entry.code, toneless, entry.weight, is_common
+                entry.text, entry.code, toneless, entry.weight, is_common, is_frag
             )
         else:
             if entry.weight > previous.weight:
                 previous.weight = entry.weight
                 previous.toned_code = entry.code
             previous.is_common = previous.is_common and is_common
+            previous.is_frag = previous.is_frag and is_frag
 
     return sorted(
         best.values(), key=lambda item: (-item.weight, item.text, item.toneless_code)
@@ -289,18 +297,22 @@ def build_dialect(
     include_common: bool,
     include_abbrev: bool,
     config: dict[str, Any],
+    include_frag: bool = True,
 ) -> DialectBuild:
     dict_path = repo_root / f"{dialect_id}.dict.yaml"
     common_path = repo_root / f"{dialect_id}_common.dict.yaml"
+    frag_path = repo_root / f"{dialect_id}_frag.dict.yaml"
     schema_path = repo_root / f"{dialect_id}.schema.yaml"
     if not dict_path.exists():
         raise FileNotFoundError(dict_path)
     if not schema_path.exists():
         raise FileNotFoundError(schema_path)
 
-    raw: list[SourceEntry] = parse_dict(dict_path, is_common=False)
+    raw: list[SourceEntry] = parse_dict(dict_path, is_common=False, is_frag=False)
     if include_common and common_path.exists():
-        raw.extend(parse_dict(common_path, is_common=True))
+        raw.extend(parse_dict(common_path, is_common=True, is_frag=False))
+    if include_frag and frag_path.exists():
+        raw.extend(parse_dict(frag_path, is_common=False, is_frag=True))
     entries = merge_entries(raw)
     if not entries:
         raise ValueError(f"{dialect_id}: no entries after merge")
@@ -416,6 +428,7 @@ def build_dialect(
         "tonePatterns": len(tone_patterns),
         "variants": len(variants),
         "commonEntries": sum(1 for entry in entries if entry.is_common),
+        "fragEntries": sum(1 for entry in entries if entry.is_frag),
         "bytes": len(payload),
         "checksum": f"{checksum:08x}",
     }
@@ -761,6 +774,7 @@ def dialect_manifest(
             "tonePatterns": build.stats["tonePatterns"],
             "variants": build.stats["variants"],
             "commonEntries": build.stats["commonEntries"],
+            "fragEntries": build.stats["fragEntries"],
         },
         "grammar": grammar,
     }
@@ -936,6 +950,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--no-common", action="store_true", help="exclude *_common.dict.yaml entries"
     )
     parser.add_argument(
+        "--no-frag",
+        action="store_true",
+        help="exclude *_frag.dict.yaml corpus-mined fragment entries",
+    )
+    parser.add_argument(
         "--no-grammar", action="store_true", help="do not copy .gram models"
     )
     parser.add_argument(
@@ -978,6 +997,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             include_common=not args.no_common,
             include_abbrev=args.abbreviations,
             config=config,
+            include_frag=not args.no_frag,
         )
         binary_path = out_dir / f"{dialect_id}.bin"
         binary_path.write_bytes(build.binary)
@@ -1055,6 +1075,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         "defaultDialect": default_dialect,
         "options": {
             "includeCommon": not args.no_common,
+            "includeFrag": not args.no_frag,
             "includeGrammar": not args.no_grammar,
             "abbreviations": args.abbreviations,
         },

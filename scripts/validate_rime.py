@@ -24,9 +24,11 @@ Validates:
 from __future__ import annotations
 
 import argparse
+import csv
 import math
 import re
 import sys
+import tomllib
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -40,6 +42,46 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 STRICT_SIMP_ONLY: frozenset[str] = frozenset(
     "国华语东车马风龙门见贝长鸟鱼们这为发时会对说经过来进还没样点关开头实现问题学义电场动产务应当该认识书记写读话请让给无"
 )
+
+FRAG_DIALECTS: frozenset[str] = frozenset(
+    {
+        "hakka_huiyang",
+        "hakka_meixian",
+        "hakka_changting",
+        "hakka_xingning",
+        "hakka_wuhua",
+        "hakka_dabu",
+    }
+)
+FRAG_CANARY_WORDS: tuple[str, ...] = ("去看電", "係兩", "用下好", "落屎窖")
+ALLOWED_OPENCC_CONFIGS: dict[str, str] = {
+    "variants_hk": "t2hk.json",
+    "trad_tw": "t2tw.json",
+}
+
+
+def load_upstream_fieldwork_words(repo_root: Path, dialect: dict[str, Any]) -> set[str]:
+    """Load Layer-1 fieldwork word surfaces from sibling upstream repos."""
+    words: set[str] = set()
+    if dialect["source_mode"] == "to_hakka_huiyang":
+        # Headerless TSV: line 1 is a valid entry (`一一映射\tid7 id7 iang3 sa5`).
+        tsv_path = repo_root.parent / "to-hakka" / "data" / "huiyang_words.tsv"
+        with tsv_path.open(encoding="utf-8-sig") as f:
+            for line in f:
+                s = line.strip()
+                if not s or s.startswith("#"):
+                    continue
+                w = s.split("\t", 1)[0].strip()
+                if w:
+                    words.add(w)
+    else:
+        tsv_path = repo_root.parent / "Hakka-Word-Tables" / "data" / dialect["word_table"]
+        with tsv_path.open(encoding="utf-8-sig") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                w = (row.get("詞條") or row.get("詞彙") or next(iter(row.values()))).strip()
+                if w:
+                    words.add(w)
+    return words
 
 
 def parse_rime_rule(rule: str) -> tuple[str, str, str]:
@@ -99,10 +141,23 @@ def load_dict_entries(dict_path: Path) -> tuple[dict[str, Any], list[tuple[str, 
     return meta, entries
 
 
-def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
+def validate_repo(
+    repo_root: Path,
+    check_pyhakka: bool = True,
+    strict_upstream: bool = False,
+) -> list[str]:
     errors: list[str] = []
     cfg = yaml.safe_load((repo_root / "presets/dialects.yaml").read_text(encoding="utf-8"))
     dialects: list[dict[str, Any]] = cfg["dialects"]
+
+    word_tables_dir = repo_root.parent / "Hakka-Word-Tables" / "data"
+    to_hakka_words = repo_root.parent / "to-hakka" / "data" / "huiyang_words.tsv"
+    has_upstream = word_tables_dir.is_dir() and to_hakka_words.is_file()
+    if strict_upstream and not has_upstream:
+        errors.append(
+            f"--strict-upstream requested, but sibling upstream repos missing "
+            f"(word_tables={word_tables_dir}, to_hakka={to_hakka_words})"
+        )
 
     pyhakka_mod = None
     if check_pyhakka:
@@ -145,10 +200,41 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             errors.append(f"{sid}: missing luna_pinyin dependency for reverse lookup")
         if schema.get("reverse_lookup", {}).get("dictionary") != "luna_pinyin":
             errors.append(f"{sid}: reverse_lookup must use luna_pinyin")
-        if "simplifier" in schema or any(
-            f == "simplifier" for f in schema.get("engine", {}).get("filters", [])
-        ):
-            errors.append(f"{sid}: simplifier found — repo must stay strictly Traditional")
+        filters: list[Any] = schema.get("engine", {}).get("filters", [])
+        if "simplifier" in schema or any(f == "simplifier" for f in filters):
+            errors.append(f"{sid}: bare `simplifier` found — repo must stay strictly Traditional (no t2s)")
+        simplifier_filters = [
+            f for f in filters if isinstance(f, str) and f.startswith("simplifier@")
+        ]
+        for sf in simplifier_filters:
+            key = sf.split("@", 1)[1]
+            if key not in ALLOWED_OPENCC_CONFIGS:
+                errors.append(f"{sid}: disallowed OpenCC filter {sf!r} (allowed: {sorted(ALLOWED_OPENCC_CONFIGS)})")
+        for key, expected_cfg in ALLOWED_OPENCC_CONFIGS.items():
+            tok = f"simplifier@{key}"
+            if tok not in filters:
+                errors.append(f"{sid}: missing required filter {tok!r}")
+            elif "uniquifier" in filters and filters.index(tok) > filters.index("uniquifier"):
+                errors.append(f"{sid}: {tok!r} must run before `uniquifier`")
+            block = schema.get(key)
+            if not isinstance(block, dict):
+                errors.append(f"{sid}: missing top-level OpenCC block `{key}:`")
+            else:
+                if block.get("option_name") != key:
+                    errors.append(f"{sid}: `{key}.option_name` must equal {key!r}")
+                if block.get("opencc_config") != expected_cfg:
+                    errors.append(f"{sid}: `{key}.opencc_config` must equal {expected_cfg!r}")
+        switches = schema.get("switches") or []
+        has_variant_switch = any(
+            isinstance(sw, dict)
+            and sw.get("options") == ["noop", "variants_hk", "trad_tw"]
+            and sw.get("reset") == 0
+            for sw in switches
+        )
+        if not has_variant_switch:
+            errors.append(
+                f"{sid}: missing default-off switch `options: [noop, variants_hk, trad_tw]` with `reset: 0`"
+            )
 
         alphabet = str(schema.get("speller", {}).get("alphabet", ""))
         if alphabet != "zyxwvutsrqponmlkjihgfedcba":
@@ -162,23 +248,61 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
         if schema.get("translator", {}).get("contextual_suggestions") is not True:
             errors.append(f"{sid}: translator.contextual_suggestions must be true")
 
-        # 2. Dict structural checks (core + modular _common supplement)
+        # 2. Dict structural checks (4-layer: core + _common + optional _frag)
         meta, core_entries = load_dict_entries(dict_path)
+        has_frag = sid in FRAG_DIALECTS
+        frag_path = repo_root / f"{sid}_frag.dict.yaml"
+        expected_imports = [f"{sid}_common"] + ([f"{sid}_frag"] if has_frag else [])
         if meta.get("name") != sid:
             errors.append(f"{sid}: dict name mismatch: {meta.get('name')}")
         if meta.get("use_preset_vocabulary") is not False:
             errors.append(f"{sid}: use_preset_vocabulary must be false")
         if meta.get("sort") != "by_weight":
             errors.append(f"{sid}: dict sort must be by_weight")
-        if f"{sid}_common" not in (meta.get("import_tables") or []):
-            errors.append(f"{sid}: dict import_tables must include {sid}_common")
+        if (meta.get("import_tables") or []) != expected_imports:
+            errors.append(
+                f"{sid}: dict import_tables {meta.get('import_tables')} != expected {expected_imports}"
+            )
 
         comm_meta, comm_entries = load_dict_entries(common_path)
         if comm_meta.get("name") != f"{sid}_common":
             errors.append(f"{sid}: common dict name mismatch: {comm_meta.get('name')}")
         if comm_meta.get("use_preset_vocabulary") is not False:
             errors.append(f"{sid}_common: use_preset_vocabulary must be false")
-        entries = core_entries + comm_entries
+
+        frag_entries: list[tuple[str, str, int]] = []
+        if has_frag:
+            if not frag_path.exists():
+                errors.append(f"{sid}: missing expected fragment dict: {frag_path.name}")
+            else:
+                frag_meta, frag_entries = load_dict_entries(frag_path)
+                if frag_meta.get("name") != f"{sid}_frag":
+                    errors.append(f"{sid}: frag dict name mismatch: {frag_meta.get('name')}")
+                if frag_meta.get("use_preset_vocabulary") is not False:
+                    errors.append(f"{sid}_frag: use_preset_vocabulary must be false")
+        elif frag_path.exists():
+            errors.append(f"{sid}: unexpected fragment dict on zero-corpus dialect: {frag_path.name}")
+
+        # Always-on canary check: auto-mined fragments must never leak into core.
+        core_word_set = {w for w, _c, _wt in core_entries if len(w) > 1}
+        canary_leaks = [cw for cw in FRAG_CANARY_WORDS if cw in core_word_set]
+        if canary_leaks:
+            errors.append(f"{sid}: auto-mined canary word(s) leaked into core dict: {canary_leaks}")
+
+        # Optional/strict Layer-1 fieldwork purity audit against sibling upstream repos.
+        purity_label = "skip"
+        if has_upstream:
+            fw_words = load_upstream_fieldwork_words(repo_root, d)
+            non_fw = sorted(w for w in core_word_set if w not in fw_words)
+            if non_fw:
+                errors.append(
+                    f"{sid}: {len(non_fw)} non-fieldwork word(s) leaked into core dict: {non_fw[:10]}"
+                )
+                purity_label = f"FAIL({len(non_fw)})"
+            else:
+                purity_label = "pure"
+
+        entries = core_entries + comm_entries + frag_entries
 
         seen_pairs: set[tuple[str, str]] = set()
         unique_syls: set[str] = set()
@@ -367,11 +491,13 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
                         errors.append(f"{sid}: Viterbi split beat whole phrase for {phrase}")
 
         print(
-            f"[OK] {sid:16s} | chars+words={len(entries):6,d} | syls={len(unique_syls):4d} | "
-            f"avg_keys={sum(len(v) for v in derived.values()) / max(1, len(derived)):.2f}"
+            f"[OK] {sid:16s} | core={len(core_entries):6,d} common={len(comm_entries):6,d} "
+            f"frag={len(frag_entries):6,d} | syls={len(unique_syls):4d} | "
+            f"avg_keys={sum(len(v) for v in derived.values()) / max(1, len(derived)):.2f} | "
+            f"L1={purity_label}"
         )
 
-    # 6. Plum recipe validation (strictly matches rime/plum `scripts/recipe.sh`)
+    # 6. Plum recipe validation (strictly matches rime/plum `scripts/recipe.sh` + Plum 2.0 `recipe.toml`)
     recipe_files = [repo_root / "recipe.yaml", *sorted((repo_root / "recipes").glob("*.recipe.yaml"))]
     for rf in recipe_files:
         if not rf.exists():
@@ -393,14 +519,52 @@ def validate_repo(repo_root: Path, check_pyhakka: bool = True) -> list[str]:
             "hakka_huiyang.schema.yaml",
             "hakka_huiyang.dict.yaml",
             "hakka_huiyang_common.dict.yaml",
+            "hakka_huiyang_frag.dict.yaml",
             "hakka_huiyang.gram",
         ]:
             errors.append(
                 f"recipe.yaml: default install must only include hakka_huiyang v{cfg.get('repo_version')} files, got {install_files!r}"
             )
+        install_set = set(install_files)
         for f in install_files:
-            if not (repo_root / f).exists():
+            fp = repo_root / f
+            if not fp.exists():
                 errors.append(f"{rf.name}: referenced file does not exist: {f}")
+                continue
+            if f.endswith(".dict.yaml"):
+                dmeta, _ = load_dict_entries(fp)
+                for imp in dmeta.get("import_tables") or []:
+                    imp_file = f"{imp}.dict.yaml"
+                    if imp_file not in install_set:
+                        errors.append(
+                            f"{rf.name}: {f} imports `{imp}` but {imp_file} is missing from install_files"
+                        )
+
+    recipe_toml_path = repo_root / "recipe.toml"
+    if not recipe_toml_path.exists():
+        errors.append("Missing Plum 2.0 recipe.toml")
+    else:
+        rtoml = tomllib.loads(recipe_toml_path.read_text(encoding="utf-8"))
+        if rtoml.get("recipe", {}).get("id") != "hakka":
+            errors.append(f"recipe.toml: recipe.id must be 'hakka', got {rtoml.get('recipe', {}).get('id')!r}")
+        src_files = list(rtoml.get("install", {}).get("source") or [])
+        asset_files = list(rtoml.get("install", {}).get("assets") or [])
+        if not src_files:
+            errors.append("recipe.toml: install.source is empty")
+        src_set = set(src_files)
+        for f in src_files + asset_files:
+            if not (repo_root / f).exists():
+                errors.append(f"recipe.toml: referenced file does not exist: {f}")
+        for f in src_files:
+            fp = repo_root / f
+            if f.endswith(".dict.yaml") and fp.exists():
+                dmeta, _ = load_dict_entries(fp)
+                for imp in dmeta.get("import_tables") or []:
+                    imp_file = f"{imp}.dict.yaml"
+                    if imp_file not in src_set:
+                        errors.append(
+                            f"recipe.toml: {f} imports `{imp}` but {imp_file} is missing from install.source"
+                        )
 
     # 7. Optional unidirectional n- -> l- lazy-sound patch validation
     nl_patch_path = repo_root / "hakka_nl_fuzzy.yaml"
@@ -454,9 +618,18 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--repo-root", type=Path, default=REPO_ROOT)
     ap.add_argument("--no-pyhakka", action="store_true", help="Skip pyhakka syllable check")
+    ap.add_argument(
+        "--strict-upstream",
+        action="store_true",
+        help="Fail if sibling Layer-1 upstream repos are absent when auditing core fieldwork purity",
+    )
     args = ap.parse_args()
 
-    errs = validate_repo(args.repo_root, check_pyhakka=not args.no_pyhakka)
+    errs = validate_repo(
+        args.repo_root,
+        check_pyhakka=not args.no_pyhakka,
+        strict_upstream=args.strict_upstream,
+    )
     if errs:
         print(f"\nVALIDATION FAILED ({len(errs)} error(s)):", file=sys.stderr)
         for e in errs:

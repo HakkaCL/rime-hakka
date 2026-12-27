@@ -37,15 +37,20 @@ jobs:
           mkdir -p dist
           zip -j dist/rime-hakka.zip \
             hakka_huiyang.schema.yaml hakka_huiyang.dict.yaml \
-            hakka_huiyang_common.dict.yaml hakka_huiyang.gram \
+            hakka_huiyang_common.dict.yaml hakka_huiyang_frag.dict.yaml \
+            hakka_huiyang.gram \
             default.custom.yaml.example LICENSE NOTICE.md
           zip -j dist/rime-hakka-all.zip \
             hakka_*.schema.yaml hakka_*.dict.yaml hakka_*.gram \
             default.custom.yaml.example LICENSE NOTICE.md
           for sid in hakka_huiyang hakka_meixian hakka_changting hakka_xingning hakka_wuhua hakka_dabu hakka_baoan hakka_hk hakka_huidong hakka_danshui; do
             short="${sid#hakka_}"
+            files=("${sid}.schema.yaml" "${sid}.dict.yaml" "${sid}_common.dict.yaml" "${sid}.gram")
+            if [ -f "${sid}_frag.dict.yaml" ]; then
+              files+=("${sid}_frag.dict.yaml")
+            fi
             zip -j "dist/rime-hakka-${short}.zip" \
-              "${sid}.schema.yaml" "${sid}.dict.yaml" "${sid}_common.dict.yaml" "${sid}.gram" \
+              "${files[@]}" \
               default.custom.yaml.example LICENSE NOTICE.md
           done
           ls -lh dist/

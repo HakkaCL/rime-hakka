@@ -5,7 +5,7 @@
 
 ---
 name: hakka_baoan
-version: "0.2.5"
+version: "0.2.6"
 sort: by_weight
 use_preset_vocabulary: false
 import_tables:

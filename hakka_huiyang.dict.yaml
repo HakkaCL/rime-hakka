@@ -1,15 +1,16 @@
 # Rime dictionary
 # encoding: utf-8
-# 客家話·標準惠陽腔（H++ 1–8 調，全繁體；總權對齊 librime W=1e8，預設掛載 hakka_huiyang_common 現代詞增補）
+# 客家話·標準惠陽腔（H++ 1–8 調，全繁體，純田野字詞核心；總權對齊 librime W=1e8，預設掛載 hakka_huiyang_common 現代詞增補與 hakka_huiyang_frag 語料解碼短語）
 # https://github.com/HakkaCL/rime-hakka
 
 ---
 name: hakka_huiyang
-version: "0.2.5"
+version: "0.2.6"
 sort: by_weight
 use_preset_vocabulary: false
 import_tables:
   - hakka_huiyang_common
+  - hakka_huiyang_frag
 columns:
   - text
   - code
@@ -9870,7 +9871,7 @@ columns:
 驚	liong2	30
 麼	iau1	30
 
-# 本土與客語語料詞彙
+# 本土田野詞彙
 唔好	m1 hau3	16057
 今日	gim1 ngid7	15908
 唔使	m1 su3	13861
@@ -34807,7 +34808,6 @@ columns:
 轉移	zon3 i2	1514
 錯了	co5 liau3	1514
 順從	sun5 cung2	1514
-頭仔	teu2 zai3	1514
 馬仔	ma1 zai3	1514
 一丁不識	id7 den1 bud7 sid7	1484
 一字不差	id7 su5 bud7 ca1	1484
@@ -35882,7 +35882,6 @@ columns:
 重過	cung1 go5	1247
 上塘	song5 tong2	1217
 上湯	song5 tong1	1217
-心舅	sim1 kiu1	1217
 惜別	sid7 pied8	1217
 抄身	cau1 sin1	1217
 朝聖	cau2 sin5	1217
@@ -35945,7 +35944,6 @@ columns:
 擯屎	bin3 si3	950
 攞打	lo3 da3	950
 背後	boi5 heu5	950
-阿姨	a1 i2	950
 雞胗	gai1 kin1	950
 好處	hau3 cu5	920
 卵棍	lin3 gun5	890
@@ -35988,10 +35986,8 @@ columns:
 處於	cu5 i1	801
 一行	id7 hong2	772
 倒退	dau5 tui5	772
-子人	zu1 ngin2	772
 成日都	sin2 ngid7 du1	772
 渾身	von2 sin1	772
-生意	sang1 i5	772
 穿着	con1 zog7	772
 處長	cu5 zong3	772
 作嘔	zog7 eu1	742
@@ -36011,7 +36007,6 @@ columns:
 益處	id7 cu5	742
 磨豆腐	mo5 teu5 fu5	742
 稍為	sau3 vui2	742
-竈下	zau5 ha5	742
 耘田	vun2 tien2	742
 處境	cu5 gin3	742
 處方	cu5 fong1	742
@@ -36111,7 +36106,6 @@ columns:
 招租處	zau1 zu1 cu5	712
 捐褲襠	gien1 fu5 long5	712
 掛號處	ga5 hau5 cu5	712
-摒屎	bin5 si3	712
 撈靜水	leu2 cin5 sui3	712
 政府新聞處	zin5 fu3 sin1 vun2 cu5	712
 政府統計處	zin5 fu3 tung3 ge5 cu5	712
@@ -36220,16 +36214,8 @@ columns:
 養尊處優	iong1 zun1 cu5 iu2	712
 香港警務處	hiong1 gong3 gin3 vu5 cu5	712
 駐代表處	zu5 toi5 biau3 cu5	712
-嫁到	ga5 dau5	683
-蝨嫲	sid7 ma2	683
-辰頭	sin2 teu2	683
-大水	tai5 sui3	653
-晡墟	bu1 hi1	653
-阿姊	a1 zi3	653
 大使	tai5 su3	623
-姜嫲	giong1 ma2	623
 消防處	siau1 fong2 cu5	623
-秤頭	cin5 teu2	623
 一無是處	id7 vu2 si5 cu5	594
 之處	zu1 cu5	594
 入境處	ngib8 gin3 cu5	594
@@ -36237,69 +36223,10 @@ columns:
 出處不如聚處	cud7 cu5 bud7 i2 ci5 cu3	594
 出處不如聚處	cud7 cu5 bud7 i2 ci5 cu5	594
 處變不驚	cu5 bien5 bud7 gin1	594
-販佬	fan5 lau3	594
-頭拿	teu2 na1	594
 香港消防處	hiong1 gong3 siau1 fong2 cu5	594
 高處不勝寒	gau1 cu5 bud7 sin1 hon2	594
-情願	cin2 ngien5	564
-一造	id7 cau5	505
-四望	si5 mong5	505
-拳頭	kien2 teu2	505
-明朝	min2 cau2	505
-眼珠	ngan3 zu1	505
-造怕	cau5 pa5	505
-人婆	ngin1 po2	475
-朝晨	cau2 sin2	475
-瘌痢	lad8 li2	475
-阿舅	a1 kiu1	475
-願食	ngien5 sid8	475
 高處	gau1 cu5	475
-鬼嫲	gui3 ma2	475
-燦頭	can3 teu2	445
-角頭	gog7 teu2	445
-黃蟻	vong2 ni1	445
-別人	pied8 ngin2	416
-地生	ti5 sang1	416
-嬸仔	sim3 zai3	416
-家錢	ga1 cien2	416
-尺頭	cag7 teu2	416
-糞堆	bun5 doi1	416
-過冬	go5 dung1	416
-阿嬸	a1 sim3	416
-介晡	gai5 bu1	386
-八月	bad7 ngied8	386
-北風	bed7 fung1	386
-嘴講	zoi5 gong3	386
-番鬼	fan1 gui3	386
-癆嗽	lau2 cug7	386
-肚腹	du3 fug7	386
-釀邊	ngiong5 bien1	386
-出月	cud7 ngied8	356
-妹雨	moi5 i3	356
-妹頭	moi5 teu2	356
-滴仔	tid8 zai3	356
-發大	fad7 tai5	356
-唔窮	m1 kiung2	326
-屈尾	kiud7 mui1	326
-晨頭	sin2 teu2	326
-月十	ngied8 sib8	326
-開子	hoi1 zu3	326
-丈人	cong1 ngin1	297
-人佬	ngin1 lau3	297
-十四	sib8 si5	297
 各處鄉村各處例	gog7 cu3 hiong1 cun1 gog7 cu3 li5	297
-堆頭	doi1 teu2	297
-契家	ke5 ga1	297
-媒人	moi2 ngin2	297
-嫁老	ga5 lau3	297
-手指	siu3 zi3	297
-指公	zi3 gung1	297
-痢頭	li2 teu2	297
-盤頭	pan2 teu2	297
-趾公	zi3 gung1	297
-食婆	sid8 po2	297
-鴨腳	ab7 giog7	297
-參晡	cam1 bu1	267
 唐人新村交匯處	tong2 ngin2 sin1 cun1 gau1 fui5 cu3	267
 天水圍西交匯處	tien1 sui3 vui2 si1 gau1 fui5 cu3	267
 得饒人處且饒人	ded7 ngiau2 ngin2 cu3 cia3 ngiau2 ngin2	267
@@ -36465,7 +36392,6 @@ columns:
 新鴻基中心商場	sin1 fung2 gi1 zung1 sim1 song1 cong2	237
 日防夜防家賊難防	ngid7 fong2 ia5 fong2 ga1 ced8 nan2 fong2	237
 明槍易擋暗箭難防	min2 ciong1 i5 dong3 am5 zien5 nan2 fong2	237
-晡日	bu1 ngid7	237
 書到用時方恨少	su1 dau5 iung5 si2 fong1 hen5 sau3	237
 有情人終成眷屬	iu1 cin2 ngin2 zung1 sin2 gien5 sug8	237
 有福同享有禍同當	iu1 fug7 tung2 hiong3 iu1 fo5 tung2 dong1	237
@@ -36580,4 +36506,3 @@ columns:
 法定代表律師辦事處	fab7 tin5 toi5 biau3 lud8 su1 pan5 su5 cu5	89
 踏破鐵鞋無覓處得來全不費工夫	tab8 po5 tied7 hai2 vu2 med7 cu5 ded7 loi2 cien2 bud7 fui5 gung1 fu1	89
 香港經濟貿易辦事處	hiong1 gong3 gin1 zi5 meu3 i5 pan5 su5 cu5	89
-

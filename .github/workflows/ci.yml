@@ -61,11 +61,14 @@ jobs:
             test -s "/tmp/rime-test-user/build/${sid}.reverse.bin"
             echo "[librime OK] ${sid}"
           done
+          grep -Fq 'variants_hk' /tmp/rime-test-user/build/hakka_huiyang.schema.yaml
+          grep -Fq 'trad_tw' /tmp/rime-test-user/build/hakka_huiyang.schema.yaml
+          echo "[librime OK] OpenCC variant blocks compiled"
 
       - name: Verify optional n->l lazy-sound patch with rime_deployer
         run: |
           mkdir -p /tmp/rime-test-nl
-          cp hakka_huiyang.schema.yaml hakka_huiyang.dict.yaml hakka_huiyang_common.dict.yaml hakka_huiyang.gram hakka_nl_fuzzy.yaml /tmp/rime-test-nl/
+          cp hakka_huiyang.schema.yaml hakka_huiyang.dict.yaml hakka_huiyang_common.dict.yaml hakka_huiyang_frag.dict.yaml hakka_huiyang.gram hakka_nl_fuzzy.yaml /tmp/rime-test-nl/
           cat > /tmp/rime-test-nl/default.custom.yaml <<'EOF'
           patch:
             schema_list:
@@ -88,6 +91,7 @@ jobs:
         run: |
           python3 scripts/export_web_data.py \
             --dialect huiyang \
+            --dialect changting \
             --out /tmp/hakka-web-data \
             --no-grammar \
             --verify \

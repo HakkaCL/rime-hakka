@@ -4,7 +4,7 @@
 schema:
   schema_id: hakka_wuhua
   name: 客家話·五華腔
-  version: "0.2.5"
+  version: "0.2.6"
   author:
     - 客家話計算語言學工作組 HakkaCL <https://github.com/HakkaCL>
   description: |
@@ -20,6 +20,9 @@ switches:
     states: [ 半角, 全角 ]
   - name: ascii_punct
     states: [ 。，, ．， ]
+  - options: [ noop, variants_hk, trad_tw ]
+    reset: 0
+    states: [ 原生繁體, 香港繁體, 臺灣繁體 ]
 
 engine:
   processors:
@@ -42,6 +45,8 @@ engine:
     - script_translator
     - reverse_lookup_translator
   filters:
+    - simplifier@variants_hk
+    - simplifier@trad_tw
     - uniquifier
 
 speller:
@@ -96,6 +101,14 @@ reverse_lookup:
   comment_format:
     - xform/^/[/
     - xform/$/]/
+
+variants_hk:
+  option_name: variants_hk
+  opencc_config: t2hk.json
+
+trad_tw:
+  option_name: trad_tw
+  opencc_config: t2tw.json
 
 punctuator:
   import_preset: default

@@ -1,15 +1,16 @@
 # Rime dictionary
 # encoding: utf-8
-# 客家話·梅縣腔（H++ 1–8 調，全繁體；總權對齊 librime W=1e8，預設掛載 hakka_meixian_common 現代詞增補）
+# 客家話·梅縣腔（H++ 1–8 調，全繁體，純田野字詞核心；總權對齊 librime W=1e8，預設掛載 hakka_meixian_common 現代詞增補與 hakka_meixian_frag 語料解碼短語）
 # https://github.com/HakkaCL/rime-hakka
 
 ---
 name: hakka_meixian
-version: "0.2.5"
+version: "0.2.6"
 sort: by_weight
 use_preset_vocabulary: false
 import_tables:
   - hakka_meixian_common
+  - hakka_meixian_frag
 columns:
   - text
   - code
@@ -4226,25 +4227,16 @@ columns:
 限	ken3	6
 齊	cii2	6
 
-# 本土與客語語料詞彙
+# 本土田野詞彙
 唔好	m2 mau3	44021479
 細人欸	se5 ngin2 e3	79508
-欸個	e1 ge5	42728
-來個	loi2 ge5	42030
 個下	ge5 ha5	41666
-個人	ge5 ngin2	39801
-欸人	e3 ngin2	36901
-人欸	ngin2 e3	36730
 東西	dung1 si1	36175
-欸去	e2 hi5	35878
 啊欸	a5 e2	35404
 𠊎個	ngai2 ge5	33869
 𠊎等人	ngai2 den1 ngin2	32620
-欸欸	e2 e1	32532
 屋家	vug7 kua1	30832
 屋家	vug7 ka1	30738
-個事	ge5 se5	28845
-個唔	ge5 m2	28608
 好得	hau3 ded7	26985
 唔好	m2 hau3	26479
 留心	liu2 sim1	25940
@@ -4257,50 +4249,27 @@ columns:
 過年	guo5 ngian2	23821
 做脈個	zo5 mag7 ge5	23216
 今下	gim1 ha5	22979
-欸好	e1 hau3	22908
-肚欸	du3 e1	22209
 阿婆	a1 po2	21994
-欸唔	e3 m2	21912
-好唔	hau3 m2	21284
 𠊎個	nga1	21103
 往擺	vong1 bai3	21097
 地方	ti5 fong1	20833
 大齊家	tai5 ce2 ga1	20828
-去欸	hi5 e1	19991
-人個	ngin2 ge5	19832
 奈欸	nai5 e2	19705
-家個	ga1 ge5	19380
 做事	zo5 se5	19243
-好欸	hau3 e1	19078
 讀書	tug8 su1	18720
 唔使	m2 sii3	18599
-過欸	guo5 e1	18104
 唔知	m2 di1	17752
-人家	ngin2 ga1	17493
-個好	ge5 hau3	17438
 外背	ngoi5 boi5	17361
-好好	hau3 hau3	17163
-欸𠊎	e1 nga1	17146
 柚欸	iu5 e3	16761
-人唔	ngin2 m2	16607
 妹欸	moi5 e3	16563
-欸幾	e1 gi3	16514
-欸佢	e1 gi2	16178
-個來	ge5 loi2	16112
 晨朝日	siin2 zau1 ngid7	16112
 番薯	fan1 su2	16018
 過來	guo5 loi2	15919
 出門	cud7 mun2	15771
 脈個	mag7 ge5	15749
-好個	hau3 ge5	15314
-係欸	he5 e1	15275
 有滴	iu1 did7	15094
-好幾	hau3 gi3	14934
 鄉下	hiong1 ha1	14791
 日頭	ngid7 teu2	14786
-欸一	e1 id7	14687
-好去	hau3 hi5	14445
-魚欸	ng2 e1	14268
 自家	cii2 ga1	14191
 㚢個	ngia1 ge5	14180
 㚢個	ngie1 ge5	14180
@@ -4310,232 +4279,101 @@ columns:
 㚢個	ngia1	13603
 㚢個	ngie1	13603
 就會	ciu5 voi5	13586
-做個	zo5 ge5	13581
 上晝	song5 zu5	13564
 佢個	gia1 ge5	13504
 佢個	gie1 ge5	13504
 瞞人	man3 ngin2	13267
-欸食	e3 sed8	13058
 佢個	gia1	12981
 每日	mi1 ngid7	12854
-分人	bun1 ngin2	12849
 佢個	gi2 ge5	12744
-欸就	e1 ciu5	12728
-起來	hi3 loi2	12728
 咹久	an3 giu3	12601
-來唔	loi2 m2	12442
-個都	ge5 du1	12348
 曉得	hiau3 ded7	12321
 舊年	kiu5 ngian2	12232
-𠊎好	nga1 hau3	12227
 拿來	na1 loi2	12210
-去人	hi5 ngin2	12150
 賊古	ced8 gu3	12100
-好多	hau3 do1	11941
-佢係	gi2 he5	11748
-人去	ngin2 hi5	11473
-多欸	do1 e1	11473
-欸做	e3 zo5	11473
 書桌	su1 zog7	11462
-好來	hau3 loi2	11369
 一下	id7 ha5	11308
 醫院	i1 ian5	11286
 阿姆	a1 me1	10950
-好麼	hau3 mo2	10901
-人好	ngin2 hau3	10857
-佢唔	gi2 m2	10725
-下欸	ha1 e1	10686
-欸㚢	e1 ng2	10615
-食欸	sed8 e1	10560
 今下	gin1 ha5	10510
-𠊎去	nga1 hi5	10422
-人一	ngin2 id7	10334
 阿伢欸	o1 nga2 e3	10323
 頭先	teu2 sien1	10312
 夜晡頭	ia5 bu1 teu2	10296
-欸過	e3 guo5	10246
 下晝	ha1 zu5	10196
-佢欸	gi2 e1	10185
 吤欸	ge3 e2	10174
-佢去	gi2 hi5	10108
 係唔係	he5 m2 he5	10048
-個日	ge5 ngid7	10048
-欸咹	e1 an3	10048
 眼珠	ngian3 zu1	10026
 路上	lu5 hong5	9855
 一直	id7 ciid8	9839
-雞欸	ge1 e1	9833
 樣欸	ngiong5 e2	9778
-倒個	dau3 ge5	9652
-㚢唔	ng2 m2	9619
 睡目	soi5 mug7	9586
-㚢好	ng2 hau3	9536
-欸來	e3 loi2	9531
 五十	ng3 siib8	9492
 個欸	ge5 e2	9470
-會欸	fi5 e1	9432
 洗身	se3 siin1	9382
-欸倒	e1 dau3	9344
-得個	ded7 ge5	9278
-佢一	gi2 id7	9195
 大雨	tai5 i3	9145
-吤幾	ge3 gi3	9123
-欸下	e1 ha1	9019
-做欸	zo5 e1	9013
 打工	da3 gung1	8947
 食飯	siid8 fan5	8936
-個就	ge5 ciu5	8843
-唔來	m2 loi2	8821
-係唔	he5 m2	8777
-欸都	e2 du1	8755
 一身	id7 siin1	8749
 下來	ha1 loi2	8711
 參加	cam1 ga1	8689
 天時	tien1 sii2	8678
-人來	ngin2 loi2	8628
 阿哥	a1 go1	8584
 好食	hau5 siid8	8579
 男欸人	nam2 e3 ngin2	8535
-一唔	id7 m2	8502
-來欸	loi2 e1	8447
 幾多	gi3 do1	8430
-係好	he5 hau3	8353
-欸係	e3 he5	8216
-個錢	ge5 cien2	8177
 出街	cud7 ge1	8144
-吤一	ge3 id7	8144
 唔識	m2 siid7	8133
 大齊家	tai5 cii2 ga1	8006
 做先理	zo5 sien1 li1	7973
-個吤	ge5 ge3	7957
-個過	ge5 guo5	7858
-去個	hi5 ge5	7841
-等欸	den1 e1	7720
-倒欸	dau3 e1	7698
-同𠊎	tung2 nga1	7687
-𠊎吤	nga1 ge3	7671
 阿叔	a1 sug7	7660
-個係	ge5 he5	7649
 樣般	ngiong5 ban1	7583
-下個	ha1 ge5	7577
-來𠊎	loi2 nga1	7572
-欸愛	e1 oi5	7561
 人客	ngin2 hag7	7555
-分佢	bun1 gi2	7544
-欸分	e3 bun1	7500
-欸打	e3 da3	7445
-有人	iu1 ngin2	7429
-人都	ngin2 du1	7418
-個一	ge5 id7	7374
-家欸	ga1 e1	7341
 畢業	bid7 ngiab8	7330
 出去	cud7 hi5	7131
-家唔	ga1 m2	7076
-佢好	gi2 hau3	7065
 膝頭	cid7 teu2	7054
 𠊎個	nga1 ge5	7049
-好拿	hau3 na1	7021
-打欸	da3 e1	7010
-過個	guo5 ge5	6999
 記等	gi5 den3	6955
 前背	cien2 boi5	6906
-個食	ge5 sed8	6878
-吤條	ge3 tiau2	6829
-個咹	ge5 an3	6823
 老鼠	lau3 cu3	6807
-𠊎來	nga1 loi2	6785
 馬路	ma1 lu5	6779
-去好	hi5 hau3	6719
-佢分	gi2 bun1	6713
-佢食	gi2 sed8	6686
-佢做	gi2 zo5	6680
 番豆	fan1 teu5	6642
-唔下	m2 ha1	6625
 醫生	i1 sen1	6620
-𠊎唔	nga1 m2	6592
-欸麼	e1 mo2	6576
 看倒	kon5 dau3	6576
-個頭	ge5 teu2	6559
 蘿帛	lo2 ped8	6537
-家人	ga1 ngin2	6482
 鑊頭	vog8 teu2	6460
-得欸	ded7 e1	6438
-去㚢	hi5 ng2	6416
 前日	cien2 ngid7	6383
-都係	du1 he5	6383
-去做	hi5 zo5	6378
-好咹	hau3 an3	6378
 啱啱	ngam1 ngam1	6356
-𠊎係	nga1 he5	6328
-欸嗨	e3 hoi1	6301
-同佢	tung2 gi2	6279
-死欸	si3 e1	6268
 得閒	ded7 han2	6146
 上班	song1 ban1	6141
 會死	voi5 si3	6141
-𠊎食	nga1 sed8	6135
 牆上	siong2 hong5	6124
 竹篙	zug7 gau1	6113
 暴雨	bau5 i3	6097
 識得	siid7 ded7	6097
-好做	hau3 zo5	6064
-欸有	e1 iu1	6053
-來好	loi2 hau3	6031
 同學	tung2 hog8	6031
-做唔	zo5 m2	6025
 割禾	god7 vo2	5965
 唔曉	m2 hiau3	5965
 肚屎	du3 sii3	5965
 身體	siin1 ti3	5954
-得唔	ded7 m2	5943
-下唔	ha5 m2	5932
 熱天	ngiad8 tien1	5893
 唔係	m2 me5	5888
-有欸	iu1 e1	5888
 冬下頭	dung1 ha1 teu2	5871
-啊個	a1 ge5	5866
 叔公	sug7 gung1	5860
 結婚	giad7 fun1	5860
 緊係	gin3 he5	5855
-𠊎就	nga1 ciu5	5789
 蚊欸	mun1 e3	5750
-唔愛	m2 oi5	5745
 一溜欸	id7 liu5 e3	5734
-無人	mo2 ngin2	5734
 㚢等人	ng2 den1 ngin2	5706
-欸會	e1 fi5	5690
-欸拿	e3 na1	5684
 蒔田	sii5 tien2	5684
 一百	id7 bag7	5679
-唔做	m2 zo5	5679
 自家	cii5 ga1	5679
-下好	ha1 hau3	5673
 唔曾	m2 tien2	5668
-𠊎一	nga1 id7	5668
 溝瀝	geu1 lag7	5635
-嗨個	hoi1 ge5	5618
-唔去	m2 hi5	5596
-㚢來	ng2 loi2	5591
-欸夜	e1 ia5	5591
-生欸	sang1 e3	5563
-好分	hau3 bun1	5541
 起事	hi3 sii5	5525
-𠊎家	nga1 ga1	5525
 咹樣	an3 ngiong5	5497
 八十	bad7 siib8	5492
-欸還	e1 han2	5492
-有好	iu1 hau3	5481
 蝦公	ha2 gung1	5475
-用個	iung5 ge5	5464
-㚢係	ng2 he5	5453
-愛唔	oi5 m2	5404
-欸事	e1 se5	5387
-人就	ngin2 ciu5	5321
-上個	hong5 ge5	5310
 肚飢	du3 gi1	5305
-佢人	gi2 ngin2	5255
-得人	ded7 ngin2	5250
-欸出	e1 cud7	5244
 脾氣	pi2 hi5	5244
 驚怕	giang1 pa5	5244
 羊毛衫	iong2 mau1 sam1	5233
@@ -4544,213 +4382,81 @@ columns:
 前下	cien2 ha5	5222
 大門	tai5 mun2	5217
 驚怕	giam1 pa5	5189
-個愛	ge5 oi5	5162
 落雨	log8 i3	5162
 入去	ngib8 hi5	5151
 大個	tai5 ge5	5140
-就好	ciu5 hau3	5134
-愛好	oi5 hau3	5123
-欸兩	e1 liong1	5123
-家家	ga1 ga1	5095
-行欸	hang2 e1	5095
 面前	mien5 cien2	5095
-欸無	e1 mo2	5079
 後生欸	heu5 sang1 e3	5068
-欸水	e1 sui3	5040
-去𠊎	hi5 nga1	5029
 欺負	ki1 fu5	5024
-日唔	ngid7 m2	5018
-做去	zo5 hi5	5013
-愛去	oi5 hi5	5002
 幾時	gi3 sii2	4974
-唔分	m2 bun1	4969
 牙齒	nga2 cii3	4958
 雞嫲	ge1 ma2	4958
 發病	bod7 piang5	4947
-㚢去	ng2 hi5	4936
-就唔	ciu5 m2	4930
-滴欸	did7 e1	4930
 過歲	guo5 se5	4930
-人做	ngin2 zo5	4914
-佢來	gi2 loi2	4897
-個阿	ge5 a1	4897
 今晡日	gin1 bu1 ngid7	4892
-倒唔	dau3 m2	4892
-咹唔	an3 m2	4859
-會個	fi5 ge5	4853
 年紀	ngian2 gi3	4842
-好一	hau3 id7	4831
-去一	hi5 id7	4826
-佢都	gi2 du1	4798
-唔過	m2 guo5	4798
 石頭	sag8 teu2	4798
 前日欸	cien2 ngid7 e3	4787
-唔倒	m2 dau3	4787
 冬下	dung1 ha1	4782
-過好	guo5 hau5	4771
 當晝	dong1 zu5	4765
 豐收	fung1 su1	4765
-多人	do1 ngin2	4738
-去佢	hi5 gi2	4732
 今下晝	gim1 ha1 zu5	4727
-分𠊎	bun1 nga1	4721
 喊做	ham5 zo5	4721
 西瓜	si1 gua1	4710
 魚塘	ng2 tong2	4705
-分好	bun1 hau5	4683
 秋晡夜	ciu1 bu1 ia5	4683
-過𠊎	guo5 nga1	4683
-年個	ngian2 ge5	4677
 二十	ngi5 siib8	4672
 吵交欸	cau2 gau1 e3	4672
-佢愛	gi2 oi5	4655
 對唔住	dui5 m2 cu5	4644
-多個	do1 ge5	4633
-看欸	kon5 e1	4633
-都好	du1 hau3	4633
-人過	ngin2 guo5	4611
 钁頭	giog7 teu2	4606
 鳥欸	diau1 e3	4606
-佢就	gi2 ciu5	4595
-等個	den1 ge5	4595
-出欸	cud7 e1	4589
-㚢就	ng2 ciu5	4584
 遮欸	za1 e3	4578
 蛇哥	sa2 go1	4567
 學堂	hog8 tong2	4556
 衫褲	sam1 fu5	4545
-還好	han2 hau3	4540
 發燒	fad7 sau1	4529
-去過	hi5 guo5	4518
-會好	fi5 hau3	4490
-人食	ngin2 sed8	4485
 手指	su3 zii3	4463
-人愛	ngin2 oi5	4457
-啊好	a1 hau3	4457
-𠊎無	nga1 mo2	4452
-打個	da3 ge5	4441
-欸十	e1 siib8	4441
-好有	hau3 iu1	4391
 頭那	teu2 na2	4369
-個衫	ge5 sam1	4364
 過去	guo5 hi5	4364
 做得	zo5 ded7	4353
 後日	heu1 ngid7	4347
-個水	ge5 sui3	4342
-無好	mo2 hau3	4325
-㚢做	ng2 zo5	4298
 有兜	iu1 deu1	4298
-欸五	e1 ng3	4287
-水欸	sui3 e1	4287
-頭唔	teu2 m2	4281
-買個	mai1 ge5	4276
 燒水	sau1 sui3	4270
 地泥	ti5 nai2	4265
 柑欸	gam1 e3	4259
-佢過	gi2 guo5	4248
-家一	ga1 id7	4248
-多唔	do1 m2	4243
-就去	ciu5 hi5	4237
-欸莫	e3 mog8	4226
 鯇欸	van1 e3	4221
-㚢有	ng2 iu1	4204
-轉個	cion5 ge5	4199
-家做	ga1 zo5	4177
-來食	loi2 sed8	4166
-都無	du1 mo2	4149
-佢嗨	gi2 hoi1	4144
-下𠊎	ha1 nga1	4133
-日好	ngid7 hau3	4133
-過人	guo5 ngin2	4122
-看個	kon5 ge5	4111
-屋個	vug7 ge5	4105
 兩姊妹	liong3 zi3 moi5	4100
-到欸	dau3 e1	4100
 耳公	ngi3 gung1	4088
-啊𠊎	a1 nga1	4083
-就來	ciu5 loi2	4083
 工作	gung1 zog7	4083
-欸發	e1 bod7	4077
 唔得閒	m2 ded7 han2	4072
 老弟欸	lau3 tai1 e3	4072
 朝晨	zau1 siin2	4066
 滾水	gun3 sui3	4044
-做好	zo5 hau3	4039
 頸莖	giang3 gin1	4033
-𠊎有	nga1 iu1	4033
 係唔係	he5 m2 me5	4022
-歲欸	se5 e1	4011
-等人	den1 ngin2	4011
 索欸	sog7 e3	4011
 跌落	died7 log8	4006
 耕田	gang1 tien2	3995
-好啊	hau3 a1	3984
-欸看	e1 kon5	3984
-來做	loi2 zo5	3978
-下人	ha1 ngin2	3973
 火車	fo3 ca1	3973
-佢同	gi2 tung2	3945
-上欸	hong5 e1	3940
-去食	hi5 sed8	3918
-𠊎過	nga1 guo5	3918
-欸正	e1 zang1	3912
-頭欸	teu2 e1	3912
-多好	do1 hau3	3907
 伯姆	bag7 me1	3901
-愛佢	oi5 gi2	3901
 起火	hi3 fo3	3863
-好打	hau3 da3	3857
 壞事	fai5 sii5	3835
 扇欸	san5 e3	3835
-頭好	teu2 hau3	3835
-個飯	ge5 fan5	3830
-愛𠊎	oi5 nga1	3830
-欸講	e2 gong3	3824
-等佢	den1 gi2	3824
-同個	tung2 ge5	3819
-𠊎同	nga1 tung2	3813
-日𠊎	ngid7 nga1	3808
 阿公	a1 gung1	3808
-欸行	e1 hang2	3797
-㚢一	ng2 id7	3786
-人嗨	ngin2 hoi1	3786
-咹好	an3 hau3	3786
 腳車	giog7 ca1	3786
-唔多	m2 do1	3780
-撇欸	ped7 e1	3769
-等好	den1 hau3	3769
 見人	gian5 ngin2	3769
-家來	ga1 loi2	3758
 街上	ge1 hong5	3753
-個家	ge5 ga1	3742
-倒人	dau3 ngin2	3731
-欸上	e3 hong5	3731
-真係	ziin1 he5	3720
-𠊎愛	nga1 oi5	3720
-欸三	e1 sam1	3714
 賭錢	du3 cien2	3714
-佢無	gi2 mo2	3681
-個屋	ge5 vug7	3670
-倒好	dau3 hau3	3632
 河瀝	ho2 lag7	3632
 今晡日	gim1 bu1 ngid7	3621
 千祈	cien1 ki2	3615
-水個	sui3 ge5	3610
-用欸	iung5 e1	3604
 亢快	kong5 kuai5	3599
-欸轉	e1 cion5	3599
-一家	id7 ga1	3593
 今擺	gim1 bai3	3593
-夜欸	ia5 e1	3593
 舒服	su1 fug8	3593
 兩兄弟	liong3 hiung1 ti5	3588
 天光	tien1 guong1	3588
-吤擺	ge3 bai3	3582
-個路	ge5 lu5	3577
 兩子嫂	liong3 zii3 sau3	3577
 手臂	su3 bi3	3577
-打唔	da3 m2	3577
-就係	ciu5 he5	3555
 粄欸	ban3 e3	3555
 阿姑	a1 gu1	3555
 落雨天	log8 i3 tien1	3538
@@ -4758,273 +4464,127 @@ columns:
 轉妹家	zon3 moi5 ga1	3533
 受倒風	su5 dau3 fung1	3527
 壞鬼	fai5 gui3	3527
-欸錢	e3 cien2	3527
 阿姊	a1 zii3	3527
-佢家	gi2 ga1	3522
 兩斤	liong3 gin1	3516
-欸生	e3 sang1	3511
-無去	mo2 hi5	3505
-出個	cud7 ge5	3500
-㚢食	ng2 sed8	3494
 鯇丸	van1 ian2	3494
-人打	ngin2 da3	3489
-就㚢	ciu5 ng2	3478
 幾久	gi3 giu3	3478
-𠊎分	nga1 bun1	3467
-下去	ha5 hi5	3456
 一個	id7 ge5	3434
 褲腳	fu5 giog7	3417
 佢等人	gi2 den1 ngin2	3412
 廳下	tang1 ha1	3395
-食唔	sed8 m2	3395
-吤兩	ge3 liong1	3384
-㚢過	ng2 guo5	3373
 園籬	ian2 li2	3373
-下佢	ha5 gi2	3368
-個無	ge5 mo2	3351
 兩千	liong3 cien1	3346
-佢打	gi2 da3	3340
 等路	den3 lu5	3340
-食個	sed8 ge5	3335
 每年	mi1 ngian2	3329
-個腳	ge5 giog7	3318
 心臼	sim1 kiu1	3313
-都唔	du1 m2	3313
-㚢咹	ng2 an3	3307
 山上	san1 hong5	3307
-倒佢	dau3 gi2	3302
-買欸	mai1 e1	3302
-還唔	han2 m2	3302
-隻人	zag7 ngin2	3302
-啊人	a1 ngin2	3296
-有唔	iu1 m2	3296
-發欸	bod7 e1	3296
-欸同	e3 tung2	3285
-去就	hi5 ciu5	3280
-無㚢	mo2 ng2	3263
 味道	mi5 tau5	3258
-唔出	m2 cud7	3252
 老公	lau3 gung1	3252
 薯粉	su2 fun3	3252
 雞卵	ge1 lon3	3252
-一隻	id7 zag7	3241
-食好	sed8 hau3	3241
-㚢無	ng2 mo2	3236
 每擺	mi1 bai3	3230
-來就	loi2 ciu5	3225
-佢兩	gi2 liong3	3219
 個菜	ge5 coi5	3219
-都去	du1 hi5	3219
-𠊎咹	nga1 an3	3219
-佢屋	gi2 vug7	3192
-欸火	e1 fo3	3192
 歡喜	fon1 hi3	3192
 烏蠅	vu1 in2	3192
-欸學	e3 hog8	3186
 認管	ngin5 guon3	3186
-會唔	fi5 m2	3181
-擺欸	bai3 e1	3175
-秋欸	ciu1 e1	3175
 阿舅	a1 kiu1	3175
 會死欸	voi5 si3 e2	3170
 跌倒	died7 dau3	3170
-佢發	gi2 bod7	3164
 日欸	ngid7 e3	3126
 聽講	tang1 gong3	3104
-欸飯	e1 fan5	3087
 秋晡日	ciu1 bu1 ngid7	3087
 額角	ngiag7 gog7	3087
-上唔	hong5 m2	3082
 專門	zon1 mun2	3082
-年欸	ngian1 e1	3076
-㚢發	ng2 bod7	3070
 地壢	ti5 lag8	3070
 中學	zung1 hog8	3059
-唔得	m2 ded7	3059
-過㚢	guo5 ng2	3059
 左手	zo3 su3	3054
 忒過	tied7 guo5	3048
 禾坪	vo2 piang2	3048
 釃地	sai1 ti5	3043
-個晡	ge5 bu1	3032
 煲粥	bo1 zug7	3032
 頭那毛	teu2 na2 mau1	3032
-𠊎會	nga1 fi5	3032
-腳個	giog7 ge5	3026
-得好	ded7 hau3	3021
 骨鑿	gud7 cog8	3021
 相打	siong1 da3	3015
 老妹欸	lau3 moi5 e3	3004
-食去	sed8 hi5	3004
 合本欸	gab7 bun3 e3	2999
 幾啊日	gi3 a1 ngid7	2999
 釀豆腐	ngiong5 teu5 fu5	2999
 響炭	hiong3 tan5	2999
-分㚢	bun1 ng2	2993
-同人	tung2 ngin2	2993
 大風	tai5 fung1	2993
-㚢吤	ng2 ge3	2988
-佢啊	gi2 a1	2988
 沙田柚	sa1 tien2 iu5	2982
 細哥欸	se5 go1 e3	2982
 釀豆乾	ngiong5 teu5 gon1	2982
 知得	di1 ded7	2977
-無來	mo2 loi2	2949
-過佢	guo5 gi2	2944
 番片	fan1 pien3	2933
 雞公	ge1 gung1	2933
-一過	id7 guo5	2911
-來分	loi2 bun1	2911
-欸手	e1 su3	2911
-𠊎都	nga1 du1	2911
-個話	ge5 fa5	2900
 西裝	si1 zong1	2900
 幾好	gi3 hau3	2894
-出好	cud7 hau3	2889
 無緣	mo2 ian2	2889
-都做	du1 zo5	2889
-個心	ge5 sim1	2883
-去分	hi5 bun1	2883
 相認	siong1 ngin5	2883
-佢有	gi2 iu1	2872
-來下	loi2 ha1	2867
 好事	hau3 sii5	2867
 好事	hau5 sii5	2867
-等𠊎	den1 nga1	2867
-唔撇	m2 ped7	2861
 老弟	lau3 tai1	2861
 火氣	fo3 hi5	2856
-㚢愛	ng2 oi5	2839
-倒一	dau3 id7	2839
 味窖粄	mi5 gau5 ban3	2839
 刀嫲	dau1 ma2	2834
-家愛	ga1 oi5	2834
 胡豆	fu2 teu5	2834
 司機	sii1 gi1	2823
 梨欸	li2 e3	2823
-吤件	ge3 kian5	2812
 朋友	pen2 iu1	2806
-拿去	na1 hi5	2801
 日日	ngid7 ngid7	2801
-色個	sed7 ge5	2801
-心個	sim1 ge5	2795
-欸脈	e1 mag7	2795
 個滴	ge5 did7	2790
 翻欸	fan1 e3	2790
 師傅	sii1 fu5	2784
-𠊎打	nga1 da3	2784
 清楚	cin1 cii3	2779
-唔會	m2 fi5	2773
 老婆	lau3 po2	2773
-𠊎嗨	nga1 hoi1	2773
-人無	ngin2 mo2	2768
-㚢分	ng2 bun1	2751
-去啊	hi5 a1	2751
-知個	di1 ge5	2740
-㚢屋	ng2 vug7	2735
-來無	loi2 mo2	2735
-係有	he5 iu1	2735
-唔同	m2 tung2	2729
-來同	loi2 tung2	2718
 今晡夜	gin1 bu1 ia5	2713
 大樓	tai5 lau1	2713
-下一	ha1 id7	2707
-老個	lau3 ge5	2707
-去到	hi5 dau3	2702
-打人	da3 ngin2	2702
-𠊎買	nga1 mai1	2691
 無用	mo2 ngiung5	2685
 合適	hab8 siid7	2680
-好出	hau3 cud7	2680
-欸用	e3 iung5	2680
 料欸	liau5 e3	2674
 來往	loi2 vong1	2669
 馬步	ma1 pu5	2669
-家食	ga1 sed8	2663
-細人	se5 ngin2	2658
 收入	su1 ngib8	2652
-吤張	ge3 zong1	2647
 暑假	cu3 ga3	2647
 過番	guo5 fan1	2647
-個老	ge5 lau3	2641
-下就	ha5 ciu5	2636
-來啊	loi2 a1	2636
 做地	zo5 ti5	2636
-㚢同	ng2 tung2	2630
-好會	hau3 fi5	2630
-看唔	kon5 m2	2630
-事唔	se5 m2	2625
-年唔	ngian2 m2	2625
 鴨欸	ab7 e3	2625
 花瓶	fa1 piang2	2619
-開欸	koi1 e1	2619
 食煙	siid8 ian1	2619
-日㚢	ngid7 ng2	2608
 目珠	mug7 zu1	2608
 上背	song5 boi5	2603
-個同	ge5 tung2	2603
-好滴	hau3 did7	2603
-年好	ngian2 hau3	2603
 意思	i5 sii1	2597
 桌上	zog7 hong5	2597
-係大	he5 tai5	2592
-放欸	biong5 e1	2592
-𠊎屋	nga1 vug7	2592
 覓衰	med7 soi1	2586
-欸肚	e3 du3	2581
-正好	zang1 hau3	2581
 跳舞	tiau5 vu3	2581
 阿太	a1 tai5	2575
-𠊎做	nga1 zo5	2575
-水好	sui3 hau3	2570
-𠊎兩	nga1 liong3	2570
 重要	cung5 iau5	2564
 出世	cud7 se5	2559
-愛人	oi5 ngin2	2559
-日一	ngid7 id7	2559
 檢查	giam3 ca2	2559
 賺錢	con5 cien2	2559
-㚢等	ng2 den1	2553
-佢咹	gi2 an3	2553
 得罪	ded7 cui5	2553
-一到	id7 dau3	2548
 唐山	tong2 san1	2548
 皮鞋	pi2 hai2	2548
-個發	ge5 bod7	2537
-欸知	e3 di1	2537
 自盡	cii5 cin5	2537
-好痛	hau3 tung5	2531
 唔着	m2 cog8	2526
 抻掉	cun1 ca1	2526
-欸着	e3 cog8	2526
 黏時	ngiam2 sii2	2526
-門個	mun2 ge5	2520
-一日	id7 ngid7	2515
-佢幾	gi2 gi3	2515
-好用	hau3 iung5	2509
 幾好	gid7 hau3	2509
-係會	he5 fi5	2504
-好講	hau3 gong3	2504
 稈掃	gon3 sau5	2504
 揮發	fi1 fad7	2498
 癲欸	dien1 e3	2498
 聽倒	tang1 dau3	2498
 鼻公	pi5 gung1	2498
-撇好	ped7 hau3	2493
 水牛	sui3 ngiu2	2493
 貓公	miau1 gung1	2493
 貓公	miau5 gung1	2493
 鄰舍	lin2 sa5	2493
 老屋	lau3 vug7	2487
-講欸	gong3 e1	2487
 跌傷	died7 song1	2482
 差唔多	ca1 m2 do1	2476
 得人惜	ded7 ngin2 siag7	2476
 隔壁	gag7 biag7	2476
-下有	ha1 iu1	2471
-嗨𠊎	hoi1 nga1	2471
 屋頂	vug7 dang3	2471
-愛來	oi5 loi2	2471
 手指公	su3 zii3 gung1	2471
 樣盛	ngiong5 siin5	2471
 汆湯	con1 tong1	2471
@@ -5032,16 +4592,11 @@ columns:
 塵灰	ciin2 foi1	2465
 定着	tin5 cog8	2465
 碗公	von3 gung1	2465
-久欸	giu3 e1	2460
-無得	mo2 ded7	2460
 背尾	boi5 mi1	2460
 蓮塘	lien2 tong2	2454
 前幾日	cien2 gi3 ngid7	2449
-得佢	ded7 gi2	2449
 絨欸	iung2 e3	2449
-水唔	sui3 m2	2443
 阿姊	a1 zi3	2443
-公個	gung1 ge5	2438
 搶劫賊	ciong3 giab7 ced8	2438
 敬祖公	gin5 zii3 gung1	2438
 灰卵	foi1 lon3	2438
@@ -5050,271 +4605,140 @@ columns:
 睡當晝	soi5 dong1 zu5	2438
 紅燜豬肉	fung2 mun1 zu1 ngiug7	2438
 叔婆	sug7 po2	2432
-日去	ngid7 hi5	2432
 楔欸	siab7 e3	2432
 馬蹄糕	ma1 tai2 gau1	2432
 紙炮欸	zii3 pau5 e3	2427
 處理	cu5 li1	2427
-日來	ngid7 loi2	2421
 煲湯	bo1 tong1	2421
-真欸	ziin1 e1	2416
-個細	ge5 se5	2410
 閒時	han2 sii2	2410
 番豆仁	fan1 teu5 in2	2405
-有一	iu1 id7	2399
-做一	zo5 id7	2388
 地泥下	ti5 nai2 ha1	2388
-晝欸	zu5 e1	2388
-人年	ngin2 ngian2	2383
-好細	hau3 se2	2383
 成日	sang2 ngid7	2383
 垃圾	lab7 seb7	2377
-着欸	cog8 e1	2377
-唔起	m2 hi3	2372
-係一	he5 id7	2366
 心事	sim1 sii5	2366
-死佢	si3 gi2	2366
 眼欸	ngian3 e3	2366
 七十	cid7 siib8	2361
 入屋	ngib8 vug7	2361
-工欸	gung1 e1	2361
-三個	sam1 ge5	2355
-係無	he5 mo2	2355
-家有	ga1 iu1	2355
 過日	guo5 ngid7	2355
-好夜	hau3 ia5	2350
-公好	gung1 hau3	2344
-就無	ciu5 mo2	2344
-傷欸	song1 e1	2333
-差欸	ca1 e1	2333
-老人	lau3 ngin2	2333
-做過	zo5 guo5	2328
-愛一	oi5 id7	2328
-𠊎頭	nga1 teu2	2328
 腳臂	giog7 bi3	2322
 底背	di1 boi5	2317
 心腸	sim1 cong2	2317
-人倒	ngin2 dau5	2311
 圳瀝	zun5 lag7	2306
-有過	iu1 guo5	2306
 寒天	hon2 tien1	2300
-錢個	cien2 ge5	2300
-㚢兩	ng2 liong1	2295
-佢等	gi2 den1	2295
-倒來	dau3 loi2	2289
-無幾	mo2 gi3	2289
-事𠊎	se5 nga1	2284
-好學	hau3 hog8	2278
 第二	ti5 ngi5	2278
-佢拿	gi2 na1	2273
 刀欸	dau1 e3	2273
 學生	hog8 sen1	2273
 早欸	zau3 e3	2273
-㚢打	ng2 da3	2256
 好彩	hau3 coi3	2256
-衫個	sam1 ge5	2256
-欸身	e1 siin1	2251
-人用	ngin2 iung5	2245
 賭博	du3 bog7	2245
 蘿蔔	lo2 ped8	2234
-人拿	ngin2 na1	2229
-係做	he5 zo5	2229
-愛係	oi5 he5	2229
 吖兜	ge3 deu1	2218
-係佢	he5 gi2	2212
 個兜	ge5 deu3	2212
-唔講	m2 gong3	2212
 小學	siau3 hog8	2212
-錢唔	cien2 m2	2196
-開個	koi1 ge5	2196
-𠊎今	nga1 gim1	2196
-吤咹	ge3 an3	2190
 服伺	fug8 sii5	2190
-欸緊	e3 gin3	2185
 菜園	coi5 ian2	2185
-去打	hi5 da3	2179
 喙角	zoi5 gog7	2179
-欸真	e3 ziin1	2179
 死佬	si3 lau3	2179
 電壺	tien5 fu2	2179
-去無	hi5 mo2	2174
-看佢	kon5 gi2	2174
 轉頭	zon3 teu2	2174
-㚢看	ng2 kon5	2168
-個妹	ge5 moi5	2168
 告化欸	gau5 fa5 e3	2168
-下係	ha5 he5	2163
-係𠊎	he5 ngai2	2163
-個手	ge5 su3	2163
-倒去	dau3 hi5	2157
 害蟲	hoi5 cung2	2157
 腳欸	giog7 e3	2157
-李欸	li3 e1	2152
-欸異	e1 i5	2152
-錢人	cien2 ngin2	2152
 餃欸	giau2 e3	2152
 幾多	gid7 do1	2141
 戲院	hi5 ian5	2141
 金器	gim1 hi5	2135
-來過	loi2 guo5	2130
 豆腐	teu5 fu5	2130
-去看	hi5 kon5	2124
 朝晨頭	zau1 siin2 teu2	2124
-滴好	did7 hau3	2124
-話個	fa5 ge5	2124
 半夜	ban5 ia5	2119
 青菜	ciang1 coi5	2119
 打理	da3 li1	2113
-欸雨	e1 i3	2113
 另日	lang5 ngid7	2108
-好看	hau3 kon5	2102
 對歲	dui5 se5	2102
-無一	mo2 id7	2102
-同㚢	tung2 ng2	2097
 四十	si5 siib8	2097
 分門	fun1 mun2	2091
 夜晡	ia5 bu1	2086
 果樹	guo3 su5	2086
-好轉	hau3 cion5	2080
 華僑	fa2 kiau2	2080
 負責	fu5 zid7	2080
-佢十	gi2 siib8	2075
-倒𠊎	dau3 nga1	2075
-日係	ngid7 he5	2075
-㚢拿	ng2 na1	2069
-𠊎看	nga1 kon5	2069
-係家	he5 ga1	2064
-係食	he5 sed8	2064
-同欸	tung2 e1	2064
 席欸	ciag8 e3	2064
 食酒	siid8 ziu3	2064
 打交欸	da3 gau1 e3	2058
 補衫	bu3 sam1	2058
-㚢得	ng2 ded7	2053
 做朝	zo5 zau1	2053
-好常	hau3 cong2	2053
 掌屋	zong3 vug7	2053
 書包	su1 bau1	2053
-頭係	teu1 he5	2053
 㚢等人	ngi2 den1 ngin2	2047
-就食	ciu5 sed8	2047
-㚢上	ng2 hong5	2041
-欸死	e3 si3	2041
 新鮮	sin1 sien1	2036
 十一	siib8 id7	2025
 咹欸	an3 e2	2025
-無食	mo2 sed8	2025
 食夜	siid8 ia5	2025
 出名	cud7 miang2	2019
-都來	du1 loi2	2019
 但係	dan5 he5	2014
 暗晡	am5 bu1	2014
-無做	mo2 zo5	2014
 發夢	bod7 mu5	2014
-講個	gong3 ge5	2014
-做啊	zo5 a1	2008
 孝子	hau5 zii3	2008
-正唔	zang1 m2	2008
 燒火	sau1 fo3	2008
 道理	tau5 li1	2008
 兄弟	hiung1 ti5	2003
 拍拖	pag7 to1	2003
-見欸	gian5 e1	2003
-買好	mai1 hau3	2003
-佢還	gi2 han2	1997
 先生	sin1 sang1	1997
-好脈	hau3 mag7	1997
 學費	hog8 fi5	1997
 阿伯	a1 bag7	1997
 頭擺	teu2 bai3	1997
 利是	li5 sii5	1992
 山豬	san1 zu1	1992
 掌牛	zong3 ngiu2	1992
-會來	fi5 loi2	1992
-學欸	hog8 e1	1986
 自細	cii5 se5	1986
-人到	ngin2 dau3	1981
-到個	dau3 ge5	1981
-爛欸	lan5 e1	1981
 白味	pag8 mi5	1981
 食齋	siid8 zai1	1981
-事好	se5 hau3	1975
 做生日	zo5 sang1 ngid7	1975
-撇佢	ped7 gi2	1975
 煮菜	zu3 coi5	1975
-細個	se2 ge5	1975
-都愛	du1 oi5	1975
 飯店	fan5 diam5	1975
-愛有	oi5 iu1	1970
 打禾	da3 vo2	1970
-擺個	bai3 ge5	1970
 交合	gau1 gab7	1964
-到好	dau3 hau3	1964
-年𠊎	ngian1 nga1	1964
 心肝	sim1 gon1	1964
-愛做	oi5 zo5	1964
 搏滿	bog8 man1	1964
 欖欸	lam3 e3	1964
 背後	boi5 heu1	1964
-話好	fa5 hau3	1964
 主固	zu3 gu5	1959
 四月	si5 ngiad8	1959
 打幫	da3 bong1	1959
-有幾	iu1 gi3	1959
 芋欸	vu5 e3	1959
 赴圩	fu5 hi1	1959
 出血	cud7 hiad7	1953
 放學	fong5 hog8	1953
 紅包	fung2 bau1	1953
-腳好	giog7 hau3	1953
 荷包	ho2 bau1	1953
 滿面	man1 mien5	1948
-等來	den1 loi2	1948
 講價	gong3 ga5	1948
-都有	du1 iu1	1948
-頭一	teu2 id7	1948
-久個	giu3 ge5	1942
 新娘	sin1 ngiong2	1942
 牛腩	ngiu2 nam1	1942
 翻禾	fan1 vo2	1942
-腳唔	giog7 m2	1942
-轉好	cion5 hau3	1942
 鷂婆	iau5 po2	1942
-㚢出	ng2 cud7	1937
 着嚇	cog8 hag7	1937
-講好	gong3 hau3	1937
 釀腸	ngiong5 cong2	1937
 打頭	da3 teu2	1931
-行唔	hang2 m2	1931
-都過	du1 guo5	1931
-佢看	gi2 kon5	1926
 冷水	lang1 sui3	1926
-唔想	m2 siong3	1926
 屋欸	vug7 e3	1926
 拳頭	kian2 teu2	1926
 斷夜	ton1 ia5	1926
-看人	kon5 ngin2	1926
 菜刀	coi5 dau1	1926
 麻欸	ma2 e3	1926
 二哥	ngi5 go1	1920
-個月	ge5 ngiad8	1920
-愛多	oi5 do1	1920
 旱塘	hon1 tong2	1920
 火廚	fo3 cu2	1920
 發作	fad7 zog7	1920
 笠嫲	leb7 ma2	1920
 精欸	zin1 e3	1920
 腈肉	ziang1 ngiug7	1920
-事欸	se5 e1	1915
 打槓架	da3 gong5 ga5	1915
 打麻雀	da3 ma2 ziog7	1915
 拖格	to1 gag7	1915
 腳趾公	giog7 zii3 gung1	1915
 蒔欸	mag7 e3	1915
 三更半夜	sam1 gang1 ban5 ia5	1909
-下做	ha1 zo5	1909
 五月節	ng3 ngiad8 zied7	1909
-嗨吤	hoi1 ge3	1909
 大生日	tai5 sang1 ngid7	1909
 對等	dui5 den3	1909
 屙粑	o1 ba2	1909
@@ -5327,7 +4751,6 @@ columns:
 鑊蓋	vog8 goi5	1909
 額頭	ngam3 teu2	1909
 鴨卵	ab7 lon3	1909
-㚢阿	ng2 a1	1904
 一生人	id7 sang1 ngin2	1904
 三牲	sam1 sen1	1904
 天色	tien1 sed7	1904
@@ -5336,7 +4759,6 @@ columns:
 老屋家	lau3 vug7 ka1	1904
 圍身裙	vi2 siin1 ciun2	1898
 圍身裙	vi2 siin1 kiun2	1898
-夜去	ia5 hi5	1898
 天光日	tien1 guong1 ngid7	1898
 屙痢肚	o1 li5 du3	1898
 想唔開	siong3 m2 koi1	1898
@@ -5346,8 +4768,6 @@ columns:
 無相干	mo2 siong1 gon1	1898
 粗研研	cii1 ngan1 ngan1	1898
 背孚嶺	boi5 fu1 liang1	1898
-𠊎拿	nga1 na1	1898
-來打	loi2 da3	1893
 分身家	bun1 siin1 ga1	1893
 前日晡夜	cien2 ngid7 bu1 ia5	1893
 和尚庵	vo2 song5 am1	1893
@@ -5365,296 +4785,139 @@ columns:
 兩下二	liong3 ha5 ngi5	1887
 長命	cong2 miang5	1887
 山歌	san1 go1	1882
-得過	ded7 guo5	1882
 搏眯	bog8 mi1	1882
 蟬欸	sam2 e3	1882
 象棋	siong5 ki2	1882
-佢阿	gi2 a1	1876
-得倒	ded7 dau3	1876
-有兩	iu1 liong1	1876
-欸新	e1 sin1	1876
-人看	ngin2 kon5	1871
 圩日	hi1 ngid7	1871
-細好	se2 hau3	1871
 阿姨	a1 i2	1871
-唔轉	m2 cion5	1865
 打扮	da3 ban5	1865
 肩頭	gin1 teu2	1865
 頭名	teu2 miang2	1865
 骨頭	gud7 teu2	1865
-家分	ga1 bun1	1860
 肉片	ngiug7 pien3	1860
-食一	sed8 id7	1860
 撈打	lau1 da3	1854
-㚢嗨	ng2 hoi1	1849
 無法	mo2 fab7	1849
-過一	guo5 id7	1849
 吤隻	ge3 zag7	1843
 放大	pong5 tai5	1843
-異好	i5 hau3	1843
-𠊎阿	nga1 a1	1843
 落水	log8 sui3	1838
 今下晝	gin1 ha1 zu5	1832
 屋檐	vug7 iam2	1832
 發火	bod7 fo3	1832
 腳踭	giog7 zang1	1832
-高欸	gau1 e1	1832
 上緊	song1 gin3	1827
-家打	ga1 da3	1827
-佢脈	gi2 mag7	1821
 天氣	tien1 hi5	1821
-轉去	cion5 hi5	1821
-病欸	piang5 e1	1810
 簫欸	siau1 e3	1810
-上去	hong5 hi5	1805
-人還	ngin2 han2	1805
-去咹	hi5 an3	1805
-好差	hau3 ca1	1805
-氣個	hi5 ge5	1805
 起漂	hi3 piau5	1805
 屋背	vug7 boi5	1799
 承認	siin2 ngin5	1799
-無下	mo2 ha1	1799
-頭來	teu2 loi2	1799
-下無	ha5 mo2	1794
 本本	bun3 bun3	1788
-滴去	did7 hi5	1788
-講唔	gong3 m2	1788
-人十	ngin2 siib8	1783
-氣欸	hi5 e1	1783
 鎖匙	so3 sii3	1783
-㚢頭	ng2 teu2	1777
-看𠊎	kon5 nga1	1777
 起屋	hi3 vug7	1777
-佢異	gi2 i5	1772
-常時	cong2 sii2	1772
-老欸	lau3 e1	1772
 食晝	siid8 zu5	1772
-㚢莫	ng2 mog8	1761
-倒啊	dau3 a1	1761
-欸跌	e3 died7	1761
-用好	iung5 hau3	1761
-𠊎出	nga1 cud7	1761
-佢頭	gi2 teu1	1755
-夜人	ia5 ngin2	1755
-等㚢	den1 ng2	1755
 蚊帳	mun1 zong5	1755
-㚢都	ng2 du1	1750
 侄欸	ciid8 e3	1750
 蒜欸	son5 e3	1750
-人出	ngin2 cud7	1744
-會去	fi5 hi5	1744
 樹料	su5 liau5	1744
-倒就	dau3 ciu5	1739
-田欸	tien2 e1	1739
-𠊎用	nga1 iung5	1739
-就做	ciu5 zo5	1733
-唔用	m2 iung5	1728
-啊過	a1 guo5	1728
 無彩	mo2 coi3	1728
 幾大	gi3 tai5	1722
-一年	id7 ngian1	1717
 桌欸	zog7 e3	1717
 過夜	guo5 ia5	1717
 恥笑	cii3 siau5	1711
-欸東	e1 dung1	1711
-個米	ge5 mi3	1706
-豆欸	teu5 e1	1706
 化妝	fa5 zong1	1700
-好心	hau3 sim1	1700
 第一	ti5 id7	1700
-就分	ciu5 bun1	1695
-欸朝	e1 cau2	1695
 相好	siong1 hau3	1695
-𠊎老	nga1 lau3	1689
-𠊎講	nga1 gong3	1689
-個閒	ge5 han2	1678
-天欸	tien1 e1	1678
 山中	san1 zung1	1678
-痛欸	tung5 e1	1678
-轉來	cion5 loi2	1678
 凳欸	den5 e3	1673
-學個	hog8 ge5	1673
-出來	cud7 loi2	1667
 洋瓷	iong2 cii2	1667
-都分	du1 bun1	1667
 今晡夜	gim1 bu1 ia5	1662
-得做	ded7 zo5	1662
-知好	di1 hau3	1662
-食啊	sed8 a1	1662
-唔開	m2 koi1	1656
-啊去	a1 hi5	1656
 撿秋	giam3 ciu1	1656
-欸田	e3 tien2	1656
-牛欸	ngiu2 e1	1656
-錢一	cien2 id7	1656
-中欸	dung1 e1	1651
-個病	ge5 piang5	1651
-個電	ge5 tien5	1651
 湢酒	bid7 ziu3	1645
 米粉	mi3 fun3	1645
-見倒	gian5 dau3	1645
-倒都	dau3 du1	1640
-去拿	hi5 na1	1640
-啊來	a1 loi2	1640
-好快	hau3 kuai5	1640
 打朒	da3 nug8	1640
 蒜蓉	son5 iung2	1640
 中心	dung1 sim1	1634
 中心	dung5 sim1	1634
-就得	ciu5 ded7	1634
 東瓜	dung1 gua1	1634
 爛仔	lan5 zai3	1634
 翻王	fan1 vong2	1634
-來拿	loi2 na1	1629
-嗨一	hoi1 id7	1629
 夜摸欸	ia5 mo1 e3	1629
-婆個	po2 ge5	1629
 巴掌	ba1 zong3	1629
-莫去	mog8 hi5	1629
-話唔	fa5 m2	1629
-個書	ge5 su1	1623
-嗨家	hoi1 ga1	1623
 噢事	au5 sii5	1623
-年去	ngian2 hi5	1623
 探青	tam3 ciang1	1623
 探青	tam5 ciang1	1623
-有咹	iu1 an3	1623
 生日	sang1 ngid7	1623
 粘米	zam1 mi3	1623
 老貨	lau3 fo5	1623
 行動	hang2 tung1	1623
-行去	hang2 hi5	1623
-佢講	gi2 gong3	1618
 打疊	da3 tiab8	1618
 斧頭	bu3 teu2	1618
 日晨頭	ngid7 siin2 teu2	1618
-㚢今	ng2 gim1	1612
-㚢幾	ng2 gi3	1612
 係咩	he5 me1	1612
-好久	hau3 giu3	1612
-欸先	e1 sien1	1612
 水果	sui3 guo3	1612
-用唔	iung5 m2	1612
 督目睡	dug7 mug7 soi5	1612
 認管	ngiun5 guon3	1612
 頭皮	teu2 pi2	1612
 上講	song1 gong3	1607
-住欸	cu5 e1	1607
 孝杖棍	hau5 cong3 gun5	1607
 小心	siau3 sim1	1607
 無譜	mo2 pu3	1607
 號碼	hau5 ma1	1607
-話佢	fa5 gi2	1607
-有食	iu1 sed8	1601
-欸放	e1 biong5	1601
 無差	mo2 ca1	1601
 落落拓拓	log7 log7 tog7 tog7	1601
-過得	guo5 ded7	1601
 駛牛	sii3 ngiu2	1601
 碗欸	von3 e3	1596
-食就	sed8 ciu5	1596
-好少	hau3 sau3	1590
-行好	hang2 hau3	1590
-佢今	gi2 gim1	1585
-去同	hi5 tung2	1585
-山個	san1 ge5	1585
-欸留	e1 liu2	1585
 齊家	ce2 ga1	1585
-下過	ha1 guo5	1579
 搭人	dab7 ngin2	1579
-欸又	e1 iu5	1579
 精神	zin1 siin2	1579
 垃澀	lab7 seb7	1574
 工人	gung1 ngin2	1574
-新個	sin1 ge5	1574
 短踭	don3 zang1	1574
-來到	loi2 dau3	1568
 答閃	dab7 sab7	1568
-門欸	mun2 e1	1568
-事個	se5 ge5	1563
-佢出	gi2 cud7	1563
-來看	loi2 kon5	1563
 大病	tai5 piang5	1563
 月光	ngiad8 guong1	1563
 底下	dai3 ha1	1557
 皮箱	pi2 siong1	1557
-頭愛	teu2 oi5	1557
 大膽	tai5 dam3	1552
-好無	hau3 mo2	1552
 孻欸	lai5 e3	1552
 尿疳	ngiau5 zid7	1552
 瓦𡱒欸	nga3 dug7 e3	1552
 豬頭肥	zu1 teu2 pi2	1552
-過啊	guo5 a1	1552
-食得	sed8 ded7	1552
-下愛	ha5 oi5	1546
 尿臊	ngiau5 hiam1	1546
 明年	miang2 ngian2	1546
-看㚢	kon5 ng2	1546
 仔細	zii3 se5	1541
-個泥	ge5 nai2	1541
-好死	hau3 si3	1541
 打底	da3 dai3	1541
 擔欸	dam1 e3	1541
-有隻	iu1 zag7	1541
 水缸	sui3 gong1	1541
 記性	gi5 sin5	1541
-𠊎轉	nga1 cion5	1541
-倒㚢	dau3 ng2	1535
 蝴蝶	fu2 ki2	1535
-話𠊎	fa5 nga1	1535
-分有	bun1 iu1	1530
-日做	ngid7 zo5	1530
 聽話	tang1 va5	1530
 雞塒	ge1 zi5	1530
-唔前	m2 cien2	1524
-有㚢	iu1 ng2	1524
 死人	si3 ngin2	1524
 即時	zid7 sii2	1519
-日得	ngid7 ded7	1519
 牛牯	ngiu2 gu3	1519
-聽個	tang1 ge5	1519
-偷欸	teu1 e1	1513
 婦人家	fu5 ngin2 ga1	1513
 瓦析	nga3 sag7	1513
 種樹	zung5 su5	1513
 舌嫲	sad8 ma2	1513
 過身	guo5 siin1	1513
-間個	gian1 ge5	1513
 麥粄	mag8 ban3	1513
 出柩	cud7 giu5	1508
-去出	hi5 cud7	1508
-多做	do1 zo5	1508
-得去	ded7 hi5	1508
 清明	ciang1 miang2	1508
 烏豆	vu1 teu5	1508
-無日	mo2 ngid7	1508
 話事	va5 sii5	1508
 公太	gung1 tai5	1502
 口氣	keu3 hi5	1502
 天晴	tien1 ciang2	1502
 打靶	da3 ba3	1502
-日無	ngid7 mo2	1502
 酒甕	ziu3 vung5	1502
 飯碗	fan5 von3	1502
-人買	ngin2 mai1	1497
-個雞	ge5 ge1	1497
 多謝	do1 cia5	1497
 安排	on1 pai2	1497
 開聲	koi1 sang1	1497
-人講	ngin2 gong3	1491
 以後	i1 heu5	1491
 打攪	da3 gau3	1491
 籃球	lam2 kiu2	1491
-哥個	go1 ge5	1486
-就過	ciu5 guo5	1486
-看去	kon5 hi5	1486
-個學	ge5 hog8	1480
-分無	bun1 mo2	1480
 耳屎	ngi3 sii3	1480
-㚢行	ng2 hang2	1475
-個公	ge5 gung1	1475
 前年	cien2 ngian2	1475
 單車	dan1 ca1	1475
 房間	fong2 gian1	1475
@@ -5662,72 +4925,40 @@ columns:
 皺風	ziu5 fung1	1475
 蜂糖	fung1 tong2	1475
 足球	ziug7 kiu2	1475
-酒個	ziu3 ge5	1475
-錢好	cien2 hau3	1475
-𠊎還	nga1 han2	1475
 人生	ngin2 sen1	1469
 做人	zo5 ngin2	1469
 公路	gung1 lu5	1469
 吖下	ge3 ha5	1469
 夠擺	geu5 bai3	1469
-家同	ga1 tung2	1469
-聽欸	tang1 e1	1469
-食大	sed8 tai5	1469
-一滴	id7 did7	1464
-人話	ngin2 fa5	1464
 傷慈	song1 cii2	1464
-分做	bun1 zo5	1464
 天分	tien1 fun5	1464
 打印	da3 in5	1464
-日下	ngid7 ha1	1464
-有多	iu1 do1	1464
 草帽	cau3 mau5	1464
-食過	sed8 guo5	1464
-㚢老	ng2 lau3	1458
-個豬	ge5 zu1	1458
-個鬼	ge5 gui3	1458
-愛分	oi5 bun1	1458
 斯文	sii1 vun2	1458
-肉欸	ngiug7 e1	1458
 開張	koi1 zong1	1458
 頭到	teu2 dau5	1458
 做嬌	zo5 giau1	1453
-去學	hi5 hog8	1453
-得幾	ded7 gi3	1453
 摸更	mo1 gang1	1453
 撞快	cong5 kuai5	1453
 死死	si3 si3	1453
 上門	song5 mun2	1447
-家肚	ga1 du3	1447
 摟徽	leu2 fi1	1447
-種個	zung3 ge5	1447
-都會	du1 fi5	1447
-食愛	sed8 oi5	1447
 倒轉	dau5 zon3	1442
-分大	bun1 tai5	1442
 娘欸	oi1 e3	1442
 做錢	zo5 cien2	1436
 洗頭	se3 teu2	1436
 煩勞	fan2 lau2	1436
 生食	sang1 siid8	1436
 紙幣	zii3 bi5	1436
-中個	dung1 ge5	1431
 做大	zo5 tai5	1431
 六十	liug7 siib8	1431
 冤枉	ian1 vong3	1431
-心佢	sim1 gi2	1431
 有心	iu1 sim1	1431
 荔果	li5 guo3	1431
-下頭	ha1 teu2	1425
-佢老	gi2 lau3	1425
-就大	ciu5 tai5	1425
 招待	zau1 tai5	1425
-着唔	cog8 m2	1425
 秤頭	ciin5 teu2	1425
 豬兜	zu1 deu1	1425
 頦下	goi1 ha1	1425
-咹無	an3 mo2	1420
-客家	hag7 ga1	1420
 燒酒	sau1 ziu3	1420
 狗蝨	geu3 sed7	1420
 粉腸	fun3 cong2	1420
@@ -5738,86 +4969,63 @@ columns:
 做月	zo5 ngiad8	1414
 初中	cii1 zung1	1414
 加尖	ga1 ziam1	1414
-愛食	oi5 sed8	1414
 落霜	log8 song1	1414
-衫好	sam1 hau3	1414
 開頭	koi1 teu2	1414
 鼻水	pi5 sui3	1414
 九十	giu3 siib8	1409
-佢買	gi2 mai1	1409
 完秋	von2 ciu1	1409
 潛逯	dab8 lai2	1409
 生卵	sang1 lon3	1409
 豬肝	zu1 gon1	1409
 餅欸	biang3 e3	1409
-一起	id7 hi3	1403
 上擺	song5 bai3	1403
-下日	ha5 ngid7	1403
 中風	zung5 fung1	1403
 今擺	gin1 bai3	1403
-來用	loi2 iung5	1403
 做屋	zo5 vug7	1403
 外地	ngoi5 ti5	1403
 尷尬	gam1 ge5	1403
 幾久	gid7 giu3	1403
 廣告	guong3 gau5	1403
-日就	ngid7 ciu5	1403
 清水	cin1 sui3	1403
 火窗	fo3 cung1	1403
 真個	ziin1 ge5	1403
 豬欄	zu1 lan2	1403
-還有	han2 iu1	1403
 雞卿	ge1 kin1	1403
 黃糖	vong2 tong2	1403
 八十一	bad7 siib8 id7	1398
 力水	lid8 sui3	1398
-好衫	hau3 sam1	1398
 掌山	zong3 san1	1398
 敬神	gin5 siin2	1398
 棉襖	mien2 au3	1398
 田坵	tien2 kiu1	1398
 盡兜	cin5 deu1	1398
-着去	cog8 hi5	1398
 肥料	pi2 liau5	1398
 討小	tau3 siau3	1398
 車站	ca1 zam5	1398
-飯欸	fan5 e1	1398
-個門	ge5 mun2	1392
 公正	gung1 ziin5	1392
 子孫	zii3 sun1	1392
 山頂	san1 dang3	1392
-日愛	ngid7 oi5	1392
 樹葉	su5 iab8	1392
 涼茶	liong2 ca2	1392
-無咹	mo2 an3	1392
 燒賣	sau1 mai5	1392
 痰筒	tam2 tung2	1392
 花邊	fa1 bien1	1392
 花錢	fa1 cien2	1392
-話㚢	fa5 ng2	1392
 豆角	teu5 gog7	1392
 豬嫲	zu1 ma2	1392
 貪污	tam1 vu1	1392
-跌欸	died7 e1	1392
-路唔	lu5 m2	1392
 輕欸	kiang1 e2	1392
 面帕	mien5 pa5	1392
 分紅	bun1 fung2	1387
 北風	bed7 fung1	1387
-唔快	m2 kuai5	1387
 唔當	m2 dong5	1387
-多大	do1 tai5	1387
 浸死	zim5 sii3	1387
 牛紅	ngiu2 fung2	1387
 確係	kog7 he5	1387
 脅下	hiab7 ha1	1387
 蛇頭	sa2 teu2	1387
 豬紅	zu1 fung2	1387
-身個	siin1 ge5	1387
 銀紙	ngiun2 zii3	1387
-一條	id7 tiau2	1381
-唔聽	m2 tang1	1381
-好肚	hau3 du3	1381
 姑婆	gu1 po2	1381
 幼兒園	iu5 i2 ian2	1381
 復渣	fug8 za1	1381
@@ -5828,17 +5036,12 @@ columns:
 講鬼	gong3 gui3	1381
 賭彩	du3 coi3	1381
 酒娘	ziu3 ngiong2	1381
-門唔	mun2 m2	1381
 井桶	ziang3 tung3	1376
-人着	ngin2 cog8	1376
 伯公	bag7 gung1	1376
 伯婆	bag7 po2	1376
-個幾	ge5 gi3	1376
 包粟	bau1 siug7	1376
 吖個	ge3 ge5	1376
-夜㚢	ia5 ng2	1376
 大石頭	tai5 sag8 teu2	1376
-就嗨	ciu5 hoi1	1376
 後背	heu5 boi5	1376
 拿等	na1 den3	1376
 末腳	mad8 giog7	1376
@@ -5857,7 +5060,6 @@ columns:
 一塊錢	id7 kuai5 cien2	1370
 下背	ha1 boi5	1370
 乒乓球	pin1 pong1 kiu2	1370
-佢腳	gi2 giog7	1370
 卡樓	ka2 leu2	1370
 坐船	co1 son2	1370
 妹家	moi5 ga1	1370
@@ -5881,9 +5083,7 @@ columns:
 下個月	ha1 ge5 ngiad8	1365
 下水	ha1 sui3	1365
 下水	ha5 sui3	1365
-個身	ge5 siin1	1365
 做木匠	zo5 mug7 siong5	1365
-包欸	bau1 e1	1365
 口瀾	heu3 lan1	1365
 唔怪得	m2 guai5 ded7	1365
 嚦跳	lag8 tiau2	1365
@@ -5912,8 +5112,6 @@ columns:
 講事	gong3 sii5	1365
 趣怪	ci5 guai5	1365
 雜間	cab8 gian1	1365
-食多	sed8 do1	1365
-鬼欸	gui3 e1	1365
 公共汽車	gung1 kung5 hi5 ca1	1359
 唔精神	m2 zin1 siin2	1359
 唔開胃	m2 koi1 vi5	1359
@@ -5927,7 +5125,6 @@ columns:
 探親	tam5 cin1	1359
 撞石頭	cong5 sag8 teu2	1359
 撮把戲	cod7 ba3 hi5	1359
-時唔	sii2 m2	1359
 暖胃	non1 vi5	1359
 本事	bun3 sii5	1359
 民船	min2 son2	1359
@@ -5991,17 +5188,13 @@ columns:
 定定欸	tin5 tin5 e2	1354
 寒毛菇	hon2 mau1 gu1	1354
 對析	dui5 sag7	1354
-就咹	ciu5 an3	1354
-就愛	ciu5 oi5	1354
 尾躡躡	mi1 ngiab7 ngiab7	1354
 山旮旯	san1 gag7 lag7	1354
 帶子雞嫲	dai5 zii3 ge1 ma2	1354
 年三十日	ngian2 sam1 siib8 ngid7	1354
-幾日	gi3 ngid7	1354
 底褲	dai3 fu5	1354
 後生哥	heu5 sang1 go1	1354
 扎增	zab7 zen5	1354
-打去	da3 hi5	1354
 打呼嚕	da3 fu1 lu1	1354
 打獅頭	da3 sii1 teu2	1354
 打紙媒	da3 zii3 moi2	1354
@@ -6053,389 +5246,150 @@ columns:
 鱗光	lin1 guong1	1354
 齋嫲庵	zai1 ma2 am1	1354
 𥻘垛垛	kud8 dog8 dog8	1354
-事㚢	se5 ng2	1348
 今上晝	gim1 song5 zu5	1348
 凍倒	dung5 dau3	1348
-等下	den1 ha1	1348
 耙田	pa2 tien2	1348
-錢來	cien2 loi2	1348
 唐人	tong2 ngin2	1343
 唔做得	m2 zo5 ded7	1343
 好鬧	hau5 nau5	1343
-愛倒	oi5 dau5	1343
 愛唔愛	oi5 m2 oi5	1343
-手個	su3 ge5	1343
-都咹	du1 an3	1343
 下脫	ha1 tod7	1337
-係阿	he5 a1	1337
-去十	hi5 siib8	1337
-多有	do1 iu1	1337
 發癲	bod7 dien1	1337
 一號	id7 hau5	1332
-個火	ge5 fo3	1332
 咹樣欸	an3 ngiong5 e2	1332
-哥欸	go1 e3	1332
-多食	do1 sed8	1332
-有錢	iu1 cien2	1332
 做家	zo5 ga1	1326
-去還	hi5 han2	1326
 打尾	da3 mi1	1326
 火水	fo3 sui3	1326
 衫帕	sam1 pa5	1326
-都嗨	du1 hoi1	1326
-頭做	teu2 zo5	1326
-㚢肚	ng2 du3	1321
-個山	ge5 san1	1321
 塞欸	sed7 e3	1321
 權欸	ca5 e3	1321
-個地	ge5 ti5	1315
-會食	fi5 sed8	1315
 紅味	fung2 mi5	1315
 間欸	gian1 e3	1315
-㚢夜	ng2 ia5	1310
-㚢轉	ng2 cion5	1310
 喙蒂	zoi5 ni5	1310
 工錢	gung1 cien2	1310
 市場	sii5 cong2	1310
-放好	biong5 hau3	1310
-還係	han2 he5	1310
 鹹欸	ham2 e3	1310
-㚢還	ng2 han2	1304
-下都	ha5 du1	1304
-去有	hi5 iu1	1304
-好開	hau3 koi1	1304
-家講	ga1 gong3	1304
-講去	gong3 hi5	1304
-下得	ha1 ded7	1299
-人行	ngin2 hang2	1299
-佢吤	gi2 ge3	1299
 毛筆	mau1 bid7	1299
 鄉下人	hiong1 ha1 ngin2	1299
-啊無	a1 mo2	1293
-年做	ngian1 zo5	1293
-雨個	i3 ge5	1293
-𠊎腳	nga1 giog7	1293
-佢天	gi2 tien1	1288
-洗好	se3 hau3	1288
 蜂欸	fung1 e3	1288
-佢知	gi2 di1	1282
-有無	iu1 mo2	1282
 記得	gi5 ded7	1282
-個字	ge5 sii5	1277
-個牛	ge5 ngiu2	1277
-個車	ge5 ca1	1277
 倒鉤	dau5 geu1	1277
 後生	heu5 sang1	1277
 跌撇	died7 ped7	1277
-事做	se5 zo5	1271
-風欸	fung1 e1	1271
-唔留	m2 liu2	1266
-𠊎行	nga1 hang2	1266
-下咹	ha1 an3	1260
-人正	ngin2 zang1	1260
 六月	liug7 ngiad8	1260
-到𠊎	dau3 nga1	1260
 圓粄欸	ian2 ban3 e3	1260
-欸每	e3 mi1	1260
-𠊎等	ngai2 den1	1260
-下分	ha5 bun1	1255
-係兩	he5 liong3	1255
-家拿	ga1 na1	1255
-日大	ngid7 tai5	1255
-牀欸	cong2 e1	1255
-異唔	i5 m2	1255
-頭人	teu2 ngin2	1255
-唔真	m2 ziin1	1249
-啊咹	a1 an3	1249
-幾隻	gi3 zag7	1249
 起價	hi3 ga5	1249
 個片	ge5 pien3	1244
-會有	fi5 iu1	1244
 老成	lau3 siin2	1244
-轉一	cion5 id7	1244
-佢着	gi2 cog8	1238
-係拿	he5 na1	1238
-去上	hi5 hong5	1238
 發風	bod7 fung1	1238
-賣個	mai5 ge5	1238
-唔到	m2 dau3	1233
-生去	sang1 hi5	1233
 番片	fan1 pen3	1233
-十分	siib8 bun1	1227
-家出	ga1 cud7	1227
-年就	ngian1 ciu5	1227
 衫袖	sam1 ciu5	1227
-頭有	teu2 iu1	1227
-久好	giu3 hau3	1222
-使欸	sii3 e1	1222
-夜一	ia5 id7	1222
-好花	hau3 fa1	1222
 胡絲	fu2 sii1	1222
-雨欸	i3 e1	1222
-一樣	id7 iong5	1216
 做衫	zo5 sam1	1216
 剃鬚	ti5 si1	1216
 槓欸	gong5 e3	1216
 人才	ngin2 coi2	1211
-佢行	gi2 hang2	1211
 叨欸	dau2 e3	1211
 打路	da3 lu5	1211
 無閒	mo2 han2	1211
-看一	kon5 id7	1211
 蒂㞘	ni5 dug7	1211
-飯唔	fan5 m2	1211
-𠊎知	nga1 di1	1211
-五個	ng3 ge5	1205
-個行	ge5 hang2	1205
-加欸	ga1 e1	1205
 通透	tung1 teu5	1205
-孫欸	sun1 e1	1200
 寄雨	gi5 i3	1200
 抵錢	di3 cien2	1200
-用下	iung5 ha1	1200
-還無	han2 mo2	1200
-食咹	sed8 an3	1200
-𠊎心	nga1 sim1	1200
-出一	cud7 id7	1194
-去腳	hi5 giog7	1194
 家俬	ga1 sii1	1194
-起好	hi3 hau3	1194
-個條	ge5 tiau2	1189
-多多	do1 do1	1189
-夜𠊎	ia5 nga1	1189
 幾啊日	gi3 ha1 nid7	1189
-手唔	su3 m2	1189
 搞掂	gau3 tiam5	1189
 禾坪	vo2 tang2	1189
-去搞	hi5 gau3	1183
-好放	hau3 biong5	1183
-樹欸	su5 e1	1183
-滴來	did7 loi2	1183
 車欸	ca1 e3	1183
-頭就	teu2 ciu5	1183
-上都	hong5 du1	1178
-家都	ga1 du1	1178
-就打	ciu5 da3	1178
-咹細	an3 se2	1172
-夜唔	ia5 m2	1172
-月欸	ngiad8 e1	1172
 罪過	coi1 guo5	1172
-行人	hang2 ngin2	1172
 豬腳	zu1 giog7	1172
-𠊎肚	nga1 du3	1172
-一看	id7 kon5	1167
-上做	hong5 zo5	1167
-做等	zo5 den3	1167
 吤下	ge3 ha5	1167
 家教	ga1 gau5	1167
-目欸	mug7 e3	1167
-衫一	sam1 id7	1167
 冬至	dung1 zii5	1161
-大頭	tai5 teu2	1161
 愛使	oi5 sii3	1161
-每個	mi1 ge5	1161
-生來	sang1 loi2	1161
-佢心	gi2 sim1	1156
 做夜	zo5 ia5	1156
-有事	iu1 se5	1156
-路好	lu5 hau3	1156
-係還	he5 han2	1150
 做秋	zo5 ciu1	1150
-幾啊	gi3 a1	1150
-會分	fi5 bun1	1150
-欸四	e1 si5	1150
 水田	sui3 tien2	1150
 眼價	ngian3 ga5	1150
-𠊎着	nga1 cog8	1150
-個兩	ge5 liong1	1145
-就頭	ciu5 teu1	1145
-擺𠊎	bai3 nga1	1145
-會做	fi5 zo5	1145
-無打	mo2 da3	1145
 相信	siong1 sin5	1145
 鯔欸	mang1 e3	1145
-同有	tung2 iu1	1139
 汽車	hi5 ca1	1139
-起欸	hi3 e1	1139
 鏡欸	giang5 e3	1139
-個相	ge5 siong1	1134
-做出	zo5 cud7	1134
-啊出	a1 cud7	1134
 大水	tai5 sui3	1134
 打米	da3 mi3	1134
 本錢	bun3 cien2	1134
 蜆欸	han3 e3	1134
-齊欸	ce2 e1	1134
-得多	ded7 do1	1128
-西唔	si1 m2	1128
 記認	gi5 ngin5	1128
-過頭	guo5 teu1	1128
-𠊎發	nga1 bod7	1128
-個貨	ge5 fo5	1123
-唔放	m2 biong5	1123
 巷欸	hong5 e3	1123
 起病	hi3 piang5	1123
-愛打	oi5 da3	1117
 炙欸	zag7 e3	1117
 老氣	lau3 hi5	1117
 輩數	bi5 sii5	1117
-佢用	gi2 iung5	1112
 勺欸	sog8 e3	1112
-撇一	ped7 id7	1112
-爛個	lan5 ge5	1112
 癧欸	lag8 e3	1112
-錢去	cien2 hi5	1112
 公欸	gung1 e3	1106
 卵欸	lon3 e3	1106
 撈街	lau1 ge1	1106
-有得	iu1 ded7	1106
-欸院	e1 ian5	1106
 獅頭	sii1 teu2	1106
-用一	iung5 id7	1106
 發瘡	bod7 cong1	1106
-過會	guo5 fi5	1106
 儆欸	san3 e3	1101
 戒指	giai5 zii3	1101
-走欸	zeu3 e1	1101
-佢話	gi2 fa5	1095
-個眼	ge5 ngian3	1095
 火屎	fo3 sii3	1095
-佢前	gi2 cien2	1090
-佢開	gi2 koi1	1090
 動手	tung1 su3	1090
 動手	tung5 su3	1090
-就上	ciu5 hong5	1090
 屎窖	sii3 gau5	1090
-日咹	ngid7 an3	1090
 索嫲	sog7 ma2	1090
 豬欸	zu1 e3	1090
-頭食	teu2 sed8	1090
 令欸	liang5 e3	1084
 收據	su1 gi5	1084
-有倒	iu1 dau5	1084
 瓦煲	nga3 bo1	1084
-等一	den1 id7	1084
-一轉	id7 cion5	1079
-唔淨	m2 ciang5	1079
 無樣	mo2 iong5	1079
 行嫁	hang2 ga3	1079
 行嫁	hang2 ga5	1079
-一腳	id7 giog7	1073
-人先	ngin2 sien1	1073
-個花	ge5 fa1	1073
-咹多	an3 do1	1073
 喜酒	hi3 ziu3	1073
-時𠊎	sii2 nga1	1073
 滿女	man1 ng3	1073
-病個	piang5 ge5	1073
-頭咹	teu2 an3	1073
 保護	bau3 fu5	1068
-做脈	zo5 mag7	1068
-嗨有	hoi1 iu1	1068
-好高	hau3 gau1	1068
-愛等	oi5 den1	1068
 色調	sed7 tiau5	1068
-講佢	gong3 gi2	1068
-讀欸	tug8 e1	1068
-都打	du1 da3	1068
 難捱	nan2 ngai5	1068
-人學	ngin2 hog8	1062
 奈向	nai5 hiong5	1062
-日都	ngid7 du1	1062
 煙屎	ian1 sii3	1062
 開市	koi1 sii5	1062
-事愛	se5 oi5	1057
-今日	gim1 ngid7	1057
-得咹	ded7 an3	1057
-熱個	ngiad8 ge5	1057
 磚頭	zon1 teu2	1057
 粗蠻	cii1 man2	1057
 順適	sun5 siid7	1057
-吤種	ge3 zung3	1051
-好同	hau3 tung2	1051
 手踭	su3 zang1	1051
 臭剌	cu5 lad7	1051
 船欸	son2 e3	1051
-啊倒	a1 dau3	1046
-愛同	oi5 tung2	1046
-欸忒	e1 tied7	1046
 水衣	sui3 i1	1046
 眯蠓	mi1 mang1	1046
-等大	den1 tai5	1046
 費費跳	fi5 fi5 tiau2	1046
 閹雞	iam1 ge1	1046
-㚢知	ng2 di1	1040
-一細	id7 se2	1040
-一講	id7 gong3	1040
-個酒	ge5 ziu3	1040
 傷風	song1 fung1	1040
 年初	ngian2 cii1	1040
-成欸	cang2 e1	1040
-會就	fi5 ciu5	1040
 牙腳	nga2 giog7	1040
-莫咹	mog8 an3	1040
 堯器	ngiau2 hi5	1035
-斤個	gin1 ge5	1035
 火色	fo3 sed7	1035
-㚢買	ng2 mai1	1029
-下打	ha1 da3	1029
-到㚢	dau3 ng2	1029
-就同	ciu5 tung2	1029
-帶個	dai5 ge5	1029
-會無	fi5 mo2	1029
-生個	sang1 ge5	1029
 笊摟	zau5 leu2	1029
-隻係	zag7 he5	1029
-頭都	teu2 du1	1029
 麻糊	ma2 fu2	1029
 一跳	id7 tiau5	1023
 人丁	ngin2 den1	1023
-又唔	iu5 m2	1023
 周被	zu1 pi1	1023
-啊嗨	a1 hoi1	1023
-好落	hau3 log8	1023
 打價	da3 ga5	1023
-時好	sii2 hau3	1023
-無分	mo2 bun1	1023
 豬肚	zu1 du3	1023
 鬥人	deu5 ngin2	1023
 魚味	ng2 mi5	1023
-事無	se5 mo2	1018
-個魚	ge5 ng2	1018
-去異	hi5 i5	1018
 幾時	gid7 sii2	1018
-無事	mo2 se5	1018
 腳趾	giog7 zii3	1018
 野雞	ia1 ge1	1018
-㚢話	ng2 fa5	1012
 上當	song5 dong5	1012
-冷欸	lang1 e1	1012
-到佢	dau3 gi2	1012
-愛拿	oi5 na1	1012
-煮好	zu3 hau3	1012
 盲曾	mang2 tien2	1012
 被襆	pi1 fu2	1012
-個狗	ge5 geu3	1007
-唔少	m2 sau3	1007
-好留	hau3 liu2	1007
-家買	ga1 mai1	1007
-快去	kuai5 hi5	1007
 講古	gong3 gu3	1007
-一米	id7 mi3	1001
-下同	ha5 tung2	1001
-佢肚	gi2 du3	1001
-係㚢	he5 ngi2	1001
-光個	guong1 ge5	1001
-少欸	sau3 e1	1001
-火好	fo3 hau3	1001
-田好	tien2 hau3	1001
 發癰	bod7 iung1	1001
-知㚢	di1 ng2	1001
 蝦糠	ha2 hong1	1001
 警察	gin3 cad7	1001
 運氣	iun5 hi5	1001
 之後	zii1 heu5	996
-個目	ge5 mug7	996
 做孝	zo5 hau5	996
 官司	guon1 sii1	996
 意見	i5 gian5	996
@@ -6443,96 +5397,55 @@ columns:
 擔心	dam1 sim1	996
 病人	piang5 ngin2	996
 發火	fad7 fo3	996
-路去	lu5 hi5	996
-頭個	teu1 ge5	996
 之間	zii1 gian1	990
 初六	cii1 liug7	990
 剃頭	ti5 teu2	990
 半日	ban5 ngid7	990
 坎下	ham5 ha1	990
-日打	ngid7 da3	990
 氈欸	zan1 e3	990
-水來	sui3 loi2	990
 飯糝	fan5 sam3	990
 鰱欸	lien2 e3	990
 一萬	id7 van5	985
-事事	se5 se5	985
-佢學	gi2 hog8	985
-佢生	gi2 sang1	985
-佢聽	gi2 tang1	985
-分阿	bun1 a1	985
 打子	da3 zii3	985
 結燶	giad7 lad7	985
-一兩	id7 liong1	979
 功夫	gung1 fu1	979
-吤塊	ge3 kuai5	979
 得人惱	ded7 ngin2 nau1	979
 旦欸	dan5 e3	979
 沫水	mi5 sui3	979
 淺藍	cien3 lam2	979
 牙黃	nga2 vong2	979
-當欸	dong1 e1	979
-肉好	ngiug7 hau3	979
 路數	lu5 sii5	979
-個意	ge5 i5	974
 倒角	dau5 gog7	974
-光欸	guong1 e1	974
-唔動	m2 tung1	974
 城東	sang2 dung1	974
-會咹	fi5 an3	974
 槓架	gong5 ga5	974
 竈下	zag7 ha1	974
-一晡	id7 bu1	968
 上壽	song1 su5	968
 上壽	song5 su5	968
-下肚	ha1 du3	968
-到人	dau3 ngin2	968
 合本	gab7 bun3	968
 字號	sii5 hau5	968
-學去	hog8 hi5	968
-年家	ngian2 ga1	968
-年過	ngian1 guo5	968
 懶屍	lan1 sii1	968
 手腳	su3 giog7	968
-日有	ngid7 iu1	968
-欸搞	e2 gau3	968
-欸讀	e3 tug8	968
-洗欸	se3 e1	968
 海外	hoi3 ngoi5	968
 私下	sii1 ha5	968
 竈頭	zau5 teu2	968
-見唔	gian5 m2	968
 鋸屎	gi5 sii3	968
-隻來	zag7 loi2	968
-面好	mien5 hau3	968
 九月	giu3 ngiad8	963
 分家	fun1 ga1	963
-去老	hi5 lau3	963
 咒人	ziu5 ngin2	963
-唔見	m2 gian5	963
 埋欸	mai2 e3	963
 大房	tai5 fong2	963
 平時	pin2 sii2	963
 拘禮	gi1 li1	963
-炒個	cau3 ge5	963
-看過	kon5 guo5	963
-等得	den1 ded7	963
 衫領	sam1 liang1	963
 講和	gong3 fo2	963
 躡尾	ngiab7 mi1	963
 過晝	guo5 zu5	963
-上分	hong5 bun1	957
 唆人	so1 ngin2	957
-壞欸	fai5 e1	957
-拿過	na1 guo5	957
-有脈	iu1 mag7	957
 桃欸	tau2 e3	957
 添忘	tiam1 mong5	957
 講笑	gong3 siau5	957
 起骨	hi3 gud7	957
 踦須	kia5 si1	957
-佢常	gi2 cong2	952
-兩下	liong3 ha5	952
 天旱	tien1 hon1	952
 攪造	gau3 cau5	952
 映像	iang3 siong5	952
@@ -6543,14 +5456,11 @@ columns:
 行街	hang2 ge1	952
 門穿	mun2 con1	952
 鞋踭	hai2 zang1	952
-㚢心	ng2 sim1	946
 一時	id7 sii2	946
 偷嫽	teu1 liau5	946
 姜嫲	giong1 ma2	946
 家事	ga1 se5	946
 射牙	sa5 nga2	946
-得打	ded7 da3	946
-打啊	da3 a1	946
 扯飯	ca3 fan5	946
 揩枷	kai1 ga1	946
 氣脈	hi5 mag7	946
@@ -6560,14 +5470,10 @@ columns:
 簕頭	ned7 teu2	946
 粄皮	ban3 pi2	946
 耕布	gang1 bu5	946
-聽唔	tang1 m2	946
 覘公	sang5 gung1	946
-請㚢	ciang3 ng2	946
 貓嫲	miau5 ma2	946
 貢膿	gung5 nung2	946
 飛䞰	fi1 ciag7	946
-𠊎開	nga1 koi1	946
-㚢腳	ng2 giog7	941
 乳嫲	nen5 ma2	941
 個個	ge5 ge5	941
 冇谷	pang5 gug7	941
@@ -6585,38 +5491,30 @@ columns:
 揞腳	iam5 giog7	941
 撐喙	cang5 zoi5	941
 敗胃	pai5 vi5	941
-水食	sui3 sed8	941
 洫糞	eu5 bun5	941
 淨降	ciang5 gong5	941
 湯喙	tong1 zoi5	941
 濛沙	mung2 sa1	941
 火船	fo3 son2	941
 登分	den1 fun1	941
-看啊	kon5 a5	941
 籮槅	lo2 gag7	941
 粄滯	ban3 ce5	941
 腳踭筋	giog7 zang1 gin1	941
 蝀欸	kong1 e3	941
-食兩	sed8 liong1	941
 鰭扇	ki2 san5	941
-𠊎先	nga1 sien1	941
-㚢三	ng2 sam1	935
 上下	song5 ha1	935
 便背	pien5 boi5	935
-倒咹	dau3 an3	935
 口瀾水	heu3 lan1 sui3	935
 叫吱	giau5 zii1	935
 天上	tien1 hong5	935
 契紙	ke5 zii3	935
 官目	guon1 mug8	935
-家用	ga1 iung5	935
 山古	san1 gu3	935
 心肝鹹	sim1 gon1 ham2	935
 打爆嘔	da3 bau5 eu3	935
 挷想	bang1 siong3	935
 攄桌帕	mi2 zog7 pa5	935
 故意	gu5 i5	935
-斷欸	don3 e1	935
 泡泡滾	pau1 pau1 gun3	935
 淬火	cui5 fo3	935
 湖鰍	fu2 ciu1	935
@@ -6645,8 +5543,6 @@ columns:
 咪咪摸摸	mi1 mi1 mo1 mo1	930
 唔盼得	m2 pan5 ded7	930
 喙窪	zoi5 va1	930
-塘欸	tong2 e1	930
-好先	hau3 sien1	930
 家頭教尾	ga1 teu2 gau5 mi1	930
 對手	dui5 su3	930
 戇古	ngong5 gu3	930
@@ -6661,7 +5557,6 @@ columns:
 揞揞撲	am3 am3 pug7	930
 月光帶闌	ngiad8 guong1 dai5 lan2	930
 檯球	toi2 kiu2	930
-正來	zang1 loi2	930
 沚卵	tu1 lon3	930
 洫扭	eu5 neu5	930
 發粄	bod7 ban3	930
@@ -6685,7 +5580,6 @@ columns:
 過命	guo5 miang5	930
 邋邋浹浹	lab8 lab8 gab8 gab8	930
 鐵錷	tied7 zab7	930
-長個	cong2 ge5	930
 開囊褲	koi1 nong5 fu5	930
 阿鵲欸	a1 siag7 e3	930
 雙祜目	sung1 ngiam1 mug7	930
@@ -6694,104 +5588,64 @@ columns:
 黌光	vang3 guong1	930
 黏黏浹浹	ngiam2 ngiam2 giab8 giab8	930
 齧嚓	ngad7 cad7	930
-𠊎真	nga1 ziin1	930
-㚢着	ng2 cog8	924
-來話	loi2 fa5	924
-倒有	dau3 iu1	924
 出菜	cud7 coi5	924
-分細	bun1 se5	924
-好長	hau3 cong2	924
 左跛	zo3 bai1	924
 斷氣	ton1 hi5	924
 樓上	leu2 hong5	924
 洗手	se3 su3	924
-等咹	den1 an3	924
 鐳欸	lui1 e3	924
 麥豆	mag8 teu5	924
-個塊	ge5 kuai5	919
 嘔氣	teu3 hi5	919
 學事	hog8 sii5	919
 戲棚	hi5 pang2	919
-日會	ngid7 fi5	919
 樹板	su5 ban3	919
 竹頭	zug7 teu2	919
 篾欸	med8 e3	919
 蝨嫲	sed7 ma2	919
-衫唔	sam1 m2	919
-過撇	guo5 ped7	919
 銅煲	tung2 bo1	919
-做倒	zo5 dau3	913
 八天	bad7 tien1	913
-嗨咹	hoi1 an3	913
-多頭	do1 teu2	913
 夾硬	gab7 ngang5	913
-好緊	hau3 gin3	913
-年無	ngian1 mo2	913
 撿瓦	giam3 nga3	913
 武功	vu3 gung1	913
 水桶	sui3 tung3	913
-石欸	sag8 e1	913
 蚧欸	guai3 e3	913
 閒錢	han2 cien2	913
 阿嫂	a1 sau3	913
 電坭	tien5 nai2	913
-住個	cu5 ge5	908
-佢偷	gi2 teu1	908
-係老	he5 lau3	908
 光瓦	guong1 nga3	908
-公係	gung1 he5	908
 吖欸	ge3 e2	908
 嘜頭	mag8 teu1	908
 報紙	bau5 zii3	908
-好難	hau3 nan2	908
-年大	ngian2 tai5	908
 日食	ngid7 siid8	908
 果園	guo3 ian2	908
 桁欸	hang2 e3	908
-毛欸	mau1 e3	908
 水瀝	sui3 lag7	908
 汽燈	hi5 den1	908
-爸個	ba1 ge5	908
 破壞	po5 fai5	908
 簟欸	tiam5 e3	908
 細茶	se5 ca2	908
-蟲欸	cung2 e1	908
 鋼筆	gong5 bid7	908
-隻做	zag7 zo5	908
 雞春	ge1 cun1	908
 鱝欸	hiung2 e3	908
-㚢講	ng2 gong3	902
-人放	ngin2 biong5	902
-係十	he5 siib8	902
-個番	ge5 fan1	902
 做雨	zo5 i3	902
-冷個	lang1 ge5	902
 化水	fa5 sui3	902
-去洗	hi5 se3	902
-哥好	go1 hau3	902
 坎上	ham5 hong5	902
 庵欸	am1 e3	902
 放假	fong5 ga5	902
 曬棚	sai5 pang2	902
 機場	gi1 cong2	902
-欸班	e1 ban1	902
 激氣	gid7 hi5	902
 火斗	fo3 deu3	902
 火箭	fo3 zien5	902
 粉絲	fun3 sii1	902
 結數	giad7 sii5	902
 腳鈪	giog7 ag7	902
-角個	gog7 ge5	902
 開價	koi1 ga5	902
 零錢	lang2 cien2	902
 面粄	mien5 ban3	902
-佢往	gi2 vong1	897
 假精	ga3 zin1	897
-入欸	ngib8 e1	897
 冒認	mau5 ngin5	897
-工個	gung1 ge5	897
 星欸	sen1 e3	897
-欸樹	e3 su5	897
 求人	kiu2 ngin2	897
 煮卵	zu3 lon3	897
 煲欸	bo1 e3	897
@@ -6804,20 +5658,14 @@ columns:
 貢黃	gung5 vong2	897
 顯目	hian3 mug7	897
 髻翼欸	gi5 id8 e3	897
-佢正	gi2 zang1	891
-佢面	gi2 mien5	891
 個喺	ge5 me1	891
-倒腳	dau3 giog7	891
 受賄	su5 iu1	891
 地氣	ti5 hi5	891
-家話	ga1 fa5	891
 彩色	cai3 sed7	891
 拭欸	cud8 e3	891
 摸人欸	mo1 ngin2 e3	891
 斑鳩	ban1 geu1	891
 早先	zau3 sien1	891
-板欸	ban3 e1	891
-欸入	e1 ngib8	891
 清涼	cin1 liong2	891
 無推	mo2 toi1	891
 糧富	liong2 fu5	891
@@ -6828,49 +5676,35 @@ columns:
 下堂	ha1 tong2	886
 了閒	liau3 han2	886
 做廚	zo5 cu2	886
-兩家	liong1 ga1	886
 反悔	fan3 fi5	886
 味書	mi5 su1	886
 彩數	coi3 sii5	886
 戽水	fu5 sui3	886
 打限	da3 han5	886
 打點	da3 diam3	886
-日嗨	ngid7 hoi1	886
-水就	sui3 ciu5	886
 泅水	ciu2 sui3	886
-無脈	mo2 mag7	886
 番梘	fan1 gian3	886
-知係	di1 he5	886
 臉面	lien1 mien5	886
 蛤蟆	ha2 ma2	886
 面板	mien5 ban3	886
 鬍鬚	fu2 si1	886
-上有	hong5 iu1	880
-下拿	ha1 na1	880
-個毛	ge5 mau1	880
-兩頭	liong3 teu2	880
 初三	cii1 sam1	880
-去行	hi5 hang2	880
 和過	fo2 guo5	880
 啞吱	a3 zii1	880
 孫女	sun1 ng3	880
 捽色	lud7 sed7	880
 斷岡	ton1 gong1	880
-方個	fong1 ge5	880
 樹筒	su5 tung2	880
 檐頭	iam2 teu2	880
 生性	sang1 sin5	880
 發疔	bod7 dang1	880
 發瘟	bod7 vun1	880
-睡唔	soi5 m2	880
 窗門	cung1 mun2	880
 粉紅	fun3 fung2	880
 粘秋	ngiam2 ciu1	880
 自願	cii5 ngian5	880
 芋錢	vu5 cien2	880
 蝕本	sad8 bun3	880
-買轉	mai1 cion5	880
-長欸	cong2 e1	880
 雞下水	ge1 ha1 sui3	880
 雞下水	ge1 ha5 sui3	880
 難欸	nan5 e3	880
@@ -6878,40 +5712,26 @@ columns:
 鬧熱	nau5 ngiad8	880
 黃豆	vong2 teu5	880
 齊齊	ce2 ce2	880
-𠊎秋	nga1 ciu1	880
-一發	id7 bod7	875
 一點	id7 diam3	875
-佢三	gi2 sam1	875
-個後	ge5 heu5	875
 到家	dau5 ga1	875
 姿舍	zii1 sa5	875
 屙肚	o1 du3	875
-年都	ngian2 du1	875
-愛用	oi5 iung5	875
-死一	si3 id7	875
-燥欸	zau1 e1	875
 爆肚	bau5 du3	875
-狗欸	geu3 e1	875
 發子	bod7 zii3	875
 發財	bod7 coi2	875
 紐欸	neu3 e3	875
 老情	lau3 cin2	875
 腳膁	giog7 man5	875
 行程	hang2 cang2	875
-衫㚢	sam1 ng2	875
 過隔	guo5 gag7	875
 鐮欸	liam2 e3	875
 靛欸	tien5 e3	875
-𠊎正	nga1 zang1	875
-下阿	ha5 a1	869
 做另	zo5 lang5	869
 姑丈	gu1 cong1	869
 姑丈	gu1 cong5	869
 屋舍	vug7 sa5	869
-打到	da3 dau3	869
 打梆	da3 bog8	869
 放心	biong5 sim1	869
-留𠊎	liu2 nga1	869
 蝦仁	ha2 in2	869
 豆腐頭	teu5 fu5 teu2	869
 酸醋	son1 cii5	869
@@ -6919,17 +5739,12 @@ columns:
 雪支	sied7 gi1	869
 駛車	sii3 ca1	869
 鬥多	deu5 do1	869
-佢病	gi2 piang5	864
-個新	ge5 sin1	864
 兩子爺	liong3 zii3 ia2	864
 出頭	cud7 teu2	864
 唔通氣	m2 tung1 hi5	864
 土打	tu3 da3	864
-多會	do1 fi5	864
 婆婆	po2 po2	864
-客來	hag7 loi2	864
 尿缸	ngiau5 gong1	864
-屋有	vug7 iu1	864
 打冒	da3 mau5	864
 抽搐	cu1 ca1	864
 拜壽	bai5 su5	864
@@ -6939,7 +5754,6 @@ columns:
 整屋	zang3 vug7	864
 月底	ngiad8 dai3	864
 柵欸	cab8 e3	864
-煲個	bo1 ge5	864
 牛嫲	ngiu2 ma2	864
 男家	nam2 ga1	864
 礙事	ngoi5 sii5	864
@@ -6951,22 +5765,16 @@ columns:
 上堂	song1 tong2	858
 上堂	song5 tong2	858
 下下	ha5 ha5	858
-係脈	he5 mag7	858
 做後	zo5 heu5	858
 傍勢	pong5 sii5	858
 噃噃	bo5 bo5	858
 孫嫂	sun1 sau3	858
 官願	guon1 ngian5	858
 巴閉	ba1 bi5	858
-年愛	ngian2 oi5	858
-年有	ngian1 iu1	858
 捱夜	ngai2 ia5	858
 掌羊	zong3 iong2	858
 時興	sii2 hin1	858
 晝邊	zu5 bien1	858
-有時	iu1 sii2	858
-欸再	e1 zai5	858
-淨欸	ciang5 e1	858
 無嫌	mo2 hiam2	858
 無望	mo2 mong5	858
 煙仔	ian1 zai3	858
@@ -6975,31 +5783,24 @@ columns:
 石板	sag8 ban3	858
 緊概	gin3 koi3	858
 胡混	fu2 fun5	858
-菜好	cai5 hau3	858
 衣車	i1 ca1	858
 裁錢	cai2 cien2	858
-買過	mai1 guo5	858
 費事	fi5 sii5	858
 過房	guo5 fong2	858
 鑊鏟	vog8 can3	858
-頭打	teu2 da3	858
 食朝	siid8 zau1	858
 食茶	siid8 ca2	858
 鯉嫲	li1 ma2	858
 黃梨	vong2 li2	858
 久見	giu3 gian5	853
-來着	loi2 cog8	853
-借欸	zia5 e1	853
 做記認	zo5 gi5 ngin5	853
 出火	cud7 fo3	853
 化學	fa5 hog8	853
 印色	in5 sed7	853
-去買	hi5 mai1	853
 反水	fan3 sui3	853
 叨叨	dau2 dau5	853
 唐裝	tong2 zong1	853
 四六	si5 liug7	853
-好臭	hau3 cu5	853
 孻欸人	lai5 e3 ngin2	853
 屙屁	o1 pi5	853
 後爺	heu5 ia2	853
@@ -7008,10 +5809,8 @@ columns:
 打落	da3 log8	853
 撈等	lau1 den3	853
 昂肌	ngong1 gi1	853
-時去	sii2 hi5	853
 時鐘	sii2 zung1	853
 果柞	guo3 zog7	853
-欸去欸	e2 hi5 e1	853
 涿雨	dug7 i3	853
 發漆	bod7 cid7	853
 確定	kog7 tin5	853
@@ -7026,8 +5825,6 @@ columns:
 下廳	ha1 tang1	847
 中暑	zung5 cu3	847
 伸手	cun1 su3	847
-係同	he5 tung2	847
-個叔	ge5 sug7	847
 到到	dau5 dau5	847
 半路	ban5 lu5	847
 厲粗	li5 cii1	847
@@ -7035,7 +5832,6 @@ columns:
 反面	fan3 mien5	847
 古板	gu3 ban3	847
 另事	lang5 sii5	847
-合欸	gab7 e1	847
 嘭嘭	bang2 bang5	847
 圓身	ian2 siin1	847
 外國人	ngoi5 gued7 ngin2	847
@@ -7060,7 +5856,6 @@ columns:
 狗牯	geu3 gu3	847
 番味	fan1 mi5	847
 盡在	cin5 cai5	847
-看得	kon5 ded7	847
 眼水	ngian3 sui3	847
 稈衣	gon3 i1	847
 罰款	fad8 kuan3	847
@@ -7073,11 +5868,9 @@ columns:
 豬條	zu1 tiau2	847
 交春	gau1 cun1	842
 伶俐	lang2 li5	842
-做到	zo5 dau3	842
 出界	cud7 giai5	842
 劃唔來	fa2 m2 loi2	842
 古怪	gu3 guai5	842
-啊撇	a1 ped7	842
 喉嚨	heu2 lung2	842
 單淨	dan1 ciang5	842
 大竈	tai5 zau5	842
@@ -7087,7 +5880,6 @@ columns:
 安名	on1 miang2	842
 家生	ga1 sang1	842
 尾名	mi1 miang2	842
-手來	su3 loi2	842
 打鋪	da3 pu1	842
 掌食	zong3 siid8	842
 排骨	pai2 gud7	842
@@ -7127,7 +5919,6 @@ columns:
 身欸	siin1 e3	842
 還山	van2 san1	842
 金言	gim1 ngian2	842
-錢無	cien2 mo2	842
 長衫	cong2 sam1	842
 電單車	tien5 dan1 ca1	842
 麥豆欸	mag8 teu5 e3	842
@@ -7137,11 +5928,9 @@ columns:
 一共	id7 kiung5	836
 上相	song1 siong5	836
 上相	song5 siong5	836
-下嗨	ha5 hoi1	836
 人公欸	ngin2 gung1 e3	836
 作得	zog7 ded7	836
 倒找	dau5 zau3	836
-倒撇	dau3 ped7	836
 側角	zed7 gog7	836
 入味	ngib8 mi5	836
 入門	ngib8 mun2	836
@@ -7170,7 +5959,6 @@ columns:
 枕頭	ziim3 teu2	836
 桷欸	gog7 e3	836
 條凳	tiau2 den5	836
-欸舊	e3 kiu5	836
 水喉	sui3 heu2	836
 沙壩	sa1 ba5	836
 洗面	se3 mien5	836
@@ -7201,7 +5989,6 @@ columns:
 脫爪	tod7 zau3	836
 舊飯	kiu5 fan5	836
 花蚊	fa1 mun1	836
-菜唔	cai5 m2	836
 菜腳	coi5 giog7	836
 藥膏	iog8 gau1	836
 蜂櫥	fung1 cu2	836
@@ -7217,13 +6004,10 @@ columns:
 釅茶	ngiam2 ca2	836
 風災	fung1 zai1	836
 麥滯	mag8 ce5	836
-㚢生	ng2 sang1	831
 一個月	id7 ge5 ngiad8	831
 中樓	zung1 lau1	831
 亂屙	lon5 o1	831
-事都	se5 du1	831
 人中	ngin2 zung1	831
-人面	ngin2 mien5	831
 保重	bau3 cung5	831
 倒貼	dau5 tiab7	831
 做媒人	zo5 moi2 ngin2	831
@@ -7278,7 +6062,6 @@ columns:
 漂欸	piau2 e3	831
 火炭	fo3 tan5	831
 火燒屋	fo3 sau1 vug7	831
-無夜	mo2 ia5	831
 猴哥	heu2 go1	831
 田螺	tien2 lo2	831
 番客	fan1 hag7	831
@@ -7326,7 +6109,6 @@ columns:
 載飯	zoi5 fan5	831
 輸贏	su1 iang2	831
 造孽	cau5 ngiab8	831
-都看	du1 kon5	831
 酸心	son1 sim1	831
 金貴	gim1 gui5	831
 銜頭	ham2 teu2	831
@@ -7385,14 +6167,12 @@ columns:
 度身	dog7 siin1	825
 引線	in1 sien5	825
 想辦法	siong3 pan5 fab7	825
-愛出	oi5 cud7	825
 手指尾	su3 zii3 mi1	825
 打藥	da3 iog8	825
 打蝦公	da3 ha2 gung1	825
 打赤膊	da3 cag7 bog7	825
 挷常	bang1 song2	825
 搓衫褲	cai1 sam1 fu5	825
-撇咹	ped7 an3	825
 撿田	giam3 tien2	825
 新腳	sin1 giog7	825
 新郎	sin1 long2	825
@@ -7402,8 +6182,6 @@ columns:
 樹番薯	su5 fan1 su2	825
 樹豆欸	su5 teu5 e3	825
 橄欖	gam3 lam3	825
-欸動	e2 tung1	825
-欸捉	e1 zog7	825
 每個月	mi1 ge5 ngiad8	825
 毛菇	mau1 gu1	825
 水圳	sui3 zun5	825
@@ -7493,18 +6271,15 @@ columns:
 魂魄	fun2 pag7	825
 鰱鯉	lien2 li1	825
 麻索	ma2 sog7	825
-𠊎想	nga1 siong3	825
 一覺目	id7 gau5 mug7	820
 七上八落	cid7 song1 bad7 log8	820
 七姑星	cid7 gu1 sen1	820
 丈人佬	cong1 ngin2 lau3	820
 上白	song1 pag8	820
-下出	ha1 cud7	820
 且公	cia1 gung1	820
 伶擎	lang2 kiang2	820
 作嘔	zog7 eu3	820
 作渴	zog7 hod7	820
-個金	ge5 gim1	820
 借過	zia5 guo5	820
 停腳	tin2 giog7	820
 傻仔	so2 zai3	820
@@ -7561,7 +6336,6 @@ columns:
 岌崗	in5 gong1	820
 得失人	ded7 siid7 ngin2	820
 心肝前	sim1 gon1 cien2	820
-想唔	siong3 m2	820
 憔悴	ziau1 zid7	820
 懶屍嫲	lan1 sii1 ma2	820
 懶鬼	lan1 gui3	820
@@ -7592,7 +6366,6 @@ columns:
 斷血	don3 hiad7	820
 日影	ngid7 iang3	820
 日頭出	ngid7 teu2 cud7	820
-晝唔	zu5 m2	820
 暮固	mu5 gu5	820
 曬鬼	sai5 gui3	820
 書桌格	su1 zog7 gag7	820
@@ -7601,7 +6374,6 @@ columns:
 松繁	sung1 fan2	820
 板察	ban3 cad7	820
 榨飯	za5 fan5	820
-欸收	e3 su1	820
 歇腳	hiad7 giog7	820
 沉落	ciim2 log8	820
 沒綿	mud8 mien2	820
@@ -7725,7 +6497,6 @@ columns:
 頸墩	giang3 dun3	820
 頸珠骨	giang3 zu1 gud7	820
 飛機恤	fi1 gi1 sud8	820
-食到	sed8 dau3	820
 食雜	siid8 cab8	820
 飯勺蛇	fan5 sog8 sa2	820
 香港腳	hiong1 guong3 giog7	820
@@ -7755,7 +6526,6 @@ columns:
 修心	siu1 sim1	814
 倒合齒	dau3 hab8 cii3	814
 倒合齒	dau5 hab8 cii3	814
-倒無	dau3 mo2	814
 倚恃唔得	i3 sii5 m2 ded7	814
 借光	zia5 guong1	814
 做田事	zo5 tien2 se5	814
@@ -7958,7 +6728,6 @@ columns:
 無牙莖	mo2 nga2 gin1	814
 無相無干	mo2 siong1 mo2 gon1	814
 無腦屎	mo2 nau3 sii3	814
-無轉	mo2 cion5	814
 無頭神	mo2 teu2 siin2	814
 無額	mo2 ngiag7	814
 爆血管	bau5 hiad7 guon3	814
@@ -7994,7 +6763,6 @@ columns:
 碑石	bi1 sag8	814
 福祿福壽	fug7 lug7 fug7 su5	814
 秤向	ciin5 hiong5	814
-種欸	zung3 e1	814
 穢溻溻	me5 dab8 dab8	814
 穩準	vun3 zun3	814
 穿㞘	con1 dug7	814
@@ -8091,7 +6859,6 @@ columns:
 遽惜	giag7 siag7	814
 還福	van2 fug7	814
 邏揦	la2 lad8	814
-都異	du1 i5	814
 鄉下哥	hiong1 ha5 go1	814
 重陽節	cung2 iong2 zied7	814
 針菜	ziim1 coi5	814
@@ -8276,7 +7043,6 @@ columns:
 嗟哥芋	ie2 go1 vu5	809
 嗟嗟曬曬	ie2 ie2 se2 se2	809
 嗟嗟跳	zia5 zia5 tiau2	809
-嗨屋	hoi1 vug7	809
 嗶嗶剝剝	bid8 bid8 bog8 bog8	809
 嗶嗶跳	bid8 bid8 tiau2	809
 嘀嘀咑咑	di1 di1 da2 da2	809
@@ -8500,7 +7266,6 @@ columns:
 橫腸吊肚	vang2 cong2 diau5 du3	809
 檜菜	kuai5 coi5	809
 欖豉	lam3 sii5	809
-欸脫	e1 tod7	809
 歁惇	kam5 zun1	809
 歁歁欸惇	kam5 kam5 e2 zun1	809
 死撾摸	si3 guo1 mo1	809
@@ -8934,1220 +7699,349 @@ columns:
 齧齧儉儉	ngad7 ngad7 kiang5 kiang5	809
 龍骨車	liung2 gud7 ca1	809
 龍鬚菜	liung2 si1 coi5	809
-佢轉	gi2 cion5	803
-個黃	ge5 vong2	803
 啾紅	ziu1 fung2	803
 後尾	heu5 mi1	803
-得出	ded7 cud7	803
 把帶	ba2 dai5	803
 樹莖	su5 gin1	803
 橫屋	vang2 vug7	803
-無錢	mo2 cien2	803
 生鑥	sang1 lu1	803
 腳下	giog7 ha1	803
-門一	mun2 id7	803
 頭家	teu2 ga1	803
-一着	id7 cog8	798
 三十一	sam1 siib8 id7	798
-佢中	gi2 dung1	798
 做人客	zo5 ngin2 hag7	798
 南片	nam2 pen3	798
 大肥	tai5 pi2	798
-往時	vong1 sii2	798
 打惜	da3 siag7	798
-旅遊	li3 iu2	798
-歲個	se5 ge5	798
-留來	liu2 loi2	798
 登對	den1 dui5	798
 老婢	lau3 pi1	798
 耳盤欸	ngi3 pan2 e3	798
-個想	ge5 siong3	792
-去奈	hi5 nai5	792
-壞個	fai5 ge5	792
 婆白	po2 pag8	792
 家風	ga1 fung1	792
 將就	ziong1 ciu5	792
 尋死	cim2 si3	792
-就學	ciu5 hog8	792
 打搶	da3 ciong3	792
 抵得	di3 ded7	792
-條來	tiau2 loi2	792
 炙火	zag7 fo3	792
-緊個	gin3 ge5	792
 芹菜	kiun2 coi5	792
-門來	mun2 loi2	792
-兩日	liong1 ngid7	787
 初一	cii1 id7	787
-愛幾	oi5 gi3	787
 收工	su1 gung1	787
-放去	biong5 hi5	787
-正過	zang1 guo5	787
 聲失	sang1 siid7	787
-講一	gong3 id7	787
-過水	guo5 sui3	787
 長年	cong2 ngian2	787
 鯉欸	li1 e3	787
-個肉	ge5 ngiug7	781
-搞唔	gau3 m2	781
 日腳	ngid7 giog7	781
-書唔	su1 m2	781
 發熱	fad7 ngiad8	781
 蟶欸	gang5 e3	781
-行啊	hang2 a1	781
-話分	fa5 bun1	781
-遊欸	iu2 e1	781
 倚恃	i3 sii5	776
 田雞	tien2 ge1	776
 發貨	bod7 fo5	776
 花轎	fa1 kiau5	776
-過幾	guo5 gi3	776
 鎳幣	ngiad7 bi5	776
-頭拿	teu2 na1	776
-𠊎聽	nga1 tang1	776
 做先理個	zo5 sien1 li1 ge5	770
-口個	heu3 ge5	770
-日阿	ngid7 a1	770
-禾欸	vo2 e1	770
 絞欸	gau3 e3	770
-聽去	tang1 hi5	770
-都買	du1 mai1	770
-釘欸	dang1 e1	770
 鉸欸	gau5 e3	770
 閒嫽	han2 liau5	770
 阿妹	a1 moi5	770
 陔頭	bi1 teu2	770
-一間	id7 gian1	765
 坐監	co1 gam1	765
-多錢	do1 cien2	765
-山去	san1 hi5	765
-得阿	ded7 a1	765
-意人	i5 ngin2	765
 掎欸	kia5 e3	765
 甜欸	tiam2 e3	765
-目個	mug7 ge5	765
-講得	gong3 ded7	765
-隻細	zag7 se5	765
 大哥	tai5 go1	759
-好新	hau3 sin1	759
 學行	hog8 hang2	759
-成個	cang2 ge5	759
 樓下	leu2 ha1	759
-欸煲	e3 bo1	759
 起膊	hi3 bog7	759
-還愛	han2 oi5	759
 銼欸	co5 e3	759
 頂高	dang3 gau1	759
 交代	gau1 dai5	754
-個名	ge5 miang2	754
-去講	hi5 gong3	754
 吖兜	e3 deu1	754
-晡日	bu1 ngid7	754
-欸賊	e1 ced8	754
-煮唔	zu3 m2	754
 落鑊	log8 vog8	754
 豬牯	zu1 gu3	754
 頭牲	teu2 sang1	754
-吤間	ge3 gian1	748
-唔洗	m2 se3	748
-好熱	hau3 ngiad8	748
 螺欸	lo2 e3	748
-話來	fa5 loi2	748
-話就	fa5 ciu5	748
 鑼欸	lo2 e3	748
 馬欸	ma1 e3	748
-鬥欸	deu5 e1	748
-個樹	ge5 su5	743
-十過	siib8 guo5	743
-就莫	ciu5 mog8	743
-書好	su1 hau3	743
-有今	iu1 gim1	743
-聽人	tang1 ngin2	743
 蕨粉	giad7 fun3	743
 討死	tau3 si3	743
-都講	du1 gong3	743
 鰻欸	man2 e3	743
-來洗	loi2 se3	737
-味好	mi5 hau3	737
-喊佢	ham5 gi2	737
-學過	hog8 guo5	737
 擔竿	dam1 gon1	737
 擔竿	dam5 gon1	737
 米篩	mi3 si1	737
 跳天	tiau2 tien1	737
-佢又	gi2 iu5	732
-個件	ge5 kian5	732
 嫲欸	ma2 e3	732
 尾下	mi1 ha1	732
-水愛	sui3 oi5	732
-男欸	nam2 e3	732
-異有	i5 iu1	732
-請佢	ciang3 gi2	732
 韌腳	ngiun5 giog7	732
 佛欸	fud8 e3	726
-啊日	a1 ngid7	726
-夜食	ia5 sed8	726
-字欸	sii5 e1	726
-對唔	dui5 m2	726
-情好	cin2 hau3	726
-業欸	ngiab8 e1	726
-欸借	e3 zia5	726
-滴過	did7 guo5	726
-目好	mug7 hau3	726
 窟欸	fud7 e3	726
-晝𠊎	zu5 nga1	721
 糯米	no5 mi3	721
 開喙	koi1 zoi5	721
-𠊎前	nga1 cien2	721
-佢睡	gi2 soi5	715
-公過	gung1 guo5	715
-又係	iu5 he5	715
-多到	do1 dau3	715
 大褸	ta5 lau1	715
-家地	ga1 ti5	715
-家正	ga1 zang1	715
-年日	ngian1 ngid7	715
-會上	fi5 hong5	715
-村個	cun1 ge5	715
-睡好	soi5 hau3	715
 糕欸	gau1 e3	715
-一開	id7 koi1	710
 之前	zii1 cien2	710
-人晨	ngin2 siin2	710
-佢緊	gi2 gin3	710
-來開	loi2 koi1	710
-停欸	tin2 e1	710
-到一	dau3 id7	710
-啊起	a1 hi3	710
 嚦滾	lag8 gun3	710
-多年	do1 ngian1	710
 多慮	do1 li5	710
-婆好	po2 hau3	710
-等細	den1 se5	710
-送欸	sung5 e1	710
-一路	id7 lu5	704
 兩個	liong3 ge5	704
-出日	cud7 ngid7	704
 吤片	ge3 pien3	704
-好種	hau3 zung3	704
 弦欸	hian2 e3	704
 甜粄	tiam2 ban3	704
-等會	den1 fi5	704
 翻病	fan1 piang5	704
 聲氣	sang1 hi5	704
 豉油	sii5 iu2	704
 雞健欸	ge1 lon5 e3	704
-𠊎請	nga1 ciang3	704
-下還	ha1 han2	699
 夾欸	giab8 e3	699
-愛看	oi5 kon5	699
 月鴿欸	ngiad8 gab7 e3	699
-看等	kon5 den1	699
-衫來	sam1 loi2	699
 記者	gi5 za3	699
-食撇	sed8 ped7	699
 鰜欸	kiam1 e3	699
-佢跌	gi2 died7	693
-個壞	ge5 fai5	693
 刷牙	sod7 nga2	693
-去東	hi5 dung1	693
-就講	ciu5 gong3	693
-得講	ded7 gong3	693
-洗去	se3 hi5	693
 球欸	kiu2 e3	693
-理好	li1 hau3	693
-種好	zung3 hau3	693
 臊欸	sau5 e3	693
-路來	lu5 loi2	693
 鉗欸	kiam2 e3	693
-飯來	fan5 loi2	693
 女家	ng3 ga1	688
 家事	ga1 sii5	688
 擋手	dong3 su3	688
-煮個	zu3 ge5	688
-細細	se2 se2	688
-講就	gong3 ciu5	688
-錢分	cien2 bun1	688
 面欸	mien5 e3	688
 主意	zu3 i5	682
-個飛	ge5 bi1	682
-去火	hi5 fo3	682
-多細	do1 se2	682
-帶佢	dai5 gi2	682
-幾年	gi3 ngian1	682
-生倒	sang1 dau3	682
-買一	mai1 id7	682
-錢都	cien2 du1	682
 電筒	tien5 tung2	682
-個小	ge5 siau3	677
-兜人	deu1 ngin2	677
-好脫	hau3 tod7	677
-屙欸	lin3 e1	677
 柿花	sii5 fa1	677
-無生	mo2 sang1	677
-看到	kon5 dau3	677
 稗欸	pai5 e3	677
 翻生	fan1 sang1	677
 蜢欸	mang5 e3	677
-中倒	dung1 dau3	671
 恭喜	giung1 hi3	671
 損失	sun3 siid7	671
-日夜	ngid7 ia5	671
-欸遊	e3 iu2	671
-發過	bod7 guo5	671
-色好	sed7 hau3	671
-講愛	gong3 oi5	671
-來正	loi2 zang1	666
-個骨	ge5 gud7	666
-公分	gung1 bun1	666
-六欸	liug7 e1	666
 夥計	fo2 gi5	666
-就買	ciu5 mai1	666
-欸盡	e1 cin5	666
-正去	zang1 hi5	666
-生得	sang1 ded7	666
-等兩	den1 liong1	666
 茶油	ca2 iu2	666
-過十	guo5 siib8	666
-還會	han2 fi5	666
-都用	du1 iung5	666
-都話	du1 fa5	666
-頭出	teu1 cud7	666
-來擺	loi2 bai3	660
-兩隻	liong1 zag7	660
-堂個	tong2 ge5	660
 多事	do1 sii5	660
-好光	hau3 guong1	660
-想去	siong3 hi5	660
-日買	ngid7 mai1	660
-水去	sui3 hi5	660
 做戲	zo5 hi5	655
-家開	ga1 koi1	655
 樹尾	su5 mi1	655
-欸冬	e1 dung1	655
-欸啱	e3 ngam1	655
-開一	koi1 id7	655
-開來	koi1 loi2	655
-㚢聽	ng2 tang1	649
-一手	id7 su3	649
-上吤	hong5 ge3	649
 勺嫲	sog8 ma2	649
-哥𠊎	go1 nga1	649
-唔住	m2 cu5	649
 天年	tien1 ngian2	649
-好對	hau3 dui5	649
-就到	ciu5 dau3	649
-得麼	ded7 mo2	649
-欸撿	e1 giam3	649
 苦蕒	fu3 mag7	649
 虛肥	hi1 pi2	649
-還咹	han2 an3	649
 領欸	liang1 e3	649
-頭上	teu2 hong5	649
-頭下	teu2 ha1	649
 勞啊欸	lau2 a5 e2	644
 原來	ngian2 loi2	644
-好忒	hau3 tied7	644
-婆一	po2 id7	644
-條係	tiau2 he5	644
-竹欸	zug7 e1	644
-褲欸	fu5 e1	644
-賴欸	lai5 e1	644
 還價	van2 ga5	644
-院欸	ian5 e1	644
 魚生	ng2 sang1	644
-𠊎每	nga1 mi1	644
-倒兩	dau3 liong1	638
-咹夜	an3 ia5	638
-大肚	tai5 du3	638
-撇兩	ped7 liong1	638
-擺去	bai3 hi5	638
 燈欸	den1 e3	638
-異多	i5 do1	638
 董係	dung3 he5	638
-遊個	iu2 ge5	638
-都生	du1 sang1	638
-食滴	sed8 did7	638
 刺蠻	cii3 man2	633
-十日	siib8 ngid7	633
-好冷	hau3 lang1	633
-得十	ded7 siib8	633
 揮揮跳	fi1 fi1 tiau2	633
-欸個人	e1 ge5 ngin2	633
-正有	zang1 iu1	633
-滴啊	did7 a1	633
-看下	kon5 ha1	633
-衫分	sam1 bun1	633
 醜癩	cu3 lad7	633
-下腳	ha5 giog7	627
-人見	ngin2 gian5	627
-啊麼	a1 mo2	627
-堂欸	tong2 e1	627
-夠欸	geu5 e1	627
 收冬	su1 dung1	627
-死啊	si3 a1	627
-知做	di1 zo5	627
-花好	fa1 hau5	627
-莫分	mog8 bun1	627
-講啊	gong3 a1	627
-一張	id7 zong1	622
-交欸	gau1 e3	622
-個價	ge5 ga5	622
 倒搭	dau5 dab7	622
-唔成	m2 cang2	622
-愛開	oi5 koi1	622
-用無	iung5 mo2	622
 臭酠	cu5 hong3	622
-都還	du1 han2	622
-𠊎五	nga1 ng3	622
-佢當	gi2 dong1	616
 吖隻	ge3 zag7	616
-唔記	m2 gi5	616
-就用	ciu5 iung5	616
-屋分	vug7 bun1	616
-手去	su3 hi5	616
-會打	fi5 da3	616
-腳都	giog7 du1	616
-㚢先	ng2 sien1	611
-㚢秋	ng2 ciu1	611
-個紅	ge5 fung2	611
-做生	zo5 sang1	611
-大生	tai5 sang1	611
-得還	ded7 han2	611
-用就	iung5 ciu5	611
-行過	hang2 guo5	611
-話愛	fa5 oi5	611
-轉啊	cion5 a1	611
-過兩	guo5 liong1	611
-食脈	sed8 mag7	611
-下講	ha5 gong3	605
-佢身	gi2 siin1	605
-個賊	ge5 ced8	605
-分滴	bun1 did7	605
 十月	siib8 ngiad8	605
-去西	hi5 si1	605
-唔對	m2 dui5	605
 學校	hog8 gau3	605
-就老	ciu5 lau3	605
-州個	zu1 ge5	605
-欸六	e1 liug7	605
 潖筒	ziog8 tung2	605
 牙骹	nga2 gau5	605
 狗猍	geu3 loi5	605
-用過	iung5 guo5	605
-當唔	dong1 m2	605
 喙頷	zoi5 ngam1	600
-天一	tien1 id7	600
-常來	cong2 loi2	600
-情唔	cin2 m2	600
-晝好	zu5 hau3	600
 牽頭	kian1 teu2	600
 省使	sang3 sii3	600
-緊去	gin3 hi5	600
-都知	du1 di1	600
-個東	ge5 dung1	594
-做手	zo5 su3	594
-兜來	deu1 loi2	594
-同細	tung2 se5	594
 婿郎	se5 long2	594
-得到	ded7 dau3	594
-貨欸	fo5 e1	594
-轉到	cion5 dau3	594
-錢就	cien2 ciu5	594
-佢秋	gi2 ciu1	589
-個滿	ge5 man1	589
-公咹	gung1 an3	589
-嫲好	ma2 hau3	589
-屙個	lin3 ge5	589
 有身	iu1 siin1	589
 椰欸	iai2 e3	589
 發尿疻	bod7 ngiau5 zid7	589
 肚褡	du3 dab7	589
-話都	fa5 du1	589
 賺做	con5 zo5	589
-門去	mun2 hi5	589
-佢讀	gi2 tug8	583
-到有	dau3 iu1	583
-割欸	god7 e1	583
 原先	ngian2 sien1	583
-夜嗨	ia5 hoi1	583
-夜無	ia5 mo2	583
-幾條	gi3 tiau2	583
-打撇	da3 ped7	583
-用倒	iung5 dau3	583
 臭風	cu5 fung1	583
-買得	mai1 ded7	583
-𠊎帶	nga1 dai5	583
-一塊	id7 kuai5	578
-下用	ha1 iung5	578
-係客	he5 hag7	578
-偷人	teu1 ngin2	578
 又過	iu5 guo5	578
-好亂	hau3 lon5	578
-撞倒	cong5 dau3	578
-放啊	biong5 a1	578
-板個	ban3 ge5	578
-氣好	hi5 hau3	578
 異成	i5 sang2	578
-算欸	son5 e1	578
 閒間	han2 gian1	578
-事同	se5 tung2	572
-做三	zo5 sam1	572
-先㚢	sien1 ng2	572
-好睡	hau3 soi5	572
 收閃	su1 sab7	572
-欸偷	e3 teu1	572
-腳有	giog7 iu1	572
-車去	ca1 hi5	572
-個薯	ge5 su2	567
 公道	gung1 tau5	567
-吤支	ge3 gi1	567
-咹老	an3 lau3	567
-大腳	tai5 giog7	567
-好讀	hau3 tug8	567
-定欸	tin5 e2	567
-差唔	ca1 m2	567
 市民	sii5 min2	567
-有三	iu1 sam1	567
 滯人	ce5 ngin2	567
 生雞	sang1 ge1	567
-下搞	ha5 gau3	561
 以前	i1 cien2	561
-信唔	sin1 m2	561
-個張	ge5 zong1	561
-個粥	ge5 zug7	561
-多用	do1 iung5	561
 大紅	tai5 fung2	561
-幫𠊎	bong1 nga1	561
-本欸	bun3 e3	561
-留下	liu2 ha1	561
-睡去	soi5 hi5	561
-轉分	cion5 bun1	561
-去賣	hi5 mai5	556
-去面	hi5 mien5	556
-名欸	miang2 e1	556
-好車	hau3 ca1	556
-好驚	hau3 giang1	556
 扯飛	ca3 fi1	556
-晡夜	bu1 ia5	556
-等阿	den1 a1	556
-話無	fa5 mo2	556
-賺欸	con5 e1	556
-門做	mun2 zo5	556
 雷公	lui2 gung1	556
-𠊎跳	nga1 tiau2	556
-個響	ge5 hiong3	550
 勞神	lau2 siin2	550
-去外	hi5 ngoi5	550
-去睡	hi5 soi5	550
-嗨上	hoi1 hong5	550
-多雞	do1 ge1	550
 幾大	gid7 tai5	550
-弟欸	tai1 e3	550
-𠊎又	nga1 iu5	550
-個煙	ge5 ian1	545
-到無	dau3 mo2	545
 吖擺	ge3 bai3	545
-塊錢	kuai5 cien2	545
-得異	ded7 i5	545
-得起	ded7 hi3	545
-日晡	ngid7 bu1	545
-欸七	e1 cid7	545
-病去	piang5 hi5	545
-腳上	giog7 hong5	545
 今上晝	gin1 song5 zu5	539
 個片	ge5 pen3	539
-倒幾	dau3 gi3	539
 另外	lang5 ngoi5	539
 吖下	e3 ha5	539
-夜愛	ia5 oi5	539
-年會	ngian1 fi5	539
-心分	sim1 bun1	539
 打賞	da3 song3	539
-桶欸	tung3 e1	539
-煲好	bo1 hau3	539
 發生	fad7 sen1	539
-錢過	cien2 guo5	539
 下頜	ha1 ngam1	534
-佢帶	gi2 dai5	534
-佢賣	gi2 mai5	534
-個谷	ge5 gug7	534
-好處	hau3 cu5	534
-無時	mo2 sii2	534
 草頭	cau3 teu2	534
-錢用	cien2 iung5	534
 雞竇	ge1 deu5	534
 雞臂	ge1 bi3	534
-人每	ngin2 mi1	528
-佢對	gi2 dui2	528
 到底	dau5 dai3	528
-去起	hi5 hi3	528
-單個	dan1 ge5	528
-愛學	oi5 hog8	528
-愛行	oi5 hang2	528
-擺有	bai3 iu1	528
 機會	gi1 fi5	528
-無想	mo2 siong3	528
-當人	dong1 ngin2	528
-莫嗨	mog8 hoi1	528
-衫做	sam1 zo5	528
-㚢煮	ng2 zu3	523
-個男	ge5 nam2	523
-名個	miang2 ge5	523
 味搞	mi5 gau3	523
 唱喏	cong5 ia1	523
 底衫	dai3 sam1	523
 打水	da3 sui3	523
-晝去	zu5 hi5	523
-正食	zang1 sed8	523
-淨佢	ciang5 gi2	523
-笑個	siau5 ge5	523
 臭酒	cu5 ziu3	523
-醫好	i1 hau3	523
 高大	gau1 tai5	523
-咹冷	an3 lang1	517
-心就	sim1 ciu5	517
-日天	ngid7 tien1	517
-時咹	sii2 an3	517
-會同	fi5 tung2	517
-欸唔好	e3 m2 hau3	517
-養欸	iong1 e1	517
-係放	he5 biong5	512
-咹起	an3 hi3	512
-唔怕	m2 pa5	512
 揀氣	gian3 hi5	512
-無行	mo2 hang2	512
-用啊	iung5 a5	512
-知食	di1 sed8	512
-下正	ha1 zang1	506
-也唔	ia1 m2	506
-佢高	gi2 gau1	506
-咹熱	an3 ngiad8	506
-就發	ciu5 bod7	506
-得同	ded7 tung2	506
-意去	i5 hi5	506
-手都	su3 du1	506
-擺無	bai3 mo2	506
-菜都	cai5 du1	506
-衫都	sam1 du1	506
 長時	cong2 sii2	506
-三係	sam1 he5	501
-佢貼	gi2 diab7	501
-個竹	ge5 zug7	501
-個算	ge5 son5	501
-倒阿	dau3 a1	501
 堯味	ngiau2 mi5	501
-夜有	ia5 iu1	501
-姆好	me1 hau3	501
-屋肚	vug7 du3	501
-帶㚢	dai5 ng2	501
-拿幾	na1 gi3	501
-撇年	ped7 ngian1	501
-晡下	bu1 ha1	501
 根本	gen1 bun3	501
 活跳	fad8 tiau5	501
-節個	zied7 ge5	501
-總係	zung3 he5	501
-衫上	sam1 hong5	501
 銃欸	cung5 e3	501
-靚個	liang5 ge5	501
-㚢緊	ng2 gin3	495
-一聲	id7 sang1	495
-人幫	ngin2 bong1	495
-佢八	gi2 bad7	495
-個喙	ge5 zoi5	495
-前去	cien2 hi5	495
-同咹	tung2 an3	495
-多腳	do1 giog7	495
-好再	hau3 zai5	495
-對人	dui2 ngin2	495
 對方	dui5 fong1	495
-朝去	cau2 hi5	495
-滴分	did7 bun1	495
-潑欸	bad8 e2	495
-畫欸	fa5 e1	495
-線欸	sien5 e1	495
-肉來	ngiug7 loi2	495
 茶水	ca2 sui3	495
-莫打	mog8 da3	495
 褲頭	fu5 teu2	495
 襪欸	mad7 e3	495
-路愛	lu5 oi5	495
-飯就	fan5 ciu5	495
 一味	id7 mi5	490
-事就	se5 ciu5	490
-佢住	gi2 cu5	490
-佢眼	gi2 ngian3	490
-來又	loi2 iu5	490
-個點	ge5 diam3	490
-做老	zo5 lau3	490
-入好	ngib8 hau3	490
-出錢	cud7 cien2	490
-到屋	dau3 vug7	490
-啊到	a1 dau3	490
-園欸	ian2 e1	490
-滾欸	gun3 e1	490
 發眼	bod7 ken3	490
-腳倒	giog7 dau3	490
 雞髻	ge1 gi5	490
-上到	hong5 dau3	484
-下發	ha5 bod7	484
-久無	giu3 mo2	484
-佢交	gi2 gau1	484
-佢每	gi2 mi1	484
 個擺	ge5 bai3	484
-唔夠	m2 geu5	484
-尋唔	cim2 m2	484
-打倒	da3 dau5	484
-方唔	fong1 m2	484
-晝來	zu5 loi2	484
-晡頭	bu1 teu2	484
-最好	zui5 hau3	484
-淨來	ciang5 loi2	484
-知有	di1 iu1	484
 耐用	nai5 iung5	484
-𠊎搭	nga1 dab7	484
-伢欸	nga2 e3	479
-個碗	ge5 von3	479
 味賭	mi5 du3	479
 好勝	hau5 siin5	479
-心啊	sim1 a1	479
-掃欸	sau5 e1	479
-會轉	fi5 cion5	479
-欸好唔	e1 hau3 m2	479
-燥來	zau1 loi2	479
 約摸	iog7 mog8	479
-講等	gong3 den1	479
-跌佢	died7 gi2	479
-高一	gau1 id7	479
-㚢想	ng2 siong3	473
-人住	ngin2 cu5	473
 吖片	ge3 pien3	473
-好捉	hau3 zog7	473
-好識	hau3 siid7	473
-好重	hau3 cung1	473
-小個	siau3 ge5	473
 拳術	kian2 sud8	473
 筍欸	sun3 e3	473
-還嗨	han2 hoi1	473
-多滴	do1 did7	468
-多知	do1 di1	468
-拿倒	na1 dau3	468
 泡糊	pau1 fu2	468
-爸𠊎	ba1 nga1	468
-發倒	bod7 dau3	468
-講話	gong3 fa5	468
-轉屋	cion5 vug7	468
 遇到	ngi5 dau5	468
 銃藥	cung5 iog8	468
 高佬	gau1 lau3	468
-人偷	ngin2 teu1	462
-人欸唔	ngin2 e3 m2	462
-個住	ge5 cu5	462
-做飯	zo5 fan5	462
-兩到	liong1 dau3	462
-去尋	hi5 cim2	462
-又愛	iu5 oi5	462
-少人	sau3 ngin2	462
-年拿	ngian2 na1	462
-情來	cin2 loi2	462
 撅羹	kiad8 gang1	462
-撇幾	ped7 gi3	462
-放多	biong5 do1	462
-日發	ngid7 bod7	462
-會還	fi5 han2	462
-欸游	e1 iu2	462
 油菜	iu2 coi5	462
 熱痱子	ngiad8 bi5 e3	462
 發痧	bod7 sa1	462
-着就	cog8 ciu5	462
 藠頭	kiau1 teu2	462
-行咹	hang2 an3	462
-佢搭	gi2 dab7	457
-來燒	loi2 sau1	457
-個女	ge5 ng3	457
-分老	bun1 lau3	457
-到咹	dau3 an3	457
-唔脫	m2 tod7	457
-欸盲	e3 mang2	457
-用得	iung5 ded7	457
-知啊	di1 a5	457
 考慮	kau3 li5	457
 背孚	boi5 fu1	457
 菲林	fi1 lim2	457
-行得	hang2 ded7	457
 財喜	coi2 hi3	457
-開過	koi1 guo5	457
-久就	giu3 ciu5	451
 到死	dau5 si3	451
-唔信	m2 sin1	451
-好怕	hau3 pa5	451
-捉倒	zog7 dau3	451
-教𠊎	gau1 nga1	451
-欸叫	e3 gau5	451
-知分	di1 bun1	451
 研究	ngan1 giu5	451
-路都	lu5 du1	451
-還打	han2 da3	451
-還細	han2 se2	451
-都着	du1 cog8	451
-開會	koi1 fi5	451
-𠊎讀	nga1 tug8	451
-中過	dung1 guo5	446
-久都	giu3 du1	446
-佢幫	gi2 bong1	446
-係山	he5 san1	446
 坐涼	co1 liong2	446
-多衫	do1 sam1	446
-就開	ciu5 koi1	446
-日正	ngid7 zang1	446
-暗欸	am5 e1	446
 棺材	guon1 coi2	446
-衫愛	sam1 oi5	446
 解釋	giai3 siid7	446
 這個	ge3 ge5	446
-㚢曉	ng2 hiau3	440
-別人	ped8 ngin2	440
-吊欸	diau5 e1	440
-啊地	a1 ti5	440
-好古	hau3 gu3	440
-婆做	po2 zo5	440
-對𠊎	dui2 nga1	440
-得用	ded7 iung5	440
-得買	ded7 mai1	440
-打死	da3 si3	440
 籃欸	lam1 e3	440
 蜂窠	fung1 deu5	440
-過天	guo5 tien1	440
-頭肚	teu2 du3	440
-𠊎牙	nga1 nga2	440
-上還	hong5 han2	435
-兜係	deu1 he5	435
-分車	bun1 ca1	435
-四欸	si5 e1	435
-擺就	bai3 ciu5	435
-欸割	e1 god7	435
-欸容	e3 iung2	435
-歲就	se5 ciu5	435
-發咹	bod7 an3	435
-知幾	di1 gi3	435
-細就	se2 ciu5	435
-起大	hi3 tai5	435
 跳索欸	tiau5 sog7 e3	435
 鰭菇	ki2 gu1	435
-人賣	ngin2 mai5	429
-個鼻	ge5 pi5	429
-兩公	liong3 gung1	429
-兩年	liong1 ngian1	429
-到打	dau3 da3	429
 原因	ngian2 in1	429
-去捉	hi5 zog7	429
-拿出	na1 cud7	429
-滴事	did7 se5	429
-用錢	iung5 cien2	429
 發豬頭皮	bod7 zu1 teu2 pi2	429
-種人	zung3 ngin2	429
 舊事	kiu5 sii5	429
-路過	lu5 guo5	429
 這個	e3 ge5	429
 須菇	si1 gu1	429
-體個	ti3 ge5	429
-個姑	ge5 gu1	424
-個禮	ge5 li1	424
-做八	zo5 bad7	424
-夜細	ia5 se5	424
-容易	iung2 i5	424
-差去	ca1 hi5	424
-拿錢	na1 cien2	424
 撈食	lau1 siid8	424
-數欸	sii5 e1	424
 每長時	mi1 cong2 sii2	424
-無着	mo2 cog8	424
-禾好	vo2 hau3	424
-等幾	den1 gi3	424
 自然	cii5 ian2	424
-見過	gian5 guo5	424
 遽活	giag7 fad8	424
-間去	gian1 hi5	424
-電視	tien5 sii5	424
-一支	id7 gi1	418
-一生	id7 sang1	418
-佢舊	gi2 kiu5	418
-個尿	ge5 ngiau5	418
-個鐵	ge5 tied7	418
 初二	cii1 ngi5	418
-喊𠊎	ham5 nga1	418
-好苦	hau3 fu3	418
-情㚢	cin2 ng2	418
 揩腳欸	kai1 giog7 e3	418
-瀝欸	lag7 e1	418
-火就	fo3 ciu5	418
-無路	mo2 lu5	418
 牛岡圩	ngiu2 gong1 hi1	418
-舞去	mu3 hi5	418
-蟲個	cung2 ge5	418
 蟾蜍玀	sam2 cu2 lo2	418
-轉兩	cion5 liong3	418
-齧欸	ngad7 e1	418
-㚢目	ng2 mug7	413
 以上	i1 song5	413
 佢兩儕	gi2 liong3 sa2	413
-佢坐	gi2 co1	413
-佢捉	gi2 zog7	413
-個石	ge5 sag8	413
 反對	fan3 dui5	413
-唔自	m2 cii5	413
-地係	ti5 he5	413
-家聽	ga1 tang1	413
 懷疑	fai2 ngi2	413
-打老	da3 lau3	413
-無面	mo2 mien5	413
 菜秧	coi5 iong1	413
 解決	giai3 giad7	413
-開啊	koi1 a1	413
-㚢幫	ng2 bong1	407
-三日	sam1 ngid7	407
-今晡	gim1 bu1	407
-兩條	liong1 tiau2	407
-就知	ciu5 di1	407
-愛留	oi5 liu2	407
-教㚢	gau1 ng2	407
 敨涼	teu3 liong2	407
-晝就	zu5 ciu5	407
-欸煎	e3 zien1	407
 選舉	sien3 gi3	407
-飛機	bi1 gi1	407
-下異	ha5 i5	402
-個底	ge5 dai3	402
-分死	bun1 si3	402
-唔敢	m2 gam3	402
 宣傳	sien1 con2	402
-快就	kuai5 ciu5	402
-愛買	oi5 mai1	402
-打氣	da3 hi5	402
 本來	bun3 loi2	402
 自由	cii5 iu2	402
-阿三	a1 sam1	402
-𠊎貼	nga1 diab7	402
-㚢坐	ng2 co1	396
-上看	hong5 kon5	396
-信佢	sin1 gi2	396
-公嗨	gung1 hoi1	396
-到今	dau3 gim1	396
-化欸	fa5 e3	396
-地愛	ti5 oi5	396
-就中	ciu5 dung1	396
 月初	ngiad8 cii1	396
-番去	fan1 hi5	396
-皺欸	ziu5 e1	396
-着啊	cog8 a1	396
-着得	cog8 ded7	396
-知會	di1 fi5	396
-老師	lau3 sii1	396
 附近	fu5 kiun5	396
-㚢間	ng2 gian1	391
-一件	id7 kian5	391
 一半	id7 ban5	391
-人欸好	ngin2 e3 hau3	391
-今還	gim1 han2	391
-到兩	dau3 liong1	391
-十幾	siib8 gi3	391
-少去	sau3 hi5	391
-比人	bi3 ngin2	391
-滴錢	did7 cien2	391
 隨時	sui2 sii2	391
-𠊎再	nga1 zai5	391
-咹晝	an3 zu5	385
-唔啱	m2 ngam1	385
-唔送	m2 sung5	385
-圓欸	ian2 e3	385
-天頭	tien1 teu1	385
-年還	ngian2 han2	385
 律師	lid8 sii1	385
-愛洗	oi5 se3	385
-有五	iu1 ng3	385
 死氣	si3 hi5	385
-着多	cog8 do1	385
 總共	zung3 kiung5	385
-薯好	su2 hau3	385
 通知	tung1 zii1	385
-頭行	teu2 hang2	385
-㚢牙	ng2 nga2	380
-㚢眼	ng2 ngian3	380
-上行	hong5 hang2	380
-佢亂	gi2 lon5	380
-倒飯	dau3 fan5	380
-十五	siib8 ng3	380
-十年	siib8 ngian1	380
-唔容	m2 iung2	380
 唔聲	m2 sang1	380
-啊門	a1 mun2	380
-多擺	do1 bai3	380
-尋佢	cim2 gi2	380
-心頭	sim1 teu2	380
 怕醜	pa5 cu3	380
-手頭	su3 teu2	380
-格欸	gag7 e1	380
-正會	zang1 fi5	380
-溜欸	liu5 e3	380
-爆欸	bau5 e1	380
-疤欸	ba1 e1	380
-痛去	tung5 hi5	380
 第三	ti5 sam1	380
 細雨	se5 i3	380
-西愛	si1 oi5	380
-車愛	ca1 oi5	380
-飯食	fan5 sed8	380
 人情	ngin2 cin2	374
 估計	ku3 gi5	374
-係姆	he5 me1	374
-係牛	he5 ngiu2	374
-係真	he5 ziin1	374
-偷個	teu1 ge5	374
-同老	tung2 lau3	374
-多書	do1 su1	374
-多飯	do1 fan5	374
-時都	sii2 du1	374
-有四	iu1 si5	374
-滴拿	did7 na1	374
-發大	bod7 tai5	374
-知嗨	di1 hoi1	374
 穩定	vun3 tin5	374
 管理	guon3 li1	374
-緊做	gin3 zo5	374
-肉係	ngiug7 he5	374
-腫欸	zung3 e1	374
 觀音	guon1 im1	374
-話過	fa5 guo5	374
-阿發	a1 bod7	374
-飯愛	fan5 oi5	374
-一口	id7 heu3	369
-吤幫	ge3 bong1	369
-園個	ian2 ge5	369
-好信	hau3 sin1	369
-好平	hau3 piang2	369
-心打	sim1 da3	369
-時間	sii2 gian1	369
-會生	fi5 sang1	369
-會用	fi5 iung5	369
-欸摸	e1 mia1	369
 滿姑	man1 gu1	369
 當日	dong1 ngid7	369
-病得	piang5 ded7	369
-買兩	mai1 liong1	369
 起風	hi3 fung1	369
 連續	lien2 siug7	369
-過久	guo5 giu3	369
-都聽	du1 tang1	369
-門分	mun2 bun1	369
-闊個	fad7 ge5	369
 電火	tien5 fo3	369
 鞋底	hai2 dai3	369
 之外	zii1 ngoi5	363
-事會	se5 fi5	363
-人識	ngin2 siid7	363
-係想	he5 siong3	363
-倒火	dau3 fo3	363
-吤對	ge3 dui2	363
-吤碗	ge3 von3	363
-吹去	coi1 hi5	363
 圖畫	tu2 fa5	363
-學會	hog8 fi5	363
 專家	zon1 ga1	363
-愛着	oi5 cog8	363
-房個	fong2 ge5	363
 撞板	cong5 ban3	363
-整欸	zang3 e1	363
-有老	iu1 lau3	363
-滴水	did7 sui3	363
-異會	i5 fi5	363
-秋哺夜	ciu1 bu5 ia5	363
-講撇	gong3 ped7	363
-講都	gong3 du1	363
-還異	han2 i5	363
 食物	siid8 vud8	363
 中間	zung1 gian1	358
-久倒	giu3 dau3	358
 人工	ngin2 gung1	358
-個料	ge5 liau5	358
-公同	gung1 tung2	358
 利用	li5 iung5	358
-啊路	a1 lu5	358
 多少	do1 sau3	358
-尋𠊎	cim2 nga1	358
-就快	ciu5 kuai5	358
 後來	heu5 loi2	358
-撇十	ped7 siib8	358
 攝影	ngiab7 iang3	358
-會發	fi5 bod7	358
 私人	sii1 ngin2	358
-細老	se2 lau3	358
 肺炎	fi5 iam2	358
 蘋果	pin2 guo3	358
-血欸	hiad7 e1	358
-講出	gong3 cud7	358
-身上	siin1 hong5	358
 身邊	siin1 bien1	358
 轉水	zon3 sui3	358
-風一	fung1 id7	358
 駁枷	bog7 ga1	358
 麻煩	ma2 fan2	358
 鼻屎	pi5 sii3	358
-一連	id7 lien2	352
-三年	sam1 ngian1	352
-上火	hong5 fo3	352
-倒手	dau3 su3	352
 到場	dau5 cong2	352
-去煲	hi5 bo1	352
 喜歡	hi3 fon1	352
-好利	hau3 li5	352
-快食	kuai5 sed8	352
-擺嗨	bai3 hoi1	352
-時就	sii2 ciu5	352
-有火	iu1 fo3	352
 水蠐欸	sui3 ci1 e3	352
-滴滴	did7 did7	352
 緊張	gin3 zong1	352
 自動	cii5 tung5	352
-貨好	fo5 hau3	352
-飯都	fan5 du1	352
-一場	id7 cong2	347
-來煮	loi2 zu3	347
-做兜	zo5 deu1	347
-再去	zai5 hi5	347
 出事	cud7 sii5	347
-出兩	cud7 liong1	347
-好靚	hau3 liang5	347
-愛先	oi5 sien1	347
 星期日	sen1 ki2 ngid7	347
-棍欸	gun3 e1	347
-正打	zang1 da3	347
-淨係	ciang5 he5	347
-煮來	zu3 loi2	347
-班𠊎	ban1 nga1	347
-細心	se2 sim1	347
-罵人	ma5 ngin2	347
 親戚	cin1 cid7	347
-閒來	han2 loi2	347
-㚢毛	ng2 mau1	341
 以下	i1 ha3	341
 以來	i1 loi2	341
-住人	cu5 ngin2	341
-個麻	ge5 ma2	341
-兩晡	liong1 bu1	341
-十隻	siib8 zag7	341
 參考	cam1 kau3	341
-又無	iu5 mo2	341
-咹快	an3 kuai5	341
-天嗨	tien1 hoi1	341
-學倒	hog8 dau3	341
-得又	ded7 iu5	341
-欸浪	e1 ken5	341
 水泥	sui3 nai2	341
 溝通	geu1 tung1	341
-無氣	mo2 hi5	341
-緊都	gin3 du1	341
-羊欸	iong2 e1	341
-老打	lau3 da3	341
-行撇	hang2 ped7	341
-西食	si1 sed8	341
 道歉	tau5 kiab7	341
-門愛	mun2 oi5	341
 顏色	ngian2 sed7	341
 風癱	fung1 tan1	341
 馬上	ma1 song5	341
-上生	hong5 sang1	336
 享受	hiong3 su5	336
-來煲	loi2 bo1	336
-係新	he5 sin1	336
-個房	ge5 fong2	336
-做起	zo5 hi3	336
 加強	ga1 kiong2	336
-去曬	hi5 sai5	336
-好笑	hau3 siau5	336
-客多	hag7 do1	336
-就緊	ciu5 gin3	336
-幾擺	gi3 bai3	336
-快滴	kuai5 did7	336
-拿轉	na1 cion5	336
-撇知	ped7 di1	336
-欸躡	e2 ngiab7	336
 笛欸	tag8 e3	336
 老妹	lau3 moi5	336
-莫看	mog8 kon5	336
 門磴	mun2 don5	336
-𠊎搞	nga1 gau3	336
-㚢信	ng2 sin1	330
-上賣	hong5 mai5	330
 人手	ngin2 su3	330
 你個	ngie1 ge5	330
-佢將	gi2 ziong1	330
 來去	loi2 hi5	330
 保證	bau3 ziin5	330
-公打	gung1 da3	330
-去口	hi5 heu3	330
-去喊	hi5 ham5	330
 叭哈	ba5 ha2	330
-啊發	a1 bod7	330
-好惜	hau3 siag7	330
-年三	ngian2 sam1	330
 年料	ngian2 liau5	330
-意食	i5 sed8	330
-捉來	zog7 loi2	330
-時有	sii2 iu1	330
-曬去	sai5 hi5	330
-欸汗	e1 hon5	330
 細聲	se5 sang1	330
 老虎	lau3 fu3	330
 自家人	cii5 ga1 ngin2	330
 進步	zin5 pu5	330
-過快	guo5 kuai5	330
-鄉好	hiong1 hau3	330
-𠊎六	nga1 liug7	330
-㚢再	ng2 zai5	325
-㚢搞	ng2 gau3	325
-五隻	ng3 zag7	325
 今晡暗	gin1 bu1 am5	325
 今生人	gin1 sang1 ngin2	325
 伶擎	liang2 kiang2	325
-佢七	gi2 cid7	325
-來幫	loi2 bong1	325
-個賴	ge5 lai5	325
 側片	zed7 pen3	325
 吖欸	e3 e2	325
 吖滴	e3 did7	325
 吖片	e3 pen3	325
-咹開	an3 koi1	325
 嘀嘀跳	did8 did8 tiau2	325
 奇怪	ki2 guai5	325
-好闊	hau3 fad7	325
 屎胐	sii5 fud7	325
-布個	bu5 ge5	325
-得放	ded7 biong5	325
-心肚	sim1 du3	325
 才能	coi2 nen2	325
-放得	biong5 ded7	325
-數好	sii5 hau3	325
-欸鑽	e1 zon5	325
-洗過	se3 guo5	325
 滿足	man1 ziug7	325
-無停	mo2 tin2	325
-無睡	mo2 soi5	325
-無見	mo2 gian5	325
 犯法	fam5 fab7	325
 禮物	li1 vud7	325
-等發	den1 bod7	325
 細料	se5 liau5	325
 緊要	gin3 iau5	325
 缸蓋	gong1 goi5	325
-胃個	vi5 ge5	325
 自主自張	cii5 gu3 cii5 zong1	325
-角來	gog7 loi2	325
-貴個	gui5 ge5	325
 身家	siin1 ga1	325
 身材	siin1 coi2	325
 開支	koi1 zii1	325
 頸偏偏	giang3 pen1 pen1	325
-一斤	id7 gin1	319
 上水	song5 sui3	319
 先前	sien1 cien2	319
 八月	bad7 ngiad8	319
@@ -10155,73 +8049,40 @@ columns:
 冇話	pang5 fa5	319
 出入	cud7 ngib8	319
 吖擺	e3 bai3	319
-唔斷	m2 don3	319
-嗨路	hoi1 lu5	319
-夜還	ia5 han2	319
-好自	hau3 cii2	319
-好費	hau3 fi5	319
-姆去	me1 hi5	319
-尋㚢	cim2 ng2	319
 小組	siau3 zii3	319
-愛放	oi5 biong5	319
-愛起	oi5 hi3	319
-慢欸	man5 e1	319
 成熟	sang2 sug8	319
-扣欸	keu5 e1	319
-時打	sii2 da3	319
-會天	fi5 tien1	319
 泉水	can2 sui3	319
-無話	mo2 fa5	319
 熱門	ngiad8 mun2	319
-生出	sang1 cud7	319
 監房	gam1 fong2	319
 眼鏡	ngian3 giang5	319
-着等	cog8 den1	319
-穢欸	me5 e1	319
 答應	dab7 in5	319
 補充	bu3 cung1	319
 變化	bien5 fa5	319
-車分	ca1 bun1	319
-食起	sed8 hi3	319
-一二	id7 ngi5	314
 上街	song5 ge1	314
 上訴	song5 sii5	314
 下場	ha1 cong2	314
-兩三	liong1 sam1	314
 初步	cii1 pu5	314
-劫欸	giab7 e3	314
 十足	siib8 ziug7	314
-叫去	gau5 hi5	314
-天細	tien1 se5	314
 平安	pin2 on1	314
 年度	ngian2 tu5	314
 得人畏	ded7 ngin2 vi5	314
-怕人	pa5 ngin2	314
-愛帶	oi5 dai5	314
 房屋	fong2 vug7	314
 月份	ngiad8 fun5	314
 樓梯	leu2 toi1	314
 沸水	bi5 sui3	314
 火路	fo3 lu5	314
-無帶	mo2 dai5	314
 生人	sang1 ngin2	314
 硬程	ngang5 cang2	314
 確實	kog7 siid8	314
 紫紅	zii3 fung2	314
-線個	sien5 ge5	314
-聽啊	tang1 a1	314
-話阿	fa5 a1	314
 負擔	fu5 dam1	314
 起身	hi3 siin1	314
 那個	ge5 ge5	314
 長纏	cong2 can2	314
 開工	koi1 gung1	314
 雞鳳欸	ge1 fung5 e3	314
-體唔	ti3 m2	314
 點心	diam3 sim1	314
 一方	id7 fong1	308
-一響	id7 hiong3	308
-人惜	ngin2 siag7	308
 以外	i1 ngoi5	308
 倒礦	dau3 guang3	308
 偏偏	pien1 pien1	308
@@ -10229,25 +8090,17 @@ columns:
 兩手	liong3 su3	308
 冬天	dung1 tien1	308
 制服	zii5 fug8	308
-包去	bau1 hi5	308
 口水	heu3 sui3	308
 各人	gog7 ngin2	308
-同阿	tung2 a1	308
 吖個	e3 ge5	308
 吖隻	e3 zag7	308
-哥都	go1 du1	308
 夏天	ha5 tien1	308
-多留	do1 liu2	308
-好精	hau3 zin1	308
 姊妹	zi3 moi5	308
 安樂	on1 log8	308
 對比	dui5 bi3	308
 少數	sau3 su5	308
-就想	ciu5 siong3	308
 帶頭	dai5 teu2	308
 年底	ngian2 dai3	308
-年發	ngian1 bod7	308
-意就	i5 ciu5	308
 打缺	da3 kiad7	308
 放工	fong5 gung1	308
 旁邊	pong2 bien1	308
@@ -10255,64 +8108,42 @@ columns:
 木匠	mug7 siong5	308
 犯罪	fam5 cui5	308
 生存	sang1 cun2	308
-異得	i5 ded7	308
 監察	gam5 cad7	308
 細心臼	se5 sim1 kiu1	308
 老酒	lau3 ziu3	308
 蛋糕	tan5 gau1	308
-話欸	va5 e1	308
 過後	guo5 heu5	308
 鐵路	tied7 lu5	308
 雨腳	i3 giog7	308
 頭痛	teu2 tung5	308
 額外	ngiag7 ngoi5	308
-一對	id7 dui2	303
 七月	cid7 ngiad8	303
-三隻	sam1 zag7	303
 上夜	song5 ia5	303
-上山	hong5 san1	303
 上頭	song5 teu2	303
-中兩	dung1 liong1	303
 交換	gau1 von5	303
-佢自	gi2 cii5	303
-來裝	loi2 zong1	303
-個鯇	ge5 van1	303
 偷食	teu1 siid8	303
-先食	sien1 sed8	303
 兩儕	liong3 sa2	303
 冷天	lang1 tien1	303
 刑事	hin2 sii5	303
 利息	li5 sid7	303
 到手	dau5 su3	303
-十夜	siib8 ia5	303
-吤擔	ge3 dam1	303
-命欸	miang5 e1	303
-咹前	an3 cien2	303
 四方	si5 fong1	303
-大齊	tai5 ce2	303
 安心	on1 sim1	303
 安慰	on1 vi5	303
 將軍	ziong1 giun1	303
 專心	zon1 sim1	303
-屋門	vug7 mun2	303
-幫㚢	bong1 ng2	303
 年級	ngian2 kib7	303
 幼稚園	iu5 zii5 ian2	303
 手續	su3 siug7	303
 打針	da3 ziim1	303
 承受	siin2 su5	303
-晝都	zu5 du1	303
 會面	fi5 mien5	303
 洋蔥	iong2 cung1	303
-炮欸	pau5 e3	303
-煲去	bo1 hi5	303
-爸一	ba1 id7	303
 犯人	fam5 ngin2	303
 短命	don3 miang5	303
 福氣	fug7 hi5	303
 米蘭	mi3 lan2	303
 綠豆	liug8 teu5	303
-肉食	ngiug7 sed8	303
 肥婆	pi2 po2	303
 背心	boi5 sim1	303
 菜仁	coi5 in2	303
@@ -10324,10 +8155,8 @@ columns:
 面目	mien5 mug7	303
 順手	sun5 su3	303
 首席	su3 sib8	303
-高過	gau1 guo5	303
 魔術	mo2 sud8	303
 𠊎兩儕	ngai2 liong3 sa2	303
-𠊎養	nga1 iong1	303
 一日到暗	id7 ngid7 dau5 am5	297
 一般般	id7 ban1 ban1	297
 三月	sam1 ngiad8	297
@@ -10336,23 +8165,15 @@ columns:
 主張	zu3 zong1	297
 二月	ngi5 ngiad8	297
 五月	ng3 ngiad8	297
-人合	ngin2 gab7	297
-人相	ngin2 siong1	297
-人笑	ngin2 siau5	297
 低頭	dai1 teu2	297
 你兩儕	ng2 liong3 sa2	297
 佢兜人	gi2 deu1 ngin2	297
-來貼	loi2 diab7	297
 兩子娘	liong3 zii3 oi1	297
 十二月	siib8 ngi5 ngiad8	297
-印尼	in5 ni2	297
-去長	hi5 cong2	297
 合共	hab8 kiung5	297
 唔服	m2 fug8	297
 唔答應	m2 dab7 in5	297
 唔願	m2 ngian5	297
-坐一	co1 id7	297
-姑好	gu1 hau3	297
 字墨	sii5 med8	297
 存款	cun2 kuan3	297
 完整	van2 ziin3	297
@@ -10365,45 +8186,31 @@ columns:
 廚師	cu2 sii1	297
 後門	heu5 mun2	297
 徛堂	ki1 tong2	297
-想做	siong3 zo5	297
 技能	ki1 nen2	297
 把握	ba3 vog7	297
 拜年	bai5 ngian2	297
 揭發	iad7 fad7	297
-日落	ngid7 log8	297
-有話	iu1 fa5	297
-死撇	si3 ped7	297
 水貨	sui3 fo5	297
 滿月	man1 ngiad8	297
 灰色	foi1 sed7	297
-病來	piang5 loi2	297
 硬係	ngang5 he5	297
 穿着	con1 zog7	297
-細發	se2 bod7	297
 胡椒	fu2 ziau1	297
 舅爺	kiu1 ia2	297
 苦瓜	fu3 gua1	297
 行爲	hang2 vi5	297
 補習	bu3 sib8	297
 記錄	gi5 liug8	297
-話講	fa5 gong3	297
 調羹	tiau2 gang1	297
 證人	ziin5 ngin2	297
-豺欸	sai2 e1	297
-買撇	mai1 ped7	297
 走廊	zeu3 long2	297
 起腳	hi3 giog7	297
-那好	ge5 hau3	297
 酒樓	ziu3 leu2	297
 開店	koi1 diam5	297
-鞋好	hai2 hau3	297
 順便	sun5 pien5	297
 食用	siid8 iung5	297
 香蕉	hiong1 ziau1	297
 之內	zii1 nui5	292
-住啊	cu5 a1	292
-佢上	gi2 song5	292
-佢動	gi2 tung1	292
 使錢	sii3 cien2	292
 係話	he5 va5	292
 做晝	zo5 zu5	292
@@ -10412,29 +8219,20 @@ columns:
 出目汁	cud7 mug7 ziib7	292
 加工	ga1 gung1	292
 包尾	bau1 mi1	292
-去藥	hi5 iog8	292
 口供	keu3 giung5	292
 古琢	gu3 dog7	292
 右手	iu5 su3	292
 同陣	tung2 ciin5	292
 命令	min5 lin5	292
-咹高	an3 gau1	292
 唔乖	m2 guai1	292
-唔單	m2 dan1	292
-啊山	a1 san1	292
-啊落	a1 log8	292
 單丁	dan1 den1	292
 外孫	ngoi5 sun1	292
 天井	tien1 ziang3	292
-好結	hau3 giad7	292
-好被	hau3 pi1	292
 好食懶做	hau5 siid8 lan1 zo5	292
-婦人	fu5 ngin2	292
 家鄉	ga1 hiong1	292
 對聯	dui5 lien2	292
 尺寸	cag7 cun5	292
 居民	gi1 min2	292
-州人	zu1 ngin2	292
 平價	pin2 ga5	292
 年頭	ngian2 teu2	292
 彈性	tan2 sin5	292
@@ -10478,7 +8276,6 @@ columns:
 當面	dong1 mien5	292
 發電	fad7 tien5	292
 白菜	pag8 coi5	292
-百過	bag7 guo5	292
 監督	gam1 dug7	292
 監視	gam1 sii5	292
 眼光	ngian3 guong1	292
@@ -10492,12 +8289,9 @@ columns:
 耐着	nai5 zog7	292
 耳盤	ngi3 pan2	292
 自私	cii5 sii1	292
-莫同	mog8 tung2	292
-菜就	cai5 ciu5	292
 落腳	log8 giog7	292
 蒜頭	son5 teu2	292
 薪金	sin1 gim1	292
-街好	ge1 hau3	292
 裁判	cai2 pan5	292
 認得	ngin5 ded7	292
 財產	coi2 san3	292
@@ -10507,14 +8301,12 @@ columns:
 轉屋下	zon3 vug7 kua1	292
 送禮	sung5 li1	292
 過期	guo5 ki2	292
-過長	guo5 cong2	292
 難講	nan2 gong3	292
 零件	lang2 kian5	292
 零食	lang2 siid8	292
 面子	mien5 zii3	292
 面紅耳赤	mien5 fung2 ngi3 cag7	292
 順風	sun5 fung1	292
-飛來	bi1 loi2	292
 飯甑	fan5 zen5	292
 飯綃	fan5 sau1	292
 高朗	gau1 long5	292
@@ -10522,7 +8314,6 @@ columns:
 麻雀	ma2 ziog7	292
 一工人	id7 gung1 ngin2	286
 一年到暗	id7 ngian2 dau5 am5	286
-一早	id7 zau3	286
 七七八八	cid7 cid7 bad7 bad7	286
 上輩	song5 bi5	286
 下山	ha1 san1	286
@@ -10538,7 +8329,6 @@ columns:
 傳達	con2 tad8	286
 入殮	ngib8 liam5	286
 入水	ngib8 sui3	286
-冒欸	mau5 e1	286
 冬筍	dung1 sun3	286
 冷淡	lang1 tam5	286
 凳腳	den5 giog7	286
@@ -10546,7 +8336,6 @@ columns:
 出租	cud7 zii1	286
 分明	fun1 min2	286
 分身	fun1 siin1	286
-到老	dau3 lau3	286
 加重	ga1 cung1	286
 勸解	kian3 giai3	286
 十一月	siib8 id7 ngiad8	286
@@ -10554,39 +8343,28 @@ columns:
 半個	ban5 ge5	286
 半公嫲	ban5 gung1 ma2	286
 半夜三更	ban5 ia5 sam1 gong1	286
-去廣	hi5 guong3	286
-去醫	hi5 i1	286
-咹長	an3 cong2	286
 唔在行	m2 cai5 hong2	286
-嗨公	hoi1 gung1	286
 器材	hi5 coi2	286
 四六貨	si5 liug7 fo5	286
 四周圍	si5 zu1 vi2	286
 圍牆	vi2 siong2	286
 圓桌	ian2 zog7	286
-團欸	ton2 e1	286
 土匪	tu3 fi1	286
 在行	cai5 hong2	286
-地上	ti5 hong5	286
 城牆	sang2 siong2	286
 外甥	ngoi5 sen1	286
-夜十	ia5 siib8	286
 大姑	tai5 gu1	286
 大路	tai5 lu5	286
 夾死	gab7 si3	286
 奈下	nai5 ha5	286
-好畏	hau3 vi5	286
-好硬	hau3 ngang5	286
 客棧	hag7 can5	286
 富貴	fu5 gui5	286
 小生	siau3 sen1	286
 小菜	siau3 coi5	286
 小販	siau3 fan5	286
 小錢	siau3 cien2	286
-就面	ciu5 mien5	286
 屋契	vug7 ke5	286
 屙殼	o1 hog7	286
-山倒	san1 dau3	286
 山區	san1 ki1	286
 山坑	san1 hang1	286
 差別	ca1 pied8	286
@@ -10598,7 +8376,6 @@ columns:
 後輩	heu5 bi5	286
 得當	ded7 dong5	286
 思念	sii1 ngiam5	286
-愛聽	oi5 tang1	286
 戴孝	dai5 hau5	286
 手信	su3 sin5	286
 手掌	su3 zong3	286
@@ -10618,7 +8395,6 @@ columns:
 整齊	ziin3 ce2	286
 文憑	vun2 pin2	286
 旅館	li3 guon3	286
-日雨	ngid7 i3	286
 月頭	ngiad8 teu2	286
 本地人	bun3 ti5 ngin2	286
 東家	dung1 ga1	286
@@ -10634,7 +8410,6 @@ columns:
 注定	zu5 tin5	286
 活氣	fad8 hi5	286
 淋水	lim2 sui3	286
-淨啊	ciang5 a1	286
 激人	gid7 ngin2	286
 火煙	fo3 ian1	286
 烏雲	vu1 iun2	286
@@ -10663,7 +8438,6 @@ columns:
 紗布	sa1 bu5	286
 紙媒	zii3 moi2	286
 紫色	zii3 sed7	286
-細到	se5 dau3	286
 細遬	se5 giag7	286
 罕見	hon3 gian5	286
 羽毛球	i1 mau1 kiu2	286
@@ -10679,15 +8453,12 @@ columns:
 蓑衣	so1 i1	286
 蓮子	lien2 zii3	286
 薪水	sin1 sui3	286
-藥來	iog8 loi2	286
 蚊香	mun1 hiong1	286
 行當	hong2 dong5	286
 行船	hang2 son2	286
 衣櫥	i1 cu2	286
 衰臺	soi1 toi2	286
-被來	pi1 loi2	286
 西片	si1 pen3	286
-要個	iau5 ge5	286
 角菜	gog7 coi5	286
 角頭	gog7 teu2	286
 解除	giai3 cu2	286
@@ -10717,7 +8488,6 @@ columns:
 過渡	guo5 tu5	286
 鄉鎮	hiong1 ziin5	286
 酒壺	ziu3 fu2	286
-酒無	ziu3 mo2	286
 醫病	i1 piang5	286
 鋪板	pu1 ban3	286
 鎖頭	so3 teu2	286
@@ -10773,7 +8543,6 @@ columns:
 二號	ngi5 hau5	281
 交際	gau1 zi5	281
 享福	hiong3 fug7	281
-人會	ngin2 voi5	281
 人望欸	ngin2 vong5 e3	281
 以內	i1 nui5	281
 伏天	fug8 tien1	281
@@ -10785,8 +8554,6 @@ columns:
 來路貨	loi2 lu5 fo5	281
 來頭	loi2 teu2	281
 便當	pien5 dong5	281
-個柚	ge5 iu5	281
-倒風	dau3 fung1	281
 假冒	ga3 mau5	281
 假定	ga3 tin5	281
 偏心	pien1 sim1	281
@@ -10835,7 +8602,6 @@ columns:
 刀鞘	dau1 siau5	281
 分心	fun1 sim1	281
 分派	fun1 pai5	281
-分牛	bun1 ngiu2	281
 初十	cii1 siib8	281
 初級	cii1 kib7	281
 利刀	li5 dau1	281
@@ -10854,7 +8620,6 @@ columns:
 卯時	mau1 sii2	281
 卵渣	lon3 za1	281
 卸任	sia1 im5	281
-去味	hi5 mi5	281
 反口	fan3 keu3	281
 反胃	fan3 vi5	281
 叔伯姊妹	sug7 bag7 zi3 moi5	281
@@ -10867,8 +8632,6 @@ columns:
 合時	hab8 sii2	281
 同宗	tung2 zung1	281
 同幫	tung2 bong1	281
-吤歡	ge3 fon1	281
-吤餐	ge3 con1	281
 和唔來	fo2 m2 loi2	281
 和棋	fo2 ki2	281
 咒訣	zu5 giad7	281
@@ -10953,7 +8716,6 @@ columns:
 寒毛	hon2 mau1	281
 寒酸	hon2 son1	281
 寡婦	gua3 fu5	281
-寫個	sia3 ge5	281
 將把	ziong1 ba3	281
 對半	dui5 ban5	281
 對質	dui5 ziid7	281
@@ -10987,7 +8749,6 @@ columns:
 帆船	fam2 son2	281
 帶路	dai5 lu5	281
 年三十晡	ngian2 sam1 siib8 bu1	281
-年天	ngian2 tien1	281
 年成	ngian2 siin2	281
 年打年	ngian2 da3 ngian2	281
 庵堂	am1 tong2	281
@@ -11085,7 +8846,6 @@ columns:
 改寫	goi3 sia3	281
 改正	goi3 ziin5	281
 放任	fong5 im5	281
-放幾	biong5 gi3	281
 放榜	fong5 bong3	281
 敗壞	pai5 fai5	281
 散學	san3 hog8	281
@@ -11182,7 +8942,6 @@ columns:
 活潑	fad8 pad7	281
 海參	hoi3 siim1	281
 海帶	hoi3 dai5	281
-浸欸	zim5 e1	281
 涼鞋	liong2 hai2	281
 深山	ciim1 san1	281
 混雜	fun5 cab8	281
@@ -11220,7 +8979,6 @@ columns:
 照壁	zau5 biag7	281
 照輪	zau5 lin2	281
 煨番薯	voi1 fan1 su2	281
-熟欸	siug7 e1	281
 熟面	sug8 mien5	281
 燈盞火	den1 zan3 fo3	281
 爛腳鬥戶檻	lan5 giog7 deu5 fu1 kiam1	281
@@ -11245,7 +9003,6 @@ columns:
 生養	sang1 iong1	281
 田地	tien2 ti5	281
 男方	nam2 fong1	281
-畏佢	vi5 gi2	281
 畏羞	vi5 siu1	281
 畜牲	hiug7 sang1	281
 番背	fan1 boi5	281
@@ -11254,7 +9011,6 @@ columns:
 畫像	fa5 siong5	281
 畫押	fa5 ab7	281
 病假	piang5 ga3	281
-病過	piang5 guo5	281
 發光	fad7 guong1	281
 發姣	bod7 hiau2	281
 發酵	fad7 gau5	281
@@ -11337,7 +9093,6 @@ columns:
 紅霞	fung2 ha2	281
 紙寶	zii3 bau3	281
 紙錢	zii3 cien2	281
-細妹	se5 moi5	281
 結石	giad7 sag8	281
 結石坎	giad7 sag8 ham5	281
 結網	giad7 miong3	281
@@ -11490,7 +9245,6 @@ columns:
 趣味	ci5 mi5	281
 足像	ziug7 siong5	281
 足相	ziug7 siong5	281
-跌啊	died7 a1	281
 路費	lu5 fi5	281
 跳遠	tiau5 ian3	281
 跳高	tiau5 gau1	281
@@ -11658,7 +9412,6 @@ columns:
 一問三不知	id7 mun5 sam1 bud7 di1	275
 一寸水	id7 cun5 sui3	275
 一心一意	id7 sim1 id7 i5	275
-一把	id7 ba2	275
 一本萬利	id7 bun3 van5 li5	275
 一樣飯供百樣人	id7 iong5 fan5 giung5 bag7 iong5 ngin2	275
 一清二白	id7 cin1 ngi5 pag8	275
@@ -11716,7 +9469,6 @@ columns:
 上灘	song1 tan1	275
 上燈	song3 den1	275
 上甑	song5 zen5	275
-上異	hong5 i5	275
 上白糖	song5 pag8 tong2	275
 上粉	song3 fun3	275
 上膈	song5 gag7	275
@@ -11842,7 +9594,6 @@ columns:
 你家個	ng2 ga1 ge5	275
 佢家個	gi2 ga1 ge5	275
 佢阿姆個	gia1 me1 ge5	275
-佢頂	gi2 dang3	275
 佮人婊個	gab7 ngin2 giung5 ge5	275
 佮本先理	gab7 bun3 sien1 li1	275
 佮藥	gab7 iog8	275
@@ -12174,7 +9925,6 @@ columns:
 唔單止	m2 dan1 zii3	275
 唔在乎	m2 cai5 fu1	275
 唔多自然	m2 do1 cii5 ian2	275
-唔完	m2 van2	275
 唔得知	m2 ded7 di1	275
 唔甘願	m2 gam1 ngian5	275
 唔知多	m2 di1 do1	275
@@ -12530,7 +10280,6 @@ columns:
 小陽春	siau3 iong2 cun1	275
 小頭先理	siau3 teu2 sien1 li1	275
 尖㞘笠嫲	ziam1 dug7 leb7 ma2	275
-就聽	ciu5 tang1	275
 尾下頭	mi1 ha1 teu2	275
 尾縱骨	mi1 ziung5 gud7	275
 尿勺	ngiau5 sog8	275
@@ -12685,7 +10434,6 @@ columns:
 徒提兒	tu2 ti2 ie0	275
 得宜	ded7 ngi2	275
 得手尾	ded7 su3 mi1	275
-得花	ded7 fa1	275
 徙位	sai3 vi5	275
 徙地方	sai3 ti5 fong1	275
 徙屋	sai3 vug7	275
@@ -12700,7 +10448,6 @@ columns:
 微沙	mi2 sa1	275
 微風	mi2 fung1	275
 心寒膽冷	sim1 hon2 dam3 lang1	275
-心滴	sim1 did7	275
 心煩	sim1 fan2	275
 心田	sim1 tien2	275
 心肚兒	sim1 du3 ve0	275
@@ -12722,9 +10469,7 @@ columns:
 怕有	pa5 iu1	275
 怕無	pa5 mo2	275
 恩哥鳥	en1 go1 diau1	275
-惜佢	siag7 gi2	275
 惡感	og7 gam3	275
-想食	siong3 sed8	275
 惹岔	ngia1 ca5	275
 愁腸百結	seu2 cong2 bag7 giad7	275
 愐三愐四	men3 sam1 men3 si5	275
@@ -13841,7 +11586,6 @@ columns:
 男客	nam2 hag7	275
 甽唇	zun3 sun2	275
 甽水溝	zun3 sui3 geu1	275
-留倒	liu2 dau3	275
 留熟	liu2 siug7	275
 畝打畝	meu1 da3 meu1	275
 畝把兩畝	meu1 ba3 liong3 meu1	275
@@ -14106,7 +11850,6 @@ columns:
 私訪	sii1 fong3	275
 秋分	ciu1 fun1	275
 秋收	ciu1 su1	275
-秋晡	ciu1 bu1	275
 秋老虎	ciu1 lau5 fu3	275
 秋衣	ciu1 i1	275
 秋褲	ciu1 fu5	275
@@ -14599,7 +12342,6 @@ columns:
 荼蘼花	tu2 mi2 fa1	275
 菊花糕	kiug7 fa1 gau1	275
 菌兒	kiun1 ne0	275
-菜有	cai5 iu1	275
 菜筍	coi5 sun3	275
 菜花黃	coi5 fa1 vong2	275
 菜青	coi5 ciang1	275
@@ -14673,7 +12415,6 @@ columns:
 虎頭鉗	fu3 teu2 kiam2	275
 處唔來	cu5 m2 loi2	275
 處暑	cu5 cu3	275
-號個	hau5 ge5	275
 蚊兒	mun1 ne0	275
 蛀牙	zu5 nga2	275
 蛀米蟲	zu5 mi3 cung2	275
@@ -14812,7 +12553,6 @@ columns:
 講分明	gong3 fun1 min2	275
 講嘴	gong3 zoi5	275
 講壞話	gong3 fai5 fa5	275
-講學	gong3 hog8	275
 講牙蛇	gong3 nga2 sa2	275
 講細事	gong3 se5 sii5	275
 講臺	gong3 toi2	275
@@ -15036,7 +12776,6 @@ columns:
 運動鞋	iun5 tung5 hai2	275
 過口板	guo5 keu3 ban3	275
 過嘴	guo5 zoi5	275
-過塊	guo5 kuai5	275
 過好滴兒	guo5 hau3 did8 de0	275
 過屋	guo5 vug7	275
 過山過水	guo5 san1 guo5 sui3	275
@@ -15075,7 +12814,6 @@ columns:
 鄰兒	lin2 ne0	275
 酒埝	ziu3 ngiab7	275
 酒娘糟	ziu3 ngiong2 zau1	275
-酒愛	ziu3 oi5	275
 酒碗	ziu3 von3	275
 酒罌兒	ziu3 ang1 nge0	275
 酒餅欸	ziu3 biang3 e3	275
@@ -15552,7 +13290,6 @@ columns:
 龜婆	gui1 po2	275
 龜殼	gui1 hog7	275
 𠊎家個	ngai2 ga1 ge5	275
-𠊎補	nga1 bu3	275
 𡳞棍	lin3 gun5	275
 𥈌背尾	ngiab7 boi5 mi1	275
 𥽸泥	lien5 nai2	275
@@ -15560,33 +13297,21 @@ columns:
 𧊅驗	guai3 ngiam5	275
 𨆯𨆯魄魄	biau1 biau1 pag7 pag7	275
 𫆳鬥鬥	man5 deu5 deu5	275
-㚢識	ng2 siid7	270
-一碗	id7 von3	270
 五臟	ng3 cong5	270
-做先	zo5 sien1	270
-公司	gung1 sii1	270
 再嫁	zai5 ga5	270
 利器	li5 hi5	270
-去旅	hi5 li3	270
 去濕	hi5 siib7	270
-去理	hi5 li1	270
 吤個	ge3 ge5	270
 告辭	gau5 cii2	270
-問佢	mun5 gi2	270
 大方	tai5 fong1	270
 大磨	tai5 mo5	270
 好滴滴	hau3 did7 did7	270
-好粗	hau3 cii1	270
 姻親	in1 cin1	270
 山味	san1 mi5	270
 巷尾	hong5 mi1	270
-帶過	dai5 guo5	270
-忒多	tied7 do1	270
 忤逆	ng3 ngiag8	270
 戽桶	fu5 tung3	270
 手相	su3 siong5	270
-搞去	gau3 hi5	270
-會落	fi5 log8	270
 梳頭	sii1 teu2	270
 樹殼	su5 hog7	270
 煙筒	ian1 tung2	270
@@ -15595,129 +13320,75 @@ columns:
 爺兒	ia2 e0	270
 癤欸	coi2 e3	270
 白米	pag8 mi3	270
-着無	cog8 mo2	270
 簸籮	bo1 lo2	270
 腳鐐	giog7 liau2	270
 自繫	cii5 ge5	270
 芡粉	kian1 fun3	270
 茶支	ca2 gi1	270
-谷好	gug7 hau3	270
 買水	mai1 sui3	270
-躡欸	ngiab8 e1	270
 逕欸	gang5 e3	270
-都睡	du1 soi5	270
 隔墟	gag7 hi1	270
-雨就	i3 ciu5	270
-食卵	sed8 lon3	270
-食牛	sed8 ngiu2	270
 高小	gau1 siau3	270
-𠊎村	nga1 cun1	270
 下游	ha1 iu2	264
 下臂	ha1 bi3	264
 乩筆	gi1 bid7	264
 伙食	fo3 sii5	264
-來收	loi2 su1	264
-做新	zo5 sin1	264
 卵白	lon3 pag8	264
-口吤	heu3 ge3	264
 叮囑	den1 zug7	264
 多嘴	do1 zoi5	264
-好上	hau3 song1	264
-好像	hau3 ciong5	264
 好雨	hau3 i3	264
-婆嗨	po2 hoi1	264
 守孝	su3 hau5	264
-就睡	ciu5 soi5	264
-年正	ngian2 zang1	264
-幾塊	gi3 kuai5	264
-想倒	siong3 dau3	264
 拷打	kau3 da3	264
-拿衫	na1 sam1	264
 掌雞	zong3 ge1	264
-搭欸	dab7 e1	264
-攤欸	tan1 e1	264
 時常	sii2 cong2	264
-會時	fi5 sii2	264
-欸討	e3 tau3	264
 氣味	hi5 mi5	264
 河兒	ho2 e0	264
 洗磨	se3 mo5	264
-游水	iu2 sui3	264
-無眼	mo2 ngian3	264
 燈油	den1 iu2	264
 燈筒	den1 tung2	264
-睬佢	coi3 gi2	264
 私利	sii1 li5	264
 細磨	se5 mo5	264
 老鴉	lau3 a1	264
 蒂屎	ni5 dug7	264
-谷個	gug7 ge5	264
 起初	hi3 cii1	264
 門搭	mun2 dab7	264
 閑床	han2 cong2	264
-雞下	ge1 ha1	264
 霜降	song1 gong5	264
 頸筋	giang3 gin1	264
 風色	fung1 sed7	264
-食東	sed8 dung1	264
-食肉	sed8 ngiug7	264
-𠊎自	nga1 cii2	264
-三歲	sam1 se5	259
 下工	ha1 gung1	259
-人鄉	ngin2 hiong1	259
-人鬧	ngin2 nau5	259
-件大	kian5 tai5	259
-來尋	loi2 cim2	259
-個膝	ge5 cid7	259
 勺兒	sog8 e0	259
-嗨山	hoi1 san1	259
 在過	coi1 guo5	259
 圩坪	hi1 piang2	259
 坐嫽	co1 liau5	259
-城市	sang2 sii5	259
 大姨	tai5 i2	259
 子雞	zii3 ge1	259
 字據	sii5 gi5	259
 學佬	hog8 lau3	259
-家搭	ga1 dab7	259
-州去	zu1 hi5	259
-張都	zong1 du1	259
 手鋸	su3 gi5	259
 揆兒	kia1 e0	259
-擺阿	bai3 a1	259
 時價	sii2 ga5	259
 杌欸	bad8 e3	259
 桶腳	tung3 giog7	259
 毫子	hau3 zii3	259
 氣色	hi5 sed7	259
 湖蜞	fu2 ki2	259
-牛愛	ngiu2 oi5	259
 稗欸	kuai5 e3	259
-米就	mi3 ciu5	259
 索兒	sog7 e0	259
 老火	lau3 fo3	259
 背簽	boi5 ciam1	259
 芋頭	vu5 teu2	259
-茶來	ca2 loi2	259
 茶色	ca2 sed7	259
 蔥頭	cung1 teu2	259
 貨色	fo5 sed7	259
 起色	hi3 sed7	259
 通書	tung1 su1	259
-間愛	gian1 oi5	259
 雞眼	ge1 ngian3	259
 上手	song5 su3	253
-上發	hong5 bod7	253
 上風	song5 fung1	253
-久嗨	giu3 hoi1	253
 五味	ng3 mi5	253
 伙頭	fo3 teu2	253
-位欸	vi5 e1	253
-來炒	loi2 cau3	253
 冬瓜	dung1 gua1	253
-前兩	cien2 liong1	253
-去千	hi5 cien1	253
-去撿	hi5 giam3	253
 和詩	fo2 sii1	253
 喜事	hi3 sii5	253
 圓事	ian2 sii5	253
@@ -15726,26 +13397,18 @@ columns:
 寄腳	gi5 giog7	253
 席兒	ciag8 e0	253
 帶兒	dai5 e0	253
-快拿	kuai5 na1	253
 搣衰	med7 soi1	253
-時同	sii2 tung2	253
 有意	iu1 i5	253
 桐樹	tung2 su5	253
 棕樹	zung1 su5	253
-毒個	teu5 ge5	253
-洗得	se3 ded7	253
-無跌	mo2 died7	253
 煙絲	ian1 sii1	253
-理做	li1 zo5	253
 生果	sang1 guo3	253
-病啊	piang5 a1	253
 發誓	fad7 sii5	253
 舌嬤	sad8 ma2	253
 草青	cau3 ciang1	253
 貨屎	fo5 sii3	253
 貨車	fo5 ca1	253
 賒借	ca1 zia5	253
-身咹	siin1 an3	253
 遂意	sui5 i5	253
 過手	guo5 su3	253
 酒瓮	ziu3 vung5	253
@@ -15753,43 +13416,25 @@ columns:
 霜風	song1 fung1	253
 青盲	ciang1 miang1	253
 頭痞	teu2 pi3	253
-食雞	sed8 ge1	253
-上放	hong5 biong5	248
-佢好唔	gi2 hau3 m2	248
-使㚢	sii3 ng2	248
-係二	he5 ngi5	248
 係麼	he5 mo2	248
 個隻	ge5 zag7	248
 假係	ga3 he5	248
-做工	zo5 gung1	248
 出價	cud7 ga5	248
 勢頭	ned7 teu2	248
-唔搭	m2 dab7	248
 喇須	la2 si1	248
 喉連	heu2 lien2	248
 嘴角	zoi5 gog7	248
-器好	hi5 hau3	248
-嚇𠊎	hag7 nga1	248
 墟日	hi1 ngid7	248
-多酒	do1 ziu3	248
-家煮	ga1 zu3	248
 尾猛	mi1 mang1	248
 山塘	san1 tong2	248
 市丈	sii5 cong5	248
-幾路	gi3 lu5	248
-心莫	sim1 mog8	248
-戴好	dai5 hau3	248
 手盤	su3 pan2	248
 打家	da3 ga1	248
 打樁	da3 zong1	248
 扛鋸	gong1 gi5	248
 掛紙	gua5 zii3	248
 旗扇	ki2 san5	248
-日又	ngid7 iu5	248
-時會	sii2 fi5	248
 服侍	fug8 sii5	248
-條細	tiau2 se2	248
-欸翻	e1 fan1	248
 泥蛇	nai2 sa2	248
 派頭	pai5 teu2	248
 海味	hoi3 mi5	248
@@ -15798,21 +13443,14 @@ columns:
 潲水	sau5 sui3	248
 火蒜	fo3 son5	248
 煙欸	ian1 e3	248
-煲來	bo1 loi2	248
 熊家	iung2 ga1	248
-牛過	ngiu2 guo5	248
 珠被	zu1 pi1	248
 瓦氣	nga3 hi5	248
-病無	piang5 mo2	248
-着麼	cog8 mo2	248
 笊簍	zau5 leu3	248
 糧倉	liong2 cong1	248
 肉色	ngiug7 sed7	248
 肚笥	du3 sii5	248
 虛火	hi1 fo3	248
-衫拿	sam1 na1	248
-西就	si1 ciu5	248
-西都	si1 du1	248
 覡公	sang5 gung1	248
 記事	gi5 sii5	248
 記數	gi5 sii5	248
@@ -15821,23 +13459,15 @@ columns:
 路邊	lu5 bien1	248
 遷就	cien1 ciu5	248
 邋遢	lab8 dab8	248
-都想	du1 siong3	248
-都記	du1 gi5	248
 開孝	koi1 hau5	248
 降火	gong5 fo3	248
-隻手	zag7 su3	248
-頭落	teu2 log8	248
 頷頭	ngam3 teu2	248
 馬褲	ma1 fu5	248
 麥兒	mag8 e0	248
-𠊎上	nga1 song5	248
-𠊎借	nga1 zia5	248
 丁分	den1 fun1	242
 丈里婆	cong1 ni1 po2	242
-人唔好	ngin2 m2 hau3	242
 佮心佮膽	gab7 sim1 gab7 dam3	242
 佮本	gab7 bun3	242
-倒面	dau3 mien5	242
 做神做相	zo5 siin2 zo5 siong5	242
 偷嬲	teu1 liau5	242
 兩錢	liong3 cien2	242
@@ -15845,29 +13475,21 @@ columns:
 冇穀	pang3 gug7	242
 出家	cud7 ga1	242
 出氣	cud7 hi5	242
-去百	hi5 bag7	242
 去風	hi5 fung1	242
 參手	cam1 su3	242
 反手	fan3 su3	242
 口潾水	heu3 lan1 sui3	242
 叫化兒	gau5 fa5 e0	242
 唔拌得	m2 pan5 ded7	242
-唔睬	m2 coi3	242
 嘴窪	zoi5 va1	242
-塊大	kuai5 tai5	242
 壢坑	lag8 hang1	242
 壢屎	lag8 sii3	242
-夜天	ia5 tien1	242
-夜學	ia5 hog8	242
 大跳	tai5 tiau5	242
 天寒	tien1 hon2	242
 契子	ke5 zii3	242
 奶媽	nen3 ma1	242
-妹同	moi5 tung2	242
-婚個	fun1 ge5	242
 孩枷	kai1 ga1	242
 孲孬兒	o1 nga2 e0	242
-室個	siid7 ge5	242
 家頭窖尾	ga1 teu2 gau5 mi1	242
 山牯	san1 gu3	242
 岩頭	ngam2 teu2	242
@@ -15899,11 +13521,9 @@ columns:
 揮火	cui3 fo3	242
 搣食	med7 siid8	242
 撐嘴	cang5 zoi3	242
-擺出	bai3 cud7	242
 攄手捋腳	lu3 su3 lod7 giog7	242
 攪槽	gau3 cau5	242
 收揫	su1 ciu1	242
-放等	biong5 den1	242
 日辰頭	ngid7 siin2 teu2	242
 旱風	hon1 fung1	242
 月光戴欄	ngiad8 guong1 dai5 lan2	242
@@ -15922,8 +13542,6 @@ columns:
 煵鑪	pu2 lo2	242
 片背	pien3 boi5	242
 牌位	pai2 vi5	242
-牌個	pai2 ge5	242
-田就	tien2 ciu5	242
 町地	tang5 ti5	242
 畫布	fa5 bu5	242
 發㾑	bod7 hab7	242
@@ -15932,17 +13550,14 @@ columns:
 石斷	sag8 don3	242
 磨鋸	mo5 gi5	242
 礪硬	guag8 ngang5	242
-等火	den1 fo3	242
 管事	guon3 sii5	242
 篾瓤	med8 nong2	242
 籮隔	lo2 gag7	242
 糊資麻家	fu2 ci1 ma2 ga1	242
 糠頭	hong1 teu2	242
 經布	gang1 bu5	242
-緊嗨	gin3 hoi1	242
 緺頸	tag7 giang3	242
 老弟心舅	lau3 tai1 sim1 kiu1	242
-肉愛	ngiug7 oi5	242
 肭肭縮縮	nug7 nug7 sug7 sug7	242
 胞衣跡	bau1 i1 ziag7	242
 腆忘	tiam1 mong5	242
@@ -15951,7 +13566,6 @@ columns:
 膖背	ten2 boi5	242
 芎蕉	giung1 ziau1	242
 茶卵	tu1 lon3	242
-莫講	mog8 gong3	242
 菜㾑	coi5 hab7	242
 蒙紗	mung2 sa1	242
 薑嫲	giong1 ma2	242
@@ -15959,13 +13573,11 @@ columns:
 蟺公	hian5 gung1	242
 蠚毛蟲	ngiog7 mau1 cung2	242
 行頭	hong2 teu2	242
-覺欸	gau5 e2	242
 訌膿	gung5 nung2	242
 調上跌落	tiau2 song1 died7 log8	242
 警吱	giau5 zii1	242
 豹虎	bau5 fu3	242
 貓嬤	miau1 ma2	242
-負欸	fu5 e1	242
 起瘭	hi3 piau5	242
 跌下頷	died7 ha1 ngam1	242
 躲難	do3 nan5	242
@@ -15981,7 +13593,6 @@ columns:
 雞嬿	ge1 ma2	242
 零零星星	lang2 lang2 sang1 sang1	242
 鞋蹕	hai2 zang1	242
-食番	sed8 fan1	242
 駁尾	bog7 mi1	242
 駁錢	bog7 cien2	242
 鬥五恰六	deu5 ng3 kab7 liug7	242
@@ -15993,13 +13604,8 @@ columns:
 𥈌尾	ngiab7 mi1	242
 𥈌火蛇	ngiab7 fo3 sa2	242
 你丁人	ng2 den1 ngin2	237
-佢性	gi2 siang5	237
-佢硬	gi2 ngang5	237
-來曬	loi2 sai5	237
-個橋	ge5 kiau2	237
 六七	liug7 cid7	237
 初小	cii1 siau3	237
-利來	li5 loi2	237
 化裝	fa5 zong1	237
 十過兒	siib8 guo5 e0	237
 千一	cien1 id7	237
@@ -16007,35 +13613,19 @@ columns:
 哪個	ngai5 ge5	237
 啄目睡	dug7 mug7 soi5	237
 啞子	a3 zii1	237
-嗨客	hoi1 hag7	237
-嚇去	hag7 hi5	237
-坐啊	co1 a1	237
 壽斑	su5 ban1	237
-影欸	iang3 e1	237
-得牛	ded7 ngiu2	237
-手上	su3 hong5	237
 手鐐	su3 liau2	237
 打忸	da3 nug8	237
 拗事	au3 sii5	237
-拿手	na1 su3	237
 撿揫	giam3 ciu2	237
 施肥	sii1 pi2	237
-會搞	fi5 gau3	237
 柿兒	sii5 e0	237
 桐油	tung2 iu2	237
 梳兒	sii1 e0	237
-椒欸	ziau1 e3	237
-欸挽	e3 van3	237
-欸暴	e1 bau5	237
 沕水	mi5 sui3	237
 河壢	ho2 lag8	237
-滴正	did7 zang1	237
-片去	pen3 hi5	237
 獅兒	sii1 e0	237
 番錢	fan1 cien2	237
-痛啊	tung5 a1	237
-皮來	pi2 loi2	237
-秋哺日	ciu1 bu5 ngid7	237
 第四	ti5 si5	237
 紅米	fung2 mi3	237
 肚饑	du3 gi1	237
@@ -16046,154 +13636,75 @@ columns:
 見到	gian5 dau3	237
 起稿	hi3 gau3	237
 躲債	do3 zai5	237
-轉錢	cion5 cien2	237
 通融	tung1 iung2	237
-面上	mien5 hong5	237
 飶酒	bid7 ziu3	237
 鬚姑	si1 gu1	237
 麥頭	mag8 teu2	237
 麵粄	mien5 ban3	237
-㚢嚇	ng2 hag7	231
-一雙	id7 sung1	231
-事情	se5 cin2	231
-來自	loi2 cii2	231
-倒兜	dau3 deu1	231
-前頭	cien2 teu2	231
 前鰭	cien2 ki2	231
 占米	zam1 mi3	231
-去湯	hi5 tong1	231
 和氣	fo2 hi5	231
-咹遠	an3 hong2	231
-唔順	m2 sun5	231
-啊奈	a1 nai5	231
-啊忒	a1 tied7	231
-地都	ti5 du1	231
 夜摸兒	ia5 mo1 e0	231
 夜游	ia5 iu2	231
-好容	hau3 iung2	231
 孝仗棍	hau5 cong3 gun3	231
 小氣	siau3 hi5	231
 巷角	hong5 gog7	231
 得失	ded7 siid7	231
 打叠	da3 tiab8	231
 技巧	ki1 kau3	231
-搬好	ban1 hau3	231
 摸欄	mo1 lan2	231
 撞到	cong5 dau3	231
-日晨	ngid7 siin2	231
-日跌	ngid7 died7	231
 旱田	hon1 tien2	231
 本人	bun3 ngin2	231
-桶去	tung3 hi5	231
 桷兒	gog7 e0	231
-條水	tiau2 sui3	231
-欸桉	e3 kai1	231
 水色	sui3 sed7	231
 淡青	tam1 ciang1	231
 爛哉	lan5 zai1	231
 甽壢	zun3 lag8	231
 發癩	bod7 tai5	231
-盛欸	siin5 e2	231
-秋撇	ciu1 ped7	231
 竈神	zau5 siin2	231
-等飯	den1 fan5	231
 絡絡鐸鐸	log8 log8 tog8 tog8	231
 老米	lau3 mi3	231
 蒜茸	son5 iung2	231
-行夜	hang2 ia5	231
-買衫	mai1 sam1	231
 返黃	fan3 vong2	231
 這兜	ge3 deu1	231
 鑿兒	cog8 e0	231
 骨戳	gud7 cog7	231
 上肩	song1 gin1	226
-上買	hong5 mai1	226
-今哺夜	gim1 bu5 ia5	226
-來梅	loi2 moi2	226
-個鐘	ge5 zung1	226
 倒閉	dau3 bi5	226
-去餐	hi5 con1	226
-又倒	iu5 dau5	226
-司個	sii1 ge5	226
-多兜	do1 deu1	226
-夜正	ia5 zang1	226
-家請	ga1 ciang3	226
 差斗	ca1 deu3	226
 帶皮	dai5 pi2	226
 得閑	ded7 han2	226
-得高	ded7 gau1	226
-忙個	mong2 ge5	226
-抹欸	mad7 e1	226
-撮人	cod7 ngin2	226
 撾摸	guo1 mo1	226
-早就	zau3 ciu5	226
-用公	iung5 gung1	226
-痛風	tung5 fung1	226
-看書	kon5 su1	226
-研欸	ngan1 e1	226
 硬撐	ngang5 cang1	226
-管好	guon3 hau3	226
-細雞	se2 ge1	226
 肉器	ngiug7 hi5	226
 辰朝日	siin2 zau1 ngid7	226
 那兜	ge5 deu1	226
 陂頭	bi1 teu2	226
 𠊎丁人	ngai2 den1 ngin2	226
-一套	id7 tau5	220
 佢丁人	gi2 den1 ngin2	220
-來養	loi2 iong1	220
-個孫	ge5 sun1	220
-個羹	ge5 gang1	220
 利市	li5 sii5	220
-加多	ga1 do1	220
-去管	hi5 guon3	220
-命個	miang5 ge5	220
 唆使	so1 sii3	220
 土話	tu3 fa5	220
 天火	tien1 fo3	220
-好煩	hau3 fan2	220
 孝堂	hau5 tong2	220
-家相	ga1 siong1	220
 微雨	mi2 i3	220
-慣欸	guan5 e1	220
 打早	da3 zau3	220
 找錢	zau3 cien2	220
-撇異	ped7 i5	220
-日睡	ngid7 soi5	220
-晨頭	siin2 teu2	220
 核欸	fud8 e3	220
 照前	zau5 cien2	220
 爺娘	ia2 oi1	220
-牀板	cong2 ban3	220
-理都	li1 du1	220
 生氣	sang1 hi5	220
-用腳	iung5 giog7	220
-目愛	mug7 oi5	220
 磚碎	zon1 sui5	220
 米西	mi3 si1	220
-粉來	fun3 loi2	220
 緊谷	gin3 gug7	220
 羊牯	iong2 gu3	220
 花紅	fa1 fung2	220
-落去	dab8 hi5	220
 號筒	hau5 tung2	220
-趕唔	gon3 m2	220
-開等	koi1 den1	220
 難挨	nan2 ngai2	220
-𤊶欸	lad7 e1	220
-下二	ha5 ngi5	215
-二就	ngi5 ciu5	215
-來上	loi2 song1	215
-分風	bun1 fung1	215
-吤幾日	ge3 gi3 ngid7	215
-好主	hau3 zu3	215
-好商	hau3 song1	215
 字畫	sii5 fa5	215
-害人	hoi5 ngin2	215
 寄放	gi5 biong5	215
 屛欸	lin3 e3	215
-指去	zii3 hi5	215
-晝食	zu5 sed8	215
 水趨子	sui3 ci1 e0	215
 牙膏	nga2 gau1	215
 絲綢	sii1 ciu2	215
@@ -16201,3668 +13712,203 @@ columns:
 行貨	hong2 fo5	215
 赴時	fu5 sii2	215
 起頭	hi3 teu2	215
-送啊	sung5 a1	215
-酒食	ziu3 sed8	215
 駁家	bog7 ga1	215
-鼠欸	cu3 e3	215
 一向	id7 hiong5	209
 伙計	fo3 gi5	209
-來包	loi2 bau1	209
 便宜	pien2 ngin2	209
-係半	he5 ban5	209
-倒異	dau3 i5	209
-做種	zo5 zung3	209
-再過	zai5 guo5	209
-又嗨	iu5 hoi1	209
-吤把	ge3 ba2	209
-吤雙	ge3 sung1	209
-味來	mi5 loi2	209
 唔抵	m2 di3	209
-四隻	si5 zag7	209
 壽眉	su5 mi2	209
 奇巧	ki2 kau3	209
-好窮	hau3 kiung2	209
 教員	gau5 ian2	209
-斷來	don3 loi2	209
-曉做	hiau3 zo5	209
 樹枝	su5 zii1	209
-欸人家	e1 ngin2 ga1	209
 氣喘	hi5 con3	209
-炒股	cau3 gu3	209
 生埋	sang1 mai2	209
-用心	iung5 sim1	209
 纂公	lui3 gung1	209
 罍公	lui3 gung1	209
 耳刀	ngi3 dau1	209
-聽到	tang1 dau3	209
 苦苜	fu3 mag7	209
 虛歲	hi1 sui5	209
-衰人	soi1 ngin2	209
-見啊	gian5 a1	209
-認真	ngin5 ziin1	209
-賣分	mai5 bun1	209
-走啊	zeu3 a1	209
-走幾	zeu3 gi3	209
-起話	hi3 fa5	209
-頭跌	teu2 died7	209
-一定	id7 tin5	204
-上留	hong5 liu2	204
-人民	ngin2 min2	204
-人罵	ngin2 ma5	204
-人處	ngin2 cu5	204
-係舊	he5 kiu5	204
-個胡	ge5 fu2	204
-做差	zo5 ca1	204
-公發	gung1 bod7	204
-十三	siib8 sam1	204
-去圩	hi5 hi1	204
-唔準	m2 zun3	204
 單據	dan1 gi5	204
 回拜	fi2 bai5	204
-多塊	do1 kuai5	204
-好深	hau3 ciim1	204
 孝滿	hau5 man1	204
-孝順	hau5 sun5	204
 宕睡	tong5 sui5	204
-家人個	ga1 ngin2 ge5	204
-晝打	zu5 da3	204
-朝上	cau2 hong5	204
 炕床	kong5 cong2	204
-無動	mo2 tung1	204
-燙鬥	tong5 deu5	204
 生事	sang1 sii5	204
 生疏	sang1 sii1	204
 第九	ti5 giu3	204
-等書	den1 su1	204
-贏欸	iang2 e1	204
 起肩	hi3 gian1	204
 那白	na5 pag8	204
-都曉	du1 hiau3	204
 量衫	liong2 sam1	204
-鉤欸	geu1 e1	204
 閌床	kong5 cong2	204
 閑錢	han2 cien2	204
-飛去	bi1 hi5	204
-食菜	sed8 cai5	204
-鬼事	gui3 se5	204
-久天	giu3 tien1	198
-人商	ngin2 song1	198
-佢隔	gi2 gag7	198
-來撿	loi2 giam3	198
-個孻	ge5 lai5	198
-個糯	ge5 no5	198
-前幾	cien2 gi3	198
-唔像	m2 ciong5	198
 嘴啱	zoi5 ngam1	198
 地斗	ti5 deu3	198
-夜路	ia5 lu5	198
 女客	ng3 hag7	198
 好多個	hau3 do1 ge5	198
-好齧	hau3 ngad7	198
-就目	ciu5 mug7	198
 床刀	cong2 dau1	198
-意嗨	i5 hoi1	198
-打電	da3 tien5	198
 按理	on5 li1	198
 時限	sii2 han5	198
 查問	ca2 mun5	198
-梅縣	moi2 ian5	198
 棟梁	dung5 liong2	198
-洗撇	se3 ped7	198
 發尿癤	bod7 ngiau5 zid7	198
 盡盅	cin5 zung1	198
 結癩	giad7 lad7	198
-衫用	sam1 iung5	198
-請𠊎	ciang3 ngai2	198
 起工	hi3 gung1	198
 起泡	hi3 pau5	198
 起肩	hi3 gin1	198
 閑間	han2 gian1	198
-飢欸	gi1 e1	198
-𠊎割	nga1 god7	198
 二十一	ngi5 siib8 id7	193
 使費	sii3 fi5	193
-係黃	he5 vong2	193
-八都	bad7 du1	193
 受氣	su5 hi5	193
-哥打	go1 da3	193
-多熱	do1 ngiad8	193
-好惹	hau3 ngia1	193
-將一	ziong1 id7	193
-得淨	ded7 ciang5	193
 手氣	su3 hi5	193
 打粗	da3 cii1	193
 楮欸	du3 e3	193
-欸豐	e3 fung1	193
 洋氣	iong2 hi5	193
-洗衣	se3 i1	193
-病撇	piang5 ped7	193
 禾頭	vo2 teu2	193
 窖水	gau5 sui3	193
-衫着	sam1 cog8	193
-衫腳	sam1 giog7	193
-衰佢	soi1 gi2	193
 赴車	fu5 ca1	193
 起草	hi3 cau3	193
-過冬	guo5 dung1	193
 陰到	im1 dau5	193
 青瓦	ciang1 nga3	193
-頭睡	teu2 soi5	193
-𠊎掌	nga1 zong3	193
-𠊎撞	nga1 cong5	193
-人刀	ngin2 dau1	187
-今哺日	gim1 bu5 ngid7	187
 介指	giai5 zii3	187
-來越	loi2 iad8	187
-係小	he5 siau3	187
-個柑	ge5 gam1	187
-光日	guong1 ngid7	187
-去河	hi5 ho2	187
-哥嗨	go1 hoi1	187
-多洗	do1 se3	187
-夜開	ia5 koi1	187
-好靈	hau3 lin2	187
 年壽	ngian2 su5	187
-搞事	gau3 se5	187
-氣咹	hi5 an3	187
-潮州	cau2 zu1	187
 狀勇	cong5 iung3	187
-穩來	vun3 loi2	187
 米酒	mi3 ziu3	187
 粟兒	siug7 e0	187
 糞箕	bun5 gi1	187
-腳發	giog7 bod7	187
-菜欸	coi5 e3	187
-買條	mai1 tiau2	187
-越來	iad8 loi2	187
-過欸個	guo5 e1 ge5	187
-邌欸	lai2 e1	187
-食魚	sed8 ng2	187
-上海	hong5 hoi3	182
-上睡	hong5 soi5	182
-上跌	hong5 died7	182
-下閒	ha1 han2	182
-人畏	ngin2 vi5	182
-件事	kian5 se5	182
-佢寫	gi2 sia3	182
-係廣	he5 guong3	182
-係痛	he5 tung5	182
-做泥	zo5 nai2	182
-價錢	ga5 cien2	182
-兜錢	deu1 cien2	182
-兩張	liong1 zong1	182
-到三	dau3 sam1	182
 原告	ngian2 gau5	182
-去街	hi5 ge1	182
-叔做	sug7 zo5	182
-咹少	an3 sau3	182
-咹重	an3 cung1	182
-唔好去	m2 hau3 hi5	182
-囉欸	lo1 e1	182
 墟場	hi1 cong2	182
-外頭	ngoi5 teu1	182
-多病	do1 piang5	182
-好惡	hau3 ngog7	182
-安好	on1 hau3	182
-家婦女	ga1 fu5 ng3	182
-寫去	sia3 hi5	182
-就曉	ciu5 hiau3	182
-幫下	bong1 ha1	182
 捋鬚	lod8 si1	182
-撿倒	giam3 dau3	182
 教椅	gau5 i3	182
-日子	ngid7 e3	182
 會頭	fi5 teu2	182
 梭兒	so1 e0	182
-欸掎	e3 kia2	182
-生好	sen1 hau3	182
 生鹵	sang1 lu1	182
-等雨	den1 i3	182
-背個	boi5 ge5	182
-蓋好	goi5 hau3	182
-貴人	gui5 ngin2	182
 蹻人	kiau2 ngin2	182
 通氣	tung1 hi5	182
-都讀	du1 tug8	182
 長日	cong2 ngid7	182
-食欸好	sed8 e1 hau3	182
 魚皮	ng2 pi2	182
-㚢唔好	ng2 m2 hau3	176
-來飛	loi2 bi1	176
-個欸打	ge5 e2 da3	176
-倒五	dau3 ng3	176
-元城	ngian2 sang2	176
-分難	bun1 nan2	176
 初初	cii1 cii1	176
-唔肯	m2 hen3	176
-唔足	m2 ziug7	176
-嗨外	hoi1 ngoi5	176
-坐嬲	co1 liau5	176
-多件	do1 kian5	176
-好低	hau3 dai1	176
-姆做	me1 zo5	176
-定愛	tin5 oi5	176
-家名	ga1 miang2	176
-將吤	ziong1 ge3	176
-山肚	san1 du3	176
-得忒	ded7 tied7	176
-情都	cin2 du1	176
-想等	siong3 den1	176
 戲場	hi5 cong2	176
-招呼	zau1 fu1	176
-撇晝	ped7 zu5	176
-擺買	bai3 mai1	176
-新年	sin1 ngian1	176
-日請	ngid7 ciang3	176
-晝出	zu5 cud7	176
-晨打	siin2 da3	176
-梅江	moi2 gong1	176
-樹上	su5 hong5	176
-死老	si3 lau3	176
-氣氣	hi5 hi5	176
-泥下	nai2 ha1	176
-煎去	zien1 hi5	176
 糙米	cau5 mi3	176
 細雞兒	se5 ge1 e0	176
 肚豺	du3 sai2	176
-脫下	tod7 ha1	176
 芒果	mong1 guo3	176
 蘑菇	mo2 gu1	176
-衫麼	sam1 mo2	176
 鯇公	van1 gung1	176
-一吹	id7 coi1	171
-世個	se5 ge5	171
-久還	giu3 han2	171
-個糧	ge5 liong2	171
-兩句	liong1 gi5	171
-凍去	dung5 hi5	171
-半年	ban5 ngian1	171
-吤罐	ge3 guon5	171
-唔懂	m2 dung3	171
-唱去	cong5 hi5	171
-啊個欸	a1 ge5 e2	171
-嗨番	hoi1 fan1	171
 圓場	ian2 cong2	171
-多歲	do1 se5	171
-好惱	hau3 nau1	171
-嫂好	sau3 hau3	171
 子嫂	zii3 sau3	171
-家業	ga1 ngiab8	171
-家送	ga1 sung5	171
-寄轉	gi5 cion5	171
-得帶	ded7 dai5	171
-惹佢	ngia1 gi2	171
-愛請	oi5 ciang3	171
 招婿	zau1 se5	171
 挑索兒	tiau1 sog7 e0	171
 搭糞	dab7 bun5	171
-放滴	biong5 did7	171
 有搞	iu1 gau3	171
-欸嚦	e1 lag8	171
-毛咹	mau1 an3	171
-潑倒	bad8 dau3	171
 炙燂	zag7 zau1	171
-盡做	cin5 zo5	171
-相機	siong1 gi1	171
-知行	di1 hang2	171
-磕欸	gog8 e1	171
 租屋	zii1 vug7	171
-行李	hang2 li3	171
 親事	cin1 sii5	171
-豬肉	zu1 ngiug7	171
-趕緊	gon3 gin3	171
-都亂	du1 lon5	171
 重用	cung5 iung5	171
-開心	koi1 sim1	171
-風水	fung1 sui3	171
-食碗	sed8 von3	171
 鯉公	li1 gung1	171
-齒唔	cii3 m2	171
-一上	id7 song5	165
-一嚇	id7 hag7	165
-上見	hong5 gian5	165
-人家個	ngin2 ga1 ge5	165
 人證	ngin2 ziin5	165
-來寫	loi2 sia3	165
-來救	loi2 giu5	165
-倒四	dau3 si5	165
-做神	zo5 siin2	165
-兩子	liong3 zii3	165
 公嘗	gung1 song2	165
 凳唇	den5 sun2	165
-動無	tung1 mo2	165
-口有	heu3 iu1	165
-吤篇	ge3 pien1	165
-唱歌	cong5 go1	165
-商量	song1 liong2	165
 嘴講	zoi5 gong3	165
-堂下	tong2 ha1	165
-多魚	do1 ng2	165
-好豺	hau3 sai2	165
-字就	sii5 ciu5	165
 安裝	on1 zong1	165
 小茴	siau3 fi2	165
-收倒	su1 dau3	165
-日當	ngid7 dong1	165
-會跌	fi5 died7	165
-梅城	moi2 sang2	165
-欸好多	e1 hau3 do1	165
-欸有好	e1 iu1 hau3	165
 燙斗	tong5 deu3	165
-燶欸	lad7 e1	165
-神做	siin2 zo5	165
 種痘	zung5 teu5	165
 篩酒	sai1 ziu3	165
-細狗	se2 geu3	165
 細細兒	se5 se5 e0	165
-緊滴	gin3 did7	165
-膽好	dam3 hau3	165
 芋丸	vu5 ian2	165
-莫搞	mog8 gau3	165
 蟬蛻	sam2 tui3	165
-行開	hang2 koi1	165
 西風	si1 fung1	165
-解暑	ge3 cu3	165
-講兜	gong3 deu1	165
 跐床	hong5 cong2	165
-路麼	lu5 mo2	165
 躿床	hong5 cong2	165
-送分	sung5 bun1	165
-過舊	guo5 kiu5	165
-都喊	du1 ham5	165
-錢正	cien2 zang1	165
 門面	mun2 mien5	165
 開枋	koi1 biong1	165
-食差	sed8 ca1	165
-食死	siid8 si3	165
 𧭝人	cod7 ngin2	165
-一刀	id7 dau1	160
-今晝	gim1 zu5	160
-個钁	ge5 giog7	160
 傍飯	bong3 fan5	160
-分二	bun1 ngi5	160
 卵殼	lon3 hog7	160
-句話	gi5 fa5	160
-咹臭	an3 cu5	160
-咹難	an3 nan2	160
-嗨奈	hoi1 nai5	160
-多紅	do1 fung2	160
 孝孫	hau5 sun1	160
-就自	ciu5 cii2	160
-年先	ngian1 sien1	160
-幾張	gi3 zong1	160
-廣州	guong3 zu1	160
 慪氣	eu3 hi5	160
 挑挑	tiau1 tiau1	160
-放轉	biong5 cion5	160
-時用	sii2 iung5	160
-服佢	fug8 gi2	160
-條狗	tiau2 geu3	160
-棟樓	dung5 lau1	160
-欸都唔	e2 du1 m2	160
 炕燔	kong5 zau1	160
-爭𠊎	zang1 nga1	160
-用火	iung5 fo3	160
 篩茶	sai1 ca2	160
 肚臍	du3 ci2	160
-舅好	kiu1 hau3	160
 藥房	iog8 fong2	160
 行經	hang2 gin1	160
-遇倒	ngi5 dau3	160
-阿二	a1 ngi5	160
-隻月	zag7 ngiad8	160
 鮮甜	sien1 tiam2	160
-下住	ha5 cu5	154
-下再	ha1 zai5	154
-光就	guong1 ciu5	154
-兩塊	liong1 kuai5	154
-吤咹久	ge3 an3 giu3	154
-吤套	ge3 tau5	154
 國事	gued7 sii5	154
-太個	tai5 ge5	154
-客氣	hag7 hi5	154
-家上	ga1 song1	154
-尋倒	cim2 dau3	154
-就好欸	ciu5 hau3 e1	154
-就賣	ciu5 mai5	154
 幼嫩	iu5 nun5	154
 心算	sim1 son5	154
-愛尋	oi5 cim2	154
 抻暢	cun1 cong5	154
 拈食	ngiam1 siid8	154
 拖刀	to1 dau1	154
-按摩	gau5 mo2	154
 撥扇	pad7 san5	154
-擺發	bai3 bod7	154
-棉被	mien2 pi1	154
-欸中	e3 zung5	154
-欸好有	e1 hau3 iu1	154
-殺人	sad7 ngin2	154
 滿姨	man1 i2	154
-熱到	ngiad8 dau3	154
-站個	cam5 ge5	154
 簸灘	bai5 tan1	154
 翹斗	hiau5 deu3	154
-肚痛	du3 tung5	154
 肚笥痛	du3 sii5 tung5	154
 臭𦤹	cu5 man5	154
-講客	gong3 hag7	154
-起麼	hi3 mo2	154
 踏板	tab8 ban3	154
-車麼	ca1 mo2	154
 過了身	guo5 e0 siin1	154
-都曬	du1 sai5	154
-開門	koi1 mun2	154
-間屋	gian1 vug7	154
-間肚	gian1 du3	154
-食藥	sed8 iog8	154
 點貨	diam3 fo5	154
-㚢商	ng2 song1	149
-㚢賺	ng2 con5	149
-三妹	sam1 moi5	149
 主筆	zu3 bid7	149
-事異	se5 i5	149
-佢做欸	gi2 zo5 e1	149
-佢懶	gi2 lan1	149
-來蒸	loi2 ziin1	149
-係鴨	he5 ab7	149
-出病	cud7 piang5	149
-分魚	bun1 ng2	149
-去挖	hi5 iad7	149
-去賭	hi5 du3	149
 告狀	gau5 cong5	149
-咖啡	ga1 fi1	149
-唔得欸	m2 ded7 e1	149
-子愛	zii3 oi5	149
 完隻	von2 zag7	149
-家婦	ga1 fu5	149
-封信	fung1 sin1	149
-尋食	cim2 sed8	149
-就尾	ciu5 mi1	149
-就脫	ciu5 tod7	149
-展好	zan3 hau3	149
-帶細	dai5 se5	149
-常同	cong2 tung2	149
-廠去	cong3 hi5	149
 手㬹	su3 cang1	149
-換一	von5 id7	149
-新屋	sin1 vug7	149
-欸核	e3 fud8	149
-正滴	zang1 did7	149
-歲數	se5 sii5	149
-水器	sui3 hi5	149
-江西	gong1 si1	149
 減成	gam3 cang2	149
-無相	mo2 siong1	149
 爤人	nad7 ngin2	149
 瓜腫	gua1 zung3	149
-用手	iung5 su3	149
-留學	liu2 hog8	149
-睡到	soi5 dau3	149
-禾做	vo2 zo5	149
 綻麵	can5 mien5	149
 羯雞兒	giad7 ge1 e0	149
 舀粥	iau3 zug7	149
-莫緊	mog8 gin3	149
 蠚人	ngiog7 ngin2	149
-見撇	gian5 ped7	149
 退學	tui5 hog8	149
 過歲了	guo5 se5 e0	149
-鐘頭	zung1 teu1	149
-食壞	sed8 fai5	149
 髀腈	bi3 ziang1	149
-麻風	ma2 fung1	149
-上淨	hong5 ciang5	143
-久腳	giu3 giog7	143
 乾涅涅	gon1 ngiab8 ngiab8	143
-事來	sii5 loi2	143
-事想	se5 siong3	143
-人撮	ngin2 cod7	143
-個潖	ge5 ziog8	143
-個都唔	ge5 du1 m2	143
-出差	cud7 ca1	143
-分烏	bun1 vu1	143
 割刀	god7 dau1	143
-唔怪	m2 guai5	143
-坼欸	bid7 e1	143
-大石	tai5 sag8	143
-天着	tien1 cog8	143
-好摘	hau3 zag7	143
-家肚欸	ga1 du3 e1	143
 展馬歩	zan3 ma1 pu5	143
-幫手	bong1 su3	143
-忒細	tied7 se2	143
 打短㬹	da3 don3 zang1	143
 掌鴨岡	zong3 ab7 gong1	143
 搞瓦㞘欸	gau3 nga3 dug7 e3	143
 撒轉頭	ngau5 zon3 teu2	143
-支新個	gi1 sin1 ge5	143
-數學	sii5 hog8	143
-新衫	sin1 sam1	143
-梅州	moi2 zu1	143
-條件	tiau2 kian5	143
-條豬	tiau2 zu1	143
-樣個	ngiong5 ge5	143
-欸五年	e1 ng3 ngian1	143
-正着	zang1 cog8	143
-泥肚	nai2 du3	143
 無底岌斗	mo2 dai3 in5 deu3	143
 無搭閃	mo2 dab7 sab7	143
 狗牸兒	geu3 cii5 e0	143
 痲風病	ma2 fung1 piang5	143
-看電	kon5 tien5	143
-眠牀	min2 cong2	143
-碓欸	doi5 e1	143
-等帶	den3 dai5	143
 臭尿馦	cu5 ngiau5 hiam1	143
 菜子油	coi5 zii3 iu2	143
 蚊帳戲	mun1 zong5 hi5	143
 行軍床	hang2 giun1 cong2	143
-講起	gong3 hi3	143
-買兜	mai1 deu1	143
-買豬	mai1 zu1	143
 酒桷欸	ziu3 gog7 e3	143
 限在	han5 cai5	143
-陪㚢	pi2 ng2	143
 電燙斗	tien5 tong5 deu3	143
-食忒	sed8 tied7	143
-𠊎膝	nga1 cid7	143
-久正	giu3 zang1	138
-久生	giu3 sang1	138
-交帶	gau1 dai5	138
-件衫	kian5 sam1	138
-佢吤幾	gi2 ge3 gi3	138
-佢文	gi2 vun2	138
-來煎	loi2 zien1	138
-借分	zia5 bun1	138
-兜脈	deu1 mag7	138
-兩百	liong1 bag7	138
-前講	cien2 gong3	138
-割倒	god7 dau3	138
-去深	hi5 ciim1	138
-吖條	a1 tiau2	138
-味異	mi5 i5	138
-和和	fo2 fo2	138
-唔倒欸	m2 dau3 e1	138
-嗨吤欸	hoi1 ge3 e2	138
-幫啊	bong1 a5	138
-愛湯	oi5 tong1	138
-愛認	oi5 ngin5	138
-愛骨	oi5 gud7	138
-欸咹唔	e3 an3 m2	138
-水洗	sui3 se3	138
-爸嗨	ba1 hoi1	138
-田肚	tien2 du3	138
-直做	ciid8 zo5	138
-窮人	kiung2 ngin2	138
-竹器	zug7 hi5	138
-緊講	gin3 gong3	138
-角上	gog7 hong5	138
-還見	han2 gian5	138
-門碫	mun2 don5	138
-隻女	zag7 ng3	138
-隻眼	zag7 ngian3	138
-一歡	id7 fon1	132
-五年	ng3 ngian1	132
-交分	gau1 bun1	132
-人吵	ngin2 cau2	132
-人惱	ngin2 nau1	132
-作痛	ziog7 tung5	132
-佢膽	gi2 dam3	132
-佢食欸	gi2 sed8 e1	132
-來肥	loi2 pi2	132
-係單	he5 dan1	132
-係斷	he5 don5	132
-先還	sien1 han2	132
-公往	gung1 vong1	132
-分石	bun1 sag8	132
-動啊	tung1 a1	132
-十塊	siib8 kuai5	132
-去撈	hi5 lau1	132
-去游	hi5 iu2	132
-去轉	hi5 zon3	132
-又高	iu5 gau1	132
 告示	gau5 sii5	132
-啊金	a1 gim1	132
-多壞	do1 fai5	132
-子阿	zii3 a1	132
-就送	ciu5 sung5	132
-廠做	cong3 zo5	132
-得入	ded7 ngib8	132
-惹人	ngia1 ngin2	132
-愛將	oi5 ziong1	132
-拿泥	na1 nai2	132
-桶水	tung3 sui3	132
-正放	zang1 biong5	132
-比賽	bi3 soi5	132
 無定	mo2 tin5	132
-直都	ciid8 du1	132
-碎來	sui5 loi2	132
-禮拜	li1 bai5	132
-秋風	ciu1 fung1	132
-粉過	fun3 guo5	132
-老實	lau3 siid8	132
-肉氣	ngiug7 hi5	132
-舊時	kiu5 sii2	132
-薯食	su2 sed8	132
-賺倒	con5 dau3	132
-透涼	teu5 liong2	132
-鐘就	zung1 ciu5	132
-隻雞	zag7 ge1	132
-電動	tien5 tung1	132
-面講	mien5 gong3	132
-頓欸	dun3 e1	132
-𠊎安	nga1 on1	132
-𠊎拖	nga1 to1	132
-㚢最	ng2 zui5	127
-一析	id7 sag7	127
-上種	hong5 zung3	127
-人欸愛	ngin2 e3 oi5	127
-佢臨	gi2 lim2	127
-佢騙	gi2 pien5	127
-個下唔	ge5 ha5 m2	127
-出外	cud7 ngoi5	127
-動啊倒	tung1 a1 dau3	127
-千過	cien1 guo5	127
-口𠊎	heu3 ngai2	127
-嗨圩上	hoi1 hi1 hong5	127
-坐等	co1 den1	127
-垛欸	dog8 e1	127
-場上	cong2 hong5	127
-場大	cong2 tai5	127
-外阿	ngoi5 a1	127
-多烏	do1 vu1	127
-小事	siau3 se5	127
-尾上	mi1 hong5	127
-山腳	san1 giog7	127
-惱佢	nau1 gi2	127
-拿紅	na1 fung2	127
-摘下	zag7 ha1	127
-撇五	ped7 ng3	127
-月十	ngiad8 siib8	127
-村有	cun1 iu1	127
-桌有	zog7 iu1	127
-條牛	tiau2 ngiu2	127
-欸好幾	e1 hau3 gi3	127
-正洗	zang1 se3	127
-沙蟲	sa1 cung2	127
-滿意	man1 i5	127
-爛撇	lan5 ped7	127
-用飯	iung5 fan5	127
 眠床	min2 cong2	127
-祈唔	ki2 m2	127
-祖屋	zii3 vug7	127
-細雞欸	se2 ge1 e1	127
-細魚	se2 ng2	127
-翼欸	id8 e3	127
-肚欸個	du3 e1 ge5	127
-舞到	mu3 dau3	127
-莫又	mog8 iu5	127
-落欸	dab8 e1	127
 蘿蔔粄	lo2 ped8 ban3	127
-蜂竇	fung1 deu5	127
-裝愛	zong1 oi5	127
-識做	siid7 zo5	127
-負人	fu5 ngin2	127
-走撇	zeu3 ped7	127
-車衫	ca1 sam1	127
-遊戲	iu2 hi5	127
-過餐	guo5 con1	127
-鋸弦	gi5 hian2	127
-雨落	i3 dab8	127
 面皮	mien5 pi2	127
-頭二	teu1 ngi5	127
-頭蛇	teu1 sa2	127
 風信	fung1 sin5	127
-點鐘	diam3 zung1	127
-𠊎左	nga1 zo3	127
-𠊎食欸	nga1 sed8 e1	127
 上梁	song1 liong2	121
-上讀	hong5 tug8	121
-下來洗	ha1 loi2 se3	121
-人棍	ngin2 gun3	121
-人食欸	ngin2 sed8 e1	121
-人騙	ngin2 pien5	121
-來燜	loi2 mun1	121
-個人都	ge5 ngin2 du1	121
-先同	sien1 tung2	121
-兔欸	tu5 e1	121
-兩對	liong1 dui2	121
-公園	gung1 ian2	121
-切好	cied7 hau3	121
-到齊	dau3 ce2	121
-包分	bau1 bun1	121
-咹響	an3 hiong3	121
-啊半	a1 ban5	121
-啊梅	a1 moi2	121
-嗨個欸	hoi1 ge5 e2	121
-嚇到	hag7 dau3	121
-壢欸	lag8 e1	121
-就滿	ciu5 man1	121
-就盡	ciu5 cin5	121
-屋住	vug7 cu5	121
-拿走	na1 zeu3	121
-挽啊	van3 a1	121
-收成	su1 cang2	121
-敨下	teu3 ha1	121
-晝買	zu5 mai1	121
-村長	cun1 cong2	121
-欸分人	e3 bun1 ngin2	121
-欸捽	e1 ca1	121
-泥上	nai2 hong5	121
-滴油	did7 iu2	121
-無道	mo2 tau5	121
-燈一	den1 id7	121
-生非	sang1 fi1	121
-產量	san3 liong2	121
-矯啊	giau3 a5	121
-粄食	ban3 sed8	121
-粥過	zug7 guo5	121
-綿欸	mien2 e1	121
-缸肚	gong1 du3	121
-花水	fa1 sui3	121
 試卷	sii5 gian3	121
-買東	mai1 dung1	121
-連做	lien2 zo5	121
-還在	han2 cai5	121
-都敢	du1 gam3	121
-釣魚	diau5 ng2	121
-開車	koi1 ca1	121
-鞋帶	hai2 dai5	121
-題都	ti2 du1	121
-鷂欸	iau5 e3	121
-𠊎改	nga1 goi3	121
-𠊎睞	nga1 lai3	121
-上貼	hong5 diab7	116
-五歲	ng3 se5	116
-人零	ngin2 lang2	116
-佢愐	gi2 men3	116
-使咹	sii3 an3	116
-來賺	loi2 con5	116
-係瞞	he5 man3	116
-做作	zo5 ziog7	116
-先講	sien1 gong3	116
-八年	bad7 ngian1	116
-分賊	bun1 ced8	116
-去參	hi5 cam1	116
-各個	gog7 ge5	116
-吤幾年	ge3 gi3 ngian1	116
-嗨班	hoi1 ban1	116
-壺鐵	fu2 tied7	116
-好中	hau3 zung5	116
-好活	hau3 fad8	116
-妹秋	moi5 ciu1	116
-嫲嗨	ma2 hoi1	116
-害倒	hoi5 dau3	116
-帶轉	dai5 cion5	116
-愛撿	oi5 giam3	116
-懶覺	lan1 gau5	116
-搞脈	gau3 mag7	116
-搭車	dab7 ca1	116
-撇皮	ped7 pi2	116
-撞啊	cong5 a1	116
-擺客	bai3 hag7	116
-收錢	su1 cien2	116
-有權	iu1 ca5	116
-有自	iu1 cii2	116
-無牙	mo2 nga2	116
-熱氣	ngiad8 hi5	116
-牛乳	ngiu2 i1	116
-班上	ban1 hong5	116
-病院	piang5 ian5	116
-痛到	tung5 dau3	116
-磧去	zag7 hi5	116
-竈火	zag7 fo3	116
-細包	se2 bau1	116
-舉重	gi3 cung1	116
 草菇	cau3 gu1	116
-莫跌	mog8 died7	116
 蜂子	fung1 zii3	116
-裝啊	zong1 a1	116
-角錢	gog7 cien2	116
-起衫	hi3 sam1	116
-起路	hi3 lu5	116
-難看	nan2 kon5	116
-題做	ti2 zo5	116
-高中	gau1 dung1	116
-𠊎愐	nga1 men3	116
 㚢兜人	ngi2 deu1 ngin2	110
-㚢閃	ng2 sab7	110
-上搭	hong5 dab7	110
-下結	ha5 giad7	110
-二房	ngi5 fong2	110
-五六	ng3 liug7	110
-五百塊	ng3 bag7 kuai5	110
-人煩	ngin2 fan2	110
-住院	cu5 ian5	110
-係江	he5 gong1	110
 個片析	ge5 pen3 sag7	110
-做越	zo5 iad8	110
-先行	sien1 hang2	110
-八隻	bad7 zag7	110
-冷撇	lang1 ped7	110
-厲害	li5 hoi5	110
-去惹	hi5 ngia1	110
-去泡	hi5 pau1	110
-又嗨個	iu5 hoi1 ge5	110
 吖片析	e3 pen3 sag7	110
-唔好食	m2 hau3 sed8	110
-唔燒	m2 hog7	110
-唔答	m2 dab7	110
-圓珠	ian2 zu1	110
-坐幾	co1 gi3	110
-好忉	hau3 lag8	110
-好盼	hau3 pan5	110
-學期	hog8 ki2	110
-學院	hog8 ian5	110
-客到	hag7 dau3	110
 寄故欸	gi5 ku5 e3	110
-帶等	dai5 den1	110
-干個	gon1 ge5	110
-意用	i5 iung5	110
-戴等	dai5 den1	110
-教師	gau1 sii1	110
-書架	su1 ga5	110
-會過	voi5 guo5	110
-有股	iu1 gu3	110
-板上	ban3 hong5	110
 欄床	lan2 cong2	110
-欸剮	e1 gua3	110
-欸大	e3 ta5	110
-欸渾	e2 fun2	110
-泥水	nai2 sui3	110
-無搭	mo2 dab7	110
-牀肉	cong2 ngiug7	110
 牛竹鞭欸	ngiu2 zug7 bin1 e3	110
-異久	i5 giu3	110
-異苦	i5 fu3	110
 稈筋	gon3 gin1	110
-糖愛	tong2 oi5	110
-背唔	boi5 m2	110
-落來	dab8 loi2	110
-落田	dab8 tien2	110
-行起	hang2 hi3	110
-賣撇	mai5 ped7	110
-越做	iad8 zo5	110
-過斤	guo5 gin1	110
-還差	han2 ca1	110
-一捽	id7 ca1	105
-一溜	id7 liu5	105
-上無	song5 mo2	105
-上飛	hong5 bi1	105
-下鄉	ha1 hiong1	105
-中藥	dung1 iog8	105
-人竭	ngin2 kiad8	105
-來整	loi2 zang3	105
-個事就	ge5 se5 ciu5	105
-個大	ge5 ta5	105
-倒欸無	dau3 e1 mo2	105
-假貨	ga3 fo5	105
-做馬	zo5 ma1	105
-兩種	liong1 zung3	105
-到六	dau3 liug7	105
-去戲	hi5 hi5	105
-去長潭	hi5 cong2 tam2	105
-又唔知	iu5 m2 di1	105
-又唔記	iu5 m2 gi5	105
-同新	tung2 sin1	105
-吤棟	ge3 dung5	105
-吤盆	ge3 pun2	105
-唔好咹	m2 hau3 an3	105
-啊牀	a1 cong2	105
-圩上	hi1 hong5	105
-多李	do1 li3	105
-多金	do1 gim1	105
-好丟	hau3 diu1	105
-好爽	hau3 song3	105
-好辛	hau3 sin1	105
-定會	tin5 fi5	105
-工資	gung1 ci1	105
-年八	ngian2 bad7	105
-廠長	cong3 cong2	105
-愛封	oi5 fung1	105
-愛整	oi5 zang3	105
-愛靠	oi5 kau5	105
-慢慢	man5 man5	105
-按時	gau5 sii2	105
-換過	von5 guo5	105
-換隻	von5 zag7	105
-搞非	gau3 fi1	105
-撞跌	cong5 died7	105
-擺酒	bai3 ziu3	105
-日七	ngid7 cid7	105
-日上	ngid7 song5	105
-晚會	van3 fi5	105
-會流	fi5 liu2	105
-月鴿	ngiad8 gab7	105
-有脈個	iu1 mag7 ge5	105
-樵去	ciau2 hi5	105
-欸脈個	e1 mag7 ge5	105
-氣球	hi5 kiu2	105
-水塘	sui3 tong2	105
-水豆	sui3 teu5	105
-滿地	man1 ti5	105
-無上	mo2 song5	105
-熟來	siug7 loi2	105
-熱痱	ngiad8 bi5	105
-爸拿	ba1 na1	105
-牀上	cong2 hong5	105
-班同	ban1 tung2	105
-生哥	sang1 go1	105
-田用	tien2 iung5	105
-病麼	piang5 mo2	105
-瘔死	koi5 si3	105
-瘵死	dug7 si3	105
-相處	siong1 cu5	105
-細貼	se2 diab7	105
-結果	giad7 guo3	105
-肉丸	ngiug7 ian2	105
-背好	boi5 hau3	105
-行軍	hang2 giun1	105
-褲愛	fu5 oi5	105
-西陽	si1 iong2	105
-車鏈	ca1 lien2	105
-通啊	tung1 a5	105
-過肥	guo5 pi2	105
-過蛇	guo5 sa2	105
-邀㚢	iau1 ng2	105
-錶唔	biau1 m2	105
-間門	gian1 mun2	105
-阿張	a1 zong1	105
-頂愛	dang3 oi5	105
-顳撇	ngiab7 ped7	105
-鬥有	deu5 iu1	105
-鹹菜	ham2 cai5	105
-𠊎個手	ngai2 ge5 su3	105
-㚢扒	ng2 bad7	99
-一罐	id7 guon5	99
-下上	ha1 song5	99
-也唔好	ia1 m2 hau3	99
-事尋	se5 cim2	99
-人家好	ngin2 ga1 hau3	99
-佢蠻	gi2 man2	99
-來供	loi2 giung1	99
-來搶	loi2 ciong3	99
-個下𠊎	ge5 ha5 nga1	99
-假藥	ga3 iog8	99
-先理	sien1 li1	99
-六隻	liug7 zag7	99
-分蟲	bun1 cung2	99
-分黃	bun1 vong2	99
-剌欸	lad7 e1	99
-力氣	lid8 hi5	99
-動會	tung1 fi5	99
-勞動	lau2 tung1	99
-勻來	iun2 loi2	99
-十二	siib8 ngi5	99
-去供	hi5 giung1	99
-去勸	hi5 kian3	99
-去投	hi5 teu2	99
-去桉	hi5 kai1	99
-友來	iu1 loi2	99
-咹嫽	an3 liau5	99
-咹靚	an3 liang5	99
-唔中	m2 zung5	99
-唔幹	m2 gon5	99
-啊會	a1 voi5	99
-嗨塘	hoi1 tong2	99
-大欸	ta5 e1	99
-大街	ta5 ge1	99
-好毒	hau3 teu5	99
-寫字	sia3 sii5	99
-小李	siau3 li3	99
-就捽	ciu5 ca1	99
-巖係	ngiam2 he5	99
-帛粄	ped8 ban3	99
-幾句	gi3 gi5	99
-愛換	oi5 von5	99
-打傷	da3 song1	99
-打算	da3 son5	99
-捨得	sa3 ded7	99
-操勞	cau1 lau2	99
-晝正	zu5 zang1	99
-月十五	ngiad8 siib8 ng3	99
-松撇欸	ciung2 ped7 e1	99
-業就	ngiab8 ciu5	99
-欸惇	e2 zun1	99
-欸瀉	e3 sia5	99
-欸都去	e2 du1 hi5	99
-消化	sang3 fa5	99
-煮飯	zu3 fan5	99
-生理	sang1 li1	99
-留神	liu2 siin2	99
-着西	cog8 si1	99
-碗筷	von3 kuai5	99
-筆字	bid7 sii5	99
-粑欸	ba2 e1	99
-考試	kau3 cii5	99
-茶食	ca2 sed8	99
-落過	dab8 guo5	99
-蟾蜍	sam2 cu2	99
-親友	cin1 iu1	99
-話線	fa5 sien5	99
-請師	ciang3 sii1	99
-買支	mai1 gi1	99
-路車	lu5 ca1	99
-車開	ca1 koi1	99
-遠路	hong2 lu5	99
-間學	gian1 hog8	99
-㚢吤條	ng2 ge3 tiau2	94
-一表	id7 biau3	94
-一輛	id7 liong2	94
-一餐	id7 con1	94
-主唔	gu3 m2	94
-亂操	lon5 cau1	94
-事搞	se5 gau3	94
-人欸嗨	ngin2 e3 hoi1	94
-住房	cu5 fong2	94
-住校	cu5 gau3	94
-佢背	gi2 boi5	94
-供雞	giung1 ge1	94
-倒滿	dau3 man1	94
-先發	sien1 bod7	94
-分佢個	bun1 gi2 ge5	94
-分寸	bun1 cun5	94
-十八	siib8 bad7	94
-十歲	siib8 se5	94
-南島	nam2 do3	94
-去嘭	hi5 bang5	94
-去矮	hi5 ai3	94
-去臘	hi5 lab8	94
-去邏	hi5 la2	94
-又翻	iu5 fan1	94
-口鎮	heu3 ziin5	94
-吤兩年	ge3 liong1 ngian1	94
-吤駁	ge3 bog7	94
-唔到一	m2 dau3 id7	94
-唔及	m2 kib8	94
-唔抻	m2 cun1	94
-啊桌	a1 zog7	94
-啵欸	bo2 e1	94
-嗨梅	hoi1 moi2	94
-嘀嘀	di1 di1	94
-報告	bau5 gau5	94
-塘肚欸	tong2 du3 e1	94
-夫愛	fu1 oi5	94
-好噢	hau3 au5	94
-好大	hau3 ta5	94
-學坐	hog8 co1	94
-實做	siid8 zo5	94
-少撇	sau3 ped7	94
-就趕	ciu5 gon3	94
-尾巴	mi1 ba1	94
-屋家養	vug7 ka1 iong1	94
-常發	cong2 bod7	94
-店食	diam5 sed8	94
-張飯	zong1 fan5	94
-意同	i5 tung2	94
-打鼓	da3 gu3	94
-扶等	fu2 den1	94
-拖倒	to1 dau3	94
-掃淨	sau5 ciang5	94
-掌等	zong3 den1	94
-操人	cau1 ngin2	94
-收起	su1 hi3	94
-數目	sii5 mug7	94
-斤重	gin1 cung1	94
 旺市	vong5 sii5	94
-會認	fi5 ngin5	94
-有精	iu1 zin1	94
-欸一下	e1 id7 ha5	94
-欸一場	e1 id7 cong2	94
-汽水	hi5 sui3	94
-流出	liu2 cud7	94
-溻欸	dab8 e1	94
-滿身	man1 siin1	94
-爭滴	zang1 did7	94
-牙牀	nga2 cong2	94
-珠都	zu1 du1	94
-用電	iung5 tien5	94
-眠啊	min2 a1	94
-着夠	cog8 geu5	94
-睡着	soi5 cog8	94
-等字	den1 sii5	94
-答佢	dab7 gi2	94
-紙上	zii3 hong5	94
-綿來	mien2 loi2	94
-羞死	siu1 si3	94
-莫鬼	mog8 gui3	94
-被分	pi1 bun1	94
-褲褲	fu5 fu5	94
-請問	ciang3 mun5	94
-護照	fu5 zau5	94
-過馬	guo5 ma1	94
-邊食	bien1 sed8	94
-邦欸	bang5 e1	94
-都捨	du1 sa3	94
-都畏	du1 vi5	94
-酒店	ziu3 diam5	94
-錢包	cien2 bau1	94
-隻金	zag7 gim1	94
-雨天	i3 tien1	94
-食欸朝	sed8 e1 cau2	94
-騙去	pien5 hi5	94
-一覺	id7 gau5	88
-人睬	ngin2 coi3	88
-仁去	in2 hi5	88
-今餐	gim1 con1	88
-代人	toi5 ngin2	88
-以往	i1 vong1	88
-佢好會	gi2 hau3 fi5	88
-係感	he5 gam3	88
-係藍	he5 lam2	88
-個妹欸	ge5 moi5 e3	88
-個賴欸	ge5 lai5 e1	88
-做肥	zo5 pi2	88
-傅來	fu5 loi2	88
-先放	sien1 biong5	88
-分細雞	bun1 se2 ge1	88
-到一米	dau3 id7 mi3	88
-剃刀	ti5 dau1	88
-半斤	ban5 gin1	88
-叫到	gau5 dau3	88
-吖件	a1 kian5	88
-吤件事	ge3 kian5 se5	88
-吤帖	ge3 tiab7	88
-吤幾條	ge3 gi3 tiau2	88
-哽等	gang2 den1	88
-唔好分	m2 hau3 bun1	88
-啊廣	a1 guong3	88
-喜㚢	hi3 ng2	88
-嗨廣	hoi1 guong3	88
-嗨禾	hoi1 vo2	88
-塘肚	tong2 du3	88
-壞撇	fai5 ped7	88
-天冷	tien1 lang1	88
-天熱	tien1 ngiad8	88
-天花	tien1 fa1	88
-奈欸都	nai5 e2 du1	88
-好扎	hau3 zab7	88
-嬲啊	liau5 a5	88
-寫鋼	sia3 gong5	88
-少出	sau3 cud7	88
-就唔好	ciu5 m2 hau3	88
-州打	zu1 da3	88
-帕等	pa5 den1	88
-廣場	guong3 cong2	88
-得幾好	ded7 gi3 hau3	88
-心情	sim1 cin2	88
-心跌	sim1 died7	88
-愛食好	oi5 sed8 hau3	88
-戶都	fu1 du1	88
-打掃	da3 sau5	88
-扯撇	ca3 ped7	88
-拿刀	na1 dau1	88
-挼啊	kai1 a1	88
-掛等	gua5 den1	88
-放呀	biong5 ia1	88
-放糖	biong5 tong2	88
-是來	sii5 loi2	88
-晝開	zu5 koi1	88
-晨天	siin2 tien1	88
-曉講	hiau3 gong3	88
-機關	gi1 guan1	88
-氣個下	hi5 ge5 ha5	88
-照等	zau5 den1	88
-照顧	zau5 gu5	88
-病痛	piang5 tung5	88
-直嗨	ciid8 hoi1	88
-笑話	siau5 fa5	88
-紫金	zii3 gim1	88
-總經	zung3 gang1	88
-考上	kau3 hong5	88
-考頭	kau3 teu2	88
-肚欸好	du3 e1 hau3	88
-肥田	pi2 tien2	88
-脈個事	mag7 ge5 se5	88
-莫亂	mog8 lon5	88
-莫哇	mog8 gui2	88
-藥水	iog8 sui3	88
-裁縫	cai2 pung5	88
-裝湯	zong1 tong1	88
-豬骨	zu1 gud7	88
-買轉個	mai1 cion5 ge5	88
-質量	ziid7 liong2	88
-車禍	ca1 fo5	88
-辛苦	sin1 fu3	88
-運動	iun5 tung1	88
-都凍	du1 dung5	88
-鑽出	zon5 cud7	88
-隨便	sui2 pien2	88
-隻烏	zag7 vu1	88
-雞酒	ge1 ziu3	88
-電話	tien5 fa5	88
-頭師	teu2 sii1	88
-飼飯	cii5 fan5	88
-餐食	con1 sed8	88
-𠊎扶	nga1 fu2	88
-𠊎還細	nga1 han2 se2	88
-㚢爭	ng2 zang1	83
-一步	id7 pu5	83
-一畢	id7 bid7	83
-主任	gu3 im5	83
-了撇	liau3 ped7	83
-事分	sii5 bun1	83
-人拳	ngin2 kian2	83
-信用	sin1 iung5	83
-個東西	ge5 dung1 si1	83
-個柑欸	ge5 gam1 e3	83
-倒財	dau3 coi2	83
-停電	tin2 tien5	83
-分耐	bun1 nai5	83
-分蛇	bun1 sa2	83
-到八	dau3 bad7	83
-剮爛	gua3 lan5	83
-十大壽	siib8 ta5 su5	83
-南洋	nam2 iong2	83
-印尼轉	in5 ni2 cion5	83
-去呼	hi5 fu1	83
-又長	iu5 cong2	83
-句好	gi5 hau3	83
-吊味	diau5 mi5	83
-吤坵	ge3 kiu1	83
-吹啊	coi1 a1	83
-咹𤊶	an3 lad7	83
-哺日	bu5 ngid7	83
-唔係幾	m2 me5 gi3	83
-唔舒	m2 su1	83
-嗨中	hoi1 zung1	83
-嗨鄉	hoi1 hiong1	83
-圍等	vi2 den1	83
-坐呀	co1 ia1	83
-多細魚	do1 se2 ng2	83
-學識	hog8 siid7	83
-家戶	ga1 fu1	83
-尋事	cim2 se5	83
-少錢	sau3 cien2	83
-幾好食	gi3 hau3 sed8	83
-府人	fu3 ngin2	83
-廣東	guong3 dung1	83
-彩燈一	cai3 den1 id7	83
-往擺嗨	vong1 bai3 hoi1	83
-得寫	ded7 sia3	83
-忒死	tied7 si3	83
-怕會	pa5 fi5	83
-愛慢	oi5 man5	83
-打紙	da3 zii3	83
-抓緊	za1 gin3	83
-拭淨	ciid7 ciang5	83
-指甲	zii3 gab7	83
-日割	ngid7 god7	83
-時洗	sii2 se3	83
-會自	fi5 cii5	83
-有勢	iu1 ned7	83
-村肚欸	cun1 du3 e1	83
-桌腳	zog7 giog7	83
-棟屋	dung5 vug7	83
-榫頭	sun3 teu1	83
-正經	zang1 gang1	83
-油燈	iu2 den1	83
-油角	iu2 gog7	83
-洗淨	se3 ciang5	83
-無干	mo2 gon1	83
-無脈個	mo2 mag7 ge5	83
-煮湯	zu3 tong1	83
-爐火	lu2 fo3	83
-球場	kiu2 cong2	83
-理髮	li1 fad7	83
-田肚欸	tien2 du3 e1	83
-石柱	sag8 cu1	83
-磚瓦	zon1 nga3	83
-算做	son5 zo5	83
-節日	zied7 ngid7	83
-糖水	tong2 sui3	83
-縣城	ian5 sang2	83
-羹分佢	gang1 bun1 gi2	83
-肚欸去	du3 e1 hi5	83
-胸來	hiung1 loi2	83
-花開	fa1 koi1	83
-莫叫	mog8 gau5	83
-衰事	soi1 se5	83
-補啊欸	bu3 a5 e2	83
-講衰	gong3 soi1	83
-起論	hi3 lun5	83
-輛腳車	liong2 giog7 ca1	83
-逕倒	gang5 dau3	83
-醒啊	siang3 a1	83
-鎖門	so3 mun2	83
-門口	mun2 heu3	83
-電影	tien5 iang3	83
-颱風	cai1 fung1	83
-食欸飯	sed8 e1 fan5	83
-馬拉	ma1 la1	83
-麻餅	ma2 biang3	83
-黃狗	vong2 geu3	83
-𠊎又無	nga1 iu5 mo2	83
-㚢按	ng2 gau5	77
-一苞	id7 po1	77
-上撿	hong5 giam3	77
-下來個	ha1 loi2 ge5	77
-下實	ha1 siid8	77
-佢兩個	gi2 liong3 ge5	77
-佢兩隻	gi2 liong1 zag7	77
-佢動啊	gi2 tung1 a1	77
-佢摜	gi2 kuan5	77
-佢鏟	gi2 can3	77
-來蹬	loi2 dem3	77
-係冇	he5 pang3	77
-係𠊎個	he5 ngai2 ge5	77
-個子	ge5 e3	77
-個欸發	ge5 e2 bod7	77
-個燒	ge5 hog7	77
-個細人	ge5 se5 ngin2	77
-倒樵	dau3 ciau2	77
-借分𠊎	zia5 bun1 nga1	77
-公八	gung1 bad7	77
-六歲	liug7 se5	77
-冰箱	ben1 siong1	77
-到大	dau3 ta5	77
-去陰	hi5 im1	77
-同人家	tung2 ngin2 ga1	77
-吤兩日	ge3 liong1 ngid7	77
-吤幾隻	ge3 gi3 zag7	77
-和處得	fo2 cu5 ded7	77
-咚咚	dung5 dung5	77
-啱麼	ngam1 mo2	77
-嗨草	hoi1 cau3	77
-四五	si5 ng3	77
-城肚欸	sang2 du3 e1	77
-多婦	do1 fu5	77
-好分佢	hau3 bun1 gi2	77
-好多人	hau3 do1 ngin2	77
-好多錢	hau3 do1 cien2	77
-好得人	hau3 ded7 ngin2	77
-好椰	hau3 iai2	77
-學讀	hog8 tug8	77
-客家人	hag7 ga1 ngin2	77
-客廳	hag7 tang1	77
-就撞	ciu5 cong5	77
-屋肚欸	vug7 du3 e1	77
-差滴	ca1 did7	77
-布料	bu5 liau5	77
-平過	piang2 guo5	77
-幾多錢	gi3 do1 cien2	77
-幾路車	gi3 lu5 ca1	77
-幾輛	gi3 liong2	77
-店肚	diam5 du3	77
-張喙	zong1 zoi5	77
-得唔好	ded7 m2 hau3	77
-惹是	ngia1 sii5	77
-愛隔	oi5 gag7	77
-戰個	zan5 ge5	77
-拿燥	na1 zau1	77
-摘落	zag7 dab8	77
-撿起	giam3 hi3	77
-文化	vun2 fa5	77
-旅行	li3 hang2	77
-星期	sen1 ki2	77
-會傷	fi5 song1	77
-有劃	iu1 fa2	77
-有好多	iu1 hau3 do1	77
-有毒	iu1 teu5	77
-望過	mong5 guo5	77
-梅西	moi2 si1	77
-條村	tiau2 cun1	77
-樣客	iong5 hag7	77
-樣樣	iong5 iong5	77
-樹上個	su5 hong5 ge5	77
-欸個衫	e1 ge5 sam1	77
-欸兩到	e1 liong1 dau3	77
-欸好拿	e1 hau3 na1	77
-欸還唔	e1 han2 m2	77
-減滴	gam3 did7	77
-火廚下	fo3 cu2 ha1	77
-炎症	iam2 ziin5	77
-炒菜	cau3 cai5	77
-無禮	mo2 li1	77
-煮熟	zu3 siug7	77
-燒撇	hog7 ped7	77
-燙抻	tong5 cun1	77
-爭等	zang1 den1	77
-牀用	cong2 iung5	77
-牌頭	pai2 teu1	77
 牙床肉	nga2 cong2 ngiug7	77
-甜麼	tiam2 mo2	77
-異賢	i5 hian2	77
-異靚	i5 liang5	77
-發炎	bod7 iam2	77
-碗飯	von3 fan5	77
-種布	zung3 bu5	77
-糠供	hong1 giung1	77
-缺德	kiad7 ded7	77
-肚欸唔	du3 e1 m2	77
-脫撇	tod7 ped7	77
-般都	ban1 du1	77
-良心	liong2 sim1	77
-草坪	cau3 piang2	77
-落落	log7 log7	77
-董事	dung3 se5	77
-蒸飯	ziin1 fan5	77
-術題	sud8 ti2	77
-表揚	biau3 iong2	77
-表演	biau3 ian3	77
-補啊	bu3 a5	77
-要緊	iau5 gin3	77
-角肚	gog7 du3	77
-記得欸	gi5 ded7 e1	77
-買便	mai1 pien2	77
-賊打	ced8 da3	77
-踦咹	kia1 an3	77
-鈴鈴	lang2 lang2	77
-間肚欸	gian1 du3 e1	77
-院看	ian5 kon5	77
-隔過	gag7 guo5	77
-隻字	zag7 sii5	77
-電腦	tien5 nau3	77
-靈活	lin2 fad8	77
-靜滴	cin5 did7	77
-響動	hiong3 tung1	77
-領導	liang1 tau1	77
-風麼	fung1 mo2	77
-飯桌	fan5 zog7	77
-餐就	con1 ciu5	77
-餐廳	con1 tang1	77
-黃蜂	vong2 fung1	77
-𠊎肚飢	nga1 du3 gi1	77
-㚢中意	ng2 zung5 i5	72
-㚢出街	ng2 cud7 ge1	72
-㚢食欸	ng2 sed8 e1	72
-一下去	id7 ha5 hi5	72
-一陣	id7 ciin5	72
-三伯	sam1 bag7	72
-三四	sam1 si5	72
-三姑	sam1 gu1	72
-主席	gu3 ciag8	72
-亂罵	lon5 ma5	72
-二伯	ngi5 bag7	72
-交分佢	gau1 bun1 gi2	72
-交錢	gau1 cien2	72
-佢吤兩	gi2 ge3 liong1	72
-佢嗨山	gi2 hoi1 san1	72
-佢成日	gi2 sang2 ngid7	72
-佢挪	gi2 iai1	72
-佢滅	gi2 med8	72
-佢生去	gi2 sang1 hi5	72
-佢秋哺	gi2 ciu1 bu5	72
-佢還細	gi2 han2 se2	72
-來供豬	loi2 giung1 zu1	72
-來織	loi2 ciag7	72
-係中	he5 zung1	72
-個事唔	ge5 se5 m2	72
-個價錢	ge5 ga5 cien2	72
-個地方	ge5 ti5 fong1	72
-個無來	ge5 mo2 loi2	72
-個衫褲	ge5 sam1 fu5	72
-偏欸	pien1 e1	72
-傳染	con2 ngiam5	72
-元宵	ngian2 siau1	72
-兜客	deu1 hag7	72
-兩個人	liong3 ge5 ngin2	72
-凍倒欸	dung5 dau3 e1	72
-分人撮	bun1 ngin2 cod7	72
-分瞞	bun1 man3	72
-功課	gung1 ko5	72
-功道	gung1 tau5	72
-千過斤	cien1 guo5 gin1	72
-去短	hi5 don3	72
-同小	tung2 siau3	72
-吖件事	a1 kian5 se5	72
-吤件衫	ge3 kian5 sam1	72
-咹穢	an3 me5	72
-咹簡	an3 gian3	72
-咹高欸	an3 gau1 e1	72
-唔記得	m2 gi5 ded7	72
-嗨印尼	hoi1 in5 ni2	72
-嗨奈欸	hoi1 nai5 e2	72
-噍綿	ciau5 mien2	72
-四代	si5 toi5	72
-四歲欸	si5 se5 e1	72
-塘泥	tong2 nai2	72
-大學	ta5 hog8	72
-大家	ta5 ga1	72
-天暗	tien1 am5	72
-好商量	hau3 song1 liong2	72
-好多事	hau3 do1 sii5	72
-好檢	hau3 giam3	72
-好艱	hau3 gian1	72
-好食個	hau5 siid8 ge5	72
-字寫	sii5 sia3	72
-實話	siid8 fa5	72
-專拿	zon1 na1	72
-小明	siau3 miang2	72
-小王	siau3 vong2	72
-小玲	siau3 lin2	72
-小說	siau3 sod7	72
-就停	ciu5 tin2	72
-就挘	ciu5 biang1	72
-就醒	ciu5 siang3	72
-尺闊	cag7 fad7	72
-屋家嗨	vug7 ka1 hoi1	72
-山肚欸	san1 du3 e1	72
-幾年無	gi3 ngian1 mo2	72
-張六	zong1 liug7	72
-影就	iang3 ciu5	72
-得起麼	ded7 hi3 mo2	72
-忒闊	tied7 fad7	72
-情請	cin2 ciang3	72
-想請	siong3 ciang3	72
-感冒	gam3 mau5	72
-感情	gam3 cin2	72
-戀愛	lien5 oi5	72
-戶戶都	fu1 fu1 du1	72
-打鴨	da3 ab7	72
-拿擔	na1 dam1	72
-拿竹	na1 zug7	72
-挼水	kai1 sui3	72
-捉蚊	zog7 mun1	72
-搗蛋	dau3 tan5	72
-搭轉	dab7 cion5	72
-搶收	ciong3 su1	72
-搶救	ciong3 giu5	72
-攬等	lam1 den1	72
-日寒	ngid7 hon2	72
-日頸	ngid7 giang3	72
-早滴	zau3 did7	72
-曬穀	sai5 gug7	72
-會潑	fi5 bad8	72
-有禮	iu1 li1	72
-李伯	li3 bag7	72
-正肯	zang1 hen3	72
-泥磚	nai2 zon1	72
-洗換	se3 von5	72
-消炎	sang3 iam2	72
-湯淨	tong1 ciang5	72
-湯煲	tong1 bo1	72
-滴小	did7 siau3	72
-澳洲	au5 zu1	72
-無事欸	mo2 se5 e1	72
-無幾日	mo2 gi3 ngid7	72
-無煤	mo2 moi2	72
-無積	mo2 zid7	72
-熟透	siug7 teu5	72
-異雄	i5 hiung2	72
-發爛	bod7 lan5	72
-看醫	kon5 i1	72
-着爛	cog8 lan5	72
-着襪	cog8 mad7	72
-種落	zung3 dab8	72
-等人個	den1 ngin2 ge5	72
-背去	boi5 hi5	72
-腳忒	giog7 tied7	72
-腸胃	cang2 vi5	72
-臘食	lab8 sed8	72
-花盆	fa1 pun2	72
-苦做	fu3 zo5	72
-莫凍	mog8 dung5	72
-莫答	mog8 dab7	72
-落去欸	dab8 hi5 e1	72
-落欸幾	dab8 e1 gi3	72
-處得	cu5 ded7	72
-螺絲	lo2 sii1	72
-袋肚	toi5 du3	72
-託人	tad7 ngin2	72
-讀到	tug8 dau3	72
-變做	bien5 zo5	72
-趕等	gon3 den1	72
-跌坼	died7 bid7	72
-過歲欸	guo5 se5 e1	72
-銀行	ngiun2 hang2	72
-門帶	mun2 dai5	72
-開完	koi1 van2	72
-降溫	gong5 vun1	72
-隔無	gag7 mo2	72
-隻腡	zag7 lo2	72
-難看個	nan2 kon5 ge5	72
-頭那上	teu2 na2 hong5	72
-風俗	fung1 siug8	72
-飯燒	fan5 hog7	72
-鬆口	ciung2 heu3	72
-鬥鬥	deu5 deu5	72
-魚欸愛	ng2 e1 oi5	72
-鮮粥	sien1 zug7	72
-鴿欸	gab7 e3	72
-𠊎中	nga1 zung5	72
-㚢中	ng2 zung5	66
-㚢個腳	ngi2 ge5 giog7	66
-㚢吤件	ng2 ge3 kian5	66
-一巴	id7 ba1	66
-三叔	sam1 sug7	66
-三哥	sam1 go1	66
-三缺	sam1 kiad7	66
-三輪	sam1 lin2	66
-上課	hong5 ko5	66
-下好麼	ha1 hau3 mo2	66
-久無食	giu3 mo2 sed8	66
-事情都	se5 cin2 du1	66
-二叔	ngi5 sug7	66
-二名	ngi5 miang2	66
-二妹	ngi5 moi5	66
-人幫手	ngin2 bong1 su3	66
-人棍欸	ngin2 gun3 e1	66
-人燒	ngin2 hog7	66
-今下個	gim1 ha5 ge5	66
-作主	ziog7 gu3	66
-佢上晝	gi2 song5 zu5	66
-佢做事	gi2 zo5 se5	66
-佢咹久	gi2 an3 giu3	66
-佢家肚	gi2 ga1 du3	66
-佢屋家	gi2 vug7 ka1	66
-佢每日	gi2 mi1 ngid7	66
-佢看倒	gi2 kon5 dau3	66
-佢讀書	gi2 tug8 su1	66
-佢貼常	gi2 diab7 song2	66
-佢都唔	gi2 du1 m2	66
-佢阿公	gi2 a1 gung1	66
-來挽	loi2 van3	66
-供豬	giung1 zu1	66
-個事情	ge5 se5 cin2	66
-個話都	ge5 fa5 du1	66
-個雹	ge5 pog8	66
-個鯇欸	ge5 van1 e3	66
-做事情	zo5 se5 cin2	66
-做木	zo5 mug7	66
-做領	zo5 liang1	66
-傳銷	con2 siau1	66
-僑鄉	kiau2 hiong1	66
-價錢平	ga5 cien2 piang2	66
-先坐	sien1 co1	66
-先起	sien1 hi3	66
-入院	ngib8 ian5	66
-出國	cud7 gued7	66
-出廣	cud7 guong3	66
-出門去	cud7 mun2 hi5	66
-分人偷	bun1 ngin2 teu1	66
-劫匪	giab7 fi1	66
-動物	tung1 vud7	66
-包肚	bau1 du3	66
-北京	bed7 gin1	66
-十分有	siib8 bun1 iu1	66
-千塊	cien1 kuai5	66
-去大	hi5 ta5	66
-去學堂	hi5 hog8 tong2	66
-去廈門	hi5 ha5 mun2	66
-去搏	hi5 bog8	66
-去旅遊	hi5 li3 iu2	66
-去河瀝	hi5 ho2 lag7	66
-去眼	hi5 ken3	66
-同𠊎買	tung2 nga1 mai1	66
-吤封	ge3 fung1	66
-吤條豬	ge3 tiau2 zu1	66
-咹多人	an3 do1 ngin2	66
-咹容	an3 iung2	66
-咹貴	an3 gui5	66
-唔好打	m2 hau3 da3	66
-唔少錢	m2 sau3 cien2	66
-唔捨	m2 sa3	66
-唔留心	m2 liu2 sim1	66
-唸經	lien3 gang1	66
-啊倒個	a1 dau3 ge5	66
-啊奈欸	a1 nai5 e2	66
-嗨廳	hoi1 tang1	66
-嗨球	hoi1 kiu2	66
-嗨辦	hoi1 pan5	66
-四歲	si5 se5	66
-園肚欸	ian2 du3 e1	66
-土葬	tu3 zong5	66
-坐車	co1 ca1	66
-場大雨	cong2 tai5 i3	66
-壞話	fai5 fa5	66
-外套	ngoi5 tau5	66
-多壞事	do1 fai5 sii5	66
-多煎	do1 zien1	66
-夜捉	ia5 zog7	66
-夠秤	geu5 ciin5	66
-夠錢	geu5 cien2	66
-大聲	ta5 sang1	66
-天飛	tien1 bi1	66
-套屋	tau5 vug7	66
-好事都	hau3 sii5 du1	66
-好無緣	hau3 mo2 ian2	66
-好耐	hau3 nai5	66
-好險	hau3 hiam3	66
-婆病	po2 piang5	66
-嫲生	ma2 sang1	66
-子欸	e3 e1	66
-學畢業	hog8 bid7 ngiab8	66
-家大	ga1 ta5	66
-家戶戶	ga1 fu1 fu1	66
-就係欸	ciu5 he5 e1	66
-屋偷	vug7 teu1	66
-屋家個	vug7 ka1 ge5	66
-帶㚢去	dai5 ng2 hi5	66
-平高	piang2 gau1	66
-年村	ngian1 cun1	66
-幾千	gi3 cien1	66
-幾隻細	gi3 zag7 se5	66
-張伯	zong1 bag7	66
-彩票	cai3 piau5	66
-待人	tai5 ngin2	66
-得吹	ded7 coi1	66
-得罪㚢	ded7 cui5 ng2	66
-得閒來	ded7 han2 loi2	66
-忒緊	tied7 gin3	66
-愛儉	oi5 kiam5	66
-愛幾多	oi5 gi3 do1	66
-愛戴	oi5 dai5	66
-愛注意	oi5 zu5 i5	66
-愛趕	oi5 gon3	66
-憑啊	ben5 a1	66
-手交貨	su3 gau1 fo5	66
-抹淨	mad7 ciang5	66
-拐走	guai3 zeu3	66
-拿掎	na1 kia5	66
-挖鼻	iad7 pi5	66
-捼利	no2 li5	66
-揞等	am3 den1	66
-摩托	mo2 tog7	66
-撿正	giam3 zang1	66
-收谷	su1 gug7	66
-故事	gu5 se5	66
-敲鑼	kau1 lo2	66
-旅遊欸	li3 iu2 e1	66
-會凍	fi5 dung5	66
-會礙	fi5 ngoi5	66
-會變	fi5 bien5	66
-會逕	fi5 gang5	66
-會鑽	fi5 zon5	66
-有人嗨	iu1 ngin2 hoi1	66
-村肚	cun1 du3	66
-桉得	kai1 ded7	66
-桌桌	zog7 zog7	66
-椒醬	ziau1 ziang5	66
-槍響	ciong1 hiong3	66
-欸一陣	e1 id7 ciin5	66
-欸新年	e1 sin1 ngian1	66
-欸都係	e2 du1 he5	66
-正好食	zang1 hau5 siid8	66
-每日都	mi1 ngid7 du1	66
-毛衫	mau1 sam1	66
-水滾	sui3 gun3	66
-江兩岸	gong1 liong1 ngan5	66
-河肚	ho2 du3	66
-河面	ho2 mien5	66
-派出所	pai5 cud7 so3	66
-淋花	lim2 fa1	66
-火雨	fo3 i3	66
-無幾久	mo2 gi3 giu3	66
-無時間	mo2 sii2 gian1	66
-無見欸	mo2 gian5 e1	66
-無食飯	mo2 siid8 fan5	66
-煤氣	moi2 hi5	66
-熱鬧	ngiad8 nau5	66
-燒樵	hog7 ciau2	66
-燜豬	mun1 zu1	66
-特別	tid8 ped8	66
-田欸個	tien2 e1 ge5	66
-異惜	i5 siag7	66
-當中	dong1 dung1	66
-當衆	dong1 zung5	66
-發目	bod7 mug7	66
-白種	pag8 zung3	66
-百斤	bag7 gin1	66
-盡樽	cin5 zun1	66
-眠啊牀	min2 a1 cong2	66
-眼望	ken3 mong5	66
-着無幾	cog8 mo2 gi3	66
-知搞	di1 gau3	66
-碗粥	von3 zug7	66
-秋撇欸	ciu1 ped7 e1	66
-程度	cang2 dog7	66
-種欸好	zung3 e1 hau3	66
-種牌	zung3 pai2	66
-竹析	zug7 sag7	66
-箱角	siong1 gog7	66
-簽字	ciam1 sii5	66
-米高	mi3 gau1	66
-糕餅	gau1 biang3	66
-細碗	se2 von3	66
-緊嗨個	gin3 hoi1 ge5	66
-織過	ciag7 guo5	66
-肚飢欸	du3 gi1 e1	66
-股票	gu3 piau5	66
-脈個都	mag7 ge5 du1	66
-腩肉	nam1 ngiug7	66
-莫分佢	mog8 bun1 gi2	66
-莫推	mog8 cui1	66
-落滴	dab8 did7	66
-藥鋪	iog8 pu1	66
-蝕撇	sad8 ped7	66
-行起路	hang2 hi3 lu5	66
-裝修	zong1 siu1	66
-規模	gui1 mu2	66
-記等帶	gi5 den3 dai5	66
-話當	fa5 dong1	66
-語文	ngi1 vun2	66
-說佢	sod7 gi2	66
-調溫	tiau2 vun1	66
-談戀	tam2 lien5	66
-識看	siid7 kon5	66
-賊古偷	ced8 gu3 teu1	66
-車票	ca1 piau5	66
-轉啊到	cion5 a1 dau3	66
-運貨	iun5 fo5	66
-過幾日	guo5 gi3 ngid7	66
-過糯	guo5 no5	66
-過舊年	guo5 kiu5 ngian2	66
-道勞	tau5 lau2	66
-還唔到	han2 m2 dau3	66
-還細個	han2 se2 ge5	66
-都唔曉	du1 m2 hiau3	66
-都煎	du1 zien1	66
-金鯉	gim1 li1	66
-開胃	koi1 vi5	66
-防等	fong2 den1	66
-阿爸話	a1 ba1 fa5	66
-阿順	a1 sun5	66
-隻賊	zag7 ced8	66
-雙手	sung1 su3	66
-難保	nan2 bau3	66
-面紅	mien5 fung2	66
-頭破	teu2 po5	66
-食欸夜	sed8 e1 ia5	66
-食鹽	sed8 iam2	66
-養欸好	iong1 e1 hau3	66
-體魄	ti3 pag7	66
-齧倒	ngad7 dau3	66
-𠊎個細	ngai2 ge5 se5	66
-𠊎個膝	ngai2 ge5 cid7	66
-𠊎同㚢	nga1 tung2 ng2	66
-𠊎吤幾	nga1 ge3 gi3	66
-𠊎看倒	nga1 kon5 dau3	66
-㚢個衫	ngi2 ge5 sam1	61
-㚢兩隻	ng2 liong1 zag7	61
-㚢去奈	ng2 hi5 nai5	61
-㚢咹久	ng2 an3 giu3	61
-㚢唔知	ng2 m2 di1	61
-㚢商量	ng2 song1 liong2	61
-㚢屋家	ng2 vug7 ka1	61
-㚢樣般	ng2 ngiong5 ban1	61
-㚢着等	ng2 cog8 den1	61
-㚢織	ng2 ciag7	61
-㚢識得	ng2 siid7 ded7	61
-㚢間肚	ng2 gian1 du3	61
-㚢頭先	ng2 teu2 sien1	61
-一下二	id7 ha5 ngi5	61
-一下就	id7 ha5 ciu5	61
-一落	id7 dab8	61
-七八	cid7 bad7	61
-三叔公	sam1 sug7 gung1	61
-三槍	sam1 ciong1	61
-三荒	sam1 fong1	61
-三角	sam1 gog7	61
-上種欸	hong5 zung3 e1	61
-中意食	zung5 i5 sed8	61
-久田	giu3 tien2	61
-久病	giu3 piang5	61
-亂走	lon5 zeu3	61
-事就唔	se5 ciu5 m2	61
-事情好	se5 cin2 hau3	61
-事情辦	se5 cin2 pan5	61
-事鬥	se5 deu5	61
-二點	ngi5 diam3	61
-人好多	ngin2 hau3 do1	61
-人家相	ngin2 ga1 siong1	61
-人激	ngin2 gid7	61
-人煩死	ngin2 fan2 si3	61
-人都唔	ngin2 du1 m2	61
-任務	im5 vu5	61
-作業	ziog7 ngiab8	61
-佢個妹	gi2 ge5 moi5	61
-佢個手	gi2 ge5 su3	61
-佢個阿	gi2 ge5 a1	61
-佢做脈	gi2 zo5 mag7	61
-佢唔知	gi2 m2 di1	61
-佢大	gi2 ta5	61
-佢好多	gi2 hau3 do1	61
-佢舊年	gi2 kiu5 ngian2	61
-佢行路	gi2 hang2 lu5	61
-佢講話	gi2 gong3 fa5	61
-佢阿婆	gi2 a1 po2	61
-佢阿爸	gi2 a1 ba1	61
-佢食啊	gi2 sed8 a1	61
-來探	loi2 tam3	61
-來洗欸	loi2 se3 e1	61
-來湊	loi2 ceu5	61
-來箍	loi2 ku1	61
-來裝飯	loi2 zong1 fan5	61
-係幾好	me5 gi3 hau3	61
-係廣府	he5 guong3 fu3	61
-係潮	he5 cau2	61
-個番薯	ge5 fan1 su2	61
-個腳車	ge5 giog7 ca1	61
-個魚欸	ge5 ng2 e1	61
-借錢	zia5 cien2	61
-做事愛	zo5 se5 oi5	61
-做報	zo5 bau5	61
-做好事	zo5 hau3 sii5	61
-價錢貴	ga5 cien2 gui5	61
-先將	sien1 ziong1	61
-兜豬	deu1 zu1	61
-入屋偷	ngib8 vug7 teu1	61
-分人騙	bun1 ngin2 pien5	61
-分佢一	bun1 gi2 id7	61
-分阿婆	bun1 a1 po2	61
-分風吹	bun1 fung1 coi1	61
-到今還	dau3 gim1 han2	61
-到半	dau3 ban5	61
-到梅	dau3 moi2	61
-十六	siib8 liug7	61
-十年欸	siib8 ngian1 e1	61
-十歲就	siib8 se5 ciu5	61
-十過歲	siib8 guo5 se5	61
-南洋轉	nam2 iong2 cion5	61
-去㚢屋	hi5 ng2 vug7	61
-去參加	hi5 cam1 ga1	61
-去同𠊎	hi5 tung2 nga1	61
-去外背	hi5 ngoi5 boi5	61
-去奈欸	hi5 nai5 e2	61
-去深圳	hi5 ciim1 zun5	61
-去睡目	hi5 soi5 mug7	61
-去蒔田	hi5 sii5 tien2	61
-去醫院	hi5 i1 ian5	61
-友愛	iu1 oi5	61
-吉利	gid7 li5	61
-同𠊎一	tung2 nga1 id7	61
-同𠊎改	tung2 nga1 goi3	61
-吤張書	ge3 zong1 su1	61
-吵死人	cau2 si3 ngin2	61
-咂撇	bag8 ped7	61
-咭等	gad8 den1	61
-咹前去	an3 cien2 hi5	61
-咹晝欸	an3 zu5 e1	61
-咹細就	an3 se2 ciu5	61
-咹長欸	an3 cong2 e1	61
-唔好用	m2 hau3 iung5	61
-唔容易	m2 iung2 i5	61
-唔曉講	m2 hiau3 gong3	61
-唔會咹	m2 fi5 an3	61
-唔會有	m2 fi5 iu1	61
-唔知會	m2 di1 fi5	61
-啊地泥	a1 ti5 nai2	61
-啊垃	a1 lab7	61
-啊會死	a1 voi5 si3	61
-單位	dan1 vi5	61
-嗨一下	hoi1 id7 ha5	61
-嗨家肚	hoi1 ga1 du3	61
-嗨屋家	hoi1 vug7 ka1	61
-嗨班上	hoi1 ban1 hong5	61
-因爲	in1 vi2	61
-圳做	zun5 zo5	61
-塊地	kuai5 ti5	61
-外科	ngoi5 ko1	61
-夜還無	ia5 han2 mo2	61
-大口	ta5 heu3	61
-大嫂	ta5 sau3	61
-大早	ta5 zau3	61
-大東	ta5 dung1	61
-大火	ta5 fo3	61
-大門口	tai5 mun2 heu3	61
-大隻	ta5 zag7	61
-天時冷	tien1 sii2 lang1	61
-天狗	tien1 geu3	61
-天色好	tien1 sed7 hau3	61
-奈欸去	nai5 e2 hi5	61
-好中意	hau3 zung5 i5	61
-好容易	hau3 iung2 i5	61
-好惱佢	hau3 nau1 gi2	61
-好撩	hau3 liau2	61
-好欸麼	hau3 e1 mo2	61
-好辛苦	hau3 sin1 fu3	61
-好逆	hau3 ngiag8	61
-姑嗨	gu1 hoi1	61
-學教書	hog8 gau1 su1	61
-學術	hog8 sud8	61
-家坐嬲	ka1 co1 liau5	61
-家好多	ga1 hau3 do1	61
-家有一	ka1 iu1 id7	61
-家養欸	ka1 iong1 e1	61
-尋唔倒	cim2 m2 dau3	61
-少講	sau3 gong3	61
-就得欸	ciu5 ded7 e1	61
-就知得	ciu5 di1 ded7	61
-尾行	mi1 hang2	61
-屋家好	vug7 ka1 hau3	61
-屋家就	vug7 ka1 ciu5	61
-展覽	zan3 lam5	61
-山倒樵	san1 dau3 ciau2	61
-師傅來	sii1 fu5 loi2	61
-常去	song2 hi5	61
-常同人	cong2 tung2 ngin2	61
-幫忙	bong1 mong2	61
-年先理	ngian1 sien1 li1	61
-幾日就	gi3 ngid7 ciu5	61
-幾日都	gi3 ngid7 du1	61
-廣州個	guong3 zu1 ge5	61
-廳肚欸	tang1 du3 e1	61
-張牀	zong1 cong2	61
-往擺個	vong1 bai3 ge5	61
-得罪人	ded7 cui5 ngin2	61
-徛啊	ki1 a1	61
-心合	sim1 gab7	61
-心白	sim1 pag8	61
-心讀	sim1 tug8	61
-忒狹	tied7 hab8	61
-快收	kuai5 su1	61
-急事	gib7 se5	61
-性情	siang5 cin2	61
-情總	cin2 zung3	61
-意留	i5 liu2	61
-愛多留	oi5 do1 liu2	61
-愛留心	oi5 liu2 sim1	61
-愛綑	oi5 tag7	61
-愛防等	oi5 fong2 den1	61
-手錶	su3 biau1	61
-打雷	da3 lui2	61
-打麻	da3 ma2	61
-抗戰	kong5 zan5	61
-拿來炒	na1 loi2 cau3	61
-拿來煮	na1 loi2 zu3	61
-拿過來	na1 guo5 loi2	61
-捉倒一	zog7 dau3 id7	61
-搶種	ciong3 zung3	61
-搿等	kag8 den1	61
-放冷	biong5 lang1	61
-日欸過	ngid7 e3 guo5	61
-旱撇	hon1 ped7	61
-旱撇咹	hon1 ped7 an3	61
-易得	i5 ded7	61
-春旱	cun1 hon1	61
-春節	cun1 zied7	61
-時冷	sii2 lang1	61
-晡夜𠊎	bu1 ia5 nga1	61
-曉得講	hiau3 ded7 gong3	61
-曉行	hiau3 hang2	61
-曬燥欸	sai5 zau1 e1	61
-曬衫	sai5 sam1	61
-書桌有	su1 zog7 iu1	61
-會有脈	fi5 iu1 mag7	61
-有人客	iu1 ngin2 hag7	61
-有兜人	iu1 deu1 ngin2	61
-有唔少	iu1 m2 sau3	61
-有隻人	iu1 zag7 ngin2	61
-李先	li3 sin1	61
-東西都	dung1 si1 du1	61
-條村個	tiau2 cun1 ge5	61
-梯上	ten1 hong5	61
-槍打	ciong1 da3	61
-欸兩年	e1 liong1 ngian1	61
-欸大學	e3 ta5 hog8	61
-歡新	fon1 sin1	61
-歡被	fon1 pi1	61
-正唔會	zang1 m2 fi5	61
-歲正	se5 zang1	61
-每朝晨	mi1 zau1 siin2	61
-毛筆字	mau1 bid7 sii5	61
-民兵	min2 bin1	61
-深圳	ciim1 zun5	61
-深夜	ciim1 ia5	61
-溜走	liu1 zeu3	61
-溝瀝肚	geu1 lag7 du3	61
-滴分𠊎	did7 bun1 nga1	61
-滴滾	did7 gun3	61
-滴臭	did7 cu5	61
-滿天	man1 tien1	61
-澀桶	seb7 tung3	61
-火燒	fo3 sau1	61
-無下閒	mo2 ha1 han2	61
-無人識	mo2 ngin2 siid7	61
-無見倒	mo2 gian5 dau3	61
-煎炒	zien1 cau3	61
-煩死欸	fan2 si3 e1	61
-燒倒	hog7 dau3	61
-燒欸	hog7 e1	61
-犁耙	lai2 pa2	61
-狗食	geu3 siid8	61
-狹滴	hab8 did7	61
-珠筆	zu1 bid7	61
-瓶唔	piang2 m2	61
-用一下	iung5 id7 ha5	61
-用唔得	iung5 m2 ded7	61
-男朋友	nam2 pen2 iu1	61
-病過欸	piang5 guo5 e1	61
-百六	bag7 liug7	61
-看唔倒	kon5 m2 dau3	61
-真係會	ziin1 he5 fi5	61
-睡目好	soi5 mug7 hau3	61
-睡着欸	soi5 cog8 e1	61
-瞞人都	man3 ngin2 du1	61
-知會有	di1 fi5 iu1	61
-知食差	di1 sed8 ca1	61
-石材	sag8 coi2	61
-禾苗	vo2 miau2	61
-穩當	vun3 dong1	61
-窮人家	kiung2 ngin2 ga1	61
-等一下	den1 id7 ha5	61
-等人去	den1 ngin2 hi5	61
-等人家	den1 ngin2 ga1	61
-等遮	den1 za1	61
-紅豆	fung2 teu5	61
-細魚欸	se2 ng2 e1	61
-罪㚢	cui5 ng2	61
-肚欸正	du3 e1 zang1	61
-肚欸都	du3 e1 du1	61
-脈個好	mag7 ge5 hau3	61
-腳骨	giog7 gud7	61
-臘肉	lab8 ngiug7	61
-自家個	cii2 ga1 ge5	61
-自家做	cii2 ga1 zo5	61
-臭尿	cu5 ngiau5	61
-荷蘭	ho2 lan2	61
-落大雨	dab8 tai5 i3	61
-薯煠	su2 sab8	61
-蘸紅	ziam3 fung2	61
-衫忒	sam1 tied7	61
-衫着去	sam1 cog8 hi5	61
-見倒人	gian5 dau3 ngin2	61
-課程	ko5 cang2	61
-請㚢去	ciang3 ng2 hi5	61
-請𠊎等	ciang3 ngai2 den1	61
-講個話	gong3 ge5 fa5	61
-講話好	gong3 fa5 hau3	61
-講道理	gong3 tau5 li1	61
-責任	zid7 im5	61
-賓館	bin1 guon3	61
-起來欸	hi3 loi2 e1	61
-跌爛欸	died7 lan5 e1	61
-身裙	siin1 ciun2	61
-轉兩斤	cion5 liong3 gin1	61
-辦公	pan5 gung1	61
-農忙	nung2 mong2	61
-連幾	lien2 gi3	61
-過來正	guo5 loi2 zang1	61
-過矮	guo5 ai3	61
-還唔快	han2 m2 kuai5	61
-還盲	han2 mang2	61
-都做去	du1 zo5 hi5	61
-都分佢	du1 bun1 gi2	61
-都唔倒	du1 m2 dau3	61
-都喊佢	du1 ham5 gi2	61
-都愛佢	du1 oi5 gi2	61
-都服	du1 fug8	61
-都說	du1 sod7	61
-醫生看	i1 sen1 kon5	61
-鐘錶	zung1 biau1	61
-鐵錘	tied7 cui2	61
-開車欸	koi1 ca1 e3	61
-關門	guan1 mun2	61
-阿婆個	a1 po2 ge5	61
-阿爸𠊎	a1 ba1 nga1	61
-院看啊	ian5 kon5 a5	61
-院肚	ian5 du3	61
-隔開	gag7 koi1	61
-隻鴨	zag7 ab7	61
-集體	sib8 ti3	61
-難行	nan2 hang2	61
-雹有	pog8 iu1	61
-食去異	sed8 hi5 i5	61
-食唔得	sed8 m2 ded7	61
-食害蟲	sed8 hoi5 cung2	61
-食差欸	sed8 ca1 e1	61
-食欸忒	sed8 e1 tied7	61
-食欸會	sed8 e1 fi5	61
-鬧鬧	nau5 nau5	61
-𠊎個孫	ngai2 ge5 sun1	61
-𠊎前日	nga1 cien2 ngid7	61
-𠊎同阿	nga1 tung2 a1	61
-𠊎吤兩	nga1 ge3 liong1	61
-𠊎屋家	nga1 vug7 ka1	61
-𠊎真係	nga1 ziin1 he5	61
-𠊎阿公	nga1 a1 gung1	61
-㚢個妹	ngi2 ge5 moi5	55
-㚢個老	ngi2 ge5 lau3	55
-㚢個頭	ngi2 ge5 teu2	55
-㚢出門	ng2 cud7 mun2	55
-㚢咹唔	ng2 an3 m2	55
-㚢咹大	ng2 an3 ta5	55
-㚢拿去	ng2 na1 hi5	55
-㚢有脈	ng2 iu1 mag7	55
-㚢秋晡	ng2 ciu1 bu1	55
-㚢老人	ng2 lau3 ngin2	55
-㚢莫咹	ng2 mog8 an3	55
-㚢都唔	ng2 du1 m2	55
-㚢額	ng2 ngiag7	55
-㨀屎	bin3 dug7	55
-一大	id7 ta5	55
-一大塊	id7 ta5 kuai5	55
-一定會	id7 tin5 fi5	55
-一家人	id7 ga1 ngin2	55
-一手交	id7 su3 gau1	55
-一早就	id7 zau3 ciu5	55
-一百塊	id7 bag7 kuai5	55
-一直嗨	id7 ciid8 hoi1	55
-一直都	id7 ciid8 du1	55
-一跡	id7 ziad7	55
-一轉到	id7 cion5 dau3	55
-一連做	id7 lien2 zo5	55
-一隻大	id7 zag7 ta5	55
-一隻賊	id7 zag7 ced8	55
-七八年	cid7 bad7 ngian1	55
-七十過	cid7 siib8 guo5	55
-三伯姆	sam1 bag7 me1	55
-三十夜	sam1 siib8 ia5	55
-三更	sam1 gang1	55
-三更半	sam1 gang1 ban5	55
-三隻人	sam1 zag7 ngin2	55
-上個月	hong5 ge5 ngiad8	55
-上大	hong5 ta5	55
-上有一	hong5 iu1 id7	55
-上棚	hong5 pang2	55
-上淨係	hong5 ciang5 he5	55
-下中	ha5 zung5	55
-下二就	ha5 ngi5 ciu5	55
-下做事	ha1 zo5 se5	55
-下去看	ha5 hi5 kon5	55
-下大	ha5 ta5	55
-下寄	ha1 gi5	55
-下晝去	ha1 zu5 hi5	55
-下耕	ha1 gang1	55
-下耕田	ha1 gang1 tien2	55
-下還有	ha1 han2 iu1	55
-下𠊎屋	ha1 nga1 vug7	55
-丟撇	diu1 ped7	55
-中畢	dung1 bid7	55
-丸愛	ian2 oi5	55
-丸湯	ian2 tong1	55
-乒乓	pin1 pong1	55
-乓球	pong1 kiu2	55
-乳狗	nen5 geu3	55
-事唔好	se5 m2 hau3	55
-二古	ngi5 gu3	55
-五百	ng3 bag7	55
-人中意	ngin2 zung1 i5	55
-人個事	ngin2 ge5 se5	55
-人個話	ngin2 ge5 fa5	55
-人合本	ngin2 gab7 bun3	55
-人學堂	ngin2 hog8 tong2	55
-人家做	ngin2 ga1 zo5	55
-人家同	ngin2 ga1 tung2	55
-人家愛	ngin2 ga1 oi5	55
-人家打	ngin2 ga1 da3	55
-人家買	ngin2 ga1 mai1	55
-人家過	ngin2 ga1 guo5	55
-人年三	ngin2 ngian2 sam1	55
-人拐	ngin2 guai3	55
-人晨朝	ngin2 siin2 zau1	55
-人會死	ngin2 voi5 si3	55
-人欸莫	ngin2 e3 mog8	55
-人過年	ngin2 guo5 ngian2	55
-人都去	ngin2 du1 hi5	55
-仁研	in2 ngan1	55
-今上	gim1 song5	55
-今哺	gim1 bu5	55
-今日買	gim1 ngid7 mai1	55
-今晝邊	gim1 zu5 bien1	55
-今朝	gim1 zau1	55
-今朝晨	gim1 zau1 siin2	55
-件羊	kian5 iong2	55
-件羊毛	kian5 iong2 mau1	55
-份證	fun5 ziin5	55
-伢欸愛	nga2 e3 oi5	55
-伯老	bag7 lau3	55
-佛塔	fud8 tab7	55
-佢一講	gi2 id7 gong3	55
-佢一隻	gi2 id7 zag7	55
-佢係𠊎	gi2 he5 ngai2	55
-佢個老	gi2 ge5 lau3	55
-佢兩兄	gi2 liong3 hiung1	55
-佢兩公	gi2 liong3 gung1	55
-佢兩姊	gi2 liong3 zi3	55
-佢兩子	gi2 liong3 zii3	55
-佢十分	gi2 siib8 bun1	55
-佢同人	gi2 tung2 ngin2	55
-佢唔留	gi2 m2 liu2	55
-佢往擺	gi2 vong1 bai3	55
-佢性情	gi2 siang5 cin2	55
-佢挪用	gi2 iai1 iung5	55
-佢當欸	gi2 dong1 e1	55
-佢病去	gi2 piang5 hi5	55
-佢着等	gi2 cog8 den1	55
-佢脈個	gi2 mag7 ge5	55
-使驚	sii3 giang1	55
-來下𠊎	loi2 ha1 nga1	55
-來分阿	loi2 bun1 a1	55
-來煲湯	loi2 bo1 tong1	55
-來看𠊎	loi2 kon5 nga1	55
-來𠊎屋	loi2 nga1 vug7	55
-係㚢個	he5 ngi2 ge5	55
-係元	he5 ngian2	55
-係和	he5 vo2	55
-係孤	he5 gu1	55
-係客家	he5 hag7 ga1	55
-係就	me5 ciu5	55
-係幾	me5 gi3	55
-係水	me5 sui3	55
-係瞎	he5 had7	55
-係瞞人	he5 man3 ngin2	55
-係缺	he5 kiad7	55
-信唔得	sin1 m2 ded7	55
-個下愛	ge5 ha5 oi5	55
-個下腳	ge5 ha5 giog7	55
-個事都	ge5 se5 du1	55
-個事𠊎	ge5 se5 nga1	55
-個心臼	ge5 sim1 kiu1	55
-個手指	ge5 su3 zii3	55
-個手錶	ge5 su3 biau1	55
-個晡夜	ge5 bu1 ia5	55
-個榫	ge5 sun3	55
-個番豆	ge5 fan1 teu5	55
-個老公	ge5 lau3 gung1	55
-個老妹	ge5 lau3 moi5	55
-個老弟	ge5 lau3 tai1	55
-個耳	ge5 ngi3	55
-個膝頭	ge5 cid7 teu2	55
-個都異	ge5 du1 i5	55
-個電腦	ge5 tien5 nau3	55
-個頭那	ge5 teu2 na2	55
-個鼻公	ge5 pi5 gung1	55
-倒唔少	dau3 m2 sau3	55
-倒好多	dau3 hau3 do1	55
-倒撇知	dau3 ped7 di1	55
-倒轉來	dau5 zon3 loi2	55
-借分㚢	zia5 bun1 ng2	55
-假紙	ga3 zii3	55
-做作業	zo5 ziog7 ngiab8	55
-做傳	zo5 con2	55
-做八十	zo5 bad7 siib8	55
-做和	zo5 vo2	55
-做挖	zo5 vad7	55
-做欸三	zo5 e1 sam1	55
-做欸咹	zo5 e1 an3	55
-做過個	zo5 guo5 ge5	55
-做釀	zo5 ngiong5	55
-做釣	zo5 diau5	55
-側滴	zed7 did7	55
-偷東	teu1 dung1	55
-偷東西	teu1 dung1 si1	55
-偷走	teu1 zeu3	55
-偷走欸	teu1 zeu3 e1	55
-兄弟分	hiung1 ti5 bun1	55
-光光	guong1 guong1	55
-光寺	guong1 cii5	55
-光落	guong1 dab8	55
-兒園	i2 ian2	55
-兜脈個	deu1 mag7 ge5	55
-兩兄	liong3 hiung1	55
-兩大	liong1 ta5	55
-兩姊	liong3 zi3	55
-兩子阿	liong3 zii3 a1	55
-兩家人	liong1 ga1 ngin2	55
-兩岸	liong1 ngan5	55
-兩憑	liong3 ben5	55
-兩百塊	liong1 bag7 kuai5	55
-兩百斤	liong1 bag7 gin1	55
-八十過	bad7 siib8 guo5	55
-八點	bad7 diam3	55
-八點鐘	bad7 diam3 zung1	55
-公共	gung1 kiung5	55
-公室	gung1 siid7	55
-公室個	gung1 siid7 ge5	55
-公痛	gung1 tung5	55
-公翻	gung1 fan1	55
-公聲	gung1 sang1	55
-再大	zai5 ta5	55
-冷滾	lang1 gun3	55
-冷滾水	lang1 gun3 sui3	55
-出來欸	cud7 loi2 e1	55
-出國留	cud7 gued7 liu2	55
-出外背	cud7 ngoi5 boi5	55
-出所	cud7 so3	55
-出所去	cud7 so3 hi5	55
-出病來	cud7 piang5 loi2	55
-出門做	cud7 mun2 zo5	55
-出門愛	cud7 mun2 oi5	55
-分人打	bun1 ngin2 da3	55
-分大家	bun1 ta5 ga1	55
-分有咹	bun1 iu1 an3	55
-分民	bun1 min2	55
-分民警	bun1 min2 giau5	55
-分細人	bun1 se5 ngin2	55
-分釘	bun1 dang1	55
-分𠊎一	bun1 nga1 id7	55
-利利	li5 li5	55
-到唐	dau3 tong2	55
-到深	dau3 ciim1	55
-剁鯇	dau5 van1	55
-前日晡	cien2 ngid7 bu1	55
-劈啊	biag8 a1	55
-劈啊去	biag8 a1 hi5	55
-加坡	ga1 po1	55
-劫賊	giab7 ced8	55
-化程	fa5 cang2	55
-北方	bed7 fong1	55
-十分無	siib8 bun1 mo2	55
-十分難	siib8 bun1 nan2	55
-十圍	siib8 vi2	55
-十大	siib8 ta5	55
-十歲欸	siib8 se5 e1	55
-十過欸	siib8 guo5 e1	55
-千佛	cien1 fud8	55
-千佛塔	cien1 fud8 tab7	55
-千塊錢	cien1 kuai5 cien2	55
-千祈唔	cien1 ki2 m2	55
-千祈莫	cien1 ki2 mog8	55
-半燒	ban5 sau1	55
-半爛	ban5 lan5	55
-卵煮	lon3 zu3	55
-卵煮粉	lon3 zu3 fun3	55
-去乒	hi5 bin1	55
-去兵	hi5 bin1	55
-去千佛	hi5 cien1 fud8	55
-去廈	hi5 ha5	55
-去廣州	hi5 guong3 zu1	55
-去惹佢	hi5 ngia1 gi2	55
-去捼	hi5 no2	55
-去揮	hi5 fi1	55
-去看電	hi5 kon5 tien5	55
-去蒔	hi5 sii5	55
-又無得	iu5 mo2 ded7	55
-及格	kib8 gag7	55
-口塘	heu3 tong2	55
-口腔	heu3 kiong1	55
-口草	heu3 cau3	55
-古偷	gu3 teu1	55
-古入	gu3 ngib8	55
-古入屋	gu3 ngib8 vug7	55
-古硬	gu3 ngang5	55
-可惜	ko2 siag7	55
-司肚	sii1 du3	55
-吊吊	diau5 diau5	55
-吊燈	diau5 den1	55
-吊線	diau5 sien5	55
-吊菜	diau5 coi5	55
-同人打	tung2 ngin2 da3	55
-吞水	tun1 sui3	55
-吤套衫	ge3 tau5 sam1	55
-吤擔谷	ge3 dam1 gug7	55
-吤雙鞋	ge3 sung1 hai2	55
-吵交	cau2 gau1	55
-吵死	cau2 si3	55
-吾吾	ng2 ng2	55
-呀會	ia1 voi5	55
-告化	gau5 fa5	55
-呱呱	gua2 gua2	55
-呵呵	ko2 ko2	55
-呷呷	gab8 gab8	55
-呼嚕	fu1 lu1	55
-呼滾	fu1 gun3	55
-咄咄	dud7 dud7	55
-咋咋	za2 za2	55
-和處	fo2 cu5	55
-咕咕	gu2 gu2	55
-咚跳	dung5 tiau2	55
-咭咭	gid8 gid8	55
-咯咯	gog8 gog8	55
-咯跳	gog8 tiau2	55
-咹唔聽	an3 m2 tang1	55
-咹大人	an3 ta5 ngin2	55
-咹大妹	an3 ta5 moi5	55
-咹惡	an3 ngog7	55
-咹趣	an3 ci5	55
-哆哆	do2 do2	55
-哇哇	gui2 gui2	55
-哈哈	ha1 ha1	55
-哈嗙	ha1 bong5	55
-哥後	go1 heu1	55
-哦哦	ngo1 ngo1	55
-哽哽	gang2 gang2	55
-哽哽哽	gang2 gang2 gang5	55
-唔中意	m2 zung5 i5	55
-唔使驚	m2 sii3 giang1	55
-唔係有	m2 he5 iu1	55
-唔及格	m2 kib8 gag7	55
-唔好再	m2 hau3 zai5	55
-唔好同	m2 hau3 tung2	55
-唔好學	m2 hau3 hog8	55
-唔好看	m2 hau3 kon5	55
-唔怕人	m2 pa5 ngin2	55
-唔曉得	m2 hiau3 ded7	55
-唔會分	m2 fi5 bun1	55
-唔知係	m2 di1 he5	55
-唔知個	m2 di1 ge5	55
-唔知做	m2 di1 zo5	55
-唔知嗨	m2 di1 hoi1	55
-唔舒服	m2 su1 fug8	55
-唔落	m2 dab8	55
-唔見撇	m2 gian5 ped7	55
-唔覺	m2 gog7	55
-唔講道	m2 gong3 tau5	55
-唔蹬	m2 ten5	55
-唔送欸	m2 sung5 e1	55
-唔開個	m2 koi1 ge5	55
-唔開心	m2 koi1 sim1	55
-唧唧	zid8 zid8	55
-啊到屋	a1 dau3 vug7	55
-啊去好	a1 hi5 hau3	55
-啊忒多	a1 tied7 do1	55
-啊棚	a1 pang2	55
-啊派	a1 pai5	55
-啊盛	a5 siin5	55
-啊過個	a1 guo5 ge5	55
-啱落	ngam1 dab8	55
-啵啵	bo2 bo2	55
-喊醫	ham5 i1	55
-喊醫生	ham5 i1 sen1	55
-嗊嗊	gung5 gung5	55
-嗊滾	gung5 gun3	55
-嗒嗒	dab8 dab8	55
-嗙嗙	bong2 bong2	55
-嗙跳	bong2 tiau2	55
-嗟嗟	zia5 zia5	55
-嗨印	hoi1 in5	55
-嗨圩	hoi1 hi1	55
-嗨外背	hoi1 ngoi5 boi5	55
-嗨山肚	hoi1 san1 du3	55
-嗨廣州	hoi1 guong3 zu1	55
-嗨拍	hoi1 pag7	55
-嗨有錢	hoi1 iu1 cien2	55
-嗨番片	hoi1 fan1 pien3	55
-嗨秤	hoi1 ciin5	55
-嗨路上	hoi1 lu5 hong5	55
-嗨鄉下	hoi1 hiong1 ha1	55
-嗶嗶	bid8 bid8	55
-嘎欸	gad8 e3	55
-嘚嘚	de2 de2	55
-嘟跳	du5 tiau2	55
-囊上	nong2 hong5	55
-困難	kun5 nan2	55
-國慶	gued7 kin5	55
-國留	gued7 liu2	55
-國留學	gued7 liu2 hog8	55
-圍身	vi2 siin1	55
-圍酒	vi2 ziu3	55
-圍酒席	vi2 ziu3 ciag8	55
-園肚	ian2 du3	55
-地凍	ti5 dung5	55
-圳打	zun5 da3	55
-圳打工	zun5 da3 gung1	55
-坵田	kiu1 tien2	55
-垛垛	dog8 dog8	55
-堂下欸	tong2 ha1 e1	55
-堆東	doi1 dung1	55
-堯堯	ngiau2 ngiau2	55
-堯韌	ngiau2 ngiun5	55
-場暴	cong2 bau5	55
-塊石	kuai5 sag8	55
-塘放	tong2 biong5	55
-壞撇欸	fai5 ped7 e1	55
-壞腸	fai5 cang2	55
-外江	ngoi5 gong1	55
-多湖	do1 fu2	55
-多留心	do1 liu2 sim1	55
-多萬	do1 van5	55
-夜受	ia5 su5	55
-夜受倒	ia5 su5 dau3	55
-夜捉倒	ia5 zog7 dau3	55
-夜摸	ia5 mo1	55
-夜落	ia5 dab8	55
-夜落欸	ia5 dab8 e1	55
-夜賊	ia5 ced8	55
-大人	ta5 ngin2	55
-大做	ta5 zo5	55
-大吉	ta5 gid7	55
-大塊	ta5 kuai5	55
-大妹	ta5 moi5	55
-大妹欸	ta5 moi5 e3	55
-大家都	ta5 ga1 du1	55
-大年	ta5 ngian2	55
-大得	ta5 ded7	55
-大會	ta5 fi5	55
-大滴	ta5 did7	55
-大熱	ta5 ngiad8	55
-大熱天	ta5 ngiad8 tien1	55
-大花	ta5 fa1	55
-大阿	ta5 a1	55
-大雨就	tai5 i3 ciu5	55
-天盲	tien1 mang2	55
-天盲光	tien1 mang2 guong1	55
-套衫	tau5 sam1	55
-好久無	hau3 giu3 mo2	55
-好去揮	hau3 hi5 fi1	55
-好多大	hau3 do1 tai5	55
-好多細	hau3 do1 se2	55
-好多酒	hau3 do1 ziu3	55
-好抵	hau3 di3	55
-好拿手	hau3 na1 su3	55
-好登	hau3 den1	55
-好頂	hau3 din3	55
-好食忒	hau3 sed8 tied7	55
-妹欸人	moi5 e3 ngin2	55
-姆前	me1 cien2	55
-姆病	me1 piang5	55
-姆知	me1 di1	55
-姊好	zii3 hau3	55
-姊欸	zii3 e3	55
-娘姑	ngiong2 gu1	55
-婦女	fu5 ng3	55
-婿係	se5 he5	55
-媒人	moi2 ngin2	55
-嫂好無	sau3 hau3 mo2	55
-嫲庵	ma2 am1	55
-子嫂好	zii3 sau3 hau3	55
-孔明	kung3 min2	55
-孚嶺	fu1 liang1	55
-學堂下	hog8 tong2 ha1	55
-學教	hog8 gau1	55
-學畢	hog8 bid7	55
-完吞	von2 tun1	55
-定定	tin5 tin5	55
-客家話	hag7 ga1 fa5	55
-室個電	siid7 ge5 tien5	55
-室打	siid7 da3	55
-家三	ka1 sam1	55
-家人年	ga1 ngin2 ngian2	55
-家人過	ga1 ngin2 guo5	55
-家人都	ga1 ngin2 du1	55
-家個東	ga1 ge5 dung1	55
-家個腳	ga1 ge5 giog7	55
-家做脈	ga1 zo5 mag7	55
-家勞	ka1 lau2	55
-家去	ka1 hi5	55
-家嗨	ka1 hoi1	55
-家地方	ga1 ti5 fong1	55
-家坐	ka1 co1	55
-家奈	ka1 nai5	55
-家好	ka1 hau3	55
-家就	ka1 ciu5	55
-家愛帶	ga1 oi5 dai5	55
-家朝	ka1 zau1	55
-家每	ka1 mi1	55
-家無	ka1 mo2	55
-家臘	ka1 lab8	55
-家花	ka1 fa1	55
-家過	ka1 guo5	55
-家都做	ga1 du1 zo5	55
-家都喊	ga1 du1 ham5	55
-家都好	ga1 du1 hau3	55
-家鄰	ga1 lin2	55
-家養	ka1 iong1	55
-寒地	hon2 ti5	55
-寫毛	sia3 mau1	55
-將豆	ziong1 teu5	55
-尋㚢都	cim2 ng2 du1	55
-尋倒欸	cim2 dau3 e1	55
-尋醫	cim2 i1	55
-尚做	song5 zo5	55
-尚庵	song5 am1	55
-就分佢	ciu5 bun1 gi2	55
-就唔知	ciu5 m2 di1	55
-就嘀	ciu5 di1	55
-就屙	ciu5 o1	55
-就會落	ciu5 voi5 dab8	55
-尼轉	ni2 cion5	55
-尾潑	mi1 bad8	55
-尾躡	mi1 ngiab7	55
-尾釘	mi1 dang1	55
-屋偷東	vug7 teu1 dung1	55
-屋家每	vug7 ka1 mi1	55
-屋敬	vug7 gin5	55
-屋檐下	vug7 iam2 ha1	55
-屋門口	vug7 mun2 heu3	55
-屋頂上	vug7 dang3 hong5	55
-屎唔	sii3 m2	55
-屎好	sii3 hau3	55
-屙痢	o1 li5	55
-屙鼻	o1 pi5	55
-山旮	san1 gag7	55
-崗上	gong1 hong5	55
-州讀	zu1 tug8	55
-州轉	zu1 cion5	55
-差欸脈	ca1 e1 mag7	55
-巴卵	ba1 lon3	55
-帕帕	pa5 pa5	55
-帖中	tiab7 dung1	55
-帶子	dai5 zii3	55
-帶遮	dai5 za1	55
-帶遮欸	dai5 za1 e3	55
-帶齊	dai5 ce2	55
-常做	song2 zo5	55
-常吵	song2 cau2	55
-常打	song2 da3	55
-常放	song2 biong5	55
-帽係	mau5 he5	55
-帽去	mau5 hi5	55
-幫大	bong1 ta5	55
-平過舊	piang2 guo5 kiu5	55
-年三十	ngian2 sam1 siib8	55
-年春	ngian2 cun1	55
-年柚	ngian2 iu5	55
-年發倒	ngian1 bod7 dau3	55
-年翻	ngian2 fan1	55
-幾把	gi3 ba2	55
-廈門	ha5 mun2	55
-廚下	cu2 ha1	55
-廣府	guong3 fu3	55
-廳肚	tang1 du3	55
-弟分身	ti5 bun1 siin1	55
-張書	zong1 su1	55
-張紙	zong1 zii3	55
-彩燈	cai3 den1	55
-往擺有	vong1 bai3 iu1	55
-往擺窮	vong1 bai3 kiung2	55
-往擺𠊎	vong1 bai3 nga1	55
-得好快	ded7 hau3 kuai5	55
-得照	ded7 zau5	55
-心中	sim1 zung5	55
-心個事	sim1 ge5 se5	55
-心撞	sim1 cong5	55
-心肚欸	sim1 du3 e1	55
-心臟	sim1 cong5	55
-心臟病	sim1 cong5 piang5	55
-忒多欸	tied7 do1 e1	55
-忟忟	vun2 vun2	55
-快滴去	kuai5 did7 hi5	55
-急臨	gib7 lim2	55
-性好	sin5 hau3	55
-性情好	siang5 cin2 hau3	55
-怪得	guai5 ded7	55
-情異	cin2 i5	55
-情辦	cin2 pan5	55
-情都唔	cin2 du1 m2	55
-意唱	i5 cong5	55
-意聽	i5 tang1	55
-愛人家	oi5 ngin2 ga1	55
-愛去醫	oi5 hi5 i1	55
-愛多食	oi5 do1 sed8	55
-愛大	oi5 ta5	55
-愛帶遮	oi5 dai5 za1	55
-愛揞	oi5 am3	55
-愛洗淨	oi5 se3 ciang5	55
-愛用倒	oi5 iung5 dau3	55
-愛買過	oi5 mai1 guo5	55
-愛防	oi5 fong2	55
-愛靈	oi5 lin2	55
-感冒欸	gam3 mau5 e1	55
-戚朋	cid7 pen2	55
-戶戶	fu1 fu1	55
-所去	so3 hi5	55
-手交	su3 gau1	55
-手術	su3 sud8	55
-扐扐	lid7 lid7	55
-扐扐攎	lid7 lid7 lug7	55
-扐攎攎	lid7 lug7 lug7	55
-扒欸	pa2 e3	55
-打呼	da3 fu1	55
-打完	da3 von2	55
-打官	da3 guon1	55
-打屁	da3 pi5	55
-打木	da3 mug7	55
-打槓	da3 gong5	55
-打橫	da3 vang2	55
-打獅	da3 sii1	55
-打祭	da3 zi5	55
-打籃	da3 lam2	55
-打籃球	da3 lam2 kiu2	55
-打赤	da3 cag7	55
-打電話	da3 tien5 fa5	55
-托車	tog7 ca1	55
-扛扛	gong1 gong1	55
-扮得	ban5 ded7	55
-把鎖	ba2 so3	55
-拉機	la1 gi1	55
-拓拓	tog7 tog7	55
-拖拉	to1 la1	55
-拿來做	na1 loi2 zo5	55
-拿來燒	na1 loi2 sau1	55
-拿出去	na1 cud7 hi5	55
-拿稈	na1 gon3	55
-拿索	na1 sog7	55
-指公	zii3 gung1	55
-指公發	zii3 gung1 bod7	55
-指尾	zii3 mi1	55
-挖挖	iad7 iad7	55
-挖牆	vad7 siong2	55
-挪用	iai1 iung5	55
-捉來食	zog7 loi2 sed8	55
-捉象	zog7 siong5	55
-捉象棋	zog7 siong5 ki2	55
-掂欸	tiam5 e1	55
-掃掃	sau5 sau5	55
-探熱	tam3 ngiad8	55
-接等	ziab7 den1	55
-揉皺	ngio1 ziu5	55
-揞揞	am3 am3	55
-揞等來	am3 den1 loi2	55
-揦過	lad8 guo5	55
-揮發欸	fi1 fad7 e1	55
-搞傷	gau3 song1	55
-搬新	ban1 sin1	55
-搭席	dab7 ciag8	55
-搶劫	ciong3 giab7	55
-摜等	kuan5 den1	55
-摸摸	mo1 mo1	55
-摸欸	mo1 e3	55
-撇一隻	ped7 id7 zag7	55
-撇兩日	ped7 liong1 ngid7	55
-撇咹多	ped7 an3 do1	55
-撇好久	ped7 hau3 giu3	55
-撇異久	ped7 i5 giu3	55
-撞石	cong5 sag8	55
-撮把	cod7 ba3	55
-撮走	cod7 zeu3	55
-撿轉	giam3 cion5	55
-擔谷	dam1 gug7	55
-擺坐	bai3 co1	55
-擺窮	bai3 kiung2	55
-擺窮人	bai3 kiung2 ngin2	55
-擺鬆	bai3 ciung2	55
-擾擾	ziim2 ziim2	55
-攎攎	lug7 lug7	55
-支新	gi1 sin1	55
-改狹	goi3 hab8	55
-改番	goi3 fan1	55
-改革	goi3 ged7	55
-放孔	biong5 kung3	55
-放紙	biong5 zii3	55
-放電	biong5 tien5	55
-教書	gau1 su1	55
-敬祖	gin5 zii3	55
-斤谷	gin1 gug7	55
-新加	sin1 ga1	55
-新加坡	sin1 ga1 po1	55
-新晚	sin1 van3	55
-斷撇	don3 ped7	55
-斷撇欸	don3 ped7 e1	55
-方餃	fong1 giau2	55
-日一早	ngid7 id7 zau3	55
-日上晝	ngid7 song5 zu5	55
-日下晝	ngid7 ha1 zu5	55
-日割禾	ngid7 god7 vo2	55
-日感	ngid7 gam3	55
-日感冒	ngid7 gam3 mau5	55
-日晡夜	ngid7 bu1 ia5	55
-日買個	ngid7 mai1 ge5	55
-日食欸	ngid7 sed8 e1	55
-早滴去	zau3 did7 hi5	55
-旯肚	lag7 du3	55
-明燈	min2 den1	55
-昏昏	fun1 fun1	55
-易發	i5 bod7	55
-是是	sii5 sii5	55
-時冷欸	sii2 lang1 e1	55
-時節	sii2 zied7	55
-時轉	sii2 zon3	55
-時間去	sii2 gian1 hi5	55
-晡夜一	bu1 ia5 id7	55
-晡夜去	bu1 ia5 hi5	55
-晡夜受	bu1 ia5 su5	55
-晡夜天	bu1 ia5 tien1	55
-晡夜捉	bu1 ia5 zog7	55
-晡夜無	bu1 ia5 mo2	55
-晡日唔	bu1 ngid7 m2	55
-晡日𠊎	bu1 ngid7 nga1	55
-晨朝	siin2 zau1	55
-晨落	siin2 dab8	55
-暗天	am5 tien1	55
-暗摸	am5 mo1	55
-暴火	pau5 fo3	55
-曬燥	sai5 zau1	55
-更半	gang1 ban5	55
-更半夜	gang1 ban5 ia5	55
-書桌上	su1 zog7 hong5	55
-會來欸	voi5 loi2 e1	55
-會大	fi5 ta5	55
-會結	voi5 giad7	55
-會落雨	fi5 log8 i3	55
-會過年	voi5 guo5 ngian2	55
-會食壞	fi5 sed8 fai5	55
-月節	ngiad8 zied7	55
-有三隻	iu1 sam1 zag7	55
-有困	iu1 kun5	55
-有困難	iu1 kun5 nan2	55
-有急	iu1 gib7	55
-有滴發	iu1 did7 fad7	55
-有禮貌	iu1 li1 mau3	55
-有精神	iu1 zin1 siin2	55
-有錢人	iu1 cien2 ngin2	55
-朝日𠊎	zau1 ngid7 nga1	55
-朝暗	zau1 am5	55
-本欸做	bun3 e3 zo5	55
-材先	coi2 sien1	55
-村有隻	cun1 iu1 zag7	55
-杖棍	cong3 gun5	55
-東西唔	dung1 si1 m2	55
-東西愛	dung1 si1 oi5	55
-東西食	dung1 si1 sed8	55
-松撇	ciung2 ped7	55
-架上	ga5 hong5	55
-查啊欸	ca2 a5 e2	55
-桉石	kai1 sag8	55
-梅江橋	moi2 gong1 kiau2	55
-梘洗	gian3 se3	55
-條數	tiau2 sii5	55
-條樹	tiau2 su5	55
-條索	tiau2 sog7	55
-條蘿	tiau2 lo2	55
-條蛇	tiau2 sa2	55
-條黃	tiau2 vong2	55
-梭梭	so1 so1	55
-極性	kid8 siang5	55
-樓脫	lau1 tod7	55
-機票	gi1 piau5	55
-橫撟	vang2 kia2	55
-橫橫	vang2 vang2	55
-檐下	iam2 ha1	55
-櫥肚	cu2 du3	55
-權有	ca5 iu1	55
-欸一樣	e3 id7 iong5	55
-欸一滴	e1 id7 did7	55
-欸七八	e1 cid7 bad7	55
-欸中意	e3 zung5 i5	55
-欸個東	e1 ge5 dung1	55
-欸做先	e3 zo5 sien1	55
-欸做脈	e1 zo5 mag7	55
-欸出來	e1 cud7 loi2	55
-欸十分	e3 siib8 bun1	55
-欸唔知	e1 m2 di1	55
-欸好中	e3 hau3 zung5	55
-欸愛多	e3 oi5 do1	55
-欸拿來	e3 na1 loi2	55
-欸有兩	e1 iu1 liong1	55
-欸游水	e1 iu2 sui3	55
-欸焗	e2 gug8	55
-欸落	e3 dab8	55
-欸行路	e3 hang2 lu5	55
-欸過得	e3 guo5 ded7	55
-欸遠	e1 hong2	55
-欸還愛	e1 han2 oi5	55
-欺負人	ki1 fu5 ngin2	55
-歌唱	go1 cong5	55
-歡迎	fon1 ngiang2	55
-正過快	zang1 guo5 kuai5	55
-正食得	zang1 sed8 ded7	55
-歲欸還	se5 e1 han2	55
-死邌	si3 lai2	55
-每年都	mi1 ngian2 du1	55
-每日食	mi1 ngid7 sed8	55
-每朝	mi1 zau1	55
-毛咹長	mau1 an3 cong2	55
-毛辮	mau1 bin1	55
-民警	min2 giau5	55
-水埆	sui3 gog7	55
-水好大	sui3 hau3 ta5	55
-水浸	sui3 zim5	55
-水淋	sui3 lim2	55
-水鯇	sui3 van1	55
-江佬	gong1 lau3	55
-江兩	gong1 liong1	55
-江看	gong1 kon5	55
-汽車開	hi5 ca1 koi1	55
-沙田	sa1 tien2	55
-泥路	nai2 lu5	55
-洋田	iong2 tien2	55
-洋田欸	iong2 tien2 e1	55
-洋轉	iong2 cion5	55
-洗淨來	se3 ciang5 loi2	55
-派出	pai5 cud7	55
-浪撇	ken5 ped7	55
-浪撇欸	ken5 ped7 e1	55
-浮腫	feu2 zung3	55
-浸浸	zim5 zim5	55
-浹浹	gab8 gab8	55
-混過	fun5 guo5	55
-湖洋	fu2 iong2	55
-溜欸都	liu5 e3 du1	55
-溫吞	vun1 tun1	55
-溻溻	dab8 dab8	55
-滯拿	ce5 na1	55
-滯滯	ce5 ce5	55
-滴浮	did7 feu2	55
-滴清	did7 cin1	55
-滴發	did7 fad7	55
-滴發燒	did7 fad7 sau1	55
-滴蝦	did7 ha2	55
-滴送	did7 sung5	55
-滴道	did7 tau5	55
-滴酸	did7 son1	55
-潑潑	pad7 pad7	55
-潑潑欸	bad8 bad8 e2	55
-潭旅	tam2 li3	55
-澅澅	din2 din2	55
-瀝水	lag7 sui3	55
-瀝肚	lag7 du3	55
-瀝肚欸	lag7 du3 e1	55
-炒個東	cau3 ge5 dung1	55
-炒肉	cau3 ngiug7	55
-炒肉片	cau3 ngiug7 pien3	55
-烏暗	vu1 am5	55
-烏陰	vu1 im1	55
-烏鰡	vu1 liu2	55
-烏鷯	vu1 liau5	55
-無去過	mo2 hi5 guo5	55
-無擖	mo2 gad7	55
-無擬	mo2 sung3	55
-無禮貌	mo2 li1 mau3	55
-煎圓	zien1 ian2	55
-煎炒個	zien1 cau3 ge5	55
-煎煎	zien1 zien1	55
-煠飯	sab8 fan5	55
-煩死	fan2 si3	55
-煮粉	zu3 fun3	55
-煲個粥	bo1 ge5 zug7	55
-煲鹹	bo1 ham2	55
-熱針	ngiad8 ziim1	55
-燈眼	den1 ngian3	55
-燈膽	den1 dam3	55
-燒山	sau1 san1	55
-燜豬肉	mun1 zu1 ngiug7	55
-燦就	can5 ciu5	55
-爛撇欸	lan5 ped7 e1	55
-爛燦	lan5 can5	55
-牆腳	siong2 giog7	55
-牛牛	ngiu2 ngiu2	55
-珠看	zu1 kon5	55
-珠緊	zu1 gin3	55
-球貼	kiu2 diab7	55
-理做去	li1 zo5 hi5	55
-理賺	li1 con5	55
-理越	li1 iad8	55
-生倒好	sang1 dau3 hau3	55
-生得好	sang1 ded7 hau3	55
-生看	sen1 kon5	55
-生話	sen1 fa5	55
-用個錢	iung5 ge5 cien2	55
-甩啊	fid7 a1	55
-甩撇	fid7 ped7	55
-田柚	tien2 iu5	55
-田蒔	tien2 mag7	55
-男朋	nam2 pen2	55
-畏死	vi5 si3	55
-留下來	liu2 ha1 loi2	55
-留心分	liu2 sim1 bun1	55
-留心滴	liu2 sim1 did7	55
-留心莫	liu2 sim1 mog8	55
-畝產	meu1 san3	55
-番薯食	fan1 su2 sed8	55
-畫符	fa5 fu2	55
-異得人	i5 ded7 ngin2	55
-異抻	i5 cun1	55
-病發	piang5 fad7	55
-痢肚	li5 du3	55
-痱子	bi5 e3	55
-瘦撇好	seu5 ped7 hau3	55
-瘦肉	seu5 ngiug7	55
-發尿	bod7 ngiau5	55
-發沙	bod7 sa1	55
-發痰	bod7 tam2	55
-百塊	bag7 kuai5	55
-百零	bag7 lang2	55
-盲光	mang2 guong1	55
-看倒欸	kon5 dau3 e1	55
-看唔真	kon5 m2 ziin1	55
-看啊去	kon5 a1 hi5	55
-看啊欸	kon5 a5 e2	55
-看得倒	kon5 ded7 dau3	55
-看漢	kon5 hon5	55
-看電影	kon5 tien5 iang3	55
-着唐	cog8 tong2	55
-着烏	cog8 vu1	55
-着西裝	cog8 si1 zong1	55
-睡唔着	soi5 m2 cog8	55
-睡當	soi5 dong1	55
-睡目愛	soi5 mug7 oi5	55
-督目	dug7 mug7	55
-瞎眼	had7 ngian3	55
-瞞人個	man3 ngin2 ge5	55
-知係唔	di1 he5 m2	55
-知個事	di1 ge5 se5	55
-知做脈	di1 zo5 mag7	55
-知瞞	di1 man3	55
-短吊	don3 diau5	55
-研研	ngan1 ngan1	55
-研研欸	ngan1 ngan1 e1	55
-硬古	ngang5 gu3	55
-硬石	ngang5 sag8	55
-碗紅	von3 fung2	55
-碗豬	von3 zu1	55
-祈莫	ki2 mog8	55
-祖公	zii3 gung1	55
-祭墓	zi5 mu5	55
-禮貌	li1 mau3	55
-科醫生	ko1 i1 sen1	55
-稈草	gon3 cau3	55
-積極	zid7 kid8	55
-窖粄	gau5 ban3	55
-窗炙	cung1 zag7	55
-等人一	den1 ngin2 id7	55
-等人學	den1 ngin2 hog8	55
-等人都	den1 ngin2 du1	55
-等人食	den1 ngin2 sed8	55
-等圍	den1 vi2	55
-等底	den1 dai3	55
-等細人	den1 se5 ngin2	55
-筒用	tung2 iung5	55
-箭天	zien5 tien1	55
-箱底	siong1 di1	55
-節個日	zied7 ge5 ngid7	55
-簡單	gian3 dan1	55
-米椒	mi3 ziau1	55
-米飯	mi3 fan5	55
-粄蒸	ban3 ziin1	55
-粗研	cii1 ngan1	55
-糯米酒	no5 mi3 ziu3	55
-紅燜	fung2 mun1	55
-紅燜豬	fung2 mun1 zu1	55
-紅色	fung2 sed7	55
-紅記	fung2 gi5	55
-紙寫	zii3 sia3	55
-紙炮	zii3 pau5	55
-紙鷂	zii3 iau5	55
-索打	sog7 da3	55
-索索	sog7 sog7	55
-細個下	se2 ge5 ha5	55
-細好中	se2 hau3 zung5	55
-細就學	se2 ciu5 hog8	55
-結舌	giad7 sad8	55
-絨蓬	iung2 pung5	55
-織羊	ciag7 iong2	55
-纜纜	lam5 lam5	55
-罐白	guon5 pag8	55
-罐白味	guon5 pag8 mi5	55
-罪人	cui5 ngin2	55
-羊毛	iong2 mau1	55
-羹分	gang1 bun1	55
-老祖	lau3 zii3	55
-老祖屋	lau3 zii3 vug7	55
-老邦	lau3 bang5	55
-聽欸倒	tang1 e1 dau3	55
-肉餅	ngiug7 biang3	55
-肚欸一	du3 e1 id7	55
-肚欸做	du3 e1 zo5	55
-肚欸放	du3 e1 biong5	55
-肥豬	pi2 zu1	55
-肥豬肉	pi2 zu1 ngiug7	55
-背愛	boi5 oi5	55
-背有	boi5 iu1	55
-背草	boi5 cau3	55
-背落	boi5 dab8	55
-背行	boi5 hang2	55
-背還	boi5 han2	55
-脈個咹	mag7 ge5 an3	55
-脈個唔	mag7 ge5 m2	55
-脈個東	mag7 ge5 dung1	55
-脈個無	mag7 ge5 mo2	55
-脈個病	mag7 ge5 piang5	55
-脫撇欸	tod7 ped7 e1	55
-腈豬	ziang1 zu1	55
-腈豬肉	ziang1 zu1 ngiug7	55
-腔醫	kiong1 i1	55
-腦分	nau3 bun1	55
-腳唔好	giog7 m2 hau3	55
-腳松	giog7 ciung2	55
-腳落	giog7 dab8	55
-膝頭跌	cid7 teu2 died7	55
-膽好細	dam3 hau3 se2	55
-臟病	cong5 piang5	55
-臨天	lim2 tien1	55
-臨忙	lim2 mong2	55
-臨急	lim2 gib7	55
-臭火	cu5 fo3	55
-臺上	toi2 hong5	55
-興着	hin1 cog8	55
-舞鬼	mu3 gui3	55
-般樣	ban1 iong5	55
-艾欸	ngai5 e1	55
-艾艾	ngai5 ngai5	55
-草地	cau3 ti5	55
-草地上	cau3 ti5 hong5	55
-草坪上	cau3 piang2 hong5	55
-荒四	fong1 si5	55
-莖上	gin1 hong5	55
-莫假	mog8 ga3	55
-莫反	mog8 fan3	55
-莫嗨個	mog8 hoi1 ge5	55
-莫扐	mog8 lid7	55
-莫摸	mog8 mo1	55
-莫看佢	mog8 kon5 gi2	55
-莫睬	mog8 coi3	55
-莫睬佢	mog8 coi3 gi2	55
-莫驚	mog8 giang1	55
-菇都	gu1 du1	55
-菜愛	coi5 oi5	55
-菜扣	coi5 keu5	55
-落咹	dab8 an3	55
-落大	dab8 tai5	55
-落欸班	dab8 e1 ban1	55
-落等	dab8 den1	55
-落過欸	dab8 guo5 e1	55
-落雨欸	log8 i3 e1	55
-葉做	iab8 zo5	55
-蒸味	ziin1 mi5	55
-蒸糯	ziin1 no5	55
-蓬欸	pung5 e1	55
-蓬蓬	pung5 pung5	55
-蓬頭	pung2 teu2	55
-蓮塘肚	lien2 tong2 du3	55
-蕾欸	ngia5 e1	55
-行啊欸	hang2 a5 e2	55
-行路唔	hang2 lu5 m2	55
-街同	ge1 tung2	55
-西唔好	si1 m2 hau3	55
-見人都	gian5 ngin2 du1	55
-見倒㚢	gian5 dau3 ng2	55
-見啊倒	gian5 a1 dau3	55
-見撇欸	gian5 ped7 e1	55
-覓衰人	med7 soi1 ngin2	55
-討老	tau3 lau3	55
-託運	tad7 iun5	55
-記索	gi5 sog7	55
-話都唔	fa5 du1 m2	55
-請㚢食	ciang3 ng2 sed8	55
-論兩	lun5 liong1	55
-講啊過	gong3 a1 guo5	55
-講話愛	gong3 fa5 oi5	55
-講道	gong3 tau5	55
-讀大	tug8 ta5	55
-讀高	tug8 gau1	55
-讀高中	tug8 gau1 dung1	55
-豆仁	teu5 in2	55
-豆沙	teu5 sa1	55
-豆粥	teu5 zug7	55
-豺豺	sai2 sai2	55
-貴過	gui5 guo5	55
-買個吤	mai1 ge5 ge3	55
-買股	mai1 gu3	55
-賊劫	ced8 giab7	55
-賊古入	ced8 gu3 ngib8	55
-賣東	mai5 dung1	55
-起路來	hi3 lu5 loi2	55
-越來越	iad8 loi2 iad8	55
-越做越	iad8 zo5 iad8	55
-越大	iad8 ta5	55
-趾公	zii3 gung1	55
-趾罅	zii3 la5	55
-跌倒欸	died7 dau3 e1	55
-跌爛	died7 lan5	55
-跌落來	died7 log8 loi2	55
-跟啊	gen1 a5	55
-路唔留	lu5 m2 liu2	55
-路愛留	lu5 oi5 liu2	55
-踢倒	ted7 dau3	55
-踣踣	bu1 bu1	55
-踭鞋	zang1 hai2	55
-蹄糕	tai2 gau1	55
-躡躡	ngiab8 ngiab8	55
-躡躡欸	ngiab8 ngiab8 e1	55
-身份	siin1 fun5	55
-身份證	siin1 fun5 ziin5	55
-身體唔	siin1 ti3 m2	55
-車借	ca1 zia5	55
-輛腳	liong2 giog7	55
-輪摩	lin2 mo2	55
-轉一條	cion5 id7 tiau2	55
-轉一罐	cion5 id7 guon5	55
-轉來欸	cion5 loi2 e1	55
-轉到屋	cion5 dau3 vug7	55
-轉妹	zon3 moi5	55
-辦公室	pan5 gung1 siid7	55
-辦壞	pan5 fai5	55
-辦起	pan5 hi3	55
-辮欸	bin1 e3	55
-迎得	ngiang2 ded7	55
-迎新	ngiang2 sin1	55
-述述	sud8 sud8	55
-連做欸	lien2 zo5 e1	55
-遊索	iu2 sog7	55
-遊遊	iu2 iu2	55
-過個事	guo5 ge5 se5	55
-過兩日	guo5 liong1 ngid7	55
-過北	guo5 bed7	55
-過年欸	guo5 ngian2 e1	55
-過快大	guo5 kuai5 ta5	55
-過暖	guo5 non1	55
-過穩	guo5 vun3	55
-遮欸去	za1 e3 hi5	55
-還有人	han2 iu1 ngin2	55
-還細好	han2 se2 hau3	55
-邌邌	lai2 lai2	55
-邌邌欸	lai2 lai2 e1	55
-那上	na2 hong5	55
-那山	ge5 san1	55
-那毛	na2 mau1	55
-那毛咹	na2 mau1 an3	55
-邦邦	bang5 bang5	55
-都不	du1 bud7	55
-都參	du1 cam1	55
-都好惱	du1 hau3 nau1	55
-酒席	ziu3 ciag8	55
-酒罌	ziu3 ang1	55
-醫院看	i1 ian5 kon5	55
-釀豆	ngiong5 teu5	55
-重要個	cung5 iau5 ge5	55
-重重	cung2 cung2	55
-釘徛	dang1 ki1	55
-釘釘	dang1 dang1	55
-釣鞭	diau5 bin1	55
-鉗工	kiam2 gung1	55
-錢平	cien2 piang2	55
-錢貴	cien2 gui5	55
-長潭	cong2 tam2	55
-門口塘	mun2 heu3 tong2	55
-門愛帶	mun2 oi5 dai5	55
-門旅	mun2 li3	55
-門角	mun2 gog7	55
-閃啊	sab7 a1	55
-閃啊奈	sab7 a1 nai5	55
-閃閃	sab7 sab7	55
-開等會	koi1 den1 fi5	55
-開過來	koi1 guo5 loi2	55
-閒來𠊎	han2 loi2 nga1	55
-間雜	gian1 cab8	55
-阿伢	o1 nga2	55
-阿公往	a1 gung1 vong1	55
-阿婆病	a1 po2 piang5	55
-院矯	ian5 giau3	55
-陣暴	ciin5 pau5	55
-陰那	im1 ge5	55
-陰那山	im1 ge5 san1	55
-隻人去	zag7 ngin2 hi5	55
-隻侄	zag7 ciid8	55
-隻大	zag7 ta5	55
-隻婦	zag7 fu5	55
-隻孻	zag7 lai5	55
-隻拖	zag7 to1	55
-隻細人	zag7 se5 ngin2	55
-隻蟾	zag7 sam2	55
-隻貓	zag7 miau1	55
-隻賊古	zag7 ced8 gu3	55
-雀三	ziog7 sam1	55
-雙巴	sung1 ba1	55
-雙鞋	sung1 hai2	55
-雞屎	ge1 sii5	55
-雞欸食	ge1 e1 sed8	55
-難聽	nan2 tang1	55
-難聽個	nan2 tang1 ge5	55
-零兩	lang2 liong3	55
-電燈	tien5 den1	55
-靈光	lin2 guong1	55
-靈光寺	lin2 guong1 cii5	55
-靠打	kau5 da3	55
-靡靡	mi2 mi2	55
-面臭	mien5 cu5	55
-鞋忒	hai2 tied7	55
-鞭欸	bin1 e3	55
-韌韌	ngiun5 ngiun5	55
-頂上	dang3 hong5	55
-頂頂	dang3 dang3	55
-順順	sun5 sun5	55
-頭哽	teu2 gang2	55
-頭廓	teu2 guog8	55
-頭松	teu1 ciung2	55
-頭睡目	teu2 soi5 mug7	55
-頭背	teu2 boi5	55
-風吹	fung1 coi1	55
-食個就	siid8 ge5 ciu5	55
-食啊忒	sed8 a1 tied7	55
-食啊撇	sed8 a1 ped7	55
-食多滴	sed8 do1 did7	55
-食害	sed8 hoi5	55
-食忒多	sed8 tied7 do1	55
-食東西	sed8 dung1 si1	55
-食脈個	sed8 mag7 ge5	55
-食落	sed8 dab8	55
-食落去	sed8 dab8 hi5	55
-食雪	sed8 sied7	55
-食飯欸	siid8 fan5 e1	55
-食麥	sed8 mag8	55
-飢死	gi1 si3	55
-馬蹄	ma1 tai2	55
-驚怕係	giam1 pa5 he5	55
-骨跌	gud7 died7	55
-體唔好	ti3 m2 hau3	55
-體質	ti3 ziid7	55
-體還	ti3 han2	55
-高踭	gau1 zang1	55
-鬼叫	gui3 giau5	55
-鬼畫	gui3 fa5	55
-鬼神	gui3 siin2	55
-魚丸	ng2 ian2	55
-魚丸湯	ng2 ian2 tong1	55
-魚骨	ng2 gud7	55
-鷯哥	liau5 go1	55
-黑烏	hed7 vu1	55
-點鐘就	diam3 zung1 ciu5	55
-鼓鼓	gu3 gu3	55
-齊家都	ce2 ga1 du1	55
-齊膝	ce2 cid7	55
-𠊎一下	nga1 id7 ha5	55
-𠊎一連	nga1 id7 lien2	55
-𠊎中意	nga1 zung5 i5	55
-𠊎今下	nga1 gim1 ha1	55
-𠊎今晡	nga1 gim1 bu1	55
-𠊎個妹	ngai2 ge5 moi5	55
-𠊎個孻	ngai2 ge5 lai5	55
-𠊎做脈	nga1 zo5 mag7	55
-𠊎兩姊	nga1 liong3 zi3	55
-𠊎唔曉	nga1 m2 hiau3	55
-𠊎嗨屋	nga1 hoi1 vug7	55
-𠊎好中	nga1 hau3 zung5	55
-𠊎好麼	nga1 hau3 mo2	55
-𠊎有滴	nga1 iu1 did7	55
-𠊎用一	nga1 iung5 id7	55
-𠊎秋晡	nga1 ciu1 bu1	55
-𠊎老人	nga1 lau3 ngin2	55
-𠊎請㚢	nga1 ciang3 ng2	55
-𠊎買欸	nga1 mai1 e1	55
-𠊎貼常	nga1 diab7 song2	55
-𠊎跟	nga1 gen1	55
-𠊎阿婆	nga1 a1 po2	55
-𠊎頭先	nga1 teu2 sien1	55
-𥻘垛	kud8 dog8	55
-㚢曉得	ng2 hiau3 ded7	50
-一斷	id7 ton1	50
-一眼	id7 ken3	50
-上山倒	hong5 san1 dau3	50
-上有好	hong5 iu1 hau3	50
-下好多	ha1 hau3 do1	50
-中意唱	zung5 i5 cong5	50
-人一下	ngin2 id7 ha5	50
-人偷走	ngin2 teu1 zeu3	50
-人客來	ngin2 hag7 loi2	50
-人家都	ngin2 ga1 du1	50
-人家食	ngin2 ga1 sed8	50
-今下好	gim1 ha5 hau3	50
-今下無	gim1 ha5 mo2	50
-今還無	gim1 han2 mo2	50
-件事做	kian5 se5 zo5	50
-件外	kian5 ngoi5	50
-佢分人	gi2 bun1 ngin2	50
-佢常時	gi2 cong2 sii2	50
-佢成	gi2 sang2	50
-佢打籃	gi2 da3 lam2	50
-佢生得	gi2 sang1 ded7	50
-佢講去	gi2 gong3 hi5	50
-來上班	loi2 song1 ban1	50
-個事愛	ge5 se5 oi5	50
-倒人家	dau3 ngin2 ga1	50
-做按	zo5 gau5	50
-傅最	fu5 zui5	50
-公往擺	gung1 vong1 bai3	50
-分人一	bun1 ngin2 id7	50
-分人棍	bun1 ngin2 gun3	50
-分佢去	bun1 gi2 hi5	50
-分搶	bun1 ciong3	50
-分賊古	bun1 ced8 gu3	50
-分阿爸	bun1 a1 ba1	50
-分𠊎用	bun1 nga1 iung5	50
-到冬	dau3 dung1	50
-到屋家	dau3 vug7 ka1	50
-勢欺	ned7 ki1	50
-十過斤	siib8 guo5 gin1	50
-去咚	hi5 dung5	50
-去嗊	hi5 gung5	50
-受倒	su5 dau3	50
-同佢阿	tung2 gi2 a1	50
-味窖	mi5 gau5	50
-呼呼	fu1 fu1	50
-咑咑	da2 da2	50
-咹久無	an3 giu3 mo2	50
-咹夜還	an3 ia5 han2	50
-咹大	an3 ta5	50
-品分	pin3 bun1	50
-哺夜	bu5 ia5	50
-唔好亂	m2 hau3 lon5	50
-唔好拿	m2 hau3 na1	50
-唔快滴	m2 kuai5 did7	50
-唔知食	m2 di1 sed8	50
-唔聽話	m2 tang1 va5	50
-啊大	a1 ta5	50
-啊欸有	a5 e2 iu1	50
-啊派出	a1 pai5 cud7	50
-啤酒	be1 ziu3	50
-嗨大	hoi1 ta5	50
-嗨山上	hoi1 san1 hong5	50
-嗨梅城	hoi1 moi2 sang2	50
-圓粄	ian2 ban3	50
-地泥上	ti5 nai2 hong5	50
-城肚	sang2 du3	50
-城路	sang2 lu5	50
-大碗	ta5 von3	50
-大豐	ta5 fung1	50
-大都	ta5 du1	50
-女嗨	ng3 hoi1	50
-好厲	hau3 li5	50
-好多年	hau3 do1 ngian1	50
-好好商	hau3 hau3 song1	50
-好幾日	hau3 gi3 ngid7	50
-好快就	hau3 kuai5 ciu5	50
-妹欸還	moi5 e3 han2	50
-孝杖	hau5 cong3	50
-家做事	ga1 zo5 se5	50
-家嗨梅	ka1 hoi1 moi2	50
-容易得	iung2 i5 ded7	50
-就斷	ciu5 ton1	50
-尼轉來	ni2 cion5 loi2	50
-屋家做	vug7 ka1 zo5	50
-屋家坐	vug7 ka1 co1	50
-屋家有	vug7 ka1 iu1	50
-屋家過	vug7 ka1 guo5	50
-屎愛	sii3 oi5	50
-山旅	san1 li3	50
-帶大	dai5 ta5	50
-幼兒	iu5 i2	50
-廣府人	guong3 fu3 ngin2	50
-得十分	ded7 siib8 bun1	50
-得異好	ded7 i5 hau3	50
-情都係	cin2 du1 he5	50
-愛注	oi5 zu5	50
-愛特	oi5 tid8	50
-慢講	man5 gong3	50
-手交錢	su3 gau1 cien2	50
-打竈	da3 zau5	50
-拿出來	na1 cud7 loi2	50
-揚就	iong2 ciu5	50
-摟摟	leu3 leu3	50
-文章	vun2 zong1	50
-新個來	sin1 ge5 loi2	50
-日夜晡	ngid7 ia5 bu1	50
-日無食	ngid7 mo2 siid8	50
-日買轉	ngid7 mai1 cion5	50
-是生	sii5 sang1	50
-晡夜嗨	bu1 ia5 hoi1	50
-晡夜落	bu1 ia5 dab8	50
-晡日一	bu1 ngid7 id7	50
-晡日買	bu1 ngid7 mai1	50
-最合	zui5 hab8	50
-有一隻	iu1 id7 zag7	50
-有炎	iu1 iam2	50
-朝日	zau1 ngid7	50
-格肚	gag7 du3	50
-條溝	tiau2 geu1	50
-條竹	tiau2 zug7	50
-條竹篙	tiau2 zug7 gau1	50
-條蛇哥	tiau2 sa2 go1	50
-棚上去	pang2 hong5 hi5	50
-欸一隻	e1 id7 zag7	50
-欸咹多	e1 an3 do1	50
-欸唔少	e1 m2 sau3	50
-欸有隻	e1 iu1 zag7	50
-正斷	zang1 don3	50
-水洗身	sui3 se3 siin1	50
-泡啊	pau1 a1	50
-洋轉來	iong2 cion5 loi2	50
-活滴	fad8 did7	50
-深圳打	ciim1 zun5 da3	50
-滴消	did7 sang3	50
-燒水洗	sau1 sui3 se3	50
-物園	vud7 ian2	50
-狗尾	geu3 mi1	50
-生看啊	sen1 kon5 a5	50
-病撇咹	piang5 ped7 an3	50
-真係唔	ziin1 he5 m2	50
-真係好	ziin1 he5 hau3	50
-祈唔好	ki2 m2 hau3	50
-篇文	pien1 vun2	50
-線戲	sien5 hi5	50
-練功	lien5 gung1	50
-繳學	giau3 hog8	50
-缺一	kiad7 id7	50
-肚欸出	du3 e1 cud7	50
-股賺	gu3 con5	50
-脅倒	hiab7 dau3	50
-脈個鬼	mag7 ge5 gui3	50
-臂上	bi3 hong5	50
-艾煮	ne5 zu3	50
-菜放	coi5 biong5	50
-落來個	dab8 loi2 ge5	50
-落蚊	dab8 mun1	50
-行咹前	hang2 an3 cien2	50
-行路愛	hang2 lu5 oi5	50
-衫個下	sam1 ge5 ha5	50
-識聽	siid7 tang1	50
-讀書好	tug8 su1 hau3	50
-豆苗	teu5 miau2	50
-買轉來	mai1 cion5 loi2	50
-買轉兩	mai1 cion5 liong3	50
-買過一	mai1 guo5 id7	50
-轉來個	cion5 loi2 ge5	50
-轉屋家	cion5 vug7 ka1	50
-過好食	guo5 hau5 siid8	50
-過得好	guo5 ded7 hau3	50
-過欸新	guo5 e1 sin1	50
-遠個	hong2 ge5	50
-還無轉	han2 mo2 cion5	50
-郎嗨	long2 hoi1	50
-都唔想	du1 m2 siong3	50
-都唔聽	du1 m2 tang1	50
-鄉下耕	hiong1 ha1 gang1	50
-金椒	gim1 ziau1	50
-鈴響	lang2 hiong3	50
-錢人家	cien2 ngin2 ga1	50
-阿婆做	a1 po2 zo5	50
-阿爸嗨	a1 ba1 hoi1	50
-隻人嗨	zag7 ngin2 hoi1	50
-隻人好	zag7 ngin2 hau3	50
-隻劫	zag7 giab7	50
-隻戒	zag7 giai5	50
-零零	lang2 lang2	50
-順哥	sun5 go1	50
-頭跌爛	teu2 died7 lan5	50
-頸莖上	giang3 gin1 hong5	50
-食好多	sed8 hau3 do1	50
-高中畢	gau1 dung1 bid7	50
-𠊎一隻	nga1 id7 zag7	50
-𠊎個條	ngai2 ge5 tiau2	50
-𠊎個老	ngai2 ge5 lau3	50
-𠊎唔留	nga1 m2 liu2	50
-𠊎就唔	nga1 ciu5 m2	50
-𠊎帶㚢	nga1 dai5 ng2	50
-𠊎買轉	nga1 mai1 cion5	50
-㚢同𠊎	ng2 tung2 nga1	44
-㚢幫𠊎	ng2 bong1 nga1	44
-㚢樣	ng2 ngiong5	44
-㚢莫嗨	ng2 mog8 hoi1	44
 一人做事一人當	id7 ngin2 zo5 sii5 id7 ngin2 dong1	44
-一到冬	id7 dau3 dung1	44
-一場暴	id7 cong2 bau5	44
 一朝天子一朝臣	id7 cau2 tien1 zii3 id7 cau2 siin2	44
 一朝有霜晴唔久，三朝有霜久久晴	id7 zau1 iu1 song1 ciang2 m2 giu3 sam1 zau1 iu1 song1 giu3 giu3 ciang2	44
 一條竹篙打倒一船人	id7 tiau2 zug7 gau1 da3 dau3 id7 son2 ngin2	44
 一樣飯供百樣人	id7 iong5 fan5 giung1 bag7 iong5 ngin2	44
 一陣秋風一陣涼	id7 ciin5 ciu1 fung1 id7 ciin5 liong2	44
-一隻人	id7 zag7 ngin2	44
 七十唔留宿，八十唔留餐	cid7 siib8 m2 liu2 siug7 bad7 siib8 m2 liu2 con1	44
 七坐八爬九生牙	cid7 co1 bad7 pa2 giu3 sang1 nga2	44
-七點	cid7 diam3	44
 丈人佬個菜地——岳園	cong1 ngin2 lau3 ge5 coi5 ti5 ngog8 ian2	44
 三個婦人家，當得一輛車	sam1 ge5 fu5 ngin2 ga1 dong5 ded7 id7 liong2 ca1	44
 三分人才，七分打扮	sam1 fun1 ngin2 coi2 cid7 fun1 da3 ban5	44
@@ -19880,12 +13926,9 @@ columns:
 上家人教心臼，下家人聽乖女	song5 ga1 ngin2 gau1 sim1 kiu1 ha1 ga1 ngin2 tang1 guai1 ng3	44
 上屋搬下屋，唔見一籮谷	song5 vug7 ban1 ha1 vug7 m2 gian5 id7 lo2 gug7	44
 上梁唔正下梁歪	song5 liong2 m2 zang5 ha1 liong2 vai1	44
-下晝開	ha1 zu5 koi1	44
-下有人	ha1 iu1 ngin2	44
 二月響雷，四十五日暗天門	ngi5 ngiad8 hiong3 lui2 si5 siib8 ng3 ngid7 am5 tien1 mun2	44
 五腳凳——鬥多	ng3 giog7 den5 deu5 do1	44
 井底撐船——難開篙	ziang3 dai3 cang5 son2 nan2 koi1 gau1	44
-交貨	gau1 fo5	44
 人係生成，鬼係話成	ngin2 he5 sang1 sang2 gui3 he5 va5 sang2	44
 人唔教唔正，錯唔知唔改	ngin2 m2 gau1 m2 zang5 co5 m2 di1 m2 goi3	44
 人嗨伏肚欸壞，魚嗨伏肚欸大	ngin2 hoi1 fug8 du3 e2 fai5 ng2 hoi1 fug8 du3 e2 tai5	44
@@ -19900,24 +13943,17 @@ columns:
 人愛長交，數愛短結	ngin2 oi5 cong2 gau1 sii5 oi5 don3 giad7	44
 人愛靈通，火愛窿空	ngin2 oi5 lin2 tung1 fo3 oi5 lung2 kung1	44
 人愛面皮，樹怕剝皮	ngin2 oi5 mien5 pi2 su5 pa5 bog7 pi2	44
-人撮走	ngin2 cod7 zeu3	44
 人敬有錢人，狗敬屙屎人	ngin2 gin5 iu1 cien2 ngin2 geu3 gin5 o1 sii3 ngin2	44
 人有相像，物有相同	ngin2 iu1 siong1 ciong5 vud8 iu1 siong1 tung2	44
 人比人，氣死人	ngin2 bi3 ngin2 hi5 si3 ngin2	44
 人話蛇，絮唆蛇	ngin2 va5 sa2 si5 so5 sa2	44
-件衫個	kian5 sam1 ge5	44
-佢好怕	gi2 hau3 pa5	44
-來正好	loi2 zang1 hau3	44
-個孻欸	ge5 lai5 e3	44
 偷雞唔倒蝕把米	teu1 ge1 m2 dau3 sad8 ba3 mi3	44
 兩分七錢三堆放——九文九文又九文	liong3 fun1 cid7 cien2 sam1 doi1 biong5 giu3 vun2 giu3 vun2 iu5 giu3 vun2	44
 兩春夾一冬，十個牛欄九個空	liong3 cun1 giab8 id7 dung1 siib8 ge5 ngiu2 lan2 kiu3 ge5 kung1	44
 兩節伯公——脫神	liong3 zied7 bag7 gung1 tod7 siin2	44
-兩隻人	liong1 zag7 ngin2	44
 兩隻山字——請出	liong3 zag7 san1 sii5 ciang3 cud7	44
 公不離婆，秤不離砣	gung1 bud7 li2 po2 ciin5 bud7 li2 to2	44
 公婆終歸係公婆，床頭打交床尾和	gung1 po2 zung1 gui1 he5 gung1 po2 cong2 teu2 da3 gau1 cong2 mi1 fo2	44
-六尺	liug7 cag7	44
 六月起北風，水浸龍王宮	liug7 ngiad8 hi3 bed7 fung1 sui3 zim5 liung2 vong2 giung1	44
 冇谷沉水——假精	pang5 gug7 ciim2 sui3 ga3 zin1	44
 冇谷落秧——無好種	pang5 gug7 log8 iong1 mo2 hau3 zung3	44
@@ -19929,8 +13965,6 @@ columns:
 冷鑊炒飯——無氣	lang1 vog8 cau3 fan5 mo2 hi5	44
 出門看天色，入門看面色	cud7 mun2 kon5 tien1 sed7 ngib8 mun2 kon5 mien5 sed7	44
 刀切蕹菜——兩頭空	dau1 cied7 vung5 coi5 liong3 teu2 kung1	44
-分佢食	bun1 gi2 sed8	44
-到滿	dau3 man1	44
 前世無修，孻欸準心臼	cien2 se5 mo2 siu1 lai5 e3 zun3 sim1 kiu1	44
 十月小陽春，無雨暖溫溫	siib8 ngiad8 siau3 iong2 cun1 mo2 i3 non1 vun1 vun1	44
 十月芥菜——無心	siib8 ngiad8 giai5 coi5 mo2 sim1	44
@@ -19941,25 +13975,19 @@ columns:
 南晻三日，北晻對時	nam2 iam1 sam1 ngid7 bed7 iam1 dui5 sii2	44
 南蛇穿竹籬，唔死捋身皮	nam2 sa2 con1 zug7 li2 m2 si3 lud7 siin1 pi2	44
 卵孵雞唔出——壞蛋	lon3 pu5 ge1 m2 cud7 fai5 tan5	44
-去圩上	hi5 hi1 hong5	44
-又瘦	iu5 seu5	44
-同𠊎拿	tung2 nga1 na1	44
 命欸歪歪，留來人間食苦齋	miang5 e3 vai1 vai1 liu2 loi2 ngin2 gian1 siid8 fu3 zai1	44
 命長正食得飯多	miang5 cong2 zang5 siid8 ded7 fan5 do1	44
 和尚無眠，孝子無睡	vo2 song5 mo2 min2 hau5 zii3 mo2 soi5	44
-咹多壞	an3 do1 fai5	44
 唔係惡蛇唔攔路	m2 he5 og7 sa2 m2 lan2 lu5	44
 唔做和尚——無經念	m2 zo5 vo2 song5 mo2 gin1 ngiam5	44
 唔怕路唔平，就怕理唔正	m2 pa5 lu5 m2 piang2 ciu5 pa5 li1 m2 zang5	44
 唔曾上當，唔得老當	m2 tien2 song1 dong5 m2 ded7 lau3 dong5	44
 唔看僧面看佛面，唔看魚情看水情	m2 kon5 sen1 mien5 kon5 fud8 mien5 m2 kon5 m2 cin2 kon5 sui3 cin2	44
 唔講唔笑，難得過坳	m2 gong3 m2 siau5 nan2 ded7 guo5 au5	44
-啊牀上	a1 cong2 hong5	44
 啞吱讀書——無語	a3 zii1 tug8 su1 mo2 va5	44
 啱啱家娘，頑皮心臼	ngam2 ngam5 ga1 ngiong2 ngan2 pi2 sim1 kiu1	44
 喇叭斷管——壞笛	la2 ba1 ton1 guon3 fai5 tag8	44
 喙欸無食打空噍	zoi5 e2 mo2 siid8 da3 kung1 ciau5	44
-嗨唐	hoi1 tong2	44
 四丈八個龍船——轉唔過彎來	si5 cong5 bad7 ge5 liung2 son2 zon3 m2 guo5 van1 lai2	44
 四月寒，八月旱	si5 ngiad8 hon2 bad7 ngiad8 hon1	44
 園籬背個竹筍——外生	ian2 li2 boi5 ge5 zug7 sun3 ngoi5 sen1	44
@@ -19970,24 +13998,17 @@ columns:
 報紙拿來做衫着——周身係字	bau5 zii3 na1 loi2 zo5 sam1 zog7 zu1 siin1 he5 sii5	44
 壽仙公吊頸——嫌命長	su5 sien1 gung1 diau5 giang3 hiam2 miang5 cong2	44
 多指猜拳——出六	do1 zii3 cai1 kian2 cud7 liug7	44
-多蒜	do1 son5	44
 多衣多寒，少衣自暖	do1 i1 do1 hon2 sau3 i1 cii5 non1	44
 大字無橫——人字好	tai5 sii5 mo2 vang2 ngin2 sii5 hau3	44
-大學畢	ta5 hog8 bid7	44
-大細	ta5 se2	44
 大闌三日，小闌七日	tai5 lan2 sam1 ngid7 siau3 lan2 cid7 ngid7	44
 大雪小雪，煮飯唔嚓	tai5 sied7 siau3 sied7 zu3 fan5 m2 cad7	44
 天井肚欸種菜——無園	tien1 ziang3 du3 e2 zung5 cai5 mo2 van2	44
 奈有貓公唔食腥	nai5 iu1 miau5 gung1 m2 siid8 siang1	44
-女朋	ng3 pen2	44
 好人爲大家，好貓管千家	hau3 ngin2 vi2 tai5 ga1 hau3 miau5 guon3 cien1 ga1	44
 好愁唔愁，愁六月天光無日頭	hau3 seu2 m2 seu2 seu2 liug7 ngiad8 tien1 guong1 mo2 ngid7 teu2	44
-好拿來	hau3 na1 loi2	44
-好聰	hau3 cung1	44
 姜嫲還係老個辣	giong1 ma2 han2 he5 lau3 ge5 lad8	44
 娶妻莫貪靚，嫁女莫貪財	ci3 ci1 mog8 tam1 liang5 ga5 ng3 mog8 tam1 coi2	44
 婚後媒人秋後扇	fun1 heu5 moi2 ngin2 ciu1 heu5 san5	44
-學題	hog8 ti2	44
 宰相肚欸好撐船	zai3 siong5 du3 e2 hau3 cang5 son2	44
 家娘無好樣，帶等心臼狎和尚	ga1 ngiong2 mo2 hau3 iong5 dai5 den3 sim1 kiu1 gab7 vo2 song5	44
 家有千金，唔當一藝隨身	ga1 iu1 cien1 gim1 m2 dong5 id7 ngi5 sui2 siin1	44
@@ -19997,7 +14018,6 @@ columns:
 尖㞘甕——唔穩當	ziam1 dug7 vung5 m2 vun3 dong5	44
 尖喙老鼠——精偷食	ziam1 zoi5 lau5 cu3 zin1 teu1 siid8	44
 尿泡打鼓——空對空	ngiau5 pau5 da3 gu3 kung1 dui5 kung1	44
-屎唔好	sii3 m2 hau3	44
 屎烏蠅，金釘釘	sii3 vu1 in2 gim1 dang5 dang5	44
 屎窖肚欸個石頭——又臭又硬	sii3 gau5 du3 e2 ge5 sag8 teu2 iu5 cu5 iu5 ngang5	44
 屎窖門——懶搭	sii3 gau5 mun2 lan1 dab7	44
@@ -20009,32 +14029,20 @@ columns:
 年初一唔燒火——掂板	ngian2 cii1 id7 m2 sau1 fo3 diam1 ban3	44
 年到初七八，家家撈粥缽	ngian2 dau5 cii1 cid7 bad7 ga1 ga1 lod7 zug7 bad7	44
 年怕中秋月怕半	ngian2 pa5 zung1 ciu1 ngiad8 pa5 ban5	44
-年無見	ngian1 mo2 gian5	44
-幾久就	gi3 giu3 ciu5	44
 床底下破樵——撞板	cong2 dai3 ha1 po5 ciau2 cong5 ban3	44
-廣州讀	guong3 zu1 tug8	44
-弟分	ti5 bun1	44
-張凳	zong1 den5	44
 後生唔做家，老欸正知差	heu5 sang1 m2 zo5 ga1 lau3 e2 zang5 di1 ca1	44
 心痛心知，肚痛肚知	sim1 tung5 sim1 di1 du3 tung5 du3 di1	44
 心痛還愛心藥醫	sim1 tung5 han2 oi5 sim1 iog8 i1	44
-快大	kuai5 ta5	44
 快樂唔知日欸過	kuai5 log8 m2 di1 ngid7 e3 guo5	44
-懂懂	dung3 dung3	44
 懵懵懂懂，驚蟄浸種	mung3 mung3 dung3 dung3 giang1 siid8 zim5 zung3	44
 戴等笠嫲斟喙——差得遠	dai5 den3 leb7 ma2 ziim1 zoi5 ca1 ded7 ian3	44
 才人無貌，爛扇多風	coi2 ngin2 mo2 mau5 lan5 san5 do1 fung1	44
 打等燈籠也難尋	da3 den3 den1 lung2 ia1 nan2 cim2	44
 打開庵門——看真神	da3 koi1 am1 mun2 kon5 ziin1 siin2	44
-拿來供	na1 loi2 giung1	44
-拿來裝	na1 loi2 zong1	44
 掌牛有鶆，掌馬有騎	zong3 ngiu2 iu1 liau5 zong3 ma1 iu1 ki2	44
-撇咹久	ped7 an3 giu3	44
 撳得頭來尾又翹	kim5 ded7 teu2 loi2 mi1 iu5 hiau5	44
 擂椎撐碓——無權	lui2 cui2 cang5 doi5 mo2 ca1	44
 擔凳上棚——無梯	dam1 den5 song1 pang2 mo2 toi1	44
-擺無時	bai3 mo2 sii2	44
-敢亂	gam3 lon5	44
 敢食三斤姜，敢頂三下槍	gam3 siid8 sam1 gin1 giong1 gam3 din3 sam1 ha5 ciong1	44
 斧頭打鑿鑿打木	bu3 teu2 da3 cog8 cog8 da3 mug7	44
 新打屎窖三日新	sin1 da3 sii3 gau5 sam1 ngid7 sin1	44
@@ -20050,10 +14058,7 @@ columns:
 春寒雨起，春暖春晴	cun1 hon2 i3 hi3 cun1 non1 cun1 ciang2	44
 春霧晴，夏霧雨	cun1 vu5 ciang2 ha5 vu5 i3	44
 晴天蜣公出土雨，雨天蜣公出土晴	ciang2 tien1 hian3 gung1 cud7 tu3 i3 i3 tien1 hian3 gung1 cud7 tu3 ciang2	44
-會傳	fi5 con2	44
 會算唔會籌，打米捘番薯	voi5 son5 m2 voi5 cu2 da3 mi3 gau5 fan1 su2	44
-會食害	fi5 sed8 hoi5	44
-有兩隻	iu1 liong1 zag7	44
 有幾多上岡，有幾多下岃	iu1 gi3 do1 song1 gong1 iu1 gi3 do1 ha1 in5	44
 有錢親哥哥，無錢死撾摸	iu1 cien2 cin1 go1 go1 mo2 cien2 si3 guo1 mo1	44
 有錢難買早知事	iu1 cien2 nan2 mai1 zau3 di1 sii5	44
@@ -20061,25 +14066,16 @@ columns:
 有雨山戴帽，無雨雲攔腰	iu1 i3 san1 dai5 mau5 mo2 i3 iun2 lan2 iau1	44
 朝出紅霞暗落雨，暗出紅霞曬腦屎	zau1 cud7 fung2 ha2 am5 log8 i3 am5 cud7 fung2 ha2 sai5 nau3 sii3	44
 朝霞暗雨，暗霞無雨	zau1 ha2 am5 i3 am5 ha2 mo2 i3	44
-期六	ki2 liug7	44
 木匠挨枷——自造	mug7 siong5 kai1 ga1 cii5 cau5	44
-東山	dung1 san1	44
 東弓晴，西弓雨	dung1 giung1 ciang2 si1 giung1 i3	44
 東風一包蟲，西風一包藥	dung1 fung1 id7 bau1 cung2 si1 fung1 id7 bau1 iog8	44
-查啊	ca2 a5	44
-梅江兩	moi2 gong1 liong1	44
 棚上攤席——高眠	pang2 hong5 tan1 ciag8 gau1 min2	44
 棟梁唔正下三差	dung5 liong2 m2 zang5 ha5 sam1 ca1	44
-欄肚	lan2 du3	44
-欸借分	e3 zia5 bun1	44
-欸正好	e1 zang1 hau3	44
-欸看等	e1 kon5 den1	44
 正月凍死牛，二月凍死馬	zang1 ngiad8 dung5 si3 ngiu2 ngi5 ngiad8 dung5 si3 ma1	44
 正月十五貼門神——遲撇半隻月	zang1 ngiad8 siib8 ng3 diab7 mun2 siin2 cii2 ped7 ban5 zag7 ngiad8	44
 正月松，二月杉	zang1 ngiad8 ciung2 ngi5 ngiad8 cam5	44
 正月雷公叫，穀種落三到	zang1 ngiad8 lui2 gung1 giau5 gug7 zung3 log8 sam1 dau5	44
 正月響雷，麥打檑棰	zang1 ngiad8 hiong3 lui2 mag8 da3 lui2 cui2	44
-正過好	zang1 guo5 hau5	44
 比起劉玄德，夜夜睡唔得	bi3 hi3 liu2 hian2 ded7 ia5 ia5 soi5 m2 ded7	44
 毛欸繷繷騰大衆	mau1 e3 nung5 nung5 ten2 tai5 zung5	44
 水打伯公——流神	sui3 da3 bag7 gung1 liu2 siin2	44
@@ -20092,12 +14088,10 @@ columns:
 沙壩擺攤——礙航	sa1 ba5 bai3 tan1 ngoi5 hong2	44
 油罌無耳——安絡	iu2 ang1 mo2 ngi3 on1 log8	44
 泮坑公王保外鄉	ban5 hang1 gung1 vong2 bau3 ngoi5 siong1	44
-涵肚	ham2 du3	44
 清明前，打扮田	ciang1 miang2 cien2 da3 ban5 tien2	44
 清明晴，魚欸上高坪	ciang1 miang2 ciang2 ng2 e3 song1 gau1 piang2	44
 清水潭欸個石頭——一眼看穿	cin1 sui3 tam2 e2 ge5 sag8 teu2 id7 ngian3 kon5 con1	44
 滿姑出門天作濃	man1 gu1 cud7 mun2 tien1 zog7 nung5	44
-潭旅遊	tam2 li3 iu2	44
 潮州伯公——學佬神	cau2 zu1 bag7 gung1 hog8 lau3 siin2	44
 潮州會館——無客去	cau2 zu1 fi5 guon3 mo2 hag7 hi5	44
 火煙無腳——氣衝天	fo3 ian1 mo2 giog7 hi5 cung1 tien1	44
@@ -20106,13 +14100,8 @@ columns:
 火磚燒瓦——共窯貨	fo3 zon1 sau1 nga3 kiung5 iau1 fo5	44
 炙欸裝酒，唔在壺	zag7 e3 zong1 ziu3 m2 cai5 fu2	44
 烏龜撞石頭——硬對硬	vu1 gui1 cong5 sag8 teu2 ngang5 dui5 ngang5	44
-無來上	mo2 loi2 song1	44
-無得罪	mo2 ded7 cui5	44
-無按	mo2 gau5	44
 無痞撿倒氣來抽	mo2 hab7 giam3 dau3 hi5 loi2 cu1	44
 無雞欸酬伯公——卵來	mo2 ge1 e3 sai1 bag7 gung1 lon5 loi2	44
-無食肉	mo2 sed8 ngiug7	44
-煠番	sab8 fan1	44
 燈草打籽——心花開	den1 cau3 da3 zii3 sim1 fa1 koi1	44
 燈草打結——心連心	den1 cau3 da3 giad7 sim1 lien2 sim1	44
 燕欸高飛晴天告，低飛雨天報	ian5 e3 gau1 fi1 ciang2 tien1 gau5 dai1 fi1 i3 tien1 bau5	44
@@ -20121,7 +14110,6 @@ columns:
 爛畚箕打湖鰍——走個走來溜個溜	lan5 bun5 gi1 da3 fu2 ciu1 zeu3 ge5 zeu3 loi2 liu1 ge5 liu1	44
 爛雞籠塞狗徠——無滴用	lan5 ge1 lung1 sed7 geu3 loi5 mo2 did7 iung5	44
 爲老不尊，教壞子孫	vi2 lau3 bud7 zun1 gau1 fai5 zii3 sun1	44
-爸話	ba1 fa5	44
 牛角唔尖唔過嶺	ngiu2 gog7 m2 ziam1 m2 guo5 liang1	44
 狐狸唔知尾下臊	fu2 li2 m2 di1 mi1 ha1 sau1	44
 狐狸愛走狗挷尾	fu2 li2 oi5 zeu3 geu3 bang1 mi1	44
@@ -20152,7 +14140,6 @@ columns:
 石頭拋網——喑線	sag8 teu2 zui1 miong3 ngam1 sien5	44
 禾怕寒露風，人怕老來窮	vo2 pa5 hon2 lu5 fung1 ngin2 pa5 lau3 loi2 kiung2	44
 禾鑽七，麥鑽一	vo2 zon5 cid7 mag8 zon5 id7	44
-秋哺	ciu1 bu5	44
 秋日北風陰，秋夜北風晴	ciu1 ngid7 bed7 fung1 im1 ciu1 ia5 bed7 fung1 ciang2	44
 穿底米升——量唔得	con1 dai3 mi3 siin1 liong2 m2 ded7	44
 立冬晴，一冬晴	lib8 dung1 ciang2 id7 dung1 ciang2	44
@@ -20163,12 +14150,9 @@ columns:
 竹篙曬衫——袖來	zug7 gau1 sai5 sam1 ciu5 loi2	44
 竹籃打水——一場空	zug7 lam2 da3 sui3 id7 cong2 kung1	44
 笠嫲穿頂——出頭	leb7 ma2 con1 dang5 cud7 teu2	44
-等好多	den1 hau3 do1	44
 筷隻打銅鑼——有都折爲無	kuai5 zag7 da3 tung2 lo2 iu1 du1 zad7 vi2 mo2	44
-算術	son5 sud8	44
 粘人眠唔敢挷被	ngiam2 ngin2 min2 m2 gam3 bang1 pi1	44
 紙鷂欸斷線——盡風流	zii3 iau5 e3 ton1 sien5 cin5 fung1 liu2	44
-經理	gang1 li1	44
 老洋油桶——點火就着	lau3 iong2 iu2 tung3 diam3 fo3 ciu5 cog8	44
 老虎也會督目睡	lau3 fu3 ia1 voi5 dug7 mug7 soi5	44
 老虎專食孤寒肉	lau3 fu3 zon1 sed8 gu1 hon2 ngiug7	44
@@ -20183,8 +14167,6 @@ columns:
 芝麻打花節節高	zii1 ma2 da3 fa1 zied7 zied7 gau1	44
 茶罌裝酒——唔在壺	ca2 ang1 zong1 ziu3 m2 cai5 fu2	44
 荒田無人耕——耕欸有人爭	fong1 tien2 mo2 ngin2 gang1 gang1 e2 iu1 ngin2 zang1	44
-莫咹多	mog8 an3 do1	44
-莫緊嗨	mog8 gin3 hoi1	44
 落秧落倒麥——雜種	log8 iong1 log8 dau3 mag8 cab8 zung3	44
 落雨天挼稈，緊揢緊重	log8 i3 tien1 kai1 gon3 gin3 kai1 gin3 cung1	44
 葉伯姆個雞欸——會去會轉	iab8 bag7 me1 ge5 ge1 e3 voi5 hi5 voi5 zon3	44
@@ -20198,8 +14180,6 @@ columns:
 蝦公翻王，雨水洋洋	ha2 gung1 fan1 vong2 i3 sui3 iong2 iong2	44
 蝨嫲無目，飛過三間屋	sed7 ma2 mo2 mug7 bi1 guo5 sam1 gian1 vug7	44
 蝲崎型——無絲唔行	la2 kia2 hin2 mo2 sii1 m2 hang2	44
-行啊奈	hang2 a1 nai5	44
-衫個衫	sam1 ge5 sam1	44
 襪線做苧索——提唔得	mad7 sien5 zo5 cu1 sog7 ti2 m2 ded7	44
 覘公跌倒腳——無法	sang5 gung1 died7 dau3 giog7 mo2 fab7	44
 謀人事多，無蹲無坐	meu2 ngin2 se5 do1 mo2 cun2 mo2 co1	44
@@ -20207,26 +14187,19 @@ columns:
 講曹操，曹操到	gong3 cau2 cau1 cau2 cau1 dau5	44
 講等三國來，豆腐燒撇一鑊	gong3 den3 sam1 gued7 loi2 teu5 fu5 sau1 ped7 id7 vog8	44
 識得係寶，唔識係草	siid7 ded7 he5 bau3 m2 siid7 he5 cau3	44
-識講	siid7 gong3	44
 豬嫲肥，豬子壯	zu1 ma2 pi2 zu1 zii3 zong5	44
 貓公一走，老鼠成精	miau5 gung1 id7 zeu3 lau5 cu3 sang2 zin1	44
 貓公唔食魚欸——假斯文	miau5 gung1 m2 siid8 ng2 e3 ga3 sii1 vun2	44
 貓揶餈粑——唔脫爪	miau5 ia3 ci2 ba1 m2 tod7 zau3	44
 貓操飯甑好倒狗	miau5 cau5 fan5 zen5 hau3 dau3 geu3	44
-貼常考	diab7 song2 kau3	44
 跛腳公王——廢神	bai1 giog7 gung1 vong2 fi5 siin2	44
 跳落黃河洗唔清	tiau5 log8 vong2 ho2 se3 m2 cin1	44
-蹬啊	dem3 a5	44
 近河莫枉水，近山莫枉樵	kiun1 ho2 mog8 vong3 sui3 kiun1 san1 mog8 vong3 ciau2	44
-過一隻	guo5 id7 zag7	44
 還細偷針，大欸偷金	han2 se5 teu1 ziim1 tai5 e2 teu1 gim1	44
-都做唔	du1 zo5 m2	44
 釀豆腐——角打角	ngiong5 teu5 fu5 gog7 da3 gog7	44
 釘屨用鑽欸——多此一舉	dang1 kiag8 iung5 zon5 e3 do1 cii3 id7 gi3	44
 針無兩頭利，蔗無兩頭甜	ziim1 mo2 liong3 teu2 li5 za5 mo2 liong3 teu2 tiam2	44
 鈍刀破竹——想唔開	tun5 dau1 po5 zug7 siong3 m2 koi1	44
-錢平過	cien2 piang2 guo5	44
-鐵觀	tied7 guon1	44
 閒時唔燒香，臨時抱佛腳	han2 sii2 m2 sau1 hiong1 lim2 sii2 pau5 fud8 kiog7	44
 閻王出告示——鬼話連篇	iam2 vong2 cud7 gau5 sii5 gui3 fa5 lien2 pien1	44
 閻王唔着褲——笑死鬼	iam2 vong2 m2 zog7 fu5 siau5 si3 gui3	44
@@ -20241,9 +14214,7 @@ columns:
 雨涿燈籠——淨骨	i3 dug7 den1 lung2 ciang5 gud7	44
 雲打交，雨飄飄	iun2 da3 gau1 i3 piau1 piau1	44
 雲起狐狸斑，曬穀唔使翻	iun2 hi3 fu2 li2 ban1 sai5 gug7 m2 sii3 fan1	44
-電冰	tien5 ben1	44
 電燈膽——唔通氣	tien5 den1 dam3 m2 tung1 hi5	44
-音茶	im1 ca2	44
 順得阿哥，逆欸阿嫂	sun5 ded7 a1 go1 ngiag8 e2 a1 sau3	44
 頭閹二補三嘀哚	teu2 iam1 ngi5 bu3 sam1 did8 dog8	44
 食係十足，着係九六	siid8 he5 siib8 ziug7 zog7 he5 giu3 liug7	44
@@ -20253,11 +14224,9 @@ columns:
 食着無，打罵有	siid8 zog7 mo2 da3 ma5 iu1	44
 飯湯漿衫——漿袖	fan5 tong1 ziong1 sam1 ziong1 ciu5	44
 飯甑肚欸放鐵尺——蒸家伙	fan5 zen5 du3 e2 biong5 tied7 cag7 ziin1 ga1 fo3	44
-餐飯	con1 fan5	44
 駁腳妹欸——貪行	bog7 giog7 moi5 e3 tam1 hang2	44
 駝背欸睡目——兩頭唔搭席	to2 boi5 e3 soi5 mug7 liang3 teu2 m2 dab7 ciag8	44
 騎馬庫棍欸——防老成	ki2 ma1 ku5 gun5 e3 fong2 lau3 siin2	44
-骨湯	gud7 tong1	44
 鯽魚有上鯉有下	zid7 ng2 iu1 song1 li1 iu1 ha1	44
 鴨卵沿唔過戶檻	ab7 lon3 ian2 m2 guo5 fu1 kiam1	44
 鴨嫲生卵——呱蛋	ab7 ma2 sang1 lon3 guad8 tan5	44
@@ -20270,71 +14239,3 @@ columns:
 黃鱔頭掂啊起——盲打錫	vong2 san1 teu2 diam1 a5 hi3 mang2 da3 siag7	44
 點火上山——照岕	diam3 fo3 song1 san1 zau5 in5	44
 鼻公好插香——高傲	pi5 gung1 hau3 cab7 hiong1 gau1 ngau5	44
-𠊎用下	nga1 iung5 ha1	44
-㚢去同	ng2 hi5 tung2	39
-一年就	id7 ngian1 ciu5	39
-件事情	kian5 se5 cin2	39
-件衫着	kian5 sam1 cog8	39
-個幾隻	ge5 gi3 zag7	39
-出好多	cud7 hau3 do1	39
-咹夜欸	an3 ia5 e1	39
-圩上賣	hi1 hong5 mai5	39
-坐幾路	co1 gi3 lu5	39
-坪上	piang2 hong5	39
-大一	ta5 id7	39
-大力	ta5 lid8	39
-天時咹	tien1 sii2 an3	39
-好難看	hau3 nan2 kon5	39
-學考	hog8 kau3	39
-客家地	hag7 ga1 ti5	39
-家家戶	ga1 ga1 fu1	39
-幾日天	gi3 ngid7 tien1	39
-拉松	la1 ciung2	39
-有四隻	iu1 si5 zag7	39
-條溝瀝	tiau2 geu1 lag7	39
-歡席	fon1 ciag8	39
-江橋	gong1 kiau2	39
-海南	hoi3 nam2	39
-滴小事	did7 siau3 se5	39
-燈一着	den1 id7 cog8	39
-牌頭個	pai2 teu1 ge5	39
-牛肉	ngiu2 ngiug7	39
-用下好	iung5 ha1 hau3	39
-瘦撇	seu5 ped7	39
-真係無	ziin1 he5 mo2	39
-睡懶	soi5 lan1	39
-科醫	ko1 i1	39
-細姑	se5 gu1	39
-肚欸有	du3 e1 iu1	39
-花花	fa1 fa1	39
-釘啊	dang1 a1	39
-青鼻	ciang1 pi5	39
-倒一隻	dau3 id7 zag7	33
-八十大	bad7 siib8 ta5	33
-十分好	siib8 bun1 hau5	33
-吤條牛	ge3 tiau2 ngiu2	33
-大城	ta5 sang2	33
-大壽	ta5 su5	33
-大約	ta5 iog7	33
-常考	song2 kau3	33
-愛噍	oi5 ciau5	33
-撇好多	ped7 hau3 do1	33
-時咹熱	sii2 an3 ngiad8	33
-滑冷	vad8 lang1	33
-無想倒	mo2 siong3 dau3	33
-縫店	pung5 diam5	33
-脫下來	tod7 ha1 loi2	33
-腳松撇	giog7 ciung2 ped7	33
-買東西	mai1 dung1 si1	33
-買轉一	mai1 cion5 id7	33
-長潭旅	cong2 tam2 li3	33
-八月十	bad7 ngiad8 siib8	28
-張書桌	zong1 su1 zog7	28
-日頭咹	ngid7 teu2 an3	28
-時咹冷	sii2 an3 lang1	28
-百塊錢	bag7 kuai5 cien2	28
-落欸一	dab8 e1 id7	28
-十塊錢	siib8 kuai5 cien2	22
-啊倒就	a1 dau3 ciu5	22
-個條村	ge5 tiau2 cun1	17
-客家婦	hag7 ga1 fu5	17

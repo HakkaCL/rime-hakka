@@ -2,15 +2,20 @@
 
 [![CI](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml/badge.svg)](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml)
 
-適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.5**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 原生詞彙，並附帶 9,880 條現代常用詞增補與 2.64 MB 官方客語語法模型）。
+適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.6**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 純田野原生詞彙，另掛載 9,880 條現代常用詞增補、75 條語料解碼短語與 2.64 MB 官方客語語法模型）。
 
-- **全繁體詞庫**：單字與詞彙均為繁體中文，不含簡體詞條。
+- **全繁體詞庫＋港臺繁體字形切換**：單字與詞彙均為繁體中文，不含簡體詞條；自 **v0.2.6** 起內建預設關閉的 OpenCC 區域繁體字形開關（`原生繁體 / 香港繁體 t2hk / 臺灣繁體 t2tw`），預設保持客語原生繁體不動。
 - **H++ 1–8 調詞典＋純字母無調輸入**：詞典完整保留 H++ 1–8 調（用於候選標調提示與普通話反查），日常直接無調連打，數字鍵 `1–9` 專心選詞。
 - **客語上下文語法模型（`.gram`）**：每個方言點內建 2.31–2.65 MB 官方 `Rime::Grammar/1.0`（`librime-octagram`）語法模型，大幅提升整句連打與模糊音容錯準確率（`<1 ms`）；鼠鬚管 ≥ 1.0、小狼毫 ≥ 0.15、Fcitx5-Rime、倉輸入法、同文新版皆原生支援，未內建 `octagram` 的舊版前端會自動優雅退化為獨立詞典而不會報錯。
 - **可開關現代常用詞增補（`_common.dict.yaml`）**：透過《廣韻》中古音樞紐＋聲調類 G2P 與防劫持權重上限生成，補齊「其實、手機、銀行、電腦」等日常現代詞，同時保護客語原生口語搭配不被劫持，核心方言詞典與增補表分離存放；**v0.2.1** 進一步針對零連續語料方言點（香港、寶安、惠東、淡水）加入多字讀音質量校準與未見古舊詞條折扣，顯著改善香港新界腔與深圳寶安腔的常用詞與口語多音字排序。
 - **v0.2.2 拼寫兼容修正**：`iu` 單獨作 `yiu`；`iun`/`iung`/`iud`/`iug`/`iui` 作 `yun`/`yung`/`yud`/`yug`/`yui`；`ia`/`ie`/`io` 作 `ya`/`ye`/`yo`，不再生成 `yu`、`yia` 等。
 - **v0.2.3 梅縣腔雙源詞庫升級**：同步整合《梅縣方言詞典》雙源字詞表（單字增至 4,208、原生詞增至 10,011、現代詞增補增至 +9,101，重訓 `.gram` 語法模型），詞典剝除 `*` 變調標記保留本調，並新增梅縣成音節鼻音 `ng → n` 相容規則（直打 `ng` 或 `n` 皆可全拼輸入）。
 - **v0.2.4 開放書面客語 `.gram` 增強**：在保留十方言核心字詞頻次與全部 `<EOS>` 統計的前提下，以開放授權書面客語語料（客家話維基百科、`Elearning-Hakka`、`moedict-data-tiengong`，嚴格排除 `CC BY-ND` 來源）彙總增補句內二元／三元 PMI 統計至 `.gram` 模型（2.31–2.65 MB），顯著提升外部連續書面文本與跨口音連打準確率。
+- **v0.2.6 四層模組化架構升級**：
+  - **語料挖掘短語徹底分離（`*_frag.dict.yaml`）**：將 6 個有連續語料腔中的 **37,270** 條語料自動挖掘短語／片段從主詞典獨立拆出至 `hakka_<方言>_frag.dict.yaml`（解碼行為與 `v0.2.5` 完全 bit-exact 等價），令十個主 `.dict.yaml` 100% 回復純田野真源（架構契約見 [`upstream/README.md`](upstream/README.md)）。
+  - **香港新界腔分散度門控校準（`All9_eta0.50`）**：對跨支系單一語料主導字進行分散度門控降權，降低跨片區虛詞滲漏，於現行 `v0.2.5` `.gram` 基準上提升 `LearnHakka-HK`（`75.20% → 75.46%`）與 `HKI-Stories-20 OOV`（`68.62% → 69.04%`, `p=0.0002`）。
+  - **可選港臺繁體字形切換**：全方案新增預設關閉（`reset: 0`）的 `原生繁體 / 香港繁體 (t2hk) / 臺灣繁體 (t2tw)` 切換，嚴禁簡體轉換。
+  - **Plum 2.0 `recipe.toml` 支援**：新增根目錄 `recipe.toml`，相容新版 `rime-cli` 與傳統 `recipe.yaml`。
 - **相容常見拼寫習慣**：`y-`/`w-` 零聲母、`-p/-t/-k` 入聲尾、`v-→w-` 與首字母簡拼皆可直輸。
 - **普通話反查**：按 `` ` `` 鍵輸入普通話拼音，即時查出對應漢字與客拼讀音。
 - **客語專屬詞頻**：停用官話預設詞頻，總權重對齊 `librime` 內部 10⁸ 尺度，`𠊎、佢、係、唔、食、屋下` 等日常客語字詞優先排序（校準框架與說明見 [`docs/weighting-algorithm.md`](docs/weighting-algorithm.md)）。
@@ -31,7 +36,7 @@ bash rime-install HakkaCL/rime-hakka
 ### 方式二：手動下載安裝
 
 1. 從 [Releases](https://github.com/HakkaCL/rime-hakka/releases) 下載 `rime-hakka.zip`（標準惠陽腔）並解壓；
-2. 將 `hakka_huiyang.schema.yaml`、`hakka_huiyang.dict.yaml`、`hakka_huiyang_common.dict.yaml` 與 `hakka_huiyang.gram` 複製到 Rime 用戶目錄：
+2. 將 `hakka_huiyang.schema.yaml`、`hakka_huiyang.dict.yaml`、`hakka_huiyang_common.dict.yaml`、`hakka_huiyang_frag.dict.yaml` 與 `hakka_huiyang.gram` 複製到 Rime 用戶目錄：
    - **macOS（鼠鬚管 Squirrel）**：`~/Library/Rime/`
    - **Windows（小狼毫 Weasel）**：`%APPDATA%\Rime\`
    - **Linux（Fcitx5-Rime）**：`~/.local/share/fcitx5/rime/`
@@ -89,7 +94,7 @@ bash rime-install HakkaCL/rime-hakka
 
 修改後點擊「**重新部署**」即生效；如需關閉恢復泥來分立，刪除上述補丁行（或加回 `#` 號）並重新部署即可。
 
-### 5. 關閉候選注音提示、語法模型或現代詞增補（可選）
+### 5. 關閉候選注音提示、語法模型、現代詞增補或切換區域繁體字形（可選）
 
 方案預設在候選詞旁顯示客拼讀音以便核對聲調；如需關閉，在 `hakka_huiyang.custom.yaml` 加入：
 
@@ -98,8 +103,9 @@ patch:
   translator/spelling_hints: 0
 ```
 
+- **如需切換香港／臺灣繁體字形**：按 `` Ctrl+` ``（或 `F4`）開啟選單，於 `原生繁體`、`香港繁體`（OpenCC `t2hk.json`）、`臺灣繁體`（OpenCC `t2tw.json`）間切換（預設保持 `原生繁體`）。
 - **如需停用 `.gram` 語法模型**（改回純單元詞頻解碼），在 `hakka_huiyang.custom.yaml` 加入 `translator/contextual_suggestions: false` 與 `grammar/language: ""` 並重新部署。
-- **如需停用現代常用詞增補**（僅保留田野原生方言詞典），在 `hakka_<方言>.dict.yaml` 的 `import_tables:` 下方註釋掉 `- hakka_<方言>_common`（或刪除該行）並重新部署即可。
+- **如需停用現代常用詞增補或語料解碼短語**（僅保留純田野原生方言詞典），在 `hakka_<方言>.dict.yaml` 的 `import_tables:` 下方註釋掉 `- hakka_<方言>_common` 與／或 `- hakka_<方言>_frag`（僅 6 個有連續語料腔附帶 `_frag`）並重新部署即可。
 
 ---
 
