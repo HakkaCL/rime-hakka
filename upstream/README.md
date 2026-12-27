@@ -20,13 +20,15 @@
 
 僅存放「不適合寫入學術田野表、但輸入法編譯與日常打字需要」的真源資料，**絕不複製 Layer 1 任何詞條**：
 
-- 現行已啟用（位於 `data/`）：
+- 現行已啟用（位於 `upstream/` 與 `data/`）：
+  - `upstream/wenbai_literary.tsv`：現代詞層（`*_common.dict.yaml`）文白異讀精校規則（19 條；嚴格受方言封閉守衛、排除詞清單與碰撞檢測保護，絕不改動 Layer-1 田野核心表）
+  - `upstream/variant_borrow.tsv`：繁體對繁體常用異體借音表（40 組；僅補齊各腔核心字表缺收字形並以 `0.15×` 折扣寫入 `*_common.dict.yaml`，嚴禁簡體字）
   - `data/corpus_priors.tsv`：匿名整數詞頻先驗
   - `data/common_chars.txt`：CC0 常用繁體單字集合
   - `data/hakka_predict.tsv`：靜態 1–3 字聯想預測表
   - `data/review_candidates/`：低資源方言腔人工審校候選佇列（未併入正式詞典）
-- 預留給下一階段（**v0.3.0**）社區協作：
-  - `upstream/overrides/`：宣告式輸入法特例與讀音／詞頻覆寫（收編目前硬編碼於建構腳本的規則）
+- 未來社區協作預留：
+  - `upstream/overrides/`：宣告式輸入法特例與讀音／詞頻覆寫
   - `upstream/proper_nouns.tsv`：當代客語專名（地名、機構、品牌等）
   - `upstream/lettered.tsv`：常用字母混合詞（如 `App`、`K房`）
 
@@ -43,8 +45,9 @@
 
 ---
 
-## 二、路線圖狀態（v0.2.7）
+## 二、路線圖狀態（v0.2.8）
 
-1. **已完成 — 方式 B（保留學術邊界、統一表格 Schema）**：標準惠陽腔表留在 `to-hakka`（精簡兩欄運行時表保持原樣），並已額外匯出與 `Hakka-Char-Tables` / `Hakka-Word-Tables` 完全同構的 `data/standard/惠陽標準_{chars,words}.tsv`（有表頭 10 欄／7 欄），徹底移除無表頭與跨表反推特判。
-2. **已完成 — 模組化編譯鏈與 Plum 2.0 配方收編**：已建立 `scripts/compiler/`（`upstream`、`weights`、`frag`、`panlex`、`gram`、`render`）、納管 `tools/hakka_gram_tool.cpp`（含 `tools/darts.h`），並補齊全部 13 份 Plum 2.0 `.recipe.toml`（含 `[[steps]]` 與 `[params]`）。
-3. **未來可選**：視社區需求啟動 `upstream/proper_nouns.tsv`、`upstream/lettered.tsv` 與 `upstream/overrides/`，以及進一步實驗文白異讀規則與零 Lua 普客混打可選方案。
+1. **已完成 — 方式 B（保留學術邊界、統一表格 Schema）**：標準惠陽腔表留在 `to-hakka`（精簡兩欄運行時表保持原樣），並額外匯出與 `Hakka-Char-Tables` / `Hakka-Word-Tables` 完全同構的 `data/standard/惠陽標準_{chars,words}.tsv`（有表頭 10 欄／7 欄）。
+2. **已完成 — 模組化編譯鏈全面收官與 Plum 2.0 配方**：`scripts/compiler/` 已補齊完整獨立 MIT 實作（`upstream`、`weights`、`crf`、`frag`、`panlex`、`hpylm`、`gram`、`render`）與單元測試 `tests/test_compiler.py`，納管 `tools/hakka_gram_tool.cpp`（含 `darts.h`）及全部 13 份 Plum 2.0 `.recipe.toml`。
+3. **已完成 — Layer-2 現代詞層精校與繁體異體借音（v0.2.8）**：啟用 `upstream/wenbai_literary.tsv`（19 條方言封閉文讀校準規則）與 `upstream/variant_borrow.tsv`（40 組繁體對繁體常用異體借音表，嚴格寫入 `*_common.dict.yaml` 並由 `validate_rime.py` 把關）。
+4. **未來可選**：視社區需求啟動 `upstream/proper_nouns.tsv`、`upstream/lettered.tsv` 與 `upstream/overrides/`。

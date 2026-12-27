@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml/badge.svg)](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml)
 
-適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.7**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 純田野原生詞彙，另掛載 9,880 條現代常用詞增補、75 條語料解碼短語與 2.64 MB 官方客語語法模型）。
+適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.8**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 純田野原生詞彙，另掛載 9,895 條現代常用詞增補、75 條語料解碼短語與 2.64 MB 官方客語語法模型）。
 
 - **全繁體詞庫＋港臺繁體字形切換**：單字與詞彙均為繁體中文，不含簡體詞條；自 **v0.2.6** 起內建預設關閉的 OpenCC 區域繁體字形開關（`原生繁體 / 香港繁體 t2hk / 臺灣繁體 t2tw`），預設保持客語原生繁體不動。
 - **H++ 1–8 調詞典＋純字母無調輸入**：詞典完整保留 H++ 1–8 調（用於候選標調提示與普通話反查），日常直接無調連打，數字鍵 `1–9` 專心選詞。
@@ -20,6 +20,10 @@
   - **十腔上游 Schema 全面同構（方式 B）**：標準惠陽腔改讀 `to-hakka/data/standard/惠陽標準_{chars,words}.tsv`（與 `Hakka-Char-Tables`／`Hakka-Word-Tables` 完全同構的有表頭 10 欄／7 欄 TSV），徹底移除無表頭與跨表反推特判，同時保留田野倉的學術純度。
   - **Plum 2.0（`rime-cli`）全套配方補齊**：根目錄 `recipe.toml` 補齊 `[[steps]] add = ["hakka_huiyang"]`，並新增全部 10 腔、`all` 與參數化 `nl_fuzzy` 的 `.recipe.toml`（與 `.recipe.yaml` 雙軌並存）。
   - **模組化編譯鏈收編**：重構 `scripts/compiler/`（`upstream`、`weights`、`frag`、`panlex`、`gram`、`render`）並納管官方 `Rime::Grammar/1.0` 編譯工具 `tools/hakka_gram_tool.cpp`（內含 `darts.h`），`validate_rime.py --audit-grams` 可一鍵完成 `.gram` 字典樹 roundtrip 與可達性健檢。
+- **v0.2.8 現代詞文白校準、繁體異體借音與編譯鏈收官**：
+  - **現代詞層文白異讀精校（`upstream/wenbai_literary.tsv`）**：嚴格限縮於 `*_common.dict.yaml` 且通過方言封閉守衛（核心單字表須實收雙讀）與口語排除清單，共精校 19 條規則／159 筆現代詞文讀音（零衝突、零改動田野核心詞表）。
+  - **繁體常用異體借音表（`upstream/variant_borrow.tsv`）**：收錄 40 組繁體對繁體常用異體（如 `裡←裏`、`錶←表`、`妳←你`、`滙←匯`、`群←羣`、`峰←峯`、`台←臺` 等；零簡體滲入），僅補齊各腔核心字表缺收字並以 `0.15×` 折扣寫入 `*_common.dict.yaml`，累計補入 248 筆且不搶佔正字排序。
+  - **完整 `scripts/compiler/` 編譯鏈收官＋單元測試**：補齊獨立 MIT 實作 `crf.py`（MT-LCRF）、`hpylm.py`（3-Tier HPYLM + `<EOS>` `.gram` 匯出）、`weights.py`（MC-Pivot 先驗與 Reading-Mass 校準）、`panlex.py`（三階段 MC-Pivot G2P 與 Layer-2 守衛），並新增 `tests/test_compiler.py` 納入 CI。
 - **相容常見拼寫習慣**：`y-`/`w-` 零聲母、`-p/-t/-k` 入聲尾、`v-→w-` 與首字母簡拼皆可直輸。
 - **普通話反查**：按 `` ` `` 鍵輸入普通話拼音，即時查出對應漢字與客拼讀音。
 - **客語專屬詞頻**：停用官話預設詞頻，總權重對齊 `librime` 內部 10⁸ 尺度，`𠊎、佢、係、唔、食、屋下` 等日常客語字詞優先排序（校準框架與說明見 [`docs/weighting-algorithm.md`](docs/weighting-algorithm.md)）。
@@ -144,15 +148,15 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 
 | 方言點 | 代碼 | 單字 | 原生詞 | 現代詞 | 相容與備註 |
 |---|---|---:|---:|---:|---|
-| **梅縣腔** | `meixian` | 4,208 | 10,011 | +9,101 | `em/en/eb/ed`、`ji/qi/xi`、`ng→n`、`ii→i` |
-| **長汀腔** | `changting` | 4,714 | 16,120 | +8,760 | 五調；`oo→o`、`zh/ch/sh/rh`、`ii→i` |
-| **興寧腔** | `xingning` | 7,251 | 5,787 | +11,179 | `zh/ch/sh/rh`、`ii→i` |
-| **五華腔** | `wuhua` | 4,804 | 3,214 | +11,811 | 華城；`zh/ch/sh/rh`、`ii→i` |
-| **大埔百侯腔** | `dabu` | 3,728 | 2,099 | +11,538 | `ee→e`、`zh/ch/sh/rh`、`ii→i` |
-| **深圳寶安腔** | `baoan` | 15,506 | 60,867 | +6,760 | 喉塞音 `'iu`→`iiu`（相容 `iu`） |
-| **香港新界腔** | `hk` | 9,833 | 26,634 | +9,888 | 喉塞音 `'iu`→`iiu`（相容 `iu`） |
-| **惠東大嶺腔** | `huidong` | 967 | 760 | +2,570 | 地方土語精簡詞庫 |
-| **惠陽淡水腔** | `danshui` | 790 | 607 | +2,386 | 地方土語精簡詞庫；`ii→i` |
+| **梅縣腔** | `meixian` | 4,208 | 10,011 | +9,132 | `em/en/eb/ed`、`ji/qi/xi`、`ng→n`、`ii→i` |
+| **長汀腔** | `changting` | 4,714 | 16,120 | +8,803 | 五調；`oo→o`、`zh/ch/sh/rh`、`ii→i` |
+| **興寧腔** | `xingning` | 7,251 | 5,787 | +11,220 | `zh/ch/sh/rh`、`ii→i` |
+| **五華腔** | `wuhua` | 4,804 | 3,214 | +11,844 | 華城；`zh/ch/sh/rh`、`ii→i` |
+| **大埔百侯腔** | `dabu` | 3,728 | 2,099 | +11,564 | `ee→e`、`zh/ch/sh/rh`、`ii→i` |
+| **深圳寶安腔** | `baoan` | 15,506 | 60,867 | +6,778 | 喉塞音 `'iu`→`iiu`（相容 `iu`） |
+| **香港新界腔** | `hk` | 9,833 | 26,634 | +9,904 | 喉塞音 `'iu`→`iiu`（相容 `iu`） |
+| **惠東大嶺腔** | `huidong` | 967 | 760 | +2,585 | 地方土語精簡詞庫 |
+| **惠陽淡水腔** | `danshui` | 790 | 607 | +2,396 | 地方土語精簡詞庫；`ii→i` |
 
 > **說明**：東風破配方為 `recipes/<代碼>`，方案 ID 為 `hakka_<代碼>`，選單顯示名稱均為「客家話·\<方言點\>」。除長汀腔為五調無入聲（`12356`）外，其餘均為六調（`123578`），各附 2.23–2.45 MB `.gram` 語法模型；`zh/ch/sh/rh` 表示相容 `zh/ch/sh→z/c/s` 與 `rh→r`。
 
@@ -163,10 +167,11 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 詞庫由同級目錄的 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) 與 [`to-hakka`](https://github.com/HakkaCL/to-hakka)（`data/standard/` 同構標準表）生成，編譯邏輯模組化於 `scripts/compiler/`：
 
 ```bash
-python3 scripts/build_rime.py --mode sync      # 確定性同步 .schema.yaml、Plum 1.0/2.0 配方與詞典版本號
+python3 scripts/build_rime.py --mode sync --apply-upstream-common  # 同步 schema/配方/版本號並冪等套用 Layer-2 文白與異體借音表
 python3 scripts/build_rime.py --mode public    # 僅用公開上游表＋data/corpus_priors.tsv 重建 HEB-V 詞典
-python3 scripts/build_rime.py --mode full --corpora-dir <dir> --build-grams  # 含語料短語挖掘與 .gram 重訓
-python3 scripts/validate_rime.py --strict-upstream --audit-grams  # 全量校驗（含 L1 純度與 .gram 可達性）
+python3 scripts/build_rime.py --mode full --corpora-dir <dir> --build-grams  # 含語料短語挖掘與 .gram 重訓（可選 --fit-crf / --hpylm-gram / --mc-pivot）
+python3 scripts/validate_rime.py --strict-upstream --audit-grams  # 全量校驗（含 L1 純度、Layer-2 表與 .gram 可達性）
+pytest -v tests/test_compiler.py               # 編譯鏈單元測試（MT-LCRF 梯度、3-Tier HPYLM `.gram`、文白與借音守衛）
 python3 scripts/build_predict_db.py --input <corpus.jsonl.gz> --out data/hakka_predict.tsv  # 重建聯想預測表
 ```
 

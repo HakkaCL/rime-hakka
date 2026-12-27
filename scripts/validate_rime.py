@@ -41,6 +41,7 @@ if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
 from compiler.gram import audit_gram_binary  # noqa: E402
+from compiler.panlex import load_variant_borrow, load_wenbai_rules  # noqa: E402
 from compiler.upstream import (  # noqa: E402
     FRAG_DIALECTS,
     load_fieldwork_word_set,
@@ -639,6 +640,69 @@ def validate_repo(
             top_sim = simulate_algebra(test_syls, ["derive/^n([aeiou])/l$1/"] + hy_algebra)
             if top_sim != nl_sim:
                 errors.append(f"hakka_nl_fuzzy: top vs append mismatch: top={top_sim} append={nl_sim}")
+
+    # 8. Layer-2 upstream tables validation (variant_borrow.tsv & wenbai_literary.tsv)
+    valid_sids = {d["id"] for d in dialects}
+    core_tless_by_sid: dict[str, dict[str, set[str]]] = {}
+    for sid in valid_sids:
+        dp = repo_root / f"{sid}.dict.yaml"
+        if not dp.exists():
+            continue
+        _meta, c_entries = load_dict_entries(dp)
+        tmap: dict[str, set[str]] = defaultdict(set)
+        for w, code, _wt in c_entries:
+            if len(w) == 1:
+                tmap[w].add(re.sub(r"[0-8]$", "", code))
+        core_tless_by_sid[sid] = tmap
+
+    vb_path = repo_root / "upstream" / "variant_borrow.tsv"
+    if not vb_path.exists():
+        errors.append("Missing upstream/variant_borrow.tsv")
+    else:
+        try:
+            pairs = load_variant_borrow(vb_path)
+            seen_vb: set[tuple[str, str]] = set()
+            if not pairs:
+                errors.append("upstream/variant_borrow.tsv is empty")
+            for var_ch, src_ch, _kind, _note in pairs:
+                if var_ch == src_ch:
+                    errors.append(f"upstream/variant_borrow.tsv: self-mapping {var_ch!r}")
+                if var_ch in STRICT_SIMP_ONLY or src_ch in STRICT_SIMP_ONLY:
+                    errors.append(
+                        f"upstream/variant_borrow.tsv: simplified-only char in pair {var_ch}<-{src_ch}"
+                    )
+                if (var_ch, src_ch) in seen_vb:
+                    errors.append(f"upstream/variant_borrow.tsv: duplicate pair {var_ch}<-{src_ch}")
+                seen_vb.add((var_ch, src_ch))
+        except ValueError as exc:
+            errors.append(f"upstream/variant_borrow.tsv parse error: {exc}")
+
+    wb_path = repo_root / "upstream" / "wenbai_literary.tsv"
+    if not wb_path.exists():
+        errors.append("Missing upstream/wenbai_literary.tsv")
+    else:
+        try:
+            rules = load_wenbai_rules(wb_path)
+            if not rules:
+                errors.append("upstream/wenbai_literary.tsv is empty")
+            for r in rules:
+                if r.dialect_id not in valid_sids:
+                    errors.append(f"upstream/wenbai_literary.tsv: unknown dialect {r.dialect_id!r}")
+                    continue
+                tmap = core_tless_by_sid.get(r.dialect_id)
+                if not tmap:
+                    continue
+                tset = tmap.get(r.char, set())
+                has_bai = any(tl in r.bai_prefixes for tl in tset)
+                has_wen = any(tl in r.wen_prefixes for tl in tset)
+                if len(tset) < 2 or not has_bai or not has_wen:
+                    errors.append(
+                        f"upstream/wenbai_literary.tsv: rule {r.dialect_id}:{r.char} "
+                        f"({r.bai_prefixes}->{r.wen_prefixes}) violates dialect-closed guard "
+                        f"(core={sorted(tset)})"
+                    )
+        except ValueError as exc:
+            errors.append(f"upstream/wenbai_literary.tsv parse error: {exc}")
 
     return errors
 

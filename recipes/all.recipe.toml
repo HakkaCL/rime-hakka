@@ -1,7 +1,7 @@
 [recipe]
 id = "hakka-all"
 name = "客家話拼音（全部十腔）"
-description = "客家話全部十個方言點 Rime 輸入方案 v0.2.7（四層模組化詞庫與客語語法模型）"
+description = "客家話全部十個方言點 Rime 輸入方案 v0.2.8（四層模組化詞庫與客語語法模型）"
 dependencies = ["prelude", "luna-pinyin"]
 
 [install]

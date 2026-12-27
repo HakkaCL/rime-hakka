@@ -1,7 +1,7 @@
 [recipe]
 id = "hakka-xingning"
 name = "客家話·興寧腔"
-description = "客家話·興寧腔 Rime 輸入方案 v0.2.7（全繁體、H++ 1–8 調、含現代詞增補、語料解碼短語與客語語法模型、支援普通話反查）"
+description = "客家話·興寧腔 Rime 輸入方案 v0.2.8（全繁體、H++ 1–8 調、含現代詞增補、語料解碼短語與客語語法模型、支援普通話反查）"
 dependencies = ["prelude", "luna-pinyin"]
 
 [install]

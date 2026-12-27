@@ -5,7 +5,7 @@
 
 ---
 name: hakka_meixian_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,13 +14,21 @@ columns:
   - weight
 ...
 
+妳	ni1	26011
+眞	ziin1	4163
+邨	cun1	2848
 香港	hiong1 guong3	2410
 可以	ko3 i1	1970
 自己	cii5 gi3	1865
+够	geu5	1719
+綫	sien5	1494
 不過	bud7 guo5	1486
 人人	ngin2 ngin2	1442
+敎	gau1	1428
 好過	hau3 guo5	1249
 效果	hau5 guo3	1249
+菸	ian1	1228
+墻	siong2	1212
 女人	ng3 ngin2	1150
 如果	i2 guo3	1150
 問題	mun5 ti2	1101
@@ -28,7 +36,9 @@ columns:
 中國	zung1 gued7	1068
 可能	ko3 nen2	979
 覺得	gog7 ded7	930
+佈	bu5	920
 應該	in5 goi1	869
+台	toi2	859
 雖然	sui1 ian2	787
 最後	zui5 heu5	770
 日本	ngid7 bun3	754
@@ -38,6 +48,7 @@ columns:
 基本	gi1 bun3	710
 今次	gim1 cii5	649
 影響	iang3 hiong3	644
+妳	ng2	643
 發現	fad7 hian5	627
 認爲	ngin5 vi2	594
 分鐘	fun1 zung1	583
@@ -52,6 +63,7 @@ columns:
 另一	lang5 id7	495
 完全	van2 cien2	495
 決定	giad7 tin5	495
+蹟	ziad7	493
 國家	gued7 ga1	490
 就算	ciu5 son5	490
 然後	ian2 heu5	484
@@ -98,8 +110,10 @@ columns:
 最近	zui5 kiun5	402
 關係	guan1 he5	402
 進行	zin5 hang2	396
+纔	coi2	393
 同埋	tung2 mai2	391
 計劃	gi5 fag8	391
+恒	hen2	390
 正常	ziin5 song2	385
 調查	tiau5 ca2	385
 提供	ti2 giung1	380
@@ -137,6 +151,7 @@ columns:
 目前	mug7 cien2	325
 節目	zied7 mug7	325
 面對	mien5 dui5	325
+眾	zung5	320
 不同	bud7 tung2	319
 不斷	bud7 ton1	319
 使用	sii3 iung5	319
@@ -147,6 +162,7 @@ columns:
 獨立	tug8 lib8	319
 男人	nam2 ngin2	319
 網上	miong3 song5	319
+週	zu1	318
 全球	cien2 kiu2	314
 邊個	bien1 ge5	314
 同一	tung2 id7	308
@@ -201,6 +217,7 @@ columns:
 角色	gog7 sed7	281
 警員	gin3 ian2	281
 超過	cau1 guo5	281
+為	vi2	281
 今晚	gim1 van3	275
 內容	nui5 iung2	275
 同樣	tung2 iong5	275
@@ -234,6 +251,7 @@ columns:
 直播	ciid8 bo5	264
 經驗	gin1 ngiam5	264
 長期	cong2 ki2	264
+灶	zag7	260
 大量	tai5 liong5	259
 強調	kiong2 tiau5	259
 必須	bid7 si1	259
@@ -280,6 +298,8 @@ columns:
 真正	ziin1 ziin5	248
 近年	kiun5 ngian2	248
 通常	tung1 song2	248
+裡	di1	248
+汙	vu1	244
 一個人	id7 ge5 ngin2	242
 一邊	id7 bien1	242
 他人	ta1 ngin2	242
@@ -584,6 +604,7 @@ columns:
 將軍澳	ziong1 giun1 au5	176
 發言人	fad7 ngian2 ngin2	176
 記者會	gi5 za3 fi5	171
+歎	tan5	168
 星期一	sen1 ki2 id7	165
 基本法	gi1 bun3 fab7	160
 女朋友	ng3 pen2 iu1	160
@@ -593,6 +614,7 @@ columns:
 好多時	hau3 do1 sii2	149
 打機	da3 gi1	149
 電視臺	tien5 sii5 toi2	149
+敎	gau5	143
 人氣	ngin2 hi5	138
 大學生	tai5 hog8 sang1	138
 天水圍	tien1 sui3 vi2	138
@@ -611,6 +633,7 @@ columns:
 停車場	tin2 ca1 cong2	116
 好人	hau3 ngin2	116
 管理層	guon3 li1 cen2	116
+灶	zau5	113
 令你	lin5 ni1	110
 國民黨	gued7 min2 dong3	110
 經理人	gin1 li1 ngin2	110
@@ -701,6 +724,8 @@ columns:
 電視劇	tien5 sii5 kiag7	66
 首爾	su3 ni3	66
 馬鞍山	ma3 on1 san1	66
+裡	li1	66
+蹟	ziag7	63
 一口氣	id7 keu3 hi5	61
 一定要	id7 tin5 iau5	61
 一時間	id7 sii2 gian1	61
@@ -845,6 +870,8 @@ columns:
 隨機	sui2 gi1	44
 電視機	tien5 sii5 gi1	44
 馬體會	ma3 ti3 fi5	44
+啓	ki3	43
+麪	mien5	40
 中位數	zung1 vi5 su5	39
 事務局	se5 vu5 kiug8	39
 係一個	he5 id7 ge5	39
@@ -903,6 +930,8 @@ columns:
 音樂會	im1 log8 fi5	39
 香港仔	hiong1 guong3 zai3	39
 馬拉松	ma3 la1 ciung2	39
+滙	fi5	39
+彙	fi5	39
 一句	id7 gi5	33
 一會	id7 fi5	33
 一舉	id7 gi3	33
@@ -1343,6 +1372,8 @@ columns:
 髮型師	fad7 hin2 sii1	22
 黑名單	hed7 miang2 dan1	22
 點解會	diam3 ge3 fi5	22
+牠	ta1	19
+祂	ta1	19
 一係就	id7 he5 ciu5	17
 一十	id7 siib8	17
 一同	id7 tung2	17
@@ -2857,7 +2888,7 @@ columns:
 全無	cien2 vu2	6
 全盛	cien2 siin5	6
 全盤	cien2 pan2	6
-全省	cien2 sang3	6
+全省	cien2 sen3	6
 全程	cien2 cang2	6
 全線	cien2 sien5	6
 全能	cien2 nen2	6
@@ -3294,7 +3325,7 @@ columns:
 反智	fan3 zii5	6
 反正	fan3 ziin5	6
 反派	fan3 pai5	6
-反省	fan3 sang3	6
+反省	fan3 sen3	6
 反覆	fan3 pug7	6
 反觀	fan3 guon1	6
 反轉	fan3 cion5	6
@@ -5472,7 +5503,7 @@ columns:
 明智	min2 zii5	6
 明月	min2 ngiad8	6
 明朗	min2 long5	6
-明朝	miang2 zau1	6
+明朝	min2 zau1	6
 明珠	min2 zu1	6
 明知	min2 zii1	6
 明確	min2 kog7	6
@@ -6167,7 +6198,7 @@ columns:
 添加	tiam1 ga1	6
 清倉	cin1 cong1	6
 清光	cin1 guong1	6
-清北	ciang1 bed7	6
+清北	cin1 bed7	6
 清單	cin1 dan1	6
 清場	cin1 cong2	6
 清拆	cin1 cag7	6
@@ -6181,7 +6212,7 @@ columns:
 清白	cin1 pag8	6
 清盤	cin1 pan2	6
 清算	cin1 son5	6
-清華	ciang1 fa2	6
+清華	cin1 fa2	6
 清貨	cin1 fo5	6
 清醒	cin1 siang3	6
 清除	cin1 cu2	6
@@ -7067,7 +7098,7 @@ columns:
 管道	guon3 tau5	6
 箭頭	zien5 teu2	6
 節奏	zied7 zeu5	6
-節省	zied7 sang3	6
+節省	zied7 sen3	6
 範圍	fam5 vi2	6
 篇幅	pien1 fug7	6
 篤灰	dug7 foi1	6

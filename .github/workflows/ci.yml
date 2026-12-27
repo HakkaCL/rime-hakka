@@ -22,7 +22,10 @@ jobs:
       - name: Install Python validation dependencies
         run: |
           python3 -m pip install --upgrade pip
-          pip install pyyaml PyHakka
+          pip install pyyaml PyHakka pytest numpy scipy
+
+      - name: Run compiler unit tests
+        run: pytest -v tests/test_compiler.py
 
       - name: Validate YAML, H++ syllables, algebra traps, Traditional-only & rankings
         run: python3 scripts/validate_rime.py --audit-grams

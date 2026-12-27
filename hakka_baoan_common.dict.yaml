@@ -5,7 +5,7 @@
 
 ---
 name: hakka_baoan_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,14 +14,27 @@ columns:
   - weight
 ...
 
+妳	li1	26361
+够	giu5	4802
+綫	sen5	4051
 香港	hiong1 gong3	3654
+群	kiun2	2764
 一個	id7 go5	2383
+為	vui2	2365
+墻	siong2	2103
+灶	zau5	1859
+裡	li3	1829
+麪	men3	1751
+衆	zung5	1650
+為	vui3	1644
 大家	tai3 ga1	1311
+汙	vu1	1209
 今次	gim1 cu5	993
 個月	go5 ngied8	953
 兩個	liong3 go5	913
 英國	in1 ged7	913
 見到	gen5 dau5	913
+墻	ciong2	882
 分鐘	fun1 zung1	874
 香港人	hiong1 gong3 ngin2	834
 分別	fun1 ped8	755
@@ -33,6 +46,9 @@ columns:
 然後	ien2 hiu3	715
 知道	zi5 tau3	715
 警方	gin3 fong1	715
+峰	fung1	685
+秘	bi5	661
+啓	ki3	638
 中共	zung1 kiung3	635
 人士	ngin2 su3	635
 加上	ga1 song3	635
@@ -42,6 +58,8 @@ columns:
 終於	zung1 i1	596
 至於	zi5 i1	596
 運動	iun3 tung3	596
+恒	hen2	584
+滙	fui3	560
 去年	hi5 ngien2	556
 由於	iu2 i1	556
 回應	fui2 in5	516
@@ -302,7 +320,7 @@ columns:
 大學生	tai3 hog8 sang1	199
 天水圍	ten1 sui3 vui2	199
 差不多	ca1 bud7 do1	199
-平臺	piang2 toi2	199
+平臺	pin2 toi2	199
 朱古力	zu1 gu3 lid8	199
 發展商	fad7 zen3 song1	199
 眞係好	zin1 he5 hau3	199
@@ -5321,9 +5339,9 @@ columns:
 職位	zid7 vui3	40
 職場	zid7 cong2	40
 職責	zid7 zid7	40
-聽人講	ngiun2 ngin2 gong3	40
-聽晚	ngiun2 man1	40
-聽朝	ngiun2 zau1	40
+聽人講	tang5 ngin2 gong3	40
+聽晚	tang5 man1	40
+聽朝	tang5 zau1	40
 聽說	tang5 sod7	40
 聽證會	tang5 zin5 fui3	40
 肆意	si5 i5	40

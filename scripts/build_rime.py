@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
-"""Unified CLI orchestrator for HakkaCL/rime-hakka (v0.2.7+).
+"""Unified CLI orchestrator for HakkaCL/rime-hakka (v0.2.8+).
 
 Delegates cleanly to the modular `scripts/compiler/` package:
   - `--mode sync` (default): deterministically regenerate all 10 `.schema.yaml`,
     Plum 1.0/2.0 recipes (`recipe.yaml`, `recipe.toml`, `recipes/*.recipe.*`),
     `hakka_nl_fuzzy.yaml`, and bump `version:` in existing `.dict.yaml` headers
     without overwriting trained MT-LCRF / `.gram` production weights.
+  - `--apply-upstream-common`: idempotently apply Layer-2 `upstream/wenbai_literary.tsv`
+    and `upstream/variant_borrow.tsv` strictly to `hakka_<d>_common.dict.yaml`
+    (never mutating Layer-1 core fieldwork tables), keeping combined weights aligned
+    to `librime`'s `W = 1e8` scale.
   - `--mode public`: rebuild schemas, recipes, and public HEB-V core `.dict.yaml`
     files using only sibling Layer-1 standard TSVs + `data/corpus_priors.tsv`.
   - `--mode full`: run the full local pipeline including corpus phrase mining
     (`*_frag.dict.yaml`), dispersion-gated calibration, optional MC-Pivot PanLex
-    (`*_common.dict.yaml`), and `Rime::Grammar/1.0` `.gram` compilation.
+    (`*_common.dict.yaml`), optional MT-LCRF (`--fit-crf`), and 3-Tier HPYLM /
+    backed-off PMI `Rime::Grammar/1.0` `.gram` compilation.
 """
 
 from __future__ import annotations
@@ -30,7 +35,14 @@ if str(SCRIPT_DIR) not in sys.path:
 
 from compiler.frag import mine_training_phrases, split_core_and_frag  # noqa: E402
 from compiler.gram import build_backed_off_pmi_gram  # noqa: E402
-from compiler.panlex import filter_existing_common_entries  # noqa: E402
+from compiler.panlex import (  # noqa: E402
+    PROD_PANLEX_CFG,
+    apply_wenbai_to_common,
+    build_borrowed_variant_entries,
+    filter_existing_common_entries,
+    load_variant_borrow,
+    load_wenbai_rules,
+)
 from compiler.render import (  # noqa: E402
     bump_dict_version_in_place,
     render_dict_yaml,
@@ -39,17 +51,22 @@ from compiler.render import (  # noqa: E402
 )
 from compiler.upstream import (  # noqa: E402
     FRAG_DIALECTS,
+    HANZI_RE,
     build_global_consensus,
     load_fieldwork_word_set,
     load_standard_dialect_records,
     resolve_dialect_paths,
 )
 from compiler.weights import (  # noqa: E402
+    LIBRIME_TARGET_WEIGHT,
     apply_dispersion_damping,
     compute_public_weights,
     rescale_weights_to_librime,
 )
 from compute_weights import load_common_chars, load_corpus_priors  # noqa: E402
+
+WEIGHT_MIN_OK = 99_900_000
+WEIGHT_MAX_OK = 100_100_000
 
 
 def _sort_entries(tbl: dict[tuple[str, str], int]) -> list[tuple[str, str, int]]:
@@ -76,12 +93,161 @@ def _load_existing_common(dict_path: Path) -> dict[tuple[str, str], int]:
     return out
 
 
+def _read_dict_parts(dict_path: Path) -> tuple[str, list[tuple[str, str, int]]]:
+    text = dict_path.read_text(encoding="utf-8")
+    marker = "\n...\n"
+    idx = text.find(marker)
+    if idx < 0:
+        raise ValueError(f"{dict_path.name}: missing frontmatter terminator `...`")
+    header = text[: idx + len(marker)]
+    body = text[idx + len(marker) :]
+    entries: list[tuple[str, str, int]] = []
+    for line in body.splitlines():
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) == 3:
+            entries.append((parts[0], parts[1], int(parts[2])))
+    return header, entries
+
+
+def _rewrite_dict_weights_in_place(
+    dict_path: Path,
+    weights: dict[tuple[str, str], int],
+    *,
+    version: str | None = None,
+) -> None:
+    text = dict_path.read_text(encoding="utf-8")
+    marker = "\n...\n"
+    idx = text.find(marker)
+    if idx < 0:
+        raise ValueError(f"{dict_path.name}: missing frontmatter terminator `...`")
+    header = text[: idx + len(marker)]
+    body_lines = text[idx + len(marker) :].splitlines()
+    out_lines: list[str] = []
+    for line in body_lines:
+        if not line or line.startswith("#"):
+            out_lines.append(line)
+            continue
+        parts = line.split("\t")
+        if len(parts) == 3:
+            key = (parts[0], parts[1])
+            wt = weights.get(key, int(parts[2]))
+            out_lines.append(f"{parts[0]}\t{parts[1]}\t{wt}")
+        else:
+            out_lines.append(line)
+    dict_path.write_text(header + "\n".join(out_lines) + "\n", encoding="utf-8", newline="\n")
+    if version is not None:
+        bump_dict_version_in_place(dict_path, version)
+
+
+def apply_upstream_common(
+    *,
+    dialects: list[dict[str, Any]],
+    version: str,
+    out_dir: Path,
+    only_ids: set[str] | None,
+    variant_borrow_path: Path,
+    wenbai_path: Path,
+    borrow_discount: float = 0.15,
+) -> dict[str, Any]:
+    """Idempotently apply Layer-2 wenbai & variant-borrow tables to `*_common.dict.yaml`."""
+    variant_pairs = load_variant_borrow(variant_borrow_path) if variant_borrow_path.is_file() else []
+    wenbai_rules = load_wenbai_rules(wenbai_path) if wenbai_path.is_file() else []
+    report: dict[str, Any] = {
+        "variant_pairs_loaded": len(variant_pairs),
+        "wenbai_rules_loaded": len(wenbai_rules),
+        "dialects": {},
+    }
+
+    for d in dialects:
+        sid = d["id"]
+        if only_ids and sid not in only_ids:
+            continue
+        core_path = out_dir / f"{sid}.dict.yaml"
+        common_path = out_dir / f"{sid}_common.dict.yaml"
+        frag_path = out_dir / f"{sid}_frag.dict.yaml"
+        if not core_path.exists() or not common_path.exists():
+            continue
+
+        _core_hdr, core_entries = _read_dict_parts(core_path)
+        comm_hdr, comm_entries = _read_dict_parts(common_path)
+        frag_entries = _read_dict_parts(frag_path)[1] if frag_path.exists() else []
+
+        core_char_w = {(w, c): wt for w, c, wt in core_entries if len(w) == 1}
+        core_word_w = {(w, c): wt for w, c, wt in core_entries if len(w) > 1}
+        frag_w = {(w, c): wt for w, c, wt in frag_entries}
+
+        updated_comm, wb_audit = apply_wenbai_to_common(
+            sid, core_char_w, comm_entries, wenbai_rules
+        )
+        borrowed = build_borrowed_variant_entries(
+            core_char_w, updated_comm, variant_pairs, discount=borrow_discount
+        )
+        rewritten = [a for a in wb_audit if a["status"] == "rewritten"]
+        collisions = [a for a in wb_audit if a["status"] == "skipped_collision"]
+        guard_skips = [a for a in wb_audit if a["status"] == "skipped_dialect_guard"]
+
+        changed_common = bool(rewritten or borrowed)
+        combined_comm = updated_comm + borrowed
+        comm_w = {(w, c): wt for w, c, wt in combined_comm}
+        tot_before = sum(core_char_w.values()) + sum(core_word_w.values()) + sum(comm_w.values()) + sum(frag_w.values())
+        rescaled = False
+
+        if changed_common:
+            if not (WEIGHT_MIN_OK <= tot_before <= WEIGHT_MAX_OK):
+                c_s, w_s, m_s, f_s = rescale_weights_to_librime(
+                    core_char_w, core_word_w, comm_w, frag_w, target_total=LIBRIME_TARGET_WEIGHT
+                )
+                core_all = {**c_s, **w_s}
+                _rewrite_dict_weights_in_place(core_path, core_all, version=version)
+                if frag_path.exists():
+                    _rewrite_dict_weights_in_place(frag_path, f_s, version=version)
+                combined_comm = sorted(
+                    ((w, c, m_s[(w, c)]) for w, c, _wt in combined_comm),
+                    key=lambda x: -x[2],
+                )
+                rescaled = True
+                tot_after = sum(c_s.values()) + sum(w_s.values()) + sum(m_s.values()) + sum(f_s.values())
+            else:
+                combined_comm = sorted(combined_comm, key=lambda x: -x[2])
+                tot_after = tot_before
+
+            body_lines = [f"{w}\t{c}\t{wt}" for w, c, wt in combined_comm]
+            common_path.write_text(
+                comm_hdr + "\n" + "\n".join(body_lines) + "\n",
+                encoding="utf-8",
+                newline="\n",
+            )
+            bump_dict_version_in_place(common_path, version)
+        else:
+            tot_after = tot_before
+
+        report["dialects"][sid] = {
+            "wenbai_rewritten": len(rewritten),
+            "wenbai_collisions": len(collisions),
+            "wenbai_guard_skips": len(guard_skips),
+            "borrowed_entries": len(borrowed),
+            "borrowed_chars": sorted({w for w, _c, _wt in borrowed}),
+            "total_before": tot_before,
+            "total_after": tot_after,
+            "rescaled_to_1e8": rescaled,
+            "sample_rewrites": [
+                f"{a['word']}:{a['old_code']}->{a['new_code']}" for a in rewritten[:8]
+            ],
+        }
+    return report
+
+
 def run_sync(
     *,
     dialects: list[dict[str, Any]],
     version: str,
     out_dir: Path,
     only_ids: set[str] | None,
+    apply_common: bool = False,
+    variant_borrow_path: Path | None = None,
+    wenbai_path: Path | None = None,
 ) -> dict[str, Any]:
     bumped: list[str] = []
     schemas: list[str] = []
@@ -99,12 +265,22 @@ def run_sync(
                 bumped.append(dp.name)
     if not only_ids:
         render_plum_recipes(dialects, version, out_dir)
-    return {
+    out: dict[str, Any] = {
         "mode": "sync",
         "version": version,
         "schemas_written": len(schemas),
         "dict_versions_bumped": bumped,
     }
+    if apply_common:
+        out["upstream_common"] = apply_upstream_common(
+            dialects=dialects,
+            version=version,
+            out_dir=out_dir,
+            only_ids=only_ids,
+            variant_borrow_path=variant_borrow_path or (out_dir / "upstream/variant_borrow.tsv"),
+            wenbai_path=wenbai_path or (out_dir / "upstream/wenbai_literary.tsv"),
+        )
+    return out
 
 
 def run_build(
@@ -122,6 +298,14 @@ def run_build(
     corpora_dir: Path | None,
     tools_dir: Path,
     build_grams: bool,
+    mc_pivot_path: Path | None = None,
+    typeduck_dict_path: Path | None = None,
+    typeduck_essay_path: Path | None = None,
+    rime_essay_path: Path | None = None,
+    fit_crf: bool = False,
+    hpylm_gram: bool = False,
+    variant_borrow_path: Path | None = None,
+    wenbai_path: Path | None = None,
 ) -> dict[str, Any]:
     out_dir.mkdir(parents=True, exist_ok=True)
     priors = load_corpus_priors(priors_path)
@@ -131,15 +315,22 @@ def run_build(
     )
     damped_priors, damp_info = apply_dispersion_damping(priors, scope="all9", eta=0.50)
 
-    summary: dict[str, Any] = {
-        "mode": mode,
-        "version": version,
-        "corpus_priors_loaded": len(priors),
-        "common_chars_loaded": len(common_chars),
-        "hk_damping_triggered": damp_info["n_damped"],
-        "dialects": {},
-    }
+    # Preload optional Layer-2 resources and full-mode MC-Pivot / TypeDuck assets lazily.
+    variant_pairs = (
+        load_variant_borrow(variant_borrow_path)
+        if (variant_borrow_path and variant_borrow_path.is_file())
+        else []
+    )
+    wenbai_rules = (
+        load_wenbai_rules(wenbai_path)
+        if (wenbai_path and wenbai_path.is_file())
+        else []
+    )
+    allowed_borrowed = {v for v, _s, _k, _n in variant_pairs}
 
+    step2_res = None
+    all_char_recs: dict[str, list[Any]] = {}
+    all_word_recs: dict[str, list[Any]] = {}
     for d in dialects:
         sid = d["id"]
         if only_ids and sid not in only_ids:
@@ -147,7 +338,41 @@ def run_build(
         char_path, word_path = resolve_dialect_paths(
             d, char_tables_dir, word_tables_dir, to_hakka_dir
         )
-        char_recs, word_recs = load_standard_dialect_records(d, char_path, word_path)
+        cr, wr = load_standard_dialect_records(d, char_path, word_path)
+        all_char_recs[sid] = cr
+        all_word_recs[sid] = wr
+
+    if (
+        mode == "full"
+        and mc_pivot_path is not None
+        and typeduck_dict_path is not None
+        and typeduck_essay_path is not None
+        and mc_pivot_path.is_file()
+        and typeduck_dict_path.is_file()
+        and typeduck_essay_path.is_file()
+    ):
+        from compiler.weights import load_step2_resources
+
+        step2_res = load_step2_resources(
+            mc_pivot_path, typeduck_dict_path, typeduck_essay_path, all_char_recs
+        )
+
+    summary: dict[str, Any] = {
+        "mode": mode,
+        "version": version,
+        "corpus_priors_loaded": len(priors),
+        "common_chars_loaded": len(common_chars),
+        "hk_damping_triggered": damp_info["n_damped"],
+        "step2_mc_pivot_loaded": step2_res is not None,
+        "dialects": {},
+    }
+
+    for d in dialects:
+        sid = d["id"]
+        if only_ids and sid not in only_ids:
+            continue
+        char_recs = all_char_recs[sid]
+        word_recs = all_word_recs[sid]
         fw_words = load_fieldwork_word_set(
             d, word_tables_dir, to_hakka_dir, char_tables_dir=char_tables_dir
         )
@@ -164,20 +389,89 @@ def run_build(
             global_word_consensus=global_word_cons,
         )
 
+        if mode == "full" and step2_res is not None:
+            from compiler.weights import apply_reading_mass_calibration
+
+            if sid in ("hakka_hk", "hakka_baoan", "hakka_huidong", "hakka_danshui"):
+                char_w = apply_reading_mass_calibration(
+                    char_recs,
+                    word_recs,
+                    char_w,
+                    word_w,
+                    step2_res.dialect_mc_align.get(sid, {}),
+                    step2_res.mc_yue_share,
+                )
+
         frag_w: dict[tuple[str, str], int] = {}
+        corp_lines: list[str] = []
         if mode == "full" and corpora_dir is not None and sid in FRAG_DIALECTS:
             corp_file = corpora_dir / f"{d['slug']}.txt"
             if corp_file.is_file():
-                lines = corp_file.read_text(encoding="utf-8").splitlines()
-                mined = mine_training_phrases(char_recs, word_recs, lines)
+                corp_lines = corp_file.read_text(encoding="utf-8").splitlines()
+                mined = mine_training_phrases(char_recs, word_recs, corp_lines)
                 frag_w = {k: max(1, int(cnt)) for k, cnt in mined.items()}
+                if fit_crf and corp_lines:
+                    from compiler.crf import fit_multitask_lattice_crf
+
+                    char_prim: dict[str, str] = {}
+                    for r in sorted(char_recs, key=lambda x: x.order_idx):
+                        char_prim.setdefault(r.char, r.code)
+                    clauses_seq = []
+                    for raw in corp_lines:
+                        han = "".join(HANZI_RE.findall(raw))
+                        if han and all(ch in char_prim for ch in han):
+                            clauses_seq.append((han, [char_prim[ch] for ch in han]))
+                    if clauses_seq:
+                        char_w, word_w, _crf_info = fit_multitask_lattice_crf(
+                            char_w, word_w, clauses_seq
+                        )
                 if build_grams:
-                    build_backed_off_pmi_gram(lines, out_dir / f"{sid}.gram", tools_dir)
+                    if hpylm_gram and step2_res is not None:
+                        from compiler.hpylm import (
+                            build_three_tier_hpylm,
+                            build_typeduck_ngrams,
+                            export_hpylm_to_gram,
+                        )
+                        from compiler.panlex import build_dialect_char_normalizer
+
+                        by_ch: dict[str, list[Any]] = {}
+                        for r in char_recs:
+                            by_ch.setdefault(r.char, []).append(r)
+                        ortho = build_dialect_char_normalizer(by_ch)
+                        branch = "tingzhou" if sid == "hakka_changting" else "yuetai"
+                        td_ng = build_typeduck_ngrams(step2_res.td_essay, branch, ortho)
+                        lm = build_three_tier_hpylm(corp_lines, (), td_ng, char_w)
+                        export_hpylm_to_gram(lm, out_dir / f"{sid}.gram", tools_dir)
+                    else:
+                        build_backed_off_pmi_gram(corp_lines, out_dir / f"{sid}.gram", tools_dir)
 
         allowed_chars = {r.char for r in char_recs}
-        existing_comm = _load_existing_common(REPO_ROOT / f"{sid}_common.dict.yaml")
-        comm_rows = filter_existing_common_entries(_sort_entries(existing_comm), allowed_chars)
-        comm_w = {(w, c): wt for w, c, wt in comm_rows if (w, c) not in word_w}
+        if mode == "full" and step2_res is not None:
+            from compiler.panlex import build_pansinitic_supplement
+
+            sup = build_pansinitic_supplement(
+                sid=sid,
+                char_records=char_recs,
+                word_records=word_recs,
+                char_weights=char_w,
+                word_weights=word_w,
+                res=step2_res,
+                cfg=PROD_PANLEX_CFG,
+                existing_extra=frag_w or None,
+                rime_essay_path=rime_essay_path,
+            )
+            comm_rows = [(w, c, wt) for (w, c), wt in _sort_entries(sup.entries)]
+        else:
+            existing_comm = _load_existing_common(REPO_ROOT / f"{sid}_common.dict.yaml")
+            comm_rows = filter_existing_common_entries(
+                _sort_entries(existing_comm),
+                allowed_chars,
+                allowed_borrowed_chars=allowed_borrowed,
+            )
+
+        comm_rows, _wb_audit = apply_wenbai_to_common(sid, char_w, comm_rows, wenbai_rules)
+        borrowed_rows = build_borrowed_variant_entries(char_w, comm_rows, variant_pairs, discount=0.15)
+        comm_w = {(w, c): wt for w, c, wt in comm_rows + borrowed_rows if (w, c) not in word_w}
 
         c_s, w_s, m_s, f_s = rescale_weights_to_librime(char_w, word_w, comm_w, frag_w)
         c_rows, w_core_rows, f_extra_rows = split_core_and_frag(
@@ -246,13 +540,26 @@ def main() -> None:
         default="sync",
         help="sync (schemas/recipes/dict versions), public (HEB-V rebuild), or full (with local corpora)",
     )
+    ap.add_argument(
+        "--apply-upstream-common",
+        action="store_true",
+        help="Idempotently apply upstream/wenbai_literary.tsv and upstream/variant_borrow.tsv to *_common.dict.yaml",
+    )
     ap.add_argument("--presets", type=Path, default=REPO_ROOT / "presets/dialects.yaml")
     ap.add_argument("--char-tables", type=Path, default=REPO_ROOT.parent / "Hakka-Char-Tables")
     ap.add_argument("--word-tables", type=Path, default=REPO_ROOT.parent / "Hakka-Word-Tables")
     ap.add_argument("--to-hakka", type=Path, default=REPO_ROOT.parent / "to-hakka")
     ap.add_argument("--priors", type=Path, default=REPO_ROOT / "data/corpus_priors.tsv")
     ap.add_argument("--common-chars", type=Path, default=REPO_ROOT / "data/common_chars.txt")
+    ap.add_argument("--variant-borrow", type=Path, default=REPO_ROOT / "upstream/variant_borrow.tsv")
+    ap.add_argument("--wenbai", type=Path, default=REPO_ROOT / "upstream/wenbai_literary.tsv")
     ap.add_argument("--corpora-dir", type=Path, default=None, help="Optional directory of <slug>.txt corpora for --mode full")
+    ap.add_argument("--mc-pivot", type=Path, default=None, help="Optional mc_pivot_table.json for --mode full")
+    ap.add_argument("--typeduck-dict", type=Path, default=None, help="Optional TypeDuck jyut6ping3.dict.yaml for --mode full")
+    ap.add_argument("--typeduck-essay", type=Path, default=None, help="Optional TypeDuck essay.txt for --mode full")
+    ap.add_argument("--rime-essay", type=Path, default=None, help="Optional Rime essay.txt for --mode full PanLex")
+    ap.add_argument("--fit-crf", action="store_true", help="Fit Multi-Task Lattice CRF weights in --mode full")
+    ap.add_argument("--hpylm-gram", action="store_true", help="Export .gram via 3-Tier HPYLM in --mode full")
     ap.add_argument("--tools-dir", type=Path, default=REPO_ROOT / "tools")
     ap.add_argument("--build-grams", action="store_true", help="Compile .gram binaries in --mode full")
     ap.add_argument("--out-dir", type=Path, default=REPO_ROOT)
@@ -260,7 +567,7 @@ def main() -> None:
     args = ap.parse_args()
 
     cfg = yaml.safe_load(args.presets.read_text(encoding="utf-8"))
-    version = str(cfg.get("repo_version", "0.2.7"))
+    version = str(cfg.get("repo_version", "0.2.8"))
     dialects: list[dict[str, Any]] = cfg["dialects"]
     only_ids = {s.strip() for s in args.only.split(",") if s.strip()} if args.only else None
 
@@ -270,6 +577,9 @@ def main() -> None:
             version=version,
             out_dir=args.out_dir,
             only_ids=only_ids,
+            apply_common=args.apply_upstream_common,
+            variant_borrow_path=args.variant_borrow,
+            wenbai_path=args.wenbai,
         )
     else:
         summary = run_build(
@@ -286,6 +596,14 @@ def main() -> None:
             corpora_dir=args.corpora_dir,
             tools_dir=args.tools_dir,
             build_grams=args.build_grams,
+            mc_pivot_path=args.mc_pivot,
+            typeduck_dict_path=args.typeduck_dict,
+            typeduck_essay_path=args.typeduck_essay,
+            rime_essay_path=args.rime_essay,
+            fit_crf=args.fit_crf,
+            hpylm_gram=args.hpylm_gram,
+            variant_borrow_path=args.variant_borrow,
+            wenbai_path=args.wenbai,
         )
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

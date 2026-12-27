@@ -5,7 +5,7 @@
 
 ---
 name: hakka_xingning_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,2207 +14,2248 @@ columns:
   - weight
 ...
 
-個個	ge5 ge5	3611182
-女人	ni3 nin2	50782
-藝人	ni5 nin2	50782
-整個	zhin3 ge5	9340
-會議	fi5 ni5	9329
-少女	shau5 ni3	6289
-女子	ni3 zii3	6264
-二手	ni5 shu3	6214
-女仔	ni3 zai3	5802
-女兒	ni3 rhii2	5194
-又係	rhu5 he5	3996
-第二	ti5 ni5	3921
-定係	tin5 he5	3760
-懷疑	fai2 ni2	3491
-邊個	bien1 ge5	3169
-不過	bud7 go5	3094
-個月	ge5 nied8	3073
-建議	gien5 ni5	2722
-梗係	gien3 he5	2722
-政府	zhin5 fu3	2236
-之後	zhii1 hiu5	2082
-個案	ge5 on5	1953
-覺得	gog7 died7	1942
-即係	zid7 he5	1917
-其他	ki2 ta1	1871
-時間	shii5 gan1	1806
-日本	nid7 bun3	1574
-支持	zhii1 chii2	1513
-機會	gi1 fi5	1424
-之前	zhii1 cien2	1413
-記者	gi5 zha3	1402
-今次	giung1 cii5	1352
-影響	rhang3 shong3	1338
-發現	fad7 shen5	1309
-議員	ni5 rhun2	1277
-臺灣	toi2 van1	1266
-原來	nien2 loi2	1259
-女性	ni3 sin5	1245
-見到	gien5 dau5	1245
-認爲	nin5 vi2	1241
-英國	rhin1 gied7	1238
-分鐘	fun1 zhung1	1216
-出現	chud7 shen5	1188
-要求	rhau1 kiu2	1155
-香港人	shong1 gong3 nin2	1152
-接受	ziag7 shu5	1130
-需要	si1 rhau5	1102
-所有	so5 pang5	1098
-包括	bau1 gad7	1080
-市民	shii5 mun2	1077
-其中	ki2 zhung1	1059
-分別	fun1 pied8	1045
-另一	lang5 rhid7	1030
-決定	gied7 tin5	1030
-國家	gied7 ga1	1027
-另外	lang5 ngoi5	998
-警方	gin3 fong1	994
-經濟	gin1 zi5	987
-電話	tien5 va5	987
-而且	rhii2 cia3	980
-全部	cien2 pu5	973
-活動	fad8 tung5	973
-發生	fad7 sang1	973
-知道	zhii1 tau5	966
-成爲	chang2 vi2	962
-一齊	rhid7 ci2	955
-本身	bun3 shin1	952
-或者	fied8 zha3	944
-球員	kiu2 rhun2	934
-成功	chang2 gung1	926
-當時	dong1 shii5	923
-國際	gied7 zi5	919
-政治	zhin5 chii5	919
-距離	ki1 li2	919
-感覺	gang3 gog7	916
-發展	fad7 zhen3	916
-資料	zii1 liau5	912
-事件	sii5 kien5	901
-部份	pu5 fun5	894
-加上	ga1 shong5	891
-當然	dong1 rhen2	891
-內地	nui5 ti5	887
-投資	tiu2 zii1	876
-人士	nin2 sii5	873
-根本	gien1 bun3	873
-當年	dong1 nien2	869
-中共	zhung1 kiung5	866
-任何	niung5 ho2	866
-大陸	tai5 liug7	866
-甚至	shung5 zhii5	866
-有關	pang5 gan1	855
-申請	shin1 ciang3	851
-直接	zhid8 ziag7	848
-反而	fan3 rhii2	844
-同時	tung2 shii5	841
-進行	zin5 hang2	830
-至於	zhii5 rhii1	823
-質疑	zhid7 ni2	823
-同埋	tung2 mai2	819
-計劃	gi5 vag8	816
-終於	zhung1 rhii1	812
-正常	zhin5 shong2	808
-重要	chung5 rhau5	808
-調查	tiau5 ca2	805
-對方	dui5 fong1	801
-行動	hang2 tung5	801
-例如	li5 rhii2	798
-提供	ti2 giung1	794
-方面	fong1 mien5	794
-去年	ki5 nien2	776
-單位	dan1 vi5	769
-新聞	sin1 vun2	769
-只要	zag7 rhau5	766
-討論	tau3 lun5	766
-未來	vi5 loi2	762
-民主	mun2 zhu3	758
-方法	fong1 fag7	755
-安全	on1 cien2	744
-由於	rhu2 rhii1	744
-嚴重	niang2 chung5	740
-目標	mug7 biau1	740
-考慮	kau3 li5	740
-擔心	dang1 siung1	733
-現在	shen5 cai5	733
-自由	cii5 rhu2	733
-球隊	kiu2 dui5	730
-一般	rhid7 ban1	726
-被告	pi1 gau5	723
-明顯	mun2 shen3	719
-有時	pang5 shii5	719
-收到	shu1 dau5	712
-服務	fug8 vu5	712
-主席	zhu3 ciag8	708
-回應	fi2 rhin5	705
-壓力	ag7 lid8	705
-手機	shu3 gi1	698
-現場	shen5 chong2	698
-作爲	zog7 vi2	694
-酒店	ziu3 diang5	694
-離開	li2 koi1	690
-增加	zien1 ga1	687
-學校	hog8 gau3	687
-留意	liu2 rhii5	687
-不如	bud7 rhii2	683
-原因	nien2 rhin1	683
-目前	mug7 cien2	683
-節目	zied7 mug7	683
-面對	mien5 dui5	680
-現時	shen5 shii5	676
-基本	gi1 bun3	673
-對於	dui5 rhii1	673
-使用	sii3 rhung5	669
-公開	gung1 koi1	669
-指出	zhii3 chud7	669
-不斷	bud7 ton1	665
-吸引	giug7 rhin3	665
-員工	rhun2 gung1	665
-無人	vu2 nin2	665
-獨立	tug8 liug8	665
-不同	bud7 tung2	662
-男人	nang2 nin2	662
-網上	miong3 shong5	662
-設計	shed7 gi5	662
-全球	cien2 kiu2	655
-當中	dong1 zhung1	655
-自然	cii5 rhen2	651
-試過	shii5 go5	647
-甚麼	shung5 mo1	644
-小時	siau3 shii5	640
-肯定	kien3 tin5	640
-少少	shau3 shau3	637
-顯示	shen3 shii5	637
-以上	rhii1 shong5	633
-反對	fan3 dui5	633
-最終	zui5 zhung1	633
-未必	vi5 bud7	633
-證明	zhin5 mun2	630
-安排	on1 pai2	626
-更加	gien5 ga1	626
-簡單	gan3 dan1	626
-如何	rhii2 ho2	622
-期間	ki2 gan1	622
-反應	fan3 rhin5	619
-有機	pang5 gi1	619
-英超	rhin1 chau1	619
-參與	cang1 rhii1	615
-根據	gien1 gi3	615
-歷史	lid8 sii3	615
-選舉	son3 gi3	615
-了解	liau3 gai3	612
-基金	gi1 giung1	612
-生意	sang1 rhii5	612
-即使	zid7 sii3	608
-因此	rhin1 cii3	608
-美元	mi1 nien2	608
-加入	ga1 niug8	605
-負責	fu5 zid7	605
-宣傳	sien1 chon2	601
-最高	zui5 gau1	601
-遊戲	rhu2 shii5	601
-投訴	tiu2 sii5	597
-故事	gu5 sii5	597
-文化	vun2 fa5	597
-正式	zhin5 shid7	597
-集團	ciug8 ton2	597
-傳媒	chon2 moi2	594
-司機	sii1 gi1	594
-巴士	ba1 sii5	594
-改變	goi3 bien5	594
-法國	fag7 gied7	594
-經過	gin1 go5	594
-訪問	fong3 vun5	594
-報道	bau5 tau5	590
-早前	zau3 cien2	590
-組織	zii1 zhid7	590
-結婚	gied7 fun1	590
-附近	fu5 kin5	590
-價值	ga5 chid8	587
-完成	van2 chang2	587
-成員	chang2 rhun2	587
-提出	ti2 chud7	587
-技術	ki1 shud8	583
-竟然	gin5 rhen2	583
-至少	zhii5 shau3	583
-角色	gog7 sied7	583
-努力	nu3 lid8	580
-同樣	tung2 rhong5	580
-收入	shu1 niug8	580
-示威	shii5 vi1	580
-警員	gin3 rhun2	580
-超過	chau1 go5	580
-今晚	giung1 van3	576
-內容	nui5 rhung2	576
-透過	tiu3 go5	576
-遊行	rhu2 hang2	576
-韓國	hon2 gied7	576
-一場	rhid7 chong2	572
-參加	cang1 ga1	572
-德國	died7 gied7	572
-控制	kung5 zhii5	572
-放棄	fong5 shii5	572
-教練	gau5 lien5	572
-環境	fan2 gin5	572
-風險	fung1 shang3	572
-中央	zhung1 rhong1	569
-對手	dui5 shu3	569
-澳門	au5 mun2	569
-當地	dong1 ti5	569
-身份	shin1 fun5	569
-除了	chu2 liau3	569
-隨時	cui2 shii5	565
-人員	nin2 rhun2	562
-位置	vi5 zhii5	562
-只會	zag7 fi5	562
-可惜	ko3 sid7	562
-機場	gi1 chong2	562
-系統	hie5 tung3	562
-舉行	gi3 hang2	562
-人生	nin2 sang1	558
-介紹	gai5 shau5	558
-律師	lud8 sii1	558
-得到	died7 dau5	558
-澳洲	au5 zhu1	558
-男子	nang2 zii3	558
-中場	zhung1 chong2	554
-仍然	rhin2 rhen2	554
-受到	shu5 dau5	554
-水平	shui3 pun2	554
-父母	fu5 mu1	554
-長期	chong2 ki2	554
-主場	zhu3 chong2	551
-出席	chud7 ciag8	551
-投票	tiu2 piau5	551
-推出	tui1 chud7	551
-值得	chid8 died7	547
-年代	nien2 toi5	547
-直播	zhid8 bo3	547
-經驗	gin1 niang5	547
-成本	chang2 bun3	544
-改善	goi3 shen5	544
-有得	pang5 died7	544
-球迷	kiu2 mi2	544
-亞洲	a1 zhu1	540
-大量	tai5 liong5	540
-強調	kiong2 tiau5	540
-昨日	cog7 nid7	540
-美國	mi1 gied7	540
-表示	biau3 shii5	540
-觀衆	gon1 zhung5	540
-透露	tiu3 lu5	540
-餐廳	con1 tang1	540
-一半	rhid7 ban5	537
-保護	bau3 fu5	537
-必須	bud7 si1	537
-成交	chang2 gau1	537
-空間	kung1 gan1	537
-到時	dau5 shii5	533
-方便	fong1 pien5	533
-相關	siong1 gan1	533
-免費	mien1 fi5	529
-數據	sii5 gi3	529
-本地	bun3 ti5	529
-總共	zung3 kiung5	529
-興趣	shin1 ci5	529
-同事	tung2 sii5	526
-大部份	tai5 pu5 fun5	526
-好多人	hau3 do1 nin2	526
-推介	tui1 gai5	526
-日前	nid7 cien2	526
-明白	mun2 pag8	526
-總統	zung3 tung3	526
-受傷	shu5 shong1	522
-地區	ti5 ki1	522
-無論	vu2 lun5	522
-爭取	zien1 ci3	522
-近年	kin5 nien2	522
-通常	tung1 shong2	522
-關注	gan1 zhu5	522
-之一	zhii1 rhid7	519
-分析	fun1 sid7	519
-承認	shin2 nin5	519
-拒絕	ki1 cied8	519
-主動	zhu3 tung5	515
-原本	nien2 bun3	515
-唯一	vi2 rhid7	515
-委員會	vi1 rhun2 fi5	515
-家庭	ga1 tin2	515
-感情	gang3 cin2	515
-業主	niag8 zhu3	515
-爲了	vi2 liau3	515
-留言	liu2 nien2	515
-真正	zhin1 zhin5	515
-管理	gon3 li1	515
-一些	rhid7 sia1	512
-來自	loi2 cii5	512
-口罩	kiu3 zhau5	512
-意外	rhii5 ngoi5	512
-教育	gau5 rhug7	512
-曼聯	man5 lien2	512
-移民	rhii2 mun2	512
-穩定	vun3 tin5	512
-企業	ki1 niag8	508
-估計	ku1 gi5	508
-元朗	nien2 long5	508
-商場	shong1 chong2	508
-機構	gi1 giu5	508
-疫情	rhid8 cin2	508
-質素	zhid7 sii5	508
-近日	kin5 nid7	508
-通過	tung1 go5	508
-一個人	rhid7 ge5 nin2	504
-他人	ta1 nin2	504
-保持	bau3 chii2	504
-公佈	gung1 bu5	504
-取消	ci3 siau1	504
-抗爭	kong5 zien1	504
-職員	zhid7 rhun2	504
-被捕	pi1 pu3	504
-於是	rhii1 shii5	501
-男女	nang2 ni3	501
-進入	zin5 niug8	501
-上升	shong5 shin1	497
-前鋒	cien2 fung1	497
-功能	gung1 nien2	497
-報警	bau5 gin3	497
-小學	siau3 hog8	497
-情緒	cin2 si5	497
-方式	fong1 shid7	497
-法律	fag7 lud8	497
-減少	gang3 shau3	497
-立即	liug8 zid7	497
-音樂	rhung1 ngog8	497
-一切	rhid7 cied7	494
-下午	ha5 ng3	494
-主角	zhu3 gog7	494
-交易	gau1 rhid8	494
-信心	sin5 siung1	494
-合理	hag8 li1	494
-城市	shang2 shii5	494
-存在	sun2 cai5	494
-實際	shid8 zi5	494
-意思	rhii5 sii1	494
-效果	hau5 go3	494
-永遠	rhun1 rhen3	494
-當日	dong1 nid7	494
-第三	ti5 sang1	494
-絕對	cied8 dui5	494
-不足	bud7 ziug7	490
-之外	zhii1 ngoi5	490
-將會	ziong1 fi5	490
-案件	on5 kien5	490
-歡迎	fon1 niang2	490
-預期	rhii5 ki2	490
-一早	rhid7 zau3	486
-上網	shong5 miong3	486
-反映	fan3 rhang3	486
-專業	zhon1 niag8	486
-旺角	vong5 gog7	486
-消費	siau1 fi5	486
-責任	zid7 niung5	486
-一點	rhid7 diang3	483
-作出	zog7 chud7	483
-專家	zhon1 ga1	483
-曾經	zien1 gin1	483
-病人	piang5 nin2	483
-立法	liug8 fag7	483
-系列	hie5 lied8	483
-維持	vi2 chii2	483
-自殺	cii5 sad7	483
-起碼	shii3 ma1	483
-造成	cau5 chang2	483
-食物	shid8 vud8	483
-多數	do1 sii5	479
-程度	chin2 tu5	479
-資產	zii1 san3	479
-似乎	sii5 fu2	476
-傳統	chon2 tung3	476
-動作	tung5 zog7	476
-實力	shid8 lid8	476
-攻擊	gung1 gid7	476
-網民	miong3 mun2	476
-資源	zii1 nien2	476
-人數	nin2 sii5	472
-增長	zien1 zhong3	472
-宣佈	sien1 bu5	472
-導致	tau1 zhii5	472
-明明	mun2 mun2	472
-死亡	si3 vu2	472
-病毒	piang5 tug8	472
-資金	zii1 giung1	472
-配合	pi5 hag8	472
-今天	giung1 tien1	469
-幫手	bong1 shu3	469
-拍攝	pag7 niag7	469
-接近	ziag7 kin5	469
-攝影	niag7 rhang3	469
-條例	tiau2 li5	469
-股價	gu3 ga5	469
-隔離	gag7 li2	469
-中文	zhung1 vun2	465
-利用	li5 rhung5	465
-地點	ti5 diang3	465
-媽媽	ma1 ma1	465
-年輕	nien2 kin1	465
-打算	da3 son5	465
-理由	li1 rhu2	465
-當局	dong1 kiug8	465
-而家	rhii2 ga1	465
-項目	hong5 mug7	465
-印度	rhin5 tu5	461
-日子	nid7 zii3	461
-時代	shii5 toi5	461
-球會	kiu2 fi5	461
-聯絡	lien2 log8	461
-認同	nin5 tung2	461
-跟住	gien1 chu5	461
-九龍	giu3 liung2	458
-後來	hiu5 loi2	458
-挑戰	tiau1 zhen5	458
-不可	bud7 ko3	454
-公屋	gung1 vug7	454
-前線	cien2 sien5	454
-半場	ban5 chong2	454
-如此	rhii2 cii3	454
-形容	shin2 rhung2	454
-成立	chang2 liug8	454
-指數	zhii3 sii5	454
-最佳	zui5 ga1	454
-樓價	liu2 ga5	454
-狀態	zong1 tai5	454
-私人	sii1 nin2	454
-分手	fun1 shu3	451
-尊重	zun1 chung5	451
-肺炎	fi5 rhang2	451
-不滿	bud7 man1	447
-中環	zhung1 fan2	447
-事後	sii5 hiu5	447
-兒子	rhii2 zii3	447
-利益	li5 rhid7	447
-喜歡	shii3 fon1	447
-居民	gi1 mun2	447
-方向	fong1 shong5	447
-緊張	gin3 zhong1	447
-鏡頭	giang5 tio2	447
-預計	rhii5 gi5	447
-不停	bud7 tin2	444
-人民幣	nin2 mun2 bi5	444
-公衆	gung1 zhung5	444
-到場	dau5 chong2	444
-制度	zhii5 tu5	444
-態度	tai5 tu5	444
-經歷	gin1 lid8	444
-聖誕	shin5 dan5	444
-一時	rhid7 shii5	440
-上市	shong5 shii5	440
-保安	bau3 on1	440
-到底	dau5 dai3	440
-合約	hag8 rhog7	440
-標準	biau1 zhun3	440
-獲得	fied8 died7	440
-相當	siong1 dong1	440
-自動	cii5 tung5	440
-表演	biau3 rhen1	440
-重點	chung5 diang3	440
-作客	zog7 hag7	436
-取得	ci3 died7	436
-因素	rhin1 sii5	436
-基本上	gi1 bun3 shong5	436
-就話	ciu5 va5	436
-接觸	ziag7 chug7	436
-數字	sii5 sii5	436
-然而	rhen2 rhii2	436
-現實	shen5 shid8	436
-科技	ko1 ki1	436
-認識	nin5 shid7	436
-雙方	sung1 fong1	436
-一步	rhid7 pu5	433
-交通	gau1 tung1	433
-再次	zai5 cii5	433
-協助	shag8 cii5	433
-地產	ti5 san3	433
-失去	shid7 ki5	433
-官員	gon1 rhun2	433
-屯門	tun2 mun2	433
-業務	niag8 vu5	433
-欣賞	shun1 shong3	433
-疫苗	rhid8 miau2	433
-針對	zhung1 dui5	433
-除非	chu2 fi1	433
-回覆	fi2 fug7	429
-失敗	shid7 pai5	429
-官方	gon1 fong1	429
-星期六	sin1 ki2 lug7	429
-條件	tiau2 kien5	429
-母親	mu1 cin1	429
-治療	chii5 liau2	429
-破壞	po5 fai5	429
-組合	zii1 hag8	429
-製造	zhii5 cau5	429
-資格	zii1 gag7	429
-近期	kin5 ki2	429
-一路	rhid7 lu5	426
-保險	bau3 shang3	426
-媒體	moi2 ti3	426
-巴塞	ba1 sai5	426
-感受	gang3 shu5	426
-感染	gang3 niang5	426
-暴力	pau5 lid8	426
-現金	shen5 giung1	426
-美股	mi1 gu3	426
-說話	shod7 va5	426
-防守	fong2 shu3	426
-並非	bun5 fi1	422
-事主	sii5 zhu3	422
-以來	rhii1 loi2	422
-入場	niug8 chong2	422
-全面	cien2 mien5	422
-其後	ki2 hiu5	422
-導演	tau1 rhen1	422
-平臺	pun2 toi2	422
-拘捕	gi1 pu3	422
-沙田	sa1 tien2	422
-突破	tud7 po5	422
-西班牙	si1 ban1 nga2	422
-全世界	cien2 shii5 gai5	419
-各位	gog7 vi5	419
-地鐵	ti5 tied7	419
-奧運	au5 rhun5	419
-法官	fag7 gon1	419
-股市	gu3 shii5	419
-表達	biau3 tad8	419
-調整	tiau2 zhin3	419
-過程	go5 chin2	419
-上年	shong5 nien2	415
-中間	zhung1 gan1	415
-依然	rhii3 rhen2	415
-做法	zo5 fag7	415
-加拿大	ga1 na1 tai5	415
-反彈	fan3 tan5	415
-大廈	tai5 ha5	415
-實用	shid8 rhung5	415
-最少	zui5 shau3	415
-演員	rhen1 rhun2	415
-物業	vud8 niag8	415
-發出	fad7 chud7	415
-醫療	rhii1 liau2	415
-限制	han5 zhii5	415
-高級	gau1 giug7	415
-作品	zog7 pun3	411
-又話	rhu5 va5	411
-幾乎	gi1 fu2	411
-持有	chii2 pang5	411
-日後	nid7 hiu5	411
-武器	vu1 shii5	411
-氣氛	shii5 fun1	411
-法庭	fag7 tin2	411
-海外	hoi3 ngoi5	411
-爆發	bau5 fad7	411
-網絡	miong3 log8	411
-證據	zhin5 gi3	411
-適合	shid7 hag8	411
-以下	rhii1 ha5	408
-品牌	pun3 pai2	408
-娛樂	ngu2 log8	408
-家長	ga1 zhong3	408
-提升	ti2 shin1	408
-文件	vun2 kien5	408
-方呎	fong1 chag7	408
-東京	dung1 gin1	408
-溝通	giu1 tung1	408
-畫面	vag8 mien5	408
-發表	fad7 biau3	408
-輕鬆	kin1 siung1	408
-願意	nien5 rhii5	408
-首次	shu3 cii5	408
-一向	rhid7 shong5	404
-人類	nin2 lui5	404
-威脅	vi1 shag7	404
-實在	shid8 cai5	404
-性格	sin5 gag7	404
-意大利	rhii5 tai5 li5	404
-投資者	tiu2 zii1 zha3	404
-整體	zhin3 ti3	404
-日期	nid7 ki2	404
-爲主	vi2 zhu3	404
-瘋狂	fung1 kong2	404
-言論	nien2 lun5	404
-首先	shu3 sien1	404
-黑色	hied7 sied7	404
-但是	dan5 shii5	401
-依家	rhii3 ga1	401
-回歸	fi2 gui1	401
-引起	rhin3 shii3	401
-新加坡	sin1 ga1 po1	401
-星期日	sin1 ki2 nid7	401
-泰國	tai5 gied7	401
-測試	cied7 shii5	401
-爸爸	ba1 ba1	401
-理想	li1 siong3	401
-皇馬	fong2 ma1	401
-證實	zhin5 shid8	401
-讀者	tug8 zha3	401
-開放	koi1 fong5	401
-全港	cien2 gong3	397
-參考	cang1 kau3	397
-巴西	ba1 si1	397
-採訪	cai2 fong3	397
-期望	ki2 vong5	397
-本土	bun3 tu3	397
-正在	zhin5 cai5	397
-網站	miong3 cang5	397
-超級	chau1 giug7	397
-速度	sug7 tu5	397
-避免	pud7 mien1	397
-都得	du1 died7	397
-集會	ciug8 fi5	397
-面積	mien5 zid7	397
-下次	ha5 cii5	393
-乘客	shin5 hag7	393
-作用	zog7 rhung5	393
-俄羅斯	ngo2 lo2 sii1	393
-出事	chud7 sii5	393
-出口	chud7 kiu3	393
-力量	lid8 liong5	393
-加強	ga1 kiong2	393
-可是	ko3 shii5	393
-更新	gien1 sin1	393
-有點	pang5 diang3	393
-歌手	go1 shu3	393
-環保	fan2 bau3	393
-相對	siong1 dui5	393
-裝修	zong1 siu1	393
-資訊	zii1 sun3	393
-金融	giung1 rhung2	393
-集中	ciug8 zhung1	393
-類似	lui5 sii5	393
-中大	zhung1 tai5	390
-入境	niug8 gin5	390
-刺激	ciug7 gid7	390
-否認	fiu3 nin5	390
-和平	fo2 pun2	390
-失望	shid7 vong5	390
-恐怖	kiung3 bu5	390
-戶口	fu5 kiu3	390
-新界	sin1 gai5	390
-明年	mun2 nien2	390
-漫畫	man5 vag8	390
-生命	sang1 miang5	390
-角度	gog7 tu5	390
-事實上	sii5 shid8 shong5	386
-屬於	zhug7 rhii1	386
-廣場	gong3 chong2	386
-慶祝	kin5 zhug7	386
-支援	zhii1 rhen2	386
-收購	shu1 giu5	386
-晚上	van3 shong5	386
-普選	pu1 son3	386
-正選	zhin5 son3	386
-演唱會	rhen1 chong5 fi5	386
-製作	zhii5 zog7	386
-購買	giu5 mai1	386
-足夠	ziug7 giu5	386
-進一步	zin5 rhid7 pu5	386
-阿仙奴	o1 sien1 nu2	386
-青年	ciang1 nien2	386
-高達	gau1 tad8	386
-人物	nin2 vud8	383
-公務員	gung1 vu5 rhun2	383
-花園	fa1 rhen2	383
-意義	rhii5 ni5	379
-共產黨	kiung5 san3 dong3	376
-議會	ni5 fi5	372
-將軍澳	ziong1 gin1 au5	368
-發言人	fad7 nien2 nin2	361
-銅鑼灣	tung2 lo2 van1	361
-記者會	gi5 zha3 fi5	354
-星期一	sin1 ki2 rhid7	340
-主義	zhu3 ni5	336
-子女	zii3 ni3	336
-基本法	gi1 bun3 fag7	333
-港女	gong3 ni3	329
-協議	shag8 ni5	326
-靚女	liang5 ni3	326
-信用卡	sin5 rhung5 ka2	322
-廣東話	gong3 dung1 va5	322
-利物浦	li5 vud8 pu3	318
-女神	ni3 shin2	318
-屋企人	vug7 ki1 nin2	318
-建制派	gien5 zhii5 pai5	318
-語言	ni1 nien2	318
-個鐘	ge5 zhung1	311
-國安法	gied7 on1 fag7	311
-好多時	hau3 do1 shii5	308
-電視臺	tien5 shii5 toi2	308
-女生	ni3 sang1	297
-細個	sie5 ge5	293
-仔女	zai3 ni3	290
-個別	ge5 pied8	290
-差不多	ca1 bud7 do1	290
-發展商	fad7 zhen3 shong1	290
-英格蘭	rhin1 gag7 lan2	286
-大學生	tai5 hog8 sang1	283
-天水圍	tien1 shui3 vi2	283
-星期五	sin1 ki2 ng3	283
-義工	ni5 gung1	283
-車路士	cha1 lu5 sii5	283
-遇上	ni5 shong5	275
-個位	ge5 vi5	272
-朱古力	zhu1 gu3 lid8	268
-真係好	zhin1 he5 hau3	268
-只不過	zag7 bud7 go5	265
-一次過	rhid7 cii5 go5	258
-印尼	rhin5 ni2	258
-區議員	ki1 ni5 rhun2	254
-女士	ni3 sii5	254
-私家車	sii1 ga1 cha1	254
-分分鐘	fun1 fun1 zhung1	250
-解放軍	gai3 fong5 gin1	250
-黑社會	hied7 sha1 fi5	250
-外國人	ngoi5 gied7 nin2	247
-停車場	tin2 cha1 chong2	243
-定義	tin5 ni5	243
-打電話	da3 tien5 va5	236
-國民黨	gied7 mun2 dong3	225
-經理人	gin1 li1 nin2	225
-律政司	lud8 zhin5 sii1	222
-星期三	sin1 ki2 sang1	222
-消費者	siau1 fi5 zha3	222
-疑似	ni2 sii5	222
-聯合國	lien2 hag8 gied7	222
-迪士尼	tid7 sii5 ni2	222
-可以話	ko3 rhii1 va5	218
-討論區	tau3 lun5 ki1	218
-議題	ni5 ti2	218
-可能性	ko3 nien2 sin5	211
-實際上	shid8 zi5 shong5	211
-身份證	shin1 fun5 zhin5	211
-八達通	bad7 tad8 tung1	207
-愈來愈	rhii5 loi2 rhii5	200
-支持者	zhii1 chii2 zha3	200
-爲甚麼	vi2 shung5 mo1	200
-裁判官	cai2 pan3 gon1	200
-大多數	tai5 do1 sii5	197
-影響力	rhang3 shong3 lid8	197
-消防員	siau1 fong2 rhun2	197
-以色列	rhii1 sied7 lied8	193
-可疑	ko3 ni2	193
-女星	ni3 sin1	193
-美女	mi1 ni3	193
-係要	he5 rhau5	190
-女孩	ni3 hai2	190
-生涯	sang1 ngai2	190
-儀式	ni2 shid7	186
-受害人	shu5 hoi5 nin2	186
-另一半	lang5 rhid7 ban5	182
-女童	ni3 tung2	182
-正義	zhin5 ni5	182
-黃大仙	vong2 tai5 sien1	182
-一方面	rhid7 fong1 mien5	179
-受歡迎	shu5 fon1 niang2	179
-自己人	cii5 gi3 nin2	179
-係我	he5 ngo1	175
-星期二	sin1 ki2 ni5	175
-疑犯	ni2 fang1	175
-做運動	zo5 rhun5 tung5	172
-催淚彈	cui1 lui5 tan5	172
-受害者	shu5 hoi5 zha3	172
-大律師	tai5 lud8 sii1	172
-提議	ti2 ni5	172
-葡萄牙	pu2 tau2 nga2	172
-醫管局	rhii1 gon3 kiug8	172
-令你	lin5 ni1	168
-土耳其	tu3 ni3 ki2	168
-墨西哥	mied8 si1 go1	168
-天文臺	tien1 vun2 toi2	168
-中學生	zhung1 hog8 sang1	165
-大規模	tai5 gui1 mu2	165
-教育局	gau5 rhug7 kiug8	165
-馬德里	ma1 died7 li3	165
-下一個	ha5 rhid7 ge5	161
-共和黨	kiung5 fo2 dong3	161
-博物館	bog7 vud8 gon3	161
-吸引力	giug7 rhin3 lid8	161
-幾個	gi3 ge5	161
-抗議	kong5 ni5	161
-星期四	sin1 ki2 si5	161
-有個	pang5 ge5	161
-精神病	zin1 shin2 piang5	161
-路透社	lu5 tiu3 sha1	161
-都可以	du1 ko3 rhii1	161
-一部份	rhid7 pu5 fun5	157
-利好	li5 hau3	157
-大個	tai5 ge5	157
-成個	chang2 ge5	157
-打工仔	da3 gung1 zai3	157
-理據	li1 gi3	157
-科學家	ko1 hog8 ga1	157
-公義	gung1 ni5	154
-好似係	hau3 sii5 he5	154
-後生仔	hiu5 sang1 zai3	154
-情人節	cin2 nin2 zied7	154
-比利時	bi3 li5 shii5	154
-爭議	zien1 ni5	154
-耳機	ni3 gi1	154
-議席	ni5 ciag8	154
-世紀	shii5 gi3	150
-九龍灣	giu3 liung2 van1	150
-二月	ni5 nied8	150
-價值觀	ga5 chid8 gon1	150
-新世界	sin1 shii5 gai5	150
-時機	shii5 gi1	150
-李嘉誠	li3 ga1 shin2	150
-機器	gi1 shii5	150
-英國人	rhin1 gied7 nin2	150
-青少年	ciang1 shau5 nien2	150
-圖書館	tu2 shu1 gon3	147
-小學生	siau3 hog8 sang1	147
-尖沙嘴	ziang1 sa1 ce3	147
-經紀	gin1 gi3	147
-學生會	hog8 sang1 fi5	143
-東南亞	dung1 nang2 a1	143
-機械人	gi1 hai5 nin2	143
-理論上	li1 lun5 shong5	143
-離去	li2 ki5	143
-馬鞍山	ma1 on1 san1	143
-和理非	fo2 li1 fi1	140
-國務院	gied7 vu5 rhen5	140
-地鐵站	ti5 tied7 cang5	140
-打機	da3 gi1	140
-新一代	sin1 rhid7 toi5	140
-直升機	zhid8 shin1 gi1	140
-首爾	shu3 ni1	140
-係想	he5 siong3	136
-第二日	ti5 ni5 nid7	136
-聖誕節	shin5 dan5 zied7	136
-設計師	shed7 gi5 sii1	136
-一口氣	rhid7 kiu3 shii5	132
-九龍城	giu3 liung2 shang2	132
-供應商	giung1 rhin5 shong1	132
-娛樂圈	ngu2 log8 kien1	132
-成交價	chang2 gau1 ga5	132
-救護員	giu5 fu5 rhun2	132
-電視劇	tien5 shii5 kiag7	132
-個性	ge5 sin5	129
-名義	miang2 ni5	129
-女方	ni3 fong1	129
-工程師	gung1 chin2 sii1	129
-攝影師	niag7 rhang3 sii1	129
-民進黨	mun2 zin5 dong3	129
-現階段	shen5 gai1 ton5	129
-貿易戰	miu3 rhid8 zhen5	129
-金管局	giung1 gon3 kiug8	129
-一定要	rhid7 tin5 rhau5	125
-一般人	rhid7 ban1 nin2	125
-今個月	giung1 ge5 nied8	125
-六合彩	lug7 hag8 cai3	125
-救護車	giu5 fu5 cha1	125
-油麻地	rhu2 ma2 ti5	125
-麥當勞	mag8 dong1 lau2	125
-一時間	rhid7 shii5 gan1	122
-九龍塘	giu3 liung2 tong2	122
-工聯會	gung1 lien2 fi5	122
-建築物	gien5 zhug7 vud8	122
-應該係	rhin5 goi1 he5	122
-疑問	ni2 vun5	122
-處女	chu3 ni3	122
-阿富汗	o1 fu5 hon5	122
-香港地	shong1 gong3 ti5	122
-世界級	shii5 gai5 giug7	118
-副作用	fu5 zog7 rhung5	118
-市中心	shii5 zhung1 siung1	118
-待遇	toi5 ni5	118
-老實講	lau3 shid8 gong3	118
-華盛頓	fa2 shin5 dun3	118
-係個	he5 ge5	114
-係因爲	he5 rhin1 vi2	114
-外交部	ngoi5 gau1 pu5	114
-婦女	fu5 ni3	114
-房地產	fong2 ti5 san3	114
-有利	pang5 li5	114
-當事人	dong1 sii5 nin2	114
-第三者	ti5 sang1 zha3	114
-義務	ni5 vu5	114
-不得不	bud7 died7 bud7	111
-世界上	shii5 gai5 shong5	111
-先係	sien1 he5	111
-女王	ni3 vong2	111
-強積金	kiong2 zid7 giung1	111
-忍不住	nun1 bud7 chu5	111
-會係	fi5 he5	111
-模擬	mu2 ni3	111
-粉紅色	fun3 fung2 sied7	111
-茶餐廳	ca2 con1 tang1	111
-蔡英文	cai5 rhin1 vun2	111
-迷你	mi2 ni1	111
-長沙灣	chong2 sa1 van1	111
-領事館	liang1 sii5 gon3	111
-上個月	shong5 ge5 nied8	107
-下個月	ha5 ge5 nied8	107
-之所以	zhii1 so5 rhii1	107
-便利店	pien5 li5 diang5	107
-共和國	kiung5 fo2 gied7	107
-北海道	bied7 hoi3 tau5	107
-同路人	tung2 lu5 nin2	107
-太平洋	tai5 pun2 rhong2	107
-奧斯卡	au5 sii1 ka2	107
-悉尼	sid7 ni2	107
-有理	pang5 li1	107
-條女	tiau2 ni3	107
-模特兒	mu2 tid8 rhii2	107
-畢業生	bud7 niag8 sang1	107
-語氣	ni1 shii5	107
-二戰	ni5 zhen5	104
-代言人	toi5 nien2 nin2	104
-似係	sii5 he5	104
-係會	he5 fi5	104
-係都	he5 du1	104
-同性戀	tung2 sin5 lien5	104
-國語	gied7 ni1	104
-基督教	gi1 dug7 gau5	104
-好奇	hau5 ki2	104
-實係	shid8 he5	104
-幾多人	gi3 do1 nin2	104
-換言之	fon5 nien2 zhii1	104
-演藝	rhen1 ni5	104
-無疑	vu2 ni2	104
-蘇格蘭	sii1 gag7 lan2	104
-議案	ni5 on5	104
-集中營	ciug8 zhung1 rhang2	104
-係用	he5 rhung5	100
-個女	ge5 ni3	100
-垃圾桶	lag8 sag7 tung3	100
-心臟病	siung1 du3 piang5	100
-更衣室	gien1 rhii1 shid7	100
-殖民地	chid8 mun2 ti5	100
-洛杉磯	log7 cang5 gi1	100
-聯儲局	lien2 shu2 kiug8	100
-連登仔	lien2 dien1 zai3	100
-離世	li2 shii5	100
-不一定	bud7 rhid7 tin5	97
-主客和	zhu3 hag7 fo2	97
-伊斯蘭	rhii2 sii1 lan2	97
-天主教	tien1 zhu3 gau5	97
-好意思	hau3 rhii5 sii1	97
-安全感	on1 cien2 gang3	97
-寫字樓	sia3 sii5 liu2	97
-愛爾蘭	oi5 ni1 lan2	97
-申請人	shin1 ciang3 nin2	97
-登記	dien1 gi5	97
-粵語	rhed8 ni1	97
-精神科	zin1 shin2 ko1	97
-西九龍	si1 giu3 liung2	97
-賣廣告	mai5 gong3 gau5	97
-阿拉伯	o1 la1 bag7	97
-馬體會	ma1 ti3 fi5	97
-一系列	rhid7 hie5 lied8	93
-主持人	zhu3 chii2 nin2	93
-主題曲	zhu3 ti2 kiug7	93
-做手術	zo5 shu3 shud8	93
-分別爲	fun1 pied8 vi2	93
-升降機	shin1 gong5 gi1	93
-好幾	hau3 gi3	93
-時間表	shii5 gan1 biau3	93
-百分點	bag7 fun5 diang3	93
-競爭力	gin5 zien1 lid8	93
-管理局	gon3 li1 kiug8	93
-交易所	gau1 rhid8 so5	89
-係點	he5 diang3	89
-個個都	ge5 ge5 du1	89
-印象中	rhin5 siong5 zhung1	89
-多個	do1 ge5	89
-大自然	tai5 cii5 rhen2	89
-如果你	rhii2 go3 ni1	89
-實驗室	shid8 niang5 shid7	89
-小圈子	siau3 kien1 zii3	89
-就可以	ciu5 ko3 rhii1	89
-巨人	ki1 nin2	89
-巴士站	ba1 sii5 cang5	89
-旅行社	li3 hang2 sha1	89
-有機會	pang5 gi1 fi5	89
-無所謂	vu2 so5 vi5	89
-第一次	ti5 rhid7 cii5	89
-羽毛球	shen1 mau1 kiu2	89
-通知書	tung1 zhii1 shu1	89
-遭遇	zau1 ni5	89
-電視機	tien5 shii5 gi1	89
-一下子	rhid7 ha5 zii3	86
-一定係	rhid7 tin5 he5	86
-三文魚	sang1 vun2 ng2	86
-事務局	sii5 vu5 kiug8	86
-係話	he5 va5	86
-個唱	ge5 chong5	86
-十一月	shug8 rhid7 nied8	86
-十二月	shug8 ni5 nied8	86
-土瓜灣	tu3 ga1 van1	86
-外星人	ngoi5 sin1 nin2	86
-好戲	hau3 shii5	86
-小學雞	siau3 hog8 gai1	86
-急症室	giug7 zhin5 shid7	86
-想問下	siong3 vun5 ha5	86
-本土派	bun3 tu3 pai5	86
-火車站	fo3 cha1 cang5	86
-牛仔褲	niu2 zai3 fu5	86
-發脾氣	fad7 pi2 shii5	86
-百分之	bag7 fun5 zhii1	86
-經濟學	gin1 zi5 hog8	86
-綜藝	zung1 ni5	86
-舞臺劇	vu3 toi2 kiag7	86
-蛋白質	tan5 pag8 zhid7	86
-記憶	gi5 rhid7	86
-都幾	du1 gi3	86
-陌生人	mied7 sang1 nin2	86
-係一個	he5 rhid7 ge5	82
-係人	he5 nin2	82
-俾你	bi1 ni1	82
-個樣	ge5 rhong5	82
-其實我	ki2 shid8 ngo1	82
-勞工處	lau2 gung1 chu5	82
-各有各	gog7 pang5 gog7	82
-喜好	shii3 hau5	82
-好容易	hau3 rhung2 rhii5	82
-指揮官	zhii3 fi1 gon1	82
-旅遊業	li3 rhu2 niag8	82
-日記	nid7 gi5	82
-水泥	shui3 ni2	82
-算係	son5 he5	82
-管理費	gon3 li1 fi5	82
-董事長	dung3 sii5 zhong3	82
-虛擬	shii1 ni3	82
-香港仔	shong1 gong3 zai3	82
-倒不如	dau3 bud7 rhii2	79
-傳染病	chon2 niang5 piang5	79
-入場費	niug8 chong2 fi5	79
-其實係	ki2 shid8 he5	79
-動議	tung5 ni5	79
-塔利班	tag7 li5 ban1	79
-大中華	tai5 zhung1 fa2	79
-大家樂	tai5 ga1 log8	79
-奧地利	au5 ti5 li5	79
-專門店	zhon1 mun2 diang5	79
-打招呼	da3 zhau1 fu1	79
-母公司	mu1 gung1 sii1	79
-真係有	zhin1 he5 pang5	79
-知名度	zhii1 miang2 tu5	79
-自動波	cii5 tung5 bo1	79
-舉例	gi3 li5	79
-舉起	gi3 shii3	79
-表面上	biau3 mien5 shong5	79
-一個月	rhid7 ge5 nied8	75
-世人	shii5 nin2	75
-中位數	zhung1 vi5 sii5	75
-人氣	nin2 shii5	75
-何文田	ho2 vun2 tien2	75
-偶爾	niu3 ni1	75
-儀器	ni2 shii5	75
-動機	tung5 gi1	75
-召集人	shau5 ciug8 nin2	75
-同居	tung2 gi1	75
-大使館	tai5 sii3 gon3	75
-女皇	ni3 fong2	75
-妓女	ki1 ni3	75
-威爾斯	vi1 ni1 sii1	75
-審議	shung3 ni5	75
-對不起	dui5 bud7 shii3	75
-新西蘭	sin1 si1 lan2	75
-標語	biau1 ni1	75
-機動	gi1 tung5	75
-每個	mi1 ge5	75
-相當於	siong1 dong1 rhii1	75
-統計	tung3 gi5	75
-舉動	gi3 tung5	75
-荔枝角	li5 zhii1 gog7	75
-莫斯科	mog8 sii1 ko1	75
-軍人	gin1 nin2	75
-重要性	chung5 rhau5 sin5	75
-開放式	koi1 fong5 shid7	75
-音樂會	rhung1 ngog8 fi5	75
-馬拉松	ma1 la1 ciung2	75
-一句	rhid7 gi5	72
-不知幾	bud7 zhii1 gi3	72
-全部都	cien2 pu5 du1	72
-其實都	ki2 shid8 du1	72
-出問題	chud7 vun5 ti2	72
-單方面	dan1 fong1 mien5	72
-嘉年華	ga1 nien2 fa2	72
-大球場	tai5 kiu2 chong2	72
-寓所	ni5 so5	72
-居多	gi1 do1	72
-已經係	rhii2 gin1 he5	72
-平方呎	pun2 fong1 chag7	72
-彌補	ni1 bu3	72
-性騷擾	sin5 sau1 rhau3	72
-所以我	so5 rhii1 ngo1	72
-抑鬱症	rhid7 rhud7 zhin5	72
-會計師	fi5 gi5 sii1	72
-有問題	pang5 vun5 ti2	72
-某程度	miu1 chin2 tu5	72
-洗黑錢	sie3 hied7 cien2	72
-留學生	liu2 hog8 sang1	72
-禁制令	giung5 zhii5 lin5	72
-索尼	sog7 ni2	72
-義士	ni5 sii5	72
-藝術	ni5 shud8	72
-證監會	zhin5 gang1 fi5	72
-踩單車	cai3 dan1 cha1	72
-運動場	rhun5 tung5 chong2	72
-陪審團	pi2 shung3 ton2	72
-預算案	rhii5 son5 on5	72
-下個	ha5 ge5	68
-事務所	sii5 vu5 so5	68
-俱樂部	ki5 log8 pu5	68
-基督徒	gi1 dug7 tu2	68
-多元化	do1 nien2 fa5	68
-女權	ni3 kien2	68
-如果係	rhii2 go3 he5	68
-尖沙咀	ziang1 sa1 zii3	68
-復活節	fug8 fad8 zied7	68
-收到風	shu1 dau5 fung1	68
-教科書	gau5 ko1 shu1	68
-旅行團	li3 hang2 ton2	68
-有效	pang5 hau5	68
-有禮	pang5 li1	68
-私有化	sii1 pang5 fa5	68
-糖尿病	tong2 niau5 piang5	68
-自由黨	cii5 rhu2 dong3	68
-荷李活	ho2 li3 fad8	68
-董事會	dung3 sii5 fi5	68
-覺得好	gog7 died7 hau3	68
-言語	nien2 ni1	68
-說服力	shoi5 fug8 lid8	68
-陰謀論	rhung1 miu2 lun5	68
-電動車	tien5 tung5 cha1	68
-高峯期	gau1 fung1 ki2	68
-一舉	rhid7 gi3	64
-不過我	bud7 go5 ngo1	64
-係可以	he5 ko3 rhii1	64
-分析師	fun1 sid7 sii1	64
-只需要	zag7 si1 rhau5	64
-因爲我	rhin1 vi2 ngo1	64
-多倫多	do1 lun2 do1	64
-女裝	ni3 zong1	64
-女郎	ni3 long2	64
-就真係	ciu5 zhin1 he5	64
-得自己	died7 cii5 gi3	64
-性行爲	sin5 hang2 vi2	64
-感覺上	gang3 gog7 shong5	64
-抗生素	kong5 sang1 sii5	64
-接班人	ziag7 ban1 nin2	64
-料理	liau5 li1	64
-有心人	pang5 siung1 nin2	64
-無端端	vu2 don1 don1	64
-真係要	zhin1 he5 rhau5	64
-自己都	cii5 gi3 du1	64
-語法	ni1 fag7	64
-護膚品	fu5 fu1 pun3	64
-返大陸	fan3 tai5 liug7	64
-離奇	li2 ki2	64
-體育館	ti3 rhug7 gon3	64
-點解要	diang3 gai3 rhau5	64
-點都好	diang3 du1 hau3	64
-一面倒	rhid7 mien5 dau3	61
-下午茶	ha5 ng3 ca2	61
-中國人	zhung1 gied7 nin2	61
-使用者	sii3 rhung5 zha3	61
-個勢	ge5 shii5	61
-個頭	ge5 tio2	61
-先可以	sien1 ko3 rhii1	61
-公信力	gung1 sin5 lid8	61
-兵工廠	bang1 gung1 chong3	61
-出版社	chud7 ban3 sha1	61
-動物園	tung5 vud8 rhen2	61
-區區	ki1 ki1	61
-叫你	giau5 ni1	61
-可以做	ko3 rhii1 zo5	61
-可能係	ko3 nien2 he5	61
-大嶼山	tai5 rhii3 san1	61
-女團	ni3 ton2	61
-姐係	zia3 he5	61
-平安夜	pun2 on1 rha5	61
-平方米	pun2 fong1 mi3	61
-後遺症	hiu5 vi2 zhin5	61
-應該都	rhin5 goi1 du1	61
-投票率	tiu2 piau5 sud7	61
-摩納哥	mo2 nag8 go1	61
-新鮮感	sin1 sien1 gang3	61
-旅遊巴	li3 rhu2 ba1	61
-本地人	bun3 ti5 nin2	61
-正能量	zhin5 nien2 liong5	61
-殺傷力	sad7 shong1 lid8	61
-法拉利	fag7 la1 li5	61
-洗手間	sie3 shu3 gan1	61
-洗衣機	sie3 rhii1 gi1	61
-理解	li1 gai3	61
-疑惑	ni2 fied8	61
-疑點	ni2 diang3	61
-相遇	siong1 ni5	61
-老人院	lau3 nin2 rhen5	61
-而係	rhii2 he5	61
-自助餐	cii5 cii5 con1	61
-螞蟻	ma1 ni1	61
-財政司	coi2 zhin5 sii1	61
-中女	zhung1 ni3	57
-中小企	zhung1 siau3 ki1	57
-但你	dan5 ni1	57
-係識	he5 shid7	57
-兒女	rhii2 ni3	57
-剩係	shin5 he5	57
-原居民	nien2 gi1 mun2	57
-原材料	nien2 coi2 liau5	57
-可以用	ko3 rhii1 rhung5	57
-問題係	vun5 ti2 he5	57
-大件事	tai5 kien5 sii5	57
-大計	tai5 gi5	57
-天然氣	tien1 rhen2 shii5	57
-好勁	hau3 gin5	57
-已經有	rhii2 gin1 pang5	57
-打官司	da3 gon1 sii1	57
-打飛機	da3 fi1 gi1	57
-持有人	chii2 pang5 nin2	57
-新臺幣	sin1 toi2 bi5	57
-母親節	mu1 cin1 zied7	57
-注意力	zhu5 rhii5 lid8	57
-港產片	gong3 san3 pien3	57
-爲自己	vi2 cii5 gi3	57
-理大	li1 tai5	57
-生女	sang1 ni3	57
-生活費	sang1 fad8 fi5	57
-發展局	fad7 zhen3 kiug8	57
-百分百	bag7 fun5 bag7	57
-目擊者	mug7 gid7 zha3	57
-看來	kon5 loi2	57
-細細個	sie5 sie5 ge5	57
-細路仔	sie5 lu5 zai3	57
-自己係	cii5 gi3 he5	57
-萬聖節	van5 shin5 zied7	57
-藝員	ni5 rhun2	57
-補地價	bu3 ti5 ga5	57
-語文	ni1 vun2	57
-遊樂場	rhu2 log8 chong2	57
-運動會	rhun5 tung5 fi5	57
-一連串	rhid7 lien2 chon5	54
-三文治	sang1 vun2 chii5	54
-交易日	gau1 rhid8 nid7	54
-代表作	toi5 biau3 zog7	54
-係覺得	he5 gog7 died7	54
-個仔	ge5 zai3	54
-個問題	ge5 vun5 ti2	54
-做女	zo5 ni3	54
-冷氣機	lang1 shii5 gi1	54
-匈牙利	shung1 nga2 li5	54
-卡塔爾	ka2 tag7 ni1	54
-命中率	miang5 zhung5 sud7	54
-國務卿	gied7 vu5 kin1	54
-墨爾本	mied8 ni1 bun3	54
-大大聲	tai5 tai5 shang1	54
-大結局	tai5 gied7 kiug8	54
-大部分	tai5 pu5 fun5	54
-天花板	tien1 fa1 ban3	54
-太空人	tai5 kung1 nin2	54
-太陽能	tai5 rhong2 nien2	54
-好似好	hau3 sii5 hau3	54
-好認	hau3 nin5	54
-如果有	rhii2 go3 pang5	54
-安全帶	on1 cien2 dai5	54
-居屋	gi1 vug7	54
-得個	died7 ge5	54
-心儀	siung1 ni2	54
-心理學	siung1 li1 hog8	54
-情緒病	cin2 si5 piang5	54
-愛人	oi5 nin2	54
-應該會	rhin5 goi1 fi5	54
-會覺得	fi5 gog7 died7	54
-有意思	pang5 rhii5 sii1	54
-毅進	ni5 zin5	54
-獅子山	sii1 zii3 san1	54
-示威者	shii5 vi1 zha3	54
-私底下	sii1 dai3 ha5	54
-穆斯林	mug8 sii1 chong3	54
-管理員	gon3 li1 rhun2	54
-耳仔	ni3 zai3	54
-耳朵	ni3 do3	54
-自以爲	cii5 rhii1 vi2	54
-話時話	va5 shii5 va5	54
-遇襲	ni5 sid8	54
-過來人	go5 loi2 nin2	54
-開玩笑	koi1 ngan5 siau5	54
-零售業	lang2 chu2 niag8	54
-一號	rhid7 hau5	50
-一點點	rhid7 diang3 diang3	50
-不信任	bud7 sin5 niung5	50
-之後就	zhii1 hiu5 ciu5	50
-人等	nin2 dien3	50
-個世界	ge5 shii5 gai5	50
-個體	ge5 ti3	50
-典禮	dien3 li1	50
-十二碼	shug8 ni5 ma1	50
-去世	ki5 shii5	50
-又可以	rhu5 ko3 rhii1	50
-另一個	lang5 rhid7 ge5	50
-可能會	ko3 nien2 fi5	50
-名古屋	miang2 gu3 vug7	50
-啓示	ki3 shii5	50
-堆填區	doi1 tien2 ki1	50
-失禮	shid7 li1	50
-嫌疑	shang2 ni2	50
-富二代	fu5 ni5 toi5	50
-市區	shii5 ki1	50
-得啖笑	died7 an5 siau5	50
-快餐店	kai5 con1 diang5	50
-搞清楚	gau2 cin1 co3	50
-效益	hau5 rhid7	50
-新女	sin1 ni3	50
-時期	shii5 ki2	50
-最緊要	zui5 gin3 rhau5	50
-有一個	pang5 rhid7 ge5	50
-有少少	pang5 shau3 shau3	50
-有組織	pang5 zii1 zhid7	50
-根本就	gien1 bun3 ciu5	50
-歧視	ki1 shii5	50
-毛利	mau1 li5	50
-汽油彈	shii5 rhu2 tan5	50
-法國人	fag7 gied7 nin2	50
-消防處	siau1 fong2 chu5	50
-溫哥華	vun1 go1 fa2	50
-無條件	vu2 tiau2 kien5	50
-牛頭角	niu2 tio2 gog7	50
-當你	dong1 ni1	50
-疑慮	ni2 li5	50
-競技	gin5 ki1	50
-笑笑口	siau5 siau5 kiu3	50
-管理處	gon3 li1 chu5	50
-簡體字	gan3 ti3 sii5	50
-董事局	dung3 sii5 kiug8	50
-藝術品	ni5 shud8 pun3	50
-製造商	zhii5 cau5 shong1	50
-要你	rhau5 ni1	50
-警區	gin3 ki1	50
-起義	shii3 ni5	50
-返轉頭	fan3 zhon3 tio2	50
-透明度	tiu3 mun2 tu5	50
-遊戲機	rhu2 shii5 gi1	50
-都已經	du1 rhii2 gin1	50
-鑽石山	zon5 shag8 san1	50
-頭號	tio2 hau5	50
-類固醇	lui5 gu5 shun2	50
-髮型師	fad7 shin2 sii1	50
-魔女	mo2 ni3	50
-一直都	rhid7 zhid8 du1	47
-三角形	sang1 gog7 shin2	47
-人頭	nin2 tio2	47
-個價	ge5 ga5	47
-出入境	chud7 niug8 gin5	47
-到而家	dau5 rhii2 ga1	47
-卡路里	ka2 lu5 li3	47
-同我講	tung2 ngo1 gong3	47
-含義	hang2 ni5	47
-埋一份	mai2 rhid7 fun5	47
-夜總會	rha5 zung3 fi5	47
-大快活	tai5 kai5 fad8	47
-大舉	tai5 gi3	47
-奧運會	au5 rhun5 fi5	47
-孫女	sun1 ni3	47
-就好似	ciu5 hau3 sii5	47
-尼泊爾	ni2 pag7 ni1	47
-工作室	gung1 zog7 shid7	47
-幾個月	gi3 ge5 nied8	47
-廣東歌	gong3 dung1 go1	47
-想當年	siong3 dong1 nien2	47
-愚蠢	ni2 chun3	47
-愛滋病	oi5 zii1 piang5	47
-慣例	gan5 li5	47
-應該要	rhin5 goi1 rhau5	47
-挑機	tiau1 gi1	47
-效用	hau5 rhung5	47
-整理	zhin3 li1	47
-文藝	vun2 ni5	47
-新聞稿	sin1 vun2 gau2	47
-日本仔	nid7 bun3 zai3	47
-會計	fi5 gi5	47
-有可能	pang5 ko3 nien2	47
-柬埔寨	gan3 pu5 cai5	47
-機遇	gi1 ni5	47
-正所謂	zhin5 so5 vi5	47
-滿足感	man1 ziug7 gang3	47
-火車頭	fo3 cha1 tio2	47
-烏拉圭	vu1 la1 gui1	47
-現金流	shen5 giung1 liu2	47
-理會	li1 fi5	47
-生產力	sang1 san3 lid8	47
-用語	rhung5 ni1	47
-登機	dien1 gi1	47
-真理	zhin1 li1	47
-第一個	ti5 rhid7 ge5	47
-筲箕灣	sau1 gi1 van1	47
-練馬師	lien5 ma1 sii1	47
-芝加哥	zhii1 ga1 go1	47
-英女皇	rhin1 ni3 fong2	47
-荷爾蒙	ho2 ni1 mung2	47
-處理器	chu3 li1 shii5	47
-詩人	shii1 nin2	47
-資料庫	zii1 liau5 ku5	47
-連鎖店	lien2 so3 diang5	47
-過山車	go5 san1 cha1	47
-非禮	fi1 li1	47
-面對面	mien5 dui5 mien5	47
-點解會	diang3 gai3 fi5	47
-一人	rhid7 nin2	43
-一來	rhid7 loi2	43
-上個	shong5 ge5	43
-上訴庭	shong5 sii5 tin2	43
-中秋節	zhung1 ciu1 zied7	43
-伺服器	sii5 fug8 shii5	43
-係真係	he5 zhin1 he5	43
-係買	he5 mai1	43
-個女仔	ge5 ni3 zai3	43
-個幾	ge5 gi3	43
-做緊	zo5 gin3	43
-先例	sien1 li5	43
-全球化	cien2 kiu2 fa5	43
-到頭來	dau5 tio2 loi2	43
-勁旅	gin5 li3	43
-半個	ban5 ge5	43
-半導體	ban5 tau1 ti3	43
-原來係	nien2 loi2 he5	43
-口語	kiu3 ni1	43
-只可以	zag7 ko3 rhii1	43
-可以係	ko3 rhii1 he5	43
-可以點	ko3 rhii1 diang3	43
-合理化	hag8 li1 fa5	43
-同一個	tung2 rhid7 ge5	43
-同好	tung2 hau5	43
-地中海	ti5 zhung1 hoi3	43
-基佬	gi1 lau3	43
-外語	ngoi5 ni1	43
-大陸人	tai5 liug7 nin2	43
-女單	ni3 dan1	43
-女足	ni3 ziug7	43
-好多都	hau3 do1 du1	43
-如果我	rhii2 go3 ngo1	43
-威尼斯	vi1 ni2 sii1	43
-學生妹	hog8 sang1 moi5	43
-安全套	on1 cien2 tau5	43
-應該有	rhin5 goi1 pang5	43
-打你	da3 ni1	43
-方程式	fong1 chin2 shid7	43
-明點解	mun2 diang3 gai3	43
-時勢	shii5 shii5	43
-有興趣	pang5 shin1 ci5	43
-有錢佬	pang5 cien2 lau3	43
-服務員	fug8 vu5 rhun2	43
-氣勢	shii5 shii5	43
-獎學金	ziong3 hog8 giung1	43
-生產線	sang1 san3 sien5	43
-禮儀	li1 ni2	43
-禽流感	kiung2 liu2 gang3	43
-紀念品	gi3 niang5 pun3	43
-經濟體	gin1 zi5 ti3	43
-維尼	vi2 ni2	43
-總係	zung3 he5	43
-耳筒	ni3 tung2	43
-自己有	cii5 gi3 pang5	43
-航機	hong2 gi1	43
-落機	log8 gi1	43
-補習社	bu3 sid8 sha1	43
-西灣河	si1 van1 ho2	43
-見你	gien5 ni1	43
-見到有	gien5 dau5 pang5	43
-覺得係	gog7 died7 he5	43
-評論員	pun2 lun5 rhun2	43
-試試	shii5 shii5	43
-語音	ni1 rhung1	43
-誤以爲	ngu5 rhii1 vi2	43
-逝世	shii5 shii5	43
-遇見	ni5 gien5	43
-都應該	du1 rhin5 goi1	43
-黑名單	hied7 miang2 dan1	43
-點係	diang3 he5	43
-一定有	rhid7 tin5 pang5	39
-中間人	zhung1 gan1 nin2	39
-之前有	zhii1 cien2 pang5	39
-乒乓球	bin1 bang1 kiu2	39
-交通燈	gau1 tung1 dien1	39
-代表隊	toi5 biau3 dui5	39
-例行	li5 hang2	39
-係垃圾	he5 lag8 sag7	39
-係當	he5 dong1	39
-保守黨	bau3 shu3 dong3	39
-個心	ge5 siung1	39
-倫敦金	lun2 dun1 giung1	39
-入場券	niug8 chong2 kien5	39
-全方位	cien2 fong1 vi5	39
-其實有	ki2 shid8 pang5	39
-具有	ki5 pang5	39
-動人	tung5 nin2	39
-可以去	ko3 rhii1 ki5	39
-可以有	ko3 rhii1 pang5	39
-司儀	sii1 ni2	39
-同理	tung2 li1	39
-吸血鬼	giug7 shed7 gui3	39
-問你	vun5 ni1	39
-因爲你	rhin1 vi2 ni1	39
-國際化	gied7 zi5 fa5	39
-大可以	tai5 ko3 rhii1	39
-大把人	tai5 ba3 nin2	39
-大禮	tai5 li1	39
-失利	shid7 li5	39
-女婿	ni3 sie5	39
-好明顯	hau3 mun2 shen3	39
-好景	hau3 gin3	39
-好鍾意	hau3 zhung1 rhii5	39
-委任證	vi1 niung5 zhin5	39
-寫真集	sia3 zhin1 ciug8	39
-對你	dui5 ni1	39
-小動作	siau3 tung5 zog7	39
-工藝	gung1 ni5	39
-平常心	pun2 shong2 siung1	39
-廚藝	chu2 ni5	39
-感興趣	gang3 shin1 ci5	39
-打氣	da3 shii5	39
-打起	da3 shii3	39
-承建商	shin2 gien5 shong1	39
-摩洛哥	mo2 log7 go1	39
-政治化	zhin5 chii5 fa5	39
-最重要	zui5 chung5 rhau5	39
-會有人	fi5 pang5 nin2	39
-有今日	pang5 giung1 nid7	39
-本人	bun3 nin2	39
-本身都	bun3 shin1 du1	39
-次次都	cii5 cii5 du1	39
-毅力	ni5 lid8	39
-母語	mu1 ni1	39
-毛利率	mau1 li5 sud7	39
-水炮車	shui3 pau5 cha1	39
-洗頭水	sie3 tio2 shui3	39
-理得	li1 died7	39
-真係幾	zhin1 he5 gi3	39
-真係會	zhin1 he5 fi5	39
-真面目	zhin1 mien5 mug7	39
-第二個	ti5 ni5 ge5	39
-米芝蓮	mi3 zhii1 lien2	39
-習大大	sid8 tai5 tai5	39
-而家都	rhii2 ga1 du1	39
-聖保羅	shin5 bau3 lo2	39
-評語	pun2 ni1	39
-認得	nin5 died7	39
-說不定	shod7 bud7 tin5	39
-講到尾	gong3 dau5 mi1	39
-議事	ni5 sii5	39
-迴旋處	fi2 son2 chu5	39
-都好似	du1 hau3 sii5	39
-重災區	chung2 zai1 ki1	39
-開個	koi1 ge5	39
-離境	li2 gin5	39
-食花生	shid8 fa1 sang1	39
-一係就	rhid7 he5 ciu5	36
-一條龍	rhid7 tiau2 liung2	36
-三藩市	sang1 fan1 shii5	36
-上連登	shong5 lien2 dien1	36
-中西區	zhung1 si1 ki1	36
-人日	nin2 nid7	36
-今個	giung1 ge5	36
-但係我	dan5 he5 ngo1	36
-但其實	dan5 ki2 shid8	36
-但如果	dan5 rhii2 go3	36
-係好多	he5 hau3 do1	36
-係講緊	he5 gong3 gin3	36
-係邊個	he5 bien1 ge5	36
-係靠	he5 kau5	36
-個場	ge5 chong2	36
-個波	ge5 bo1	36
-個班	ge5 ban1	36
-個腦	ge5 nau3	36
-倡議	chong1 ni5	36
-健身室	kien5 shin1 shid7	36
-公寓	gung1 ni5	36
-其實你	ki2 shid8 ni1	36
-到依家	dau5 rhii3 ga1	36
-到最後	dau5 zui5 hiu5	36
-十足十	shug8 ziug7 shug8	36
-又真係	rhu5 zhin1 he5	36
-古惑仔	gu3 fied8 zai3	36
-可以講	ko3 rhii1 gong3	36
-可能有	ko3 nien2 pang5	36
-合法化	hag8 fag7 fa5	36
-吉祥物	gid7 siong2 vud8	36
-同你講	tung2 ni1 gong3	36
-嗜好	shii5 hau5	36
-垃圾車	lag8 sag7 cha1	36
-外交官	ngoi5 gau1 gon1	36
-多謝你	do1 cia5 ni1	36
-大家姐	tai5 ga1 zia3	36
-好正常	hau3 zhin5 shong2	36
-好開心	hau3 koi1 siung1	36
-字句	sii5 gi5	36
-安樂死	on1 log8 si3	36
-安眠藥	on1 mien2 rhog8	36
-對得住	dui5 died7 chu5	36
-小孩子	siau3 hai2 zii3	36
-小西灣	siau3 si1 van1	36
-就黎	ciu5 li2	36
-建築師	gien5 zhug7 sii1	36
-律師信	lud8 sii1 sin5	36
-從業員	sung1 niag8 rhun2	36
-御用	ni5 rhung5	36
-懸崖	shen2 ngai2	36
-成績表	chang2 zid7 biau3	36
-戴眼鏡	dai5 ngan3 giang5	36
-攻擊力	gung1 gid7 lid8	36
-日日都	nid7 nid7 du1	36
-曬太陽	sai5 tai5 rhong2	36
-有人話	pang5 nin2 va5	36
-有女	pang5 ni3	36
-有料到	pang5 liau5 dau5	36
-未婚妻	vi5 fun1 ci1	36
-止蝕位	zhii3 shed8 vi5	36
-決議	gied7 ni5	36
-油尖旺	rhu2 ziang1 vong5	36
-淨係識	ciang5 he5 shid7	36
-清真寺	cin1 zhin1 sii5	36
-漢堡包	hon5 bau3 bau1	36
-漢語	hon5 ni1	36
-狗仔隊	giu3 zai3 dui5	36
-現代化	shen5 toi5 fa5	36
-理事	li1 sii5	36
-稱得上	chin1 died7 shong5	36
-細膩	sie5 ni5	36
-緊湊	gin3 ciu5	36
-聽人講	tang5 nin2 gong3	36
-自己做	cii5 gi3 zo5	36
-華語	fa2 ni1	36
-覺得有	gog7 died7 pang5	36
-計數	gi5 sii5	36
-計時	gi5 shii5	36
-計有	gi5 pang5	36
-記憶體	gi5 rhid7 ti3	36
-記起	gi5 shii3	36
-詞語	cii2 ni1	36
-議價	ni5 ga5	36
-買入價	mai1 niug8 ga5	36
-都係得	du1 he5 died7	36
-都只係	du1 zag7 he5	36
-都有人	du1 pang5 nin2	36
-里數	li3 sii5	36
-重口味	chung2 kiu3 mi5	36
-零用錢	lang2 rhung5 cien2	36
-高血壓	gau1 shed7 ag7	36
-黎巴嫩	li2 ba1 nun5	36
-點解你	diang3 gai3 ni1	36
-點解我	diang3 gai3 ngo1	36
-一星期	rhid7 sin1 ki2	32
-一腳踢	rhid7 giog7 tied7	32
-一輩子	rhid7 bi5 zii3	32
-不外乎	bud7 ngoi5 fu2	32
-不知名	bud7 zhii1 miang2	32
-不過係	bud7 go5 he5	32
-中文字	zhung1 vun2 sii5	32
-之前都	zhii1 cien2 du1	32
-人多	nin2 do1	32
-人間	nin2 gan1	32
-以爲係	rhii1 vi2 he5	32
-例子	li5 zii3	32
-係勁	he5 gin5	32
-係好難	he5 hau3 nan2	32
-修女	siu1 ni3	32
-做愛	zo5 oi5	32
-免疫力	mien1 rhid8 lid8	32
-兩個月	liong3 ge5 nied8	32
-出機	chud7 gi1	32
-出黎	chud7 li2	32
-十個	shug8 ge5	32
-十字架	shug8 sii5 ga5	32
-去旅行	ki5 li3 hang2	32
-反效果	fan3 hau5 go3	32
-反過來	fan3 go5 loi2	32
-受理	shu5 li1	32
-句子	gi5 zii3	32
-可以幫	ko3 rhii1 bong1	32
-唐人街	tong2 nin2 gai1	32
-商議	shong1 ni5	32
-喜愛	shii3 oi5	32
-坐定定	co5 tin5 tin5	32
-基礎	gi1 co3	32
-多利亞	do1 li5 a1	32
-多好	do1 hau3	32
-大會堂	tai5 fi5 tong2	32
-大本營	tai5 bun3 rhang2	32
-大機會	tai5 gi1 fi5	32
-大男人	tai5 nang2 nin2	32
-失效	shid7 hau5	32
-女主	ni3 zhu3	32
-女女	ni2 ni2	32
-女廁	ni3 ca3	32
-威士忌	vi1 sii5 ki5	32
-娛樂性	ngu2 log8 sin5	32
-學生哥	hog8 sang1 go1	32
-導火線	tau1 fo3 sien5	32
-就已經	ciu5 rhii2 gin1	32
-就覺得	ciu5 gog7 died7	32
-巨頭	ki1 tio2	32
-巴打你	ba1 da3 ni1	32
-年初一	nien2 co1 rhid7	32
-幾經	gi3 gin1	32
-建設性	gien5 shed7 sin5	32
-形容詞	shin2 rhung2 cii2	32
-律師樓	lud8 sii1 liu2	32
-微波爐	mi2 bo1 lu2	32
-德語	died7 ni1	32
-性價比	sin5 ga5 bi3	32
-情意結	cin2 rhii5 gied7	32
-想像力	siong3 siong5 lid8	32
-懶理	lan1 li1	32
-所以先	so5 rhii1 sien1	32
-手藝	shu3 ni5	32
-手裏	shu3 li2	32
-打女	da3 ni3	32
-抵抗力	di3 kong5 lid8	32
-收據	shu1 gi3	32
-救生員	giu5 sang1 rhun2	32
-文憑試	vun2 pung2 shii5	32
-新聞臺	sin1 vun2 toi2	32
-新蒲崗	sin1 pu2 gong1	32
-日用品	nid7 rhung5 pun3	32
-日語	nid7 ni1	32
-普通法	pu1 tung1 fag7	32
-書記	shu1 gi5	32
-最後都	zui5 hiu5 du1	32
-有交易	pang5 gau1 rhid8	32
-有你	pang5 ni1	32
-有喜	pang5 shii3	32
-望你	vong5 ni1	32
-櫃員機	kui5 rhun2 gi1	32
-比卡超	bi3 ka2 chau1	32
-比堅尼	bi3 gien1 ni2	32
-泥土	ni2 tu3	32
-活生生	fad8 sang1 sang1	32
-清一色	cin1 rhid7 sied7	32
-無差別	vu2 ca1 pied8	32
-營養師	rhang2 rhong1 sii1	32
-物語	vud8 ni1	32
-玻璃心	bo1 li2 siung1	32
-生日會	sang1 nid7 fi5	32
-申請表	shin1 ciang3 biau3	32
-疑兇	ni2 shung1	32
-示好	shii5 hau3	32
-示愛	shii5 oi5	32
-稀有	shii1 pang5	32
-義氣	ni5 shii5	32
-老百姓	lau3 bag7 siang5	32
-而家係	rhii2 ga1 he5	32
-聽證會	tin5 zhin5 fi5	32
-能成爲	nien2 chang2 vi2	32
-膽固醇	dang3 gu5 shun2	32
-自信心	cii5 sin5 siung1	32
-自由身	cii5 rhu2 shin1	32
-舉手	gi3 shu3	32
-莫過於	mog8 go5 rhii1	32
-落馬洲	log8 ma1 zhu1	32
-西遊記	si1 rhu2 gi5	32
-覺得你	gog7 died7 ni1	32
-計落	gi5 log8	32
-調理	tiau2 li1	32
-講句	gong3 gi5	32
-議程	ni5 chin2	32
-議長	ni5 zhong3	32
-議院	ni5 rhen5	32
-買個	mai1 ge5	32
-超聲波	chau1 shang1 bo1	32
-軍機	gin1 gi1	32
-軍警	gin1 gin3	32
-轉個頭	zhon3 ge5 tio2	32
-逐個	chug8 ge5	32
-過濾	go5 li5	32
-都係要	du1 he5 rhau5	32
-都會有	du1 fi5 pang5	32
-都未必	du1 vi5 bud7	32
-金字塔	giung1 sii5 tag7	32
-金手指	giung1 shu3 zhii3	32
-雖然我	sui1 rhen2 ngo1	32
-離島	li2 dau3	32
-顯示卡	shen3 shii5 ka2	32
-香港有	shong1 gong3 pang5	32
-鴨脷洲	ag7 li5 zhu1	32
-鼻敏感	pi5 mun1 gang3	32
-下星期	ha5 sin1 ki2	29
-不單止	bud7 dan1 zhii3	29
-世界觀	shii5 gai5 gon1	29
-中南海	zhung1 nang2 hoi3	29
-之不過	zhii1 bud7 go5	29
-二十	ni5 shug8	29
-交學費	gau1 hog8 fi5	29
-人世	nin2 shii5	29
-人大	nin2 tai5	29
-人情味	nin2 cin2 mi5	29
-企定定	ki1 tin5 tin5	29
-伙記	fo3 gi5	29
-似你	sii5 ni1	29
-依家都	rhii3 ga1 du1	29
-係應該	he5 rhin5 goi1	29
-保良局	bau3 liong2 kiug8	29
-個地方	ge5 ti5 fong1	29
-個市	ge5 shii5	29
-傾電話	kin1 tien5 va5	29
-兩個都	liong3 ge5 du1	29
-兩句	liong3 gi5	29
-公開試	gung1 koi1 shii5	29
-共同體	kiung5 tung2 ti3	29
-其一	ki2 rhid7	29
-冒起	mau5 shii3	29
-出口術	chud7 kiu3 shud8	29
-出發點	chud7 fad7 diang3	29
-到目前	dau5 mug7 cien2	29
-勢頭	shii5 tio2	29
-午餐肉	ng3 con1 niug7	29
-原住民	nien2 chu5 mun2	29
-可以再	ko3 rhii1 zai5	29
-可以打	ko3 rhii1 da3	29
-吞拿魚	tun1 na1 ng2	29
-啓德	ki3 died7	29
-啓用	ki3 rhung5	29
-四個	si5 ge5	29
-回鄉證	fi2 shong1 zhin5	29
-因爲有	rhin1 vi2 pang5	29
-國際法	gied7 zi5 fag7	29
-基數	gi1 sii5	29
-基本功	gi1 bun3 gung1	29
-報平安	bau5 pun2 on1	29
-大前提	tai5 cien2 ti2	29
-大問題	tai5 vun5 ti2	29
-大小姐	tai5 siau3 zia3	29
-大滿貫	tai5 man1 shii5	29
-大龍鳳	tai5 liung2 fung5	29
-天涯	tien1 ngai2	29
-女人味	ni3 nin2 mi5	29
-女巫	ni3 vu2	29
-女排	ni3 pai2	29
-好似話	hau3 sii5 va5	29
-好似都	hau3 sii5 du1	29
-好奇心	hau5 ki2 siung1	29
-好氣	hau3 shii5	29
-好重要	hau3 chung5 rhau5	29
-妒忌	du5 ki5	29
-婚外情	fun1 ngoi5 cin2	29
-存在感	sun2 cai5 gang3	29
-孟加拉	mien5 ga1 la1	29
-客貨車	hag7 fo5 cha1	29
-寄生蟲	gi5 sang1 chung2	29
-寓意	ni5 rhii5	29
-小女	siau3 ni3	29
-小提琴	siau3 ti2 kiung2	29
-就做	ciu5 zo5	29
-就得	ciu5 died7	29
-就應該	ciu5 rhin5 goi1	29
-就死	ciu5 si3	29
-尾二	mi1 ni5	29
-巴拿馬	ba1 na1 ma1	29
-希望你	shii1 vong5 ni1	29
-平安鐘	pun2 on1 zhung1	29
-幾多個	gi3 do1 ge5	29
-幾年前	gi3 nien2 cien2	29
-幾時先	gi3 shii5 sien1	29
-幾有	gi3 pang5	29
-律師行	lud8 sii1 hong2	29
-後樓梯	hiu5 liu2 toi1	29
-得幾好	died7 gi3 hau3	29
-心理	siung1 li1	29
-心裏	siung1 li3	29
-性侵犯	sin5 ciung1 fang1	29
-意思係	rhii5 sii1 he5	29
-愛你	oi5 ni1	29
-成效	chang2 hau5	29
-所有人	so5 pang5 nin2	29
-拍得住	pag7 died7 chu5	29
-捱打	ngai2 da3	29
-排長龍	pai2 chong2 liung2	29
-摩天輪	mo2 tien1 lun2	29
-擺到明	bai3 dau5 mun2	29
-攝影機	niag7 rhang3 gi1	29
-收視率	shu1 shii5 sud7	29
-放大鏡	fong5 tai5 giang5	29
-政治犯	zhin5 chii5 fang1	29
-救世主	giu5 shii5 zhu3	29
-日本人	nid7 bun3 nin2	29
-會好	fi5 hau3	29
-有效期	pang5 hau5 ki2	29
-有時間	pang5 shii5 gan1	29
-期日	ki2 nid7	29
-未婚夫	vi5 fun1 fu1	29
-未見過	vi5 gien5 go5	29
-未試過	vi5 shii5 go5	29
-本就	bun3 ciu5	29
-本身就	bun3 shin1 ciu5	29
-根本係	gien1 bun3 he5	29
-棟篤笑	dung5 dug7 siau5	29
-機組	gi1 zii1	29
-權利	kien2 li5	29
-死全家	si3 cien2 ga1	29
-每個人	mi1 ge5 nin2	29
-毛巾	mau1 gin1	29
-民主黨	mun2 zhu3 dong3	29
-永遠都	rhun1 rhen3 du1	29
-波士頓	bo1 sii5 dun3	29
-派出所	pai5 chud7 so5	29
-消防局	siau1 fong2 kiug8	29
-清水灣	cin1 shui3 van1	29
-潛意識	ciang2 rhii5 shid7	29
-瀏覽器	liu2 lang5 shii5	29
-無意中	vu2 rhii5 zhung1	29
-爲香港	vi2 shong1 gong3	29
-父親節	fu5 cin1 zied7	29
-玻璃樽	bo1 li2 zun1	29
-班主任	ban1 zhu3 niung5	29
-班仆街	ban1 bug8 gai1	29
-甚至乎	shung5 zhii5 fu2	29
-異議	rhii5 ni5	29
-登基	dien1 gi1	29
-百分比	bag7 fun5 bi3	29
-真係想	zhin1 he5 siong3	29
-石油氣	shag8 rhu2 shii5	29
-私生活	sii1 sang1 fad8	29
-稱之爲	chin1 zhii1 vi2	29
-空手道	kung1 shu3 tau5	29
-立陶宛	liug8 tau2 von3	29
-第二朝	ti5 ni5 zhau1	29
-紐西蘭	niu3 si1 lan2	29
-終於有	zhung1 rhii1 pang5	29
-經典	gin1 dien3	29
-綜合症	zung1 hag8 zhin5	29
-緊記	gin3 gi5	29
-總公司	zung3 gung1 sii1	29
-聖誕樹	shin5 dan5 shu5	29
-良機	liong2 gi1	29
-薄扶林	pog8 fu2 chong3	29
-被譽爲	pi1 rhii5 vi2	29
-裝甲車	zong1 gag7 cha1	29
-西人	si1 nin2	29
-西營盤	si1 rhang2 pan2	29
-西雅圖	si1 nga3 tu2	29
-見到你	gien5 dau5 ni1	29
-覺得我	gog7 died7 ngo1	29
-觀衆席	gon1 zhung5 ciag8	29
-解像度	gai3 siong5 tu5	29
-記憶力	gi5 rhid7 lid8	29
-記錯	gi5 co5	29
-說明書	shod7 mun2 shu1	29
-調味料	tiau2 mi5 liau5	29
-調景嶺	tiau2 gin3 liang1	29
-趕時間	gon3 shii5 gan1	29
-農產品	nung2 san3 pun3	29
-通常都	tung1 shong2 du1	29
-連身裙	lien2 shin1 kin2	29
-都一樣	du1 rhid7 rhong5	29
-都好過	du1 hau3 go5	29
-重點係	chung5 diang3 he5	29
-除非你	chu2 fi1 ni1	29
-際遇	zi5 ni5	29
-離岸	li2 ngan5	29
-音效	rhung1 hau5	29
-高跟鞋	gau1 gien1 hai2	29
-魔術師	mo2 shud8 sii1	29
-麻麻地	ma2 ma2 ti5	29
-黃竹坑	vong2 zhug7 hang1	29
-一世	rhid7 shii5	25
-一貫	rhid7 shii5	25
-下人	ha5 nin2	25
-主要係	zhu3 rhau5 he5	25
-京都	gin1 du1	25
-以你	rhii1 ni1	25
-佳麗	ga1 li5	25
-來回	loi2 fi2	25
-依據	rhii3 gi3	25
-係好正	he5 hau3 zhang5	25
-係鬼	he5 gui3	25
-俾個	bi1 ge5	25
-先好	sien1 hau3	25
-勇氣	rhung3 shii5	25
-卡通片	ka2 tung1 pien3	25
-句號	gi5 hau5	25
-可以試	ko3 rhii1 shii5	25
-同期	tung2 ki2	25
-咖喱	ga1 li1	25
-啓動	ki3 tung5	25
-喫飯	gie3 fan5	25
-回來	fi2 loi2	25
-基於	gi1 rhii1	25
-大利	tai5 li5	25
-女校	ni3 gau3	25
-家居	ga1 gi1	25
-家裏	ga1 li2	25
-容許	rhung2 shii3	25
-尼康	ni2 kong1	25
-左翼	zo3 rhid8	25
-市盈率	shii5 rhin2 sud7	25
-廣東人	gong3 dung1 nin2	25
-得一個	died7 rhid7 ge5	25
-成件事	chang2 kien5 sii5	25
-成日話	chang2 nid7 va5	25
-成本價	chang2 bun3 ga5	25
-時日	shii5 nid7	25
-有料	pang5 liau5	25
-未夠班	vi5 giu5 ban1	25
-李白	li3 pag8	25
-機電	gi1 tien5	25
-水警	shui3 gin3	25
-汽水	shii5 shui3	25
-洗禮	sie3 li1	25
-淺水灣	cien3 shui3 van1	25
-無線電	vu2 sien5 tien5	25
-用緊	rhung5 gin3	25
-真人	zhin1 nin2	25
-移居	rhii2 gi1	25
-簽名會	ciang1 miang2 fi5	25
-繼而	gi5 rhii2	25
-美麗	mi1 li5	25
-聖公會	shin5 gung1 fi5	25
-良好	liong2 hau3	25
-藥劑師	rhog8 zi5 sii1	25
-試用	shii5 rhung5	25
-認證	nin5 zhin5	25
-證人	zhin5 nin2	25
-識人	shid7 nin2	25
-議論	ni5 lun5	25
-起用	shii3 rhung5	25
-跌勢	died7 shii5	25
-跌市	died7 shii5	25
-軍用	gin1 rhung5	25
-都市	du1 shii5	25
-都幾好	du1 gi3 hau3	25
-陰莖	rhung1 gin1	25
-電機	tien5 gi1	25
-驅動	ki1 tung5	25
-麥記	mag8 gi5	25
-乘機	shin5 gi1	21
-佔據	zhang5 gi3	21
-先人	sien1 nin2	21
-兩人	liong3 nin2	21
-其間	ki2 gan1	21
-利申	li5 shin1	21
-剛好	gong1 hau3	21
-勁多	gin5 do1	21
-勝利	shin5 li5	21
-區間	ki1 gan1	21
-千幾	cien1 gi3	21
-去街	ki5 gai1	21
-四時	si5 shii5	21
-基地	gi1 ti5	21
-多時	do1 shii5	21
-奇怪	ki2 gai5	21
-好話	hau3 va5	21
-專利	zhon1 li5	21
-巨大	ki1 tai5	21
-幾千	gi3 cien1	21
-幾正	gi3 zhang5	21
-幾萬	gi3 van5	21
-幾錢	gi3 cien2	21
-後繼	hiu5 gi5	21
-後記	hiu5 gi5	21
-您好	ni1 hau3	21
-憂慮	rhu1 li5	21
-打動	da3 tung5	21
-打得	da3 died7	21
-打死	da3 si3	21
-打通	da3 tung1	21
-機型	gi1 shin2	21
-機身	gi1 shin1	21
-法語	fag7 ni1	21
-無機	vu2 gi1	21
-無理	vu2 li1	21
-看看	kon5 kon5	21
-絲毫	sii1 hau2	21
-線人	sien5 nin2	21
-繼承	gi5 shin2	21
-聊聊	liau2 liau2	21
-肌肉	gi1 niug7	21
-記賬	gi5 zhong5	21
-許多	shii3 do1	21
-請您	ciang3 ni1	21
-趁機	shin5 gi1	21
-轉機	zhon3 gi1	21
-遊記	rhu2 gi5	21
-釐米	li2 mi3	21
-金句	giung1 gi5	21
-世間	shii5 gan1	18
-中計	zhung5 gi5	18
-主機	zhu3 gi1	18
-人事	nin2 sii5	18
-人壽	nin2 shu5	18
-人手	nin2 shu3	18
-仇人	shu2 nin2	18
-做雞	zo5 gai1	18
-到來	dau5 loi2	18
-勵志	li5 zhii5	18
-十幾	shug8 gi3	18
-去食	ki5 shid8	18
-另計	lang5 gi5	18
-和好	fo2 hau3	18
-回去	fi2 ki5	18
-地利	ti5 li5	18
-地理	ti5 li1	18
-境界	gin5 gai5	18
-大勢	tai5 shii5	18
-大市	tai5 shii5	18
-大軍	tai5 gin1	18
-好受	hau3 shu5	18
-好手	hau3 shu3	18
-好玩	hau3 ngan5	18
-學好	hog8 hau3	18
-定居	tin5 gi1	18
-容貌	rhung2 mau5	18
-寄望	gi5 vong5	18
-寄生	gi5 sang1	18
-少人	shau3 nin2	18
-就正	ciu5 zhin5	18
-就真	ciu5 zhin1	18
-屆時	gai5 shii5	18
-幾場	gi3 chong2	18
-情侶	cin2 li3	18
-成就	chang2 ciu5	18
-扭計	niu3 gi5	18
-旗下	ki2 ha5	18
-既定	gi5 tin5	18
-智利	zhii5 li5	18
-會去	fi5 ki5	18
-有多	pang5 do1	18
-有用	pang5 rhung5	18
-機制	gi1 zhii5	18
-機械	gi1 hai5	18
-機製	gi1 zhii5	18
-清理	cin1 li1	18
-狐狸	fu2 li2	18
-理工	li1 gung1	18
-理智	li1 zhii5	18
-理財	li1 coi2	18
-瑞典	shui5 dien3	18
-生機	sang1 gi1	18
-生計	sang1 gi5	18
-用料	rhung5 liau5	18
-矛頭	mau2 tio2	18
-知己	zhii1 gi3	18
-素人	sii5 nin2	18
-肌膚	gi1 fu1	18
-舉重	gi3 chung2	18
-荔枝	li5 zhii1	18
-華麗	fa2 li5	18
-落區	log8 ki1	18
-號召	hau5 shau5	18
-街市	gai1 shii5	18
-話人	va5 nin2	18
-認出	nin5 chud7	18
-認輸	nin5 shu1	18
-警戒	gin3 gai5	18
-警誡	gin3 gai5	18
-護理	fu5 li1	18
-路人	lu5 nin2	18
-都有	du1 pang5	18
-釐清	li2 cin1	18
-離地	li2 ti5	18
-離場	li2 chong2	18
-離隊	li2 dui5	18
-頭等	tio2 dien3	18
-顧慮	gu5 li5	18
-鼓勵	gu3 li5	18
+個個	ge5 ge5	3504552
+妳	ni1	2603677
+妳	ni2	318963
+女人	ni3 nin2	49283
+藝人	ni5 nin2	49283
+整個	zhin3 ge5	9064
+會議	fi5 ni5	9054
+眞	zhin1	6734
+少女	shau5 ni3	6103
+女子	ni3 zii3	6079
+二手	ni5 shu3	6031
+女仔	ni3 zai3	5631
+女兒	ni3 rhii2	5041
+又係	rhu5 he5	3878
+第二	ti5 ni5	3805
+裡	li2	3724
+定係	tin5 he5	3649
+懷疑	fai2 ni2	3388
+邊個	bien1 ge5	3075
+不過	bud7 go5	3003
+個月	ge5 nied8	2982
+建議	gien5 ni5	2642
+梗係	gien3 he5	2642
+政府	zhin5 fu3	2170
+之後	zhii1 hiu5	2021
+綫	sien5	1948
+個案	ge5 on5	1895
+覺得	gog7 died7	1885
+即係	zid7 he5	1860
+其他	ki2 ta1	1816
+時間	shii5 gan1	1753
+日本	nid7 bun3	1528
+支持	zhii1 chii2	1468
+機會	gi1 fi5	1382
+之前	zhii1 cien2	1371
+記者	gi5 zha3	1361
+占	zhang5	1353
+今次	giung1 cii5	1312
+够	giu5	1310
+影響	rhang3 shong3	1298
+發現	fad7 shen5	1270
+議員	ni5 rhun2	1239
+為	vi2	1238
+臺灣	toi2 van1	1229
+原來	nien2 loi2	1222
+女性	ni3 sin5	1208
+見到	gien5 dau5	1208
+認爲	nin5 vi2	1204
+英國	rhin1 gied7	1201
+分鐘	fun1 zhung1	1180
+出現	chud7 shen5	1153
+要求	rhau1 kiu2	1121
+香港人	shong1 gong3 nin2	1118
+接受	ziag7 shu5	1097
+需要	si1 rhau5	1069
+所有	so5 pang5	1066
+菸	rhen1	1049
+包括	bau1 gad7	1048
+市民	shii5 mun2	1045
+錶	biau1	1032
+其中	ki2 zhung1	1028
+分別	fun1 pied8	1014
+另一	lang5 rhid7	1000
+決定	gied7 tin5	1000
+國家	gied7 ga1	997
+另外	lang5 ngoi5	969
+警方	gin3 fong1	965
+經濟	gin1 zi5	958
+電話	tien5 va5	958
+而且	rhii2 cia3	951
+全部	cien2 pu5	944
+活動	fad8 tung5	944
+發生	fad7 sang1	944
+知道	zhii1 tau5	937
+墻	ciong2	937
+成爲	chang2 vi2	934
+一齊	rhid7 ci2	927
+本身	bun3 shin1	924
+或者	fied8 zha3	916
+球員	kiu2 rhun2	906
+成功	chang2 gung1	899
+當時	dong1 shii5	896
+國際	gied7 zi5	892
+政治	zhin5 chii5	892
+距離	ki1 li2	892
+感覺	gang3 gog7	889
+發展	fad7 zhen3	889
+資料	zii1 liau5	885
+事件	sii5 kien5	874
+部份	pu5 fun5	868
+加上	ga1 shong5	865
+當然	dong1 rhen2	865
+內地	nui5 ti5	861
+投資	tiu2 zii1	850
+人士	nin2 sii5	847
+根本	gien1 bun3	847
+當年	dong1 nien2	843
+中共	zhung1 kiung5	840
+任何	niung5 ho2	840
+大陸	tai5 liug7	840
+甚至	shung5 zhii5	840
+有關	pang5 gan1	830
+申請	shin1 ciang3	826
+直接	zhid8 ziag7	823
+反而	fan3 rhii2	819
+同時	tung2 shii5	816
+進行	zin5 hang2	805
+至於	zhii5 rhii1	799
+質疑	zhid7 ni2	799
+同埋	tung2 mai2	795
+計劃	gi5 vag8	792
+終於	zhung1 rhii1	788
+正常	zhin5 shong2	784
+重要	chung5 rhau5	784
+調查	tiau5 ca2	781
+對方	dui5 fong1	777
+行動	hang2 tung5	777
+例如	li5 rhii2	774
+提供	ti2 giung1	771
+方面	fong1 mien5	771
+去年	ki5 nien2	753
+單位	dan1 vi5	746
+新聞	sin1 vun2	746
+只要	zag7 rhau5	743
+討論	tau3 lun5	743
+未來	vi5 loi2	739
+民主	mun2 zhu3	736
+方法	fong1 fag7	733
+安全	on1 cien2	722
+由於	rhu2 rhii1	722
+嚴重	niang2 chung5	718
+目標	mug7 biau1	718
+考慮	kau3 li5	718
+擔心	dang1 siung1	711
+現在	shen5 cai5	711
+自由	cii5 rhu2	711
+球隊	kiu2 dui5	708
+邨	cun1	706
+一般	rhid7 ban1	705
+被告	pi1 gau5	702
+明顯	mun2 shen3	698
+有時	pang5 shii5	698
+收到	shu1 dau5	691
+服務	fug8 vu5	691
+主席	zhu3 ciag8	687
+回應	fi2 rhin5	684
+壓力	ag7 lid8	684
+手機	shu3 gi1	677
+現場	shen5 chong2	677
+作爲	zog7 vi2	674
+酒店	ziu3 diang5	674
+離開	li2 koi1	670
+値	chid8	668
+增加	zien1 ga1	667
+學校	hog8 gau3	667
+留意	liu2 rhii5	667
+不如	bud7 rhii2	663
+原因	nien2 rhin1	663
+目前	mug7 cien2	663
+節目	zied7 mug7	663
+面對	mien5 dui5	660
+現時	shen5 shii5	656
+基本	gi1 bun3	653
+對於	dui5 rhii1	653
+使用	sii3 rhung5	649
+公開	gung1 koi1	649
+指出	zhii3 chud7	649
+不斷	bud7 ton1	645
+吸引	giug7 rhin3	645
+員工	rhun2 gung1	645
+無人	vu2 nin2	645
+獨立	tug8 liug8	645
+不同	bud7 tung2	642
+男人	nang2 nin2	642
+網上	miong3 shong5	642
+設計	shed7 gi5	642
+全球	cien2 kiu2	636
+當中	dong1 zhung1	636
+自然	cii5 rhen2	632
+試過	shii5 go5	628
+甚麼	shung5 mo1	625
+小時	siau3 shii5	621
+肯定	kien3 tin5	621
+少少	shau3 shau3	618
+顯示	shen3 shii5	618
+以上	rhii1 shong5	614
+反對	fan3 dui5	614
+最終	zui5 zhung1	614
+未必	vi5 bud7	614
+證明	zhin5 mun2	611
+安排	on1 pai2	608
+更加	gien5 ga1	608
+簡單	gan3 dan1	608
+如何	rhii2 ho2	604
+期間	ki2 gan1	604
+反應	fan3 rhin5	601
+有機	pang5 gi1	601
+英超	rhin1 chau1	601
+參與	cang1 rhii1	597
+根據	gien1 gi3	597
+歷史	lid8 sii3	597
+選舉	son3 gi3	597
+了解	liau3 gai3	594
+基金	gi1 giung1	594
+生意	sang1 rhii5	594
+蹟	zid7	593
+即使	zid7 sii3	590
+因此	rhin1 cii3	590
+美元	mi1 nien2	590
+加入	ga1 niug8	587
+負責	fu5 zid7	587
+宣傳	sien1 chon2	583
+最高	zui5 gau1	583
+遊戲	rhu2 shii5	583
+投訴	tiu2 sii5	579
+故事	gu5 sii5	579
+文化	vun2 fa5	579
+正式	zhin5 shid7	579
+集團	ciug8 ton2	579
+傳媒	chon2 moi2	576
+司機	sii1 gi1	576
+巴士	ba1 sii5	576
+改變	goi3 bien5	576
+法國	fag7 gied7	576
+經過	gin1 go5	576
+訪問	fong3 vun5	576
+報道	bau5 tau5	573
+早前	zau3 cien2	573
+組織	zii1 zhid7	573
+結婚	gied7 fun1	573
+附近	fu5 kin5	573
+檯	toi2	572
+台	toi2	572
+價值	ga5 chid8	570
+完成	van2 chang2	570
+成員	chang2 rhun2	570
+提出	ti2 chud7	570
+技術	ki1 shud8	566
+竟然	gin5 rhen2	566
+至少	zhii5 shau3	566
+角色	gog7 sied7	566
+努力	nu3 lid8	563
+同樣	tung2 rhong5	563
+收入	shu1 niug8	563
+示威	shii5 vi1	563
+警員	gin3 rhun2	563
+超過	chau1 go5	563
+敎	gau1	561
+今晚	giung1 van3	559
+內容	nui5 rhung2	559
+透過	tiu3 go5	559
+遊行	rhu2 hang2	559
+韓國	hon2 gied7	559
+一場	rhid7 chong2	555
+參加	cang1 ga1	555
+德國	died7 gied7	555
+控制	kung5 zhii5	555
+放棄	fong5 shii5	555
+教練	gau5 lien5	555
+環境	fan2 gin5	555
+風險	fung1 shang3	555
+中央	zhung1 rhong1	552
+對手	dui5 shu3	552
+澳門	au5 mun2	552
+當地	dong1 ti5	552
+身份	shin1 fun5	552
+除了	chu2 liau3	552
+隨時	cui2 shii5	548
+人員	nin2 rhun2	545
+位置	vi5 zhii5	545
+只會	zag7 fi5	545
+可惜	ko3 sid7	545
+機場	gi1 chong2	545
+系統	hie5 tung3	545
+舉行	gi3 hang2	545
+人生	nin2 sang1	542
+介紹	gai5 shau5	542
+律師	lud8 sii1	542
+得到	died7 dau5	542
+澳洲	au5 zhu1	542
+男子	nang2 zii3	542
+中場	zhung1 chong2	538
+仍然	rhin2 rhen2	538
+受到	shu5 dau5	538
+水平	shui3 pun2	538
+父母	fu5 mu1	538
+長期	chong2 ki2	538
+主場	zhu3 chong2	535
+出席	chud7 ciag8	535
+投票	tiu2 piau5	535
+推出	tui1 chud7	535
+值得	chid8 died7	531
+年代	nien2 toi5	531
+直播	zhid8 bo3	531
+經驗	gin1 niang5	531
+成本	chang2 bun3	528
+改善	goi3 shen5	528
+有得	pang5 died7	528
+球迷	kiu2 mi2	528
+亞洲	a1 zhu1	524
+大量	tai5 liong5	524
+強調	kiong2 tiau5	524
+昨日	cog7 nid7	524
+美國	mi1 gied7	524
+表示	biau3 shii5	524
+觀衆	gon1 zhung5	524
+透露	tiu3 lu5	524
+餐廳	con1 tang1	524
+一半	rhid7 ban5	521
+保護	bau3 fu5	521
+必須	bud7 si1	521
+成交	chang2 gau1	521
+空間	kung1 gan1	521
+到時	dau5 shii5	517
+方便	fong1 pien5	517
+相關	siong1 gan1	517
+免費	mien1 fi5	513
+數據	sii5 gi3	513
+本地	bun3 ti5	513
+總共	zung3 kiung5	513
+興趣	shin1 ci5	513
+同事	tung2 sii5	510
+大部份	tai5 pu5 fun5	510
+好多人	hau3 do1 nin2	510
+推介	tui1 gai5	510
+日前	nid7 cien2	510
+明白	mun2 pag8	510
+總統	zung3 tung3	510
+受傷	shu5 shong1	507
+地區	ti5 ki1	507
+無論	vu2 lun5	507
+爭取	zien1 ci3	507
+近年	kin5 nien2	507
+通常	tung1 shong2	507
+關注	gan1 zhu5	507
+之一	zhii1 rhid7	504
+分析	fun1 sid7	504
+承認	shin2 nin5	504
+拒絕	ki1 cied8	504
+主動	zhu3 tung5	500
+原本	nien2 bun3	500
+唯一	vi2 rhid7	500
+委員會	vi1 rhun2 fi5	500
+家庭	ga1 tin2	500
+感情	gang3 cin2	500
+業主	niag8 zhu3	500
+爲了	vi2 liau3	500
+留言	liu2 nien2	500
+真正	zhin1 zhin5	500
+管理	gon3 li1	500
+一些	rhid7 sia1	497
+來自	loi2 cii5	497
+口罩	kiu3 zhau5	497
+意外	rhii5 ngoi5	497
+教育	gau5 rhug7	497
+曼聯	man5 lien2	497
+移民	rhii2 mun2	497
+穩定	vun3 tin5	497
+企業	ki1 niag8	493
+估計	ku1 gi5	493
+元朗	nien2 long5	493
+商場	shong1 chong2	493
+機構	gi1 giu5	493
+疫情	rhid8 cin2	493
+質素	zhid7 sii5	493
+近日	kin5 nid7	493
+通過	tung1 go5	493
+一個人	rhid7 ge5 nin2	489
+他人	ta1 nin2	489
+保持	bau3 chii2	489
+公佈	gung1 bu5	489
+取消	ci3 siau1	489
+抗爭	kong5 zien1	489
+職員	zhid7 rhun2	489
+被捕	pi1 pu3	489
+於是	rhii1 shii5	486
+男女	nang2 ni3	486
+進入	zin5 niug8	486
+上升	shong5 shin1	482
+前鋒	cien2 fung1	482
+功能	gung1 nien2	482
+報警	bau5 gin3	482
+小學	siau3 hog8	482
+情緒	cin2 si5	482
+方式	fong1 shid7	482
+法律	fag7 lud8	482
+減少	gang3 shau3	482
+立即	liug8 zid7	482
+音樂	rhung1 ngog8	482
+一切	rhid7 cied7	479
+下午	ha5 ng3	479
+主角	zhu3 gog7	479
+交易	gau1 rhid8	479
+信心	sin5 siung1	479
+合理	hag8 li1	479
+城市	shang2 shii5	479
+存在	sun2 cai5	479
+實際	shid8 zi5	479
+意思	rhii5 sii1	479
+效果	hau5 go3	479
+永遠	rhun1 rhen3	479
+當日	dong1 nid7	479
+第三	ti5 sang1	479
+絕對	cied8 dui5	479
+不足	bud7 ziug7	476
+之外	zhii1 ngoi5	476
+將會	ziong1 fi5	476
+案件	on5 kien5	476
+歡迎	fon1 niang2	476
+預期	rhii5 ki2	476
+一早	rhid7 zau3	472
+上網	shong5 miong3	472
+反映	fan3 rhang3	472
+專業	zhon1 niag8	472
+旺角	vong5 gog7	472
+消費	siau1 fi5	472
+責任	zid7 niung5	472
+一點	rhid7 diang3	469
+作出	zog7 chud7	469
+專家	zhon1 ga1	469
+曾經	zien1 gin1	469
+病人	piang5 nin2	469
+立法	liug8 fag7	469
+系列	hie5 lied8	469
+維持	vi2 chii2	469
+自殺	cii5 sad7	469
+起碼	shii3 ma1	469
+造成	cau5 chang2	469
+食物	shid8 vud8	469
+多數	do1 sii5	465
+程度	chin2 tu5	465
+資產	zii1 san3	465
+似乎	sii5 fu2	462
+傳統	chon2 tung3	462
+動作	tung5 zog7	462
+實力	shid8 lid8	462
+攻擊	gung1 gid7	462
+網民	miong3 mun2	462
+資源	zii1 nien2	462
+人數	nin2 sii5	458
+增長	zien1 zhong3	458
+宣佈	sien1 bu5	458
+導致	tau1 zhii5	458
+明明	mun2 mun2	458
+死亡	si3 vu2	458
+病毒	piang5 tug8	458
+資金	zii1 giung1	458
+配合	pi5 hag8	458
+今天	giung1 tien1	455
+幫手	bong1 shu3	455
+拍攝	pag7 niag7	455
+接近	ziag7 kin5	455
+攝影	niag7 rhang3	455
+條例	tiau2 li5	455
+股價	gu3 ga5	455
+隔離	gag7 li2	455
+中文	zhung1 vun2	451
+利用	li5 rhung5	451
+地點	ti5 diang3	451
+媽媽	ma1 ma1	451
+年輕	nien2 kin1	451
+打算	da3 son5	451
+理由	li1 rhu2	451
+當局	dong1 kiug8	451
+而家	rhii2 ga1	451
+項目	hong5 mug7	451
+印度	rhin5 tu5	447
+日子	nid7 zii3	447
+時代	shii5 toi5	447
+球會	kiu2 fi5	447
+聯絡	lien2 log8	447
+認同	nin5 tung2	447
+跟住	gien1 chu5	447
+九龍	giu3 liung2	444
+後來	hiu5 loi2	444
+挑戰	tiau1 zhen5	444
+不可	bud7 ko3	441
+公屋	gung1 vug7	441
+前線	cien2 sien5	441
+半場	ban5 chong2	441
+如此	rhii2 cii3	441
+形容	shin2 rhung2	441
+成立	chang2 liug8	441
+指數	zhii3 sii5	441
+最佳	zui5 ga1	441
+樓價	liu2 ga5	441
+狀態	zong1 tai5	441
+私人	sii1 nin2	441
+分手	fun1 shu3	438
+尊重	zun1 chung5	438
+肺炎	fi5 rhang2	438
+不滿	bud7 man1	434
+中環	zhung1 fan2	434
+事後	sii5 hiu5	434
+兒子	rhii2 zii3	434
+利益	li5 rhid7	434
+喜歡	shii3 fon1	434
+居民	gi1 mun2	434
+方向	fong1 shong5	434
+緊張	gin3 zhong1	434
+鏡頭	giang5 tio2	434
+預計	rhii5 gi5	434
+不停	bud7 tin2	431
+人民幣	nin2 mun2 bi5	431
+公衆	gung1 zhung5	431
+到場	dau5 chong2	431
+制度	zhii5 tu5	431
+態度	tai5 tu5	431
+經歷	gin1 lid8	431
+聖誕	shin5 dan5	431
+一時	rhid7 shii5	427
+上市	shong5 shii5	427
+保安	bau3 on1	427
+到底	dau5 dai3	427
+合約	hag8 rhog7	427
+標準	biau1 zhun3	427
+獲得	fied8 died7	427
+相當	siong1 dong1	427
+自動	cii5 tung5	427
+表演	biau3 rhen1	427
+重點	chung5 diang3	427
+作客	zog7 hag7	423
+取得	ci3 died7	423
+因素	rhin1 sii5	423
+基本上	gi1 bun3 shong5	423
+就話	ciu5 va5	423
+接觸	ziag7 chug7	423
+數字	sii5 sii5	423
+然而	rhen2 rhii2	423
+現實	shen5 shid8	423
+科技	ko1 ki1	423
+認識	nin5 shid7	423
+雙方	sung1 fong1	423
+一步	rhid7 pu5	420
+交通	gau1 tung1	420
+再次	zai5 cii5	420
+協助	shag8 cii5	420
+地產	ti5 san3	420
+失去	shid7 ki5	420
+官員	gon1 rhun2	420
+屯門	tun2 mun2	420
+業務	niag8 vu5	420
+欣賞	shun1 shong3	420
+疫苗	rhid8 miau2	420
+針對	zhung1 dui5	420
+除非	chu2 fi1	420
+回覆	fi2 fug7	416
+失敗	shid7 pai5	416
+官方	gon1 fong1	416
+星期六	sin1 ki2 lug7	416
+條件	tiau2 kien5	416
+母親	mu1 cin1	416
+治療	chii5 liau2	416
+破壞	po5 fai5	416
+組合	zii1 hag8	416
+製造	zhii5 cau5	416
+資格	zii1 gag7	416
+近期	kin5 ki2	416
+一路	rhid7 lu5	413
+保險	bau3 shang3	413
+媒體	moi2 ti3	413
+巴塞	ba1 sai5	413
+感受	gang3 shu5	413
+感染	gang3 niang5	413
+暴力	pau5 lid8	413
+現金	shen5 giung1	413
+美股	mi1 gu3	413
+說話	shod7 va5	413
+防守	fong2 shu3	413
+並非	bun5 fi1	410
+事主	sii5 zhu3	410
+以來	rhii1 loi2	410
+入場	niug8 chong2	410
+全面	cien2 mien5	410
+其後	ki2 hiu5	410
+導演	tau1 rhen1	410
+平臺	pun2 toi2	410
+拘捕	gi1 pu3	410
+沙田	sa1 tien2	410
+突破	tud7 po5	410
+西班牙	si1 ban1 nga2	410
+全世界	cien2 shii5 gai5	407
+各位	gog7 vi5	407
+地鐵	ti5 tied7	407
+奧運	au5 rhun5	407
+法官	fag7 gon1	407
+股市	gu3 shii5	407
+表達	biau3 tad8	407
+調整	tiau2 zhin3	407
+過程	go5 chin2	407
+上年	shong5 nien2	403
+中間	zhung1 gan1	403
+依然	rhii3 rhen2	403
+做法	zo5 fag7	403
+加拿大	ga1 na1 tai5	403
+反彈	fan3 tan5	403
+大廈	tai5 ha5	403
+實用	shid8 rhung5	403
+最少	zui5 shau3	403
+演員	rhen1 rhun2	403
+物業	vud8 niag8	403
+發出	fad7 chud7	403
+醫療	rhii1 liau2	403
+限制	han5 zhii5	403
+高級	gau1 giug7	403
+作品	zog7 pun3	399
+又話	rhu5 va5	399
+幾乎	gi1 fu2	399
+持有	chii2 pang5	399
+日後	nid7 hiu5	399
+武器	vu1 shii5	399
+氣氛	shii5 fun1	399
+法庭	fag7 tin2	399
+海外	hoi3 ngoi5	399
+爆發	bau5 fad7	399
+網絡	miong3 log8	399
+證據	zhin5 gi3	399
+適合	shid7 hag8	399
+以下	rhii1 ha5	396
+品牌	pun3 pai2	396
+娛樂	ngu2 log8	396
+家長	ga1 zhong3	396
+提升	ti2 shin1	396
+文件	vun2 kien5	396
+方呎	fong1 chag7	396
+東京	dung1 gin1	396
+溝通	giu1 tung1	396
+畫面	vag8 mien5	396
+發表	fad7 biau3	396
+輕鬆	kin1 siung1	396
+願意	nien5 rhii5	396
+首次	shu3 cii5	396
+一向	rhid7 shong5	392
+人類	nin2 lui5	392
+威脅	vi1 shag7	392
+實在	shid8 cai5	392
+性格	sin5 gag7	392
+意大利	rhii5 tai5 li5	392
+投資者	tiu2 zii1 zha3	392
+整體	zhin3 ti3	392
+日期	nid7 ki2	392
+爲主	vi2 zhu3	392
+瘋狂	fung1 kong2	392
+言論	nien2 lun5	392
+首先	shu3 sien1	392
+黑色	hied7 sied7	392
+但是	dan5 shii5	389
+依家	rhii3 ga1	389
+回歸	fi2 gui1	389
+引起	rhin3 shii3	389
+新加坡	sin1 ga1 po1	389
+星期日	sin1 ki2 nid7	389
+泰國	tai5 gied7	389
+測試	cied7 shii5	389
+爸爸	ba1 ba1	389
+理想	li1 siong3	389
+皇馬	fong2 ma1	389
+證實	zhin5 shid8	389
+讀者	tug8 zha3	389
+開放	koi1 fong5	389
+全港	cien2 gong3	385
+參考	cang1 kau3	385
+巴西	ba1 si1	385
+採訪	cai2 fong3	385
+期望	ki2 vong5	385
+本土	bun3 tu3	385
+正在	zhin5 cai5	385
+網站	miong3 cang5	385
+超級	chau1 giug7	385
+速度	sug7 tu5	385
+避免	pud7 mien1	385
+都得	du1 died7	385
+集會	ciug8 fi5	385
+面積	mien5 zid7	385
+下次	ha5 cii5	381
+乘客	shin5 hag7	381
+作用	zog7 rhung5	381
+俄羅斯	ngo2 lo2 sii1	381
+出事	chud7 sii5	381
+出口	chud7 kiu3	381
+力量	lid8 liong5	381
+加強	ga1 kiong2	381
+可是	ko3 shii5	381
+更新	gien1 sin1	381
+有點	pang5 diang3	381
+歌手	go1 shu3	381
+環保	fan2 bau3	381
+相對	siong1 dui5	381
+裝修	zong1 siu1	381
+資訊	zii1 sun3	381
+金融	giung1 rhung2	381
+集中	ciug8 zhung1	381
+類似	lui5 sii5	381
+中大	zhung1 tai5	378
+入境	niug8 gin5	378
+刺激	ciug7 gid7	378
+否認	fiu3 nin5	378
+和平	fo2 pun2	378
+失望	shid7 vong5	378
+恐怖	kiung3 bu5	378
+戶口	fu5 kiu3	378
+新界	sin1 gai5	378
+明年	mun2 nien2	378
+漫畫	man5 vag8	378
+生命	sang1 miang5	378
+角度	gog7 tu5	378
+事實上	sii5 shid8 shong5	375
+屬於	zhug7 rhii1	375
+廣場	gong3 chong2	375
+慶祝	kin5 zhug7	375
+支援	zhii1 rhen2	375
+收購	shu1 giu5	375
+晚上	van3 shong5	375
+普選	pu1 son3	375
+正選	zhin5 son3	375
+演唱會	rhen1 chong5 fi5	375
+製作	zhii5 zog7	375
+購買	giu5 mai1	375
+足夠	ziug7 giu5	375
+進一步	zin5 rhid7 pu5	375
+阿仙奴	o1 sien1 nu2	375
+青年	ciang1 nien2	375
+高達	gau1 tad8	375
+裡	li1	373
+人物	nin2 vud8	372
+公務員	gung1 vu5 rhun2	372
+花園	fa1 rhen2	372
+意義	rhii5 ni5	368
+共產黨	kiung5 san3 dong3	365
+議會	ni5 fi5	361
+將軍澳	ziong1 gin1 au5	357
+發言人	fad7 nien2 nin2	350
+銅鑼灣	tung2 lo2 van1	350
+記者會	gi5 zha3 fi5	344
+星期一	sin1 ki2 rhid7	330
+主義	zhu3 ni5	326
+子女	zii3 ni3	326
+基本法	gi1 bun3 fag7	323
+港女	gong3 ni3	319
+協議	shag8 ni5	316
+靚女	liang5 ni3	316
+信用卡	sin5 rhung5 ka2	312
+廣東話	gong3 dung1 va5	312
+利物浦	li5 vud8 pu3	309
+女神	ni3 shin2	309
+屋企人	vug7 ki1 nin2	309
+建制派	gien5 zhii5 pai5	309
+語言	ni1 nien2	309
+個鐘	ge5 zhung1	302
+國安法	gied7 on1 fag7	302
+好多時	hau3 do1 shii5	299
+電視臺	tien5 shii5 toi2	299
+女生	ni3 sang1	288
+細個	sie5 ge5	284
+仔女	zai3 ni3	281
+個別	ge5 pied8	281
+差不多	ca1 bud7 do1	281
+發展商	fad7 zhen3 shong1	281
+裡	li3	279
+英格蘭	rhin1 gag7 lan2	278
+大學生	tai5 hog8 sang1	275
+天水圍	tien1 shui3 vi2	275
+星期五	sin1 ki2 ng3	275
+義工	ni5 gung1	275
+車路士	cha1 lu5 sii5	275
+灶	zau5	269
+遇上	ni5 shong5	267
+個位	ge5 vi5	264
+朱古力	zhu1 gu3 lid8	260
+真係好	zhin1 he5 hau3	260
+只不過	zag7 bud7 go5	257
+一次過	rhid7 cii5 go5	250
+印尼	rhin5 ni2	250
+衞	vi5	247
+區議員	ki1 ni5 rhun2	246
+女士	ni3 sii5	246
+私家車	sii1 ga1 cha1	246
+眾	zhung5	246
+分分鐘	fun1 fun1 zhung1	243
+解放軍	gai3 fong5 gin1	243
+黑社會	hied7 sha1 fi5	243
+外國人	ngoi5 gied7 nin2	240
+停車場	tin2 cha1 chong2	236
+定義	tin5 ni5	236
+打電話	da3 tien5 va5	229
+歎	tan5	229
+國民黨	gied7 mun2 dong3	218
+經理人	gin1 li1 nin2	218
+桿	gon1	217
+律政司	lud8 zhin5 sii1	215
+星期三	sin1 ki2 sang1	215
+消費者	siau1 fi5 zha3	215
+疑似	ni2 sii5	215
+聯合國	lien2 hag8 gied7	215
+迪士尼	tid7 sii5 ni2	215
+可以話	ko3 rhii1 va5	212
+討論區	tau3 lun5 ki1	212
+議題	ni5 ti2	212
+可能性	ko3 nien2 sin5	205
+實際上	shid8 zi5 shong5	205
+身份證	shin1 fun5 zhin5	205
+週	zhu1	203
+八達通	bad7 tad8 tung1	201
+愈來愈	rhii5 loi2 rhii5	194
+支持者	zhii1 chii2 zha3	194
+爲甚麼	vi2 shung5 mo1	194
+裁判官	cai2 pan3 gon1	194
+大多數	tai5 do1 sii5	191
+影響力	rhang3 shong3 lid8	191
+消防員	siau1 fong2 rhun2	191
+以色列	rhii1 sied7 lied8	187
+可疑	ko3 ni2	187
+女星	ni3 sin1	187
+美女	mi1 ni3	187
+係要	he5 rhau5	184
+女孩	ni3 hai2	184
+生涯	sang1 ngai2	184
+儀式	ni2 shid7	181
+受害人	shu5 hoi5 nin2	181
+另一半	lang5 rhid7 ban5	177
+女童	ni3 tung2	177
+正義	zhin5 ni5	177
+黃大仙	vong2 tai5 sien1	177
+一方面	rhid7 fong1 mien5	174
+受歡迎	shu5 fon1 niang2	174
+自己人	cii5 gi3 nin2	174
+係我	he5 ngo1	170
+星期二	sin1 ki2 ni5	170
+疑犯	ni2 fang1	170
+蹟	ziag7	168
+做運動	zo5 rhun5 tung5	167
+催淚彈	cui1 lui5 tan5	167
+受害者	shu5 hoi5 zha3	167
+大律師	tai5 lud8 sii1	167
+提議	ti2 ni5	167
+葡萄牙	pu2 tau2 nga2	167
+醫管局	rhii1 gon3 kiug8	167
+令你	lin5 ni1	163
+土耳其	tu3 ni3 ki2	163
+墨西哥	mied8 si1 go1	163
+天文臺	tien1 vun2 toi2	163
+中學生	zhung1 hog8 sang1	160
+大規模	tai5 gui1 mu2	160
+教育局	gau5 rhug7 kiug8	160
+馬德里	ma1 died7 li3	160
+下一個	ha5 rhid7 ge5	156
+共和黨	kiung5 fo2 dong3	156
+博物館	bog7 vud8 gon3	156
+吸引力	giug7 rhin3 lid8	156
+幾個	gi3 ge5	156
+抗議	kong5 ni5	156
+星期四	sin1 ki2 si5	156
+有個	pang5 ge5	156
+精神病	zin1 shin2 piang5	156
+路透社	lu5 tiu3 sha1	156
+都可以	du1 ko3 rhii1	156
+一部份	rhid7 pu5 fun5	152
+利好	li5 hau3	152
+大個	tai5 ge5	152
+成個	chang2 ge5	152
+打工仔	da3 gung1 zai3	152
+理據	li1 gi3	152
+科學家	ko1 hog8 ga1	152
+汙	vu1	152
+公義	gung1 ni5	149
+好似係	hau3 sii5 he5	149
+後生仔	hiu5 sang1 zai3	149
+情人節	cin2 nin2 zied7	149
+比利時	bi3 li5 shii5	149
+爭議	zien1 ni5	149
+耳機	ni3 gi1	149
+議席	ni5 ciag8	149
+世紀	shii5 gi3	146
+九龍灣	giu3 liung2 van1	146
+二月	ni5 nied8	146
+價值觀	ga5 chid8 gon1	146
+新世界	sin1 shii5 gai5	146
+時機	shii5 gi1	146
+李嘉誠	li3 ga1 shin2	146
+機器	gi1 shii5	146
+英國人	rhin1 gied7 nin2	146
+青少年	ciang1 shau5 nien2	146
+圖書館	tu2 shu1 gon3	143
+小學生	siau3 hog8 sang1	143
+尖沙嘴	ziang1 sa1 ce3	143
+經紀	gin1 gi3	143
+學生會	hog8 sang1 fi5	139
+東南亞	dung1 nang2 a1	139
+機械人	gi1 hai5 nin2	139
+理論上	li1 lun5 shong5	139
+離去	li2 ki5	139
+馬鞍山	ma1 on1 san1	139
+和理非	fo2 li1 fi1	136
+國務院	gied7 vu5 rhen5	136
+地鐵站	ti5 tied7 cang5	136
+打機	da3 gi1	136
+新一代	sin1 rhid7 toi5	136
+直升機	zhid8 shin1 gi1	136
+首爾	shu3 ni1	136
+係想	he5 siong3	132
+第二日	ti5 ni5 nid7	132
+聖誕節	shin5 dan5 zied7	132
+設計師	shed7 gi5 sii1	132
+一口氣	rhid7 kiu3 shii5	128
+九龍城	giu3 liung2 shang2	128
+供應商	giung1 rhin5 shong1	128
+娛樂圈	ngu2 log8 kien1	128
+成交價	chang2 gau1 ga5	128
+救護員	giu5 fu5 rhun2	128
+電視劇	tien5 shii5 kiag7	128
+個性	ge5 sin5	125
+名義	miang2 ni5	125
+女方	ni3 fong1	125
+工程師	gung1 chin2 sii1	125
+攝影師	niag7 rhang3 sii1	125
+民進黨	mun2 zin5 dong3	125
+現階段	shen5 gai1 ton5	125
+貿易戰	miu3 rhid8 zhen5	125
+金管局	giung1 gon3 kiug8	125
+為	vi5	125
+一定要	rhid7 tin5 rhau5	121
+一般人	rhid7 ban1 nin2	121
+今個月	giung1 ge5 nied8	121
+六合彩	lug7 hag8 cai3	121
+救護車	giu5 fu5 cha1	121
+油麻地	rhu2 ma2 ti5	121
+麥當勞	mag8 dong1 lau2	121
+一時間	rhid7 shii5 gan1	118
+九龍塘	giu3 liung2 tong2	118
+工聯會	gung1 lien2 fi5	118
+建築物	gien5 zhug7 vud8	118
+應該係	rhin5 goi1 he5	118
+疑問	ni2 vun5	118
+處女	chu3 ni3	118
+阿富汗	o1 fu5 hon5	118
+香港地	shong1 gong3 ti5	118
+世界級	shii5 gai5 giug7	115
+副作用	fu5 zog7 rhung5	115
+市中心	shii5 zhung1 siung1	115
+待遇	toi5 ni5	115
+老實講	lau3 shid8 gong3	115
+華盛頓	fa2 shin5 dun3	115
+係個	he5 ge5	111
+係因爲	he5 rhin1 vi2	111
+外交部	ngoi5 gau1 pu5	111
+婦女	fu5 ni3	111
+房地產	fong2 ti5 san3	111
+有利	pang5 li5	111
+當事人	dong1 sii5 nin2	111
+第三者	ti5 sang1 zha3	111
+義務	ni5 vu5	111
+不得不	bud7 died7 bud7	108
+世界上	shii5 gai5 shong5	108
+先係	sien1 he5	108
+女王	ni3 vong2	108
+強積金	kiong2 zid7 giung1	108
+忍不住	nun1 bud7 chu5	108
+會係	fi5 he5	108
+模擬	mu2 ni3	108
+粉紅色	fun3 fung2 sied7	108
+茶餐廳	ca2 con1 tang1	108
+蔡英文	cai5 rhin1 vun2	108
+迷你	mi2 ni1	108
+長沙灣	chong2 sa1 van1	108
+領事館	liang1 sii5 gon3	108
+上個月	shong5 ge5 nied8	104
+下個月	ha5 ge5 nied8	104
+之所以	zhii1 so5 rhii1	104
+便利店	pien5 li5 diang5	104
+共和國	kiung5 fo2 gied7	104
+北海道	bied7 hoi3 tau5	104
+同路人	tung2 lu5 nin2	104
+太平洋	tai5 pun2 rhong2	104
+奧斯卡	au5 sii1 ka2	104
+悉尼	sid7 ni2	104
+有理	pang5 li1	104
+條女	tiau2 ni3	104
+模特兒	mu2 tid8 rhii2	104
+畢業生	bud7 niag8 sang1	104
+語氣	ni1 shii5	104
+錶	biau3	104
+二戰	ni5 zhen5	101
+代言人	toi5 nien2 nin2	101
+似係	sii5 he5	101
+係會	he5 fi5	101
+係都	he5 du1	101
+同性戀	tung2 sin5 lien5	101
+國語	gied7 ni1	101
+基督教	gi1 dug7 gau5	101
+好奇	hau5 ki2	101
+實係	shid8 he5	101
+幾多人	gi3 do1 nin2	101
+換言之	fon5 nien2 zhii1	101
+演藝	rhen1 ni5	101
+無疑	vu2 ni2	101
+蘇格蘭	sii1 gag7 lan2	101
+議案	ni5 on5	101
+集中營	ciug8 zhung1 rhang2	101
+係用	he5 rhung5	97
+個女	ge5 ni3	97
+垃圾桶	lag8 sag7 tung3	97
+心臟病	siung1 du3 piang5	97
+更衣室	gien1 rhii1 shid7	97
+殖民地	chid8 mun2 ti5	97
+洛杉磯	log7 cang5 gi1	97
+聯儲局	lien2 shu2 kiug8	97
+連登仔	lien2 dien1 zai3	97
+離世	li2 shii5	97
+不一定	bud7 rhid7 tin5	94
+主客和	zhu3 hag7 fo2	94
+伊斯蘭	rhii2 sii1 lan2	94
+天主教	tien1 zhu3 gau5	94
+好意思	hau3 rhii5 sii1	94
+安全感	on1 cien2 gang3	94
+寫字樓	sia3 sii5 liu2	94
+愛爾蘭	oi5 ni1 lan2	94
+申請人	shin1 ciang3 nin2	94
+登記	dien1 gi5	94
+粵語	rhed8 ni1	94
+精神科	zin1 shin2 ko1	94
+西九龍	si1 giu3 liung2	94
+賣廣告	mai5 gong3 gau5	94
+阿拉伯	o1 la1 bag7	94
+馬體會	ma1 ti3 fi5	94
+一系列	rhid7 hie5 lied8	90
+主持人	zhu3 chii2 nin2	90
+主題曲	zhu3 ti2 kiug7	90
+做手術	zo5 shu3 shud8	90
+分別爲	fun1 pied8 vi2	90
+升降機	shin1 gong5 gi1	90
+好幾	hau3 gi3	90
+時間表	shii5 gan1 biau3	90
+百分點	bag7 fun5 diang3	90
+競爭力	gin5 zien1 lid8	90
+管理局	gon3 li1 kiug8	90
+交易所	gau1 rhid8 so5	86
+係點	he5 diang3	86
+個個都	ge5 ge5 du1	86
+印象中	rhin5 siong5 zhung1	86
+多個	do1 ge5	86
+大自然	tai5 cii5 rhen2	86
+如果你	rhii2 go3 ni1	86
+實驗室	shid8 niang5 shid7	86
+小圈子	siau3 kien1 zii3	86
+就可以	ciu5 ko3 rhii1	86
+巨人	ki1 nin2	86
+巴士站	ba1 sii5 cang5	86
+旅行社	li3 hang2 sha1	86
+有機會	pang5 gi1 fi5	86
+無所謂	vu2 so5 vi5	86
+第一次	ti5 rhid7 cii5	86
+羽毛球	shen1 mau1 kiu2	86
+通知書	tung1 zhii1 shu1	86
+遭遇	zau1 ni5	86
+電視機	tien5 shii5 gi1	86
+一下子	rhid7 ha5 zii3	83
+一定係	rhid7 tin5 he5	83
+三文魚	sang1 vun2 ng2	83
+事務局	sii5 vu5 kiug8	83
+係話	he5 va5	83
+個唱	ge5 chong5	83
+十一月	shug8 rhid7 nied8	83
+十二月	shug8 ni5 nied8	83
+土瓜灣	tu3 ga1 van1	83
+外星人	ngoi5 sin1 nin2	83
+好戲	hau3 shii5	83
+小學雞	siau3 hog8 gai1	83
+急症室	giug7 zhin5 shid7	83
+想問下	siong3 vun5 ha5	83
+本土派	bun3 tu3 pai5	83
+火車站	fo3 cha1 cang5	83
+牛仔褲	niu2 zai3 fu5	83
+發脾氣	fad7 pi2 shii5	83
+百分之	bag7 fun5 zhii1	83
+經濟學	gin1 zi5 hog8	83
+綜藝	zung1 ni5	83
+舞臺劇	vu3 toi2 kiag7	83
+蛋白質	tan5 pag8 zhid7	83
+記憶	gi5 rhid7	83
+都幾	du1 gi3	83
+陌生人	mied7 sang1 nin2	83
+係一個	he5 rhid7 ge5	80
+係人	he5 nin2	80
+俾你	bi1 ni1	80
+個樣	ge5 rhong5	80
+其實我	ki2 shid8 ngo1	80
+勞工處	lau2 gung1 chu5	80
+各有各	gog7 pang5 gog7	80
+喜好	shii3 hau5	80
+好容易	hau3 rhung2 rhii5	80
+指揮官	zhii3 fi1 gon1	80
+旅遊業	li3 rhu2 niag8	80
+日記	nid7 gi5	80
+水泥	shui3 ni2	80
+算係	son5 he5	80
+管理費	gon3 li1 fi5	80
+董事長	dung3 sii5 zhong3	80
+虛擬	shii1 ni3	80
+香港仔	shong1 gong3 zai3	80
+倒不如	dau3 bud7 rhii2	77
+傳染病	chon2 niang5 piang5	77
+入場費	niug8 chong2 fi5	77
+其實係	ki2 shid8 he5	77
+動議	tung5 ni5	77
+塔利班	tag7 li5 ban1	77
+大中華	tai5 zhung1 fa2	77
+大家樂	tai5 ga1 log8	77
+奧地利	au5 ti5 li5	77
+專門店	zhon1 mun2 diang5	77
+打招呼	da3 zhau1 fu1	77
+母公司	mu1 gung1 sii1	77
+真係有	zhin1 he5 pang5	77
+知名度	zhii1 miang2 tu5	77
+自動波	cii5 tung5 bo1	77
+舉例	gi3 li5	77
+舉起	gi3 shii3	77
+表面上	biau3 mien5 shong5	77
+一個月	rhid7 ge5 nied8	73
+世人	shii5 nin2	73
+中位數	zhung1 vi5 sii5	73
+人氣	nin2 shii5	73
+何文田	ho2 vun2 tien2	73
+偶爾	niu3 ni1	73
+儀器	ni2 shii5	73
+動機	tung5 gi1	73
+召集人	shau5 ciug8 nin2	73
+同居	tung2 gi1	73
+大使館	tai5 sii3 gon3	73
+女皇	ni3 fong2	73
+妓女	ki1 ni3	73
+威爾斯	vi1 ni1 sii1	73
+審議	shung3 ni5	73
+對不起	dui5 bud7 shii3	73
+新西蘭	sin1 si1 lan2	73
+標語	biau1 ni1	73
+機動	gi1 tung5	73
+每個	mi1 ge5	73
+相當於	siong1 dong1 rhii1	73
+統計	tung3 gi5	73
+舉動	gi3 tung5	73
+荔枝角	li5 zhii1 gog7	73
+莫斯科	mog8 sii1 ko1	73
+軍人	gin1 nin2	73
+重要性	chung5 rhau5 sin5	73
+開放式	koi1 fong5 shid7	73
+音樂會	rhung1 ngog8 fi5	73
+馬拉松	ma1 la1 ciung2	73
+一句	rhid7 gi5	70
+不知幾	bud7 zhii1 gi3	70
+全部都	cien2 pu5 du1	70
+其實都	ki2 shid8 du1	70
+出問題	chud7 vun5 ti2	70
+單方面	dan1 fong1 mien5	70
+嘉年華	ga1 nien2 fa2	70
+大球場	tai5 kiu2 chong2	70
+寓所	ni5 so5	70
+居多	gi1 do1	70
+已經係	rhii2 gin1 he5	70
+平方呎	pun2 fong1 chag7	70
+彌補	ni1 bu3	70
+性騷擾	sin5 sau1 rhau3	70
+所以我	so5 rhii1 ngo1	70
+抑鬱症	rhid7 rhud7 zhin5	70
+會計師	fi5 gi5 sii1	70
+有問題	pang5 vun5 ti2	70
+某程度	miu1 chin2 tu5	70
+洗黑錢	sie3 hied7 cien2	70
+留學生	liu2 hog8 sang1	70
+禁制令	giung5 zhii5 lin5	70
+索尼	sog7 ni2	70
+義士	ni5 sii5	70
+藝術	ni5 shud8	70
+證監會	zhin5 gang1 fi5	70
+踩單車	cai3 dan1 cha1	70
+運動場	rhun5 tung5 chong2	70
+陪審團	pi2 shung3 ton2	70
+預算案	rhii5 son5 on5	70
+占	zhon5	70
+下個	ha5 ge5	66
+事務所	sii5 vu5 so5	66
+俱樂部	ki5 log8 pu5	66
+基督徒	gi1 dug7 tu2	66
+多元化	do1 nien2 fa5	66
+女權	ni3 kien2	66
+如果係	rhii2 go3 he5	66
+尖沙咀	ziang1 sa1 zii3	66
+復活節	fug8 fad8 zied7	66
+收到風	shu1 dau5 fung1	66
+教科書	gau5 ko1 shu1	66
+旅行團	li3 hang2 ton2	66
+有效	pang5 hau5	66
+有禮	pang5 li1	66
+私有化	sii1 pang5 fa5	66
+糖尿病	tong2 niau5 piang5	66
+自由黨	cii5 rhu2 dong3	66
+荷李活	ho2 li3 fad8	66
+董事會	dung3 sii5 fi5	66
+覺得好	gog7 died7 hau3	66
+言語	nien2 ni1	66
+說服力	shoi5 fug8 lid8	66
+陰謀論	rhung1 miu2 lun5	66
+電動車	tien5 tung5 cha1	66
+高峯期	gau1 fung1 ki2	66
+一舉	rhid7 gi3	62
+不過我	bud7 go5 ngo1	62
+係可以	he5 ko3 rhii1	62
+分析師	fun1 sid7 sii1	62
+只需要	zag7 si1 rhau5	62
+因爲我	rhin1 vi2 ngo1	62
+多倫多	do1 lun2 do1	62
+女裝	ni3 zong1	62
+女郎	ni3 long2	62
+就真係	ciu5 zhin1 he5	62
+得自己	died7 cii5 gi3	62
+性行爲	sin5 hang2 vi2	62
+感覺上	gang3 gog7 shong5	62
+抗生素	kong5 sang1 sii5	62
+接班人	ziag7 ban1 nin2	62
+料理	liau5 li1	62
+有心人	pang5 siung1 nin2	62
+無端端	vu2 don1 don1	62
+真係要	zhin1 he5 rhau5	62
+自己都	cii5 gi3 du1	62
+語法	ni1 fag7	62
+護膚品	fu5 fu1 pun3	62
+返大陸	fan3 tai5 liug7	62
+離奇	li2 ki2	62
+體育館	ti3 rhug7 gon3	62
+點解要	diang3 gai3 rhau5	62
+點都好	diang3 du1 hau3	62
+纔	coi2	62
+一面倒	rhid7 mien5 dau3	59
+下午茶	ha5 ng3 ca2	59
+中國人	zhung1 gied7 nin2	59
+使用者	sii3 rhung5 zha3	59
+個勢	ge5 shii5	59
+個頭	ge5 tio2	59
+先可以	sien1 ko3 rhii1	59
+公信力	gung1 sin5 lid8	59
+兵工廠	bang1 gung1 chong3	59
+出版社	chud7 ban3 sha1	59
+動物園	tung5 vud8 rhen2	59
+區區	ki1 ki1	59
+叫你	giau5 ni1	59
+可以做	ko3 rhii1 zo5	59
+可能係	ko3 nien2 he5	59
+大嶼山	tai5 rhii3 san1	59
+女團	ni3 ton2	59
+姐係	zia3 he5	59
+平安夜	pun2 on1 rha5	59
+平方米	pun2 fong1 mi3	59
+後遺症	hiu5 vi2 zhin5	59
+應該都	rhin5 goi1 du1	59
+投票率	tiu2 piau5 sud7	59
+摩納哥	mo2 nag8 go1	59
+新鮮感	sin1 sien1 gang3	59
+旅遊巴	li3 rhu2 ba1	59
+本地人	bun3 ti5 nin2	59
+正能量	zhin5 nien2 liong5	59
+殺傷力	sad7 shong1 lid8	59
+法拉利	fag7 la1 li5	59
+洗手間	sie3 shu3 gan1	59
+洗衣機	sie3 rhii1 gi1	59
+理解	li1 gai3	59
+疑惑	ni2 fied8	59
+疑點	ni2 diang3	59
+相遇	siong1 ni5	59
+老人院	lau3 nin2 rhen5	59
+而係	rhii2 he5	59
+自助餐	cii5 cii5 con1	59
+螞蟻	ma1 ni1	59
+財政司	coi2 zhin5 sii1	59
+中女	zhung1 ni3	55
+中小企	zhung1 siau3 ki1	55
+但你	dan5 ni1	55
+係識	he5 shid7	55
+兒女	rhii2 ni3	55
+剩係	shin5 he5	55
+原居民	nien2 gi1 mun2	55
+原材料	nien2 coi2 liau5	55
+可以用	ko3 rhii1 rhung5	55
+問題係	vun5 ti2 he5	55
+大件事	tai5 kien5 sii5	55
+大計	tai5 gi5	55
+天然氣	tien1 rhen2 shii5	55
+好勁	hau3 gin5	55
+已經有	rhii2 gin1 pang5	55
+打官司	da3 gon1 sii1	55
+打飛機	da3 fi1 gi1	55
+持有人	chii2 pang5 nin2	55
+新臺幣	sin1 toi2 bi5	55
+母親節	mu1 cin1 zied7	55
+注意力	zhu5 rhii5 lid8	55
+港產片	gong3 san3 pien3	55
+爲自己	vi2 cii5 gi3	55
+理大	li1 tai5	55
+生女	sang1 ni3	55
+生活費	sang1 fad8 fi5	55
+發展局	fad7 zhen3 kiug8	55
+百分百	bag7 fun5 bag7	55
+目擊者	mug7 gid7 zha3	55
+看來	kon5 loi2	55
+細細個	sie5 sie5 ge5	55
+細路仔	sie5 lu5 zai3	55
+自己係	cii5 gi3 he5	55
+萬聖節	van5 shin5 zied7	55
+藝員	ni5 rhun2	55
+補地價	bu3 ti5 ga5	55
+語文	ni1 vun2	55
+遊樂場	rhu2 log8 chong2	55
+運動會	rhun5 tung5 fi5	55
+敎	gau5	55
+啟	ki3	54
+一連串	rhid7 lien2 chon5	52
+三文治	sang1 vun2 chii5	52
+交易日	gau1 rhid8 nid7	52
+代表作	toi5 biau3 zog7	52
+係覺得	he5 gog7 died7	52
+個仔	ge5 zai3	52
+個問題	ge5 vun5 ti2	52
+做女	zo5 ni3	52
+冷氣機	lang1 shii5 gi1	52
+匈牙利	shung1 nga2 li5	52
+卡塔爾	ka2 tag7 ni1	52
+命中率	miang5 zhung5 sud7	52
+國務卿	gied7 vu5 kin1	52
+墨爾本	mied8 ni1 bun3	52
+大大聲	tai5 tai5 shang1	52
+大結局	tai5 gied7 kiug8	52
+大部分	tai5 pu5 fun5	52
+天花板	tien1 fa1 ban3	52
+太空人	tai5 kung1 nin2	52
+太陽能	tai5 rhong2 nien2	52
+好似好	hau3 sii5 hau3	52
+好認	hau3 nin5	52
+如果有	rhii2 go3 pang5	52
+安全帶	on1 cien2 dai5	52
+居屋	gi1 vug7	52
+得個	died7 ge5	52
+心儀	siung1 ni2	52
+心理學	siung1 li1 hog8	52
+情緒病	cin2 si5 piang5	52
+愛人	oi5 nin2	52
+應該會	rhin5 goi1 fi5	52
+會覺得	fi5 gog7 died7	52
+有意思	pang5 rhii5 sii1	52
+毅進	ni5 zin5	52
+獅子山	sii1 zii3 san1	52
+示威者	shii5 vi1 zha3	52
+私底下	sii1 dai3 ha5	52
+穆斯林	mug8 sii1 chong3	52
+管理員	gon3 li1 rhun2	52
+耳仔	ni3 zai3	52
+耳朵	ni3 do3	52
+自以爲	cii5 rhii1 vi2	52
+話時話	va5 shii5 va5	52
+遇襲	ni5 sid8	52
+過來人	go5 loi2 nin2	52
+開玩笑	koi1 ngan5 siau5	52
+零售業	lang2 chu2 niag8	52
+一號	rhid7 hau5	49
+一點點	rhid7 diang3 diang3	49
+不信任	bud7 sin5 niung5	49
+之後就	zhii1 hiu5 ciu5	49
+人等	nin2 dien3	49
+個世界	ge5 shii5 gai5	49
+個體	ge5 ti3	49
+典禮	dien3 li1	49
+十二碼	shug8 ni5 ma1	49
+去世	ki5 shii5	49
+又可以	rhu5 ko3 rhii1	49
+另一個	lang5 rhid7 ge5	49
+可能會	ko3 nien2 fi5	49
+名古屋	miang2 gu3 vug7	49
+啓示	ki3 shii5	49
+堆填區	doi1 tien2 ki1	49
+失禮	shid7 li1	49
+嫌疑	shang2 ni2	49
+富二代	fu5 ni5 toi5	49
+市區	shii5 ki1	49
+得啖笑	died7 an5 siau5	49
+快餐店	kai5 con1 diang5	49
+搞清楚	gau2 cin1 co3	49
+效益	hau5 rhid7	49
+新女	sin1 ni3	49
+時期	shii5 ki2	49
+最緊要	zui5 gin3 rhau5	49
+有一個	pang5 rhid7 ge5	49
+有少少	pang5 shau3 shau3	49
+有組織	pang5 zii1 zhid7	49
+根本就	gien1 bun3 ciu5	49
+歧視	ki1 shii5	49
+毛利	mau1 li5	49
+汽油彈	shii5 rhu2 tan5	49
+法國人	fag7 gied7 nin2	49
+消防處	siau1 fong2 chu5	49
+溫哥華	vun1 go1 fa2	49
+無條件	vu2 tiau2 kien5	49
+牛頭角	niu2 tio2 gog7	49
+當你	dong1 ni1	49
+疑慮	ni2 li5	49
+競技	gin5 ki1	49
+笑笑口	siau5 siau5 kiu3	49
+管理處	gon3 li1 chu5	49
+簡體字	gan3 ti3 sii5	49
+董事局	dung3 sii5 kiug8	49
+藝術品	ni5 shud8 pun3	49
+製造商	zhii5 cau5 shong1	49
+要你	rhau5 ni1	49
+警區	gin3 ki1	49
+起義	shii3 ni5	49
+返轉頭	fan3 zhon3 tio2	49
+透明度	tiu3 mun2 tu5	49
+遊戲機	rhu2 shii5 gi1	49
+都已經	du1 rhii2 gin1	49
+鑽石山	zon5 shag8 san1	49
+頭號	tio2 hau5	49
+類固醇	lui5 gu5 shun2	49
+髮型師	fad7 shin2 sii1	49
+魔女	mo2 ni3	49
+一直都	rhid7 zhid8 du1	46
+三角形	sang1 gog7 shin2	46
+人頭	nin2 tio2	46
+個價	ge5 ga5	46
+出入境	chud7 niug8 gin5	46
+到而家	dau5 rhii2 ga1	46
+卡路里	ka2 lu5 li3	46
+同我講	tung2 ngo1 gong3	46
+含義	hang2 ni5	46
+埋一份	mai2 rhid7 fun5	46
+夜總會	rha5 zung3 fi5	46
+大快活	tai5 kai5 fad8	46
+大舉	tai5 gi3	46
+奧運會	au5 rhun5 fi5	46
+孫女	sun1 ni3	46
+就好似	ciu5 hau3 sii5	46
+尼泊爾	ni2 pag7 ni1	46
+工作室	gung1 zog7 shid7	46
+幾個月	gi3 ge5 nied8	46
+廣東歌	gong3 dung1 go1	46
+想當年	siong3 dong1 nien2	46
+愚蠢	ni2 chun3	46
+愛滋病	oi5 zii1 piang5	46
+慣例	gan5 li5	46
+應該要	rhin5 goi1 rhau5	46
+挑機	tiau1 gi1	46
+效用	hau5 rhung5	46
+整理	zhin3 li1	46
+文藝	vun2 ni5	46
+新聞稿	sin1 vun2 gau2	46
+日本仔	nid7 bun3 zai3	46
+會計	fi5 gi5	46
+有可能	pang5 ko3 nien2	46
+柬埔寨	gan3 pu5 cai5	46
+機遇	gi1 ni5	46
+正所謂	zhin5 so5 vi5	46
+滿足感	man1 ziug7 gang3	46
+火車頭	fo3 cha1 tio2	46
+烏拉圭	vu1 la1 gui1	46
+現金流	shen5 giung1 liu2	46
+理會	li1 fi5	46
+生產力	sang1 san3 lid8	46
+用語	rhung5 ni1	46
+登機	dien1 gi1	46
+真理	zhin1 li1	46
+第一個	ti5 rhid7 ge5	46
+筲箕灣	sau1 gi1 van1	46
+練馬師	lien5 ma1 sii1	46
+芝加哥	zhii1 ga1 go1	46
+英女皇	rhin1 ni3 fong2	46
+荷爾蒙	ho2 ni1 mung2	46
+處理器	chu3 li1 shii5	46
+詩人	shii1 nin2	46
+資料庫	zii1 liau5 ku5	46
+連鎖店	lien2 so3 diang5	46
+過山車	go5 san1 cha1	46
+非禮	fi1 li1	46
+面對面	mien5 dui5 mien5	46
+點解會	diang3 gai3 fi5	46
+一人	rhid7 nin2	42
+一來	rhid7 loi2	42
+上個	shong5 ge5	42
+上訴庭	shong5 sii5 tin2	42
+中秋節	zhung1 ciu1 zied7	42
+伺服器	sii5 fug8 shii5	42
+係真係	he5 zhin1 he5	42
+係買	he5 mai1	42
+個女仔	ge5 ni3 zai3	42
+個幾	ge5 gi3	42
+做緊	zo5 gin3	42
+先例	sien1 li5	42
+全球化	cien2 kiu2 fa5	42
+到頭來	dau5 tio2 loi2	42
+勁旅	gin5 li3	42
+半個	ban5 ge5	42
+半導體	ban5 tau1 ti3	42
+原來係	nien2 loi2 he5	42
+口語	kiu3 ni1	42
+只可以	zag7 ko3 rhii1	42
+可以係	ko3 rhii1 he5	42
+可以點	ko3 rhii1 diang3	42
+合理化	hag8 li1 fa5	42
+同一個	tung2 rhid7 ge5	42
+同好	tung2 hau5	42
+地中海	ti5 zhung1 hoi3	42
+基佬	gi1 lau3	42
+外語	ngoi5 ni1	42
+大陸人	tai5 liug7 nin2	42
+女單	ni3 dan1	42
+女足	ni3 ziug7	42
+好多都	hau3 do1 du1	42
+如果我	rhii2 go3 ngo1	42
+威尼斯	vi1 ni2 sii1	42
+學生妹	hog8 sang1 moi5	42
+安全套	on1 cien2 tau5	42
+應該有	rhin5 goi1 pang5	42
+打你	da3 ni1	42
+方程式	fong1 chin2 shid7	42
+明點解	mun2 diang3 gai3	42
+時勢	shii5 shii5	42
+有興趣	pang5 shin1 ci5	42
+有錢佬	pang5 cien2 lau3	42
+服務員	fug8 vu5 rhun2	42
+氣勢	shii5 shii5	42
+獎學金	ziong3 hog8 giung1	42
+生產線	sang1 san3 sien5	42
+禮儀	li1 ni2	42
+禽流感	kiung2 liu2 gang3	42
+紀念品	gi3 niang5 pun3	42
+經濟體	gin1 zi5 ti3	42
+維尼	vi2 ni2	42
+總係	zung3 he5	42
+耳筒	ni3 tung2	42
+自己有	cii5 gi3 pang5	42
+航機	hong2 gi1	42
+落機	log8 gi1	42
+補習社	bu3 sid8 sha1	42
+西灣河	si1 van1 ho2	42
+見你	gien5 ni1	42
+見到有	gien5 dau5 pang5	42
+覺得係	gog7 died7 he5	42
+評論員	pun2 lun5 rhun2	42
+試試	shii5 shii5	42
+語音	ni1 rhung1	42
+誤以爲	ngu5 rhii1 vi2	42
+逝世	shii5 shii5	42
+遇見	ni5 gien5	42
+都應該	du1 rhin5 goi1	42
+黑名單	hied7 miang2 dan1	42
+點係	diang3 he5	42
+一定有	rhid7 tin5 pang5	38
+中間人	zhung1 gan1 nin2	38
+之前有	zhii1 cien2 pang5	38
+乒乓球	bin1 bang1 kiu2	38
+交通燈	gau1 tung1 dien1	38
+代表隊	toi5 biau3 dui5	38
+例行	li5 hang2	38
+係垃圾	he5 lag8 sag7	38
+係當	he5 dong1	38
+保守黨	bau3 shu3 dong3	38
+個心	ge5 siung1	38
+倫敦金	lun2 dun1 giung1	38
+入場券	niug8 chong2 kien5	38
+全方位	cien2 fong1 vi5	38
+其實有	ki2 shid8 pang5	38
+具有	ki5 pang5	38
+動人	tung5 nin2	38
+可以去	ko3 rhii1 ki5	38
+可以有	ko3 rhii1 pang5	38
+司儀	sii1 ni2	38
+同理	tung2 li1	38
+吸血鬼	giug7 shed7 gui3	38
+問你	vun5 ni1	38
+因爲你	rhin1 vi2 ni1	38
+國際化	gied7 zi5 fa5	38
+大可以	tai5 ko3 rhii1	38
+大把人	tai5 ba3 nin2	38
+大禮	tai5 li1	38
+失利	shid7 li5	38
+女婿	ni3 sie5	38
+好明顯	hau3 mun2 shen3	38
+好景	hau3 gin3	38
+好鍾意	hau3 zhung1 rhii5	38
+委任證	vi1 niung5 zhin5	38
+寫真集	sia3 zhin1 ciug8	38
+對你	dui5 ni1	38
+小動作	siau3 tung5 zog7	38
+工藝	gung1 ni5	38
+平常心	pun2 shong2 siung1	38
+廚藝	chu2 ni5	38
+感興趣	gang3 shin1 ci5	38
+打氣	da3 shii5	38
+打起	da3 shii3	38
+承建商	shin2 gien5 shong1	38
+摩洛哥	mo2 log7 go1	38
+政治化	zhin5 chii5 fa5	38
+最重要	zui5 chung5 rhau5	38
+會有人	fi5 pang5 nin2	38
+有今日	pang5 giung1 nid7	38
+本人	bun3 nin2	38
+本身都	bun3 shin1 du1	38
+次次都	cii5 cii5 du1	38
+毅力	ni5 lid8	38
+母語	mu1 ni1	38
+毛利率	mau1 li5 sud7	38
+水炮車	shui3 pau5 cha1	38
+洗頭水	sie3 tio2 shui3	38
+理得	li1 died7	38
+真係幾	zhin1 he5 gi3	38
+真係會	zhin1 he5 fi5	38
+真面目	zhin1 mien5 mug7	38
+第二個	ti5 ni5 ge5	38
+米芝蓮	mi3 zhii1 lien2	38
+習大大	sid8 tai5 tai5	38
+而家都	rhii2 ga1 du1	38
+聖保羅	shin5 bau3 lo2	38
+評語	pun2 ni1	38
+認得	nin5 died7	38
+說不定	shod7 bud7 tin5	38
+講到尾	gong3 dau5 mi1	38
+議事	ni5 sii5	38
+迴旋處	fi2 son2 chu5	38
+都好似	du1 hau3 sii5	38
+重災區	chung2 zai1 ki1	38
+開個	koi1 ge5	38
+離境	li2 gin5	38
+食花生	shid8 fa1 sang1	38
+一係就	rhid7 he5 ciu5	35
+一條龍	rhid7 tiau2 liung2	35
+三藩市	sang1 fan1 shii5	35
+上連登	shong5 lien2 dien1	35
+中西區	zhung1 si1 ki1	35
+人日	nin2 nid7	35
+今個	giung1 ge5	35
+但係我	dan5 he5 ngo1	35
+但其實	dan5 ki2 shid8	35
+但如果	dan5 rhii2 go3	35
+係好多	he5 hau3 do1	35
+係講緊	he5 gong3 gin3	35
+係邊個	he5 bien1 ge5	35
+係靠	he5 kau5	35
+個場	ge5 chong2	35
+個波	ge5 bo1	35
+個班	ge5 ban1	35
+個腦	ge5 nau3	35
+倡議	chong1 ni5	35
+健身室	kien5 shin1 shid7	35
+公寓	gung1 ni5	35
+其實你	ki2 shid8 ni1	35
+到依家	dau5 rhii3 ga1	35
+到最後	dau5 zui5 hiu5	35
+十足十	shug8 ziug7 shug8	35
+又真係	rhu5 zhin1 he5	35
+古惑仔	gu3 fied8 zai3	35
+可以講	ko3 rhii1 gong3	35
+可能有	ko3 nien2 pang5	35
+合法化	hag8 fag7 fa5	35
+吉祥物	gid7 siong2 vud8	35
+同你講	tung2 ni1 gong3	35
+嗜好	shii5 hau5	35
+垃圾車	lag8 sag7 cha1	35
+外交官	ngoi5 gau1 gon1	35
+多謝你	do1 cia5 ni1	35
+大家姐	tai5 ga1 zia3	35
+好正常	hau3 zhin5 shong2	35
+好開心	hau3 koi1 siung1	35
+字句	sii5 gi5	35
+安樂死	on1 log8 si3	35
+安眠藥	on1 mien2 rhog8	35
+對得住	dui5 died7 chu5	35
+小孩子	siau3 hai2 zii3	35
+小西灣	siau3 si1 van1	35
+就黎	ciu5 li2	35
+建築師	gien5 zhug7 sii1	35
+律師信	lud8 sii1 sin5	35
+從業員	sung1 niag8 rhun2	35
+御用	ni5 rhung5	35
+懸崖	shen2 ngai2	35
+成績表	chang2 zid7 biau3	35
+戴眼鏡	dai5 ngan3 giang5	35
+攻擊力	gung1 gid7 lid8	35
+日日都	nid7 nid7 du1	35
+曬太陽	sai5 tai5 rhong2	35
+有人話	pang5 nin2 va5	35
+有女	pang5 ni3	35
+有料到	pang5 liau5 dau5	35
+未婚妻	vi5 fun1 ci1	35
+止蝕位	zhii3 shed8 vi5	35
+決議	gied7 ni5	35
+油尖旺	rhu2 ziang1 vong5	35
+淨係識	ciang5 he5 shid7	35
+清真寺	cin1 zhin1 sii5	35
+漢堡包	hon5 bau3 bau1	35
+漢語	hon5 ni1	35
+狗仔隊	giu3 zai3 dui5	35
+現代化	shen5 toi5 fa5	35
+理事	li1 sii5	35
+稱得上	chin1 died7 shong5	35
+細膩	sie5 ni5	35
+緊湊	gin3 ciu5	35
+聽人講	tang5 nin2 gong3	35
+自己做	cii5 gi3 zo5	35
+華語	fa2 ni1	35
+覺得有	gog7 died7 pang5	35
+計數	gi5 sii5	35
+計時	gi5 shii5	35
+計有	gi5 pang5	35
+記憶體	gi5 rhid7 ti3	35
+記起	gi5 shii3	35
+詞語	cii2 ni1	35
+議價	ni5 ga5	35
+買入價	mai1 niug8 ga5	35
+都係得	du1 he5 died7	35
+都只係	du1 zag7 he5	35
+都有人	du1 pang5 nin2	35
+里數	li3 sii5	35
+重口味	chung2 kiu3 mi5	35
+零用錢	lang2 rhung5 cien2	35
+高血壓	gau1 shed7 ag7	35
+黎巴嫩	li2 ba1 nun5	35
+點解你	diang3 gai3 ni1	35
+點解我	diang3 gai3 ngo1	35
+一星期	rhid7 sin1 ki2	31
+一腳踢	rhid7 giog7 tied7	31
+一輩子	rhid7 bi5 zii3	31
+不外乎	bud7 ngoi5 fu2	31
+不知名	bud7 zhii1 miang2	31
+不過係	bud7 go5 he5	31
+中文字	zhung1 vun2 sii5	31
+之前都	zhii1 cien2 du1	31
+人多	nin2 do1	31
+人間	nin2 gan1	31
+以爲係	rhii1 vi2 he5	31
+例子	li5 zii3	31
+係勁	he5 gin5	31
+係好難	he5 hau3 nan2	31
+修女	siu1 ni3	31
+做愛	zo5 oi5	31
+免疫力	mien1 rhid8 lid8	31
+兩個月	liong3 ge5 nied8	31
+出機	chud7 gi1	31
+出黎	chud7 li2	31
+十個	shug8 ge5	31
+十字架	shug8 sii5 ga5	31
+去旅行	ki5 li3 hang2	31
+反效果	fan3 hau5 go3	31
+反過來	fan3 go5 loi2	31
+受理	shu5 li1	31
+句子	gi5 zii3	31
+可以幫	ko3 rhii1 bong1	31
+唐人街	tong2 nin2 gai1	31
+商議	shong1 ni5	31
+喜愛	shii3 oi5	31
+坐定定	co5 tin5 tin5	31
+基礎	gi1 co3	31
+多利亞	do1 li5 a1	31
+多好	do1 hau3	31
+大會堂	tai5 fi5 tong2	31
+大本營	tai5 bun3 rhang2	31
+大機會	tai5 gi1 fi5	31
+大男人	tai5 nang2 nin2	31
+失效	shid7 hau5	31
+女主	ni3 zhu3	31
+女女	ni2 ni2	31
+女廁	ni3 ca3	31
+威士忌	vi1 sii5 ki5	31
+娛樂性	ngu2 log8 sin5	31
+學生哥	hog8 sang1 go1	31
+導火線	tau1 fo3 sien5	31
+就已經	ciu5 rhii2 gin1	31
+就覺得	ciu5 gog7 died7	31
+巨頭	ki1 tio2	31
+巴打你	ba1 da3 ni1	31
+年初一	nien2 co1 rhid7	31
+幾經	gi3 gin1	31
+建設性	gien5 shed7 sin5	31
+形容詞	shin2 rhung2 cii2	31
+律師樓	lud8 sii1 liu2	31
+微波爐	mi2 bo1 lu2	31
+德語	died7 ni1	31
+性價比	sin5 ga5 bi3	31
+情意結	cin2 rhii5 gied7	31
+想像力	siong3 siong5 lid8	31
+懶理	lan1 li1	31
+所以先	so5 rhii1 sien1	31
+手藝	shu3 ni5	31
+手裏	shu3 li2	31
+打女	da3 ni3	31
+抵抗力	di3 kong5 lid8	31
+收據	shu1 gi3	31
+救生員	giu5 sang1 rhun2	31
+文憑試	vun2 pung2 shii5	31
+新聞臺	sin1 vun2 toi2	31
+新蒲崗	sin1 pu2 gong1	31
+日用品	nid7 rhung5 pun3	31
+日語	nid7 ni1	31
+普通法	pu1 tung1 fag7	31
+書記	shu1 gi5	31
+最後都	zui5 hiu5 du1	31
+有交易	pang5 gau1 rhid8	31
+有你	pang5 ni1	31
+有喜	pang5 shii3	31
+望你	vong5 ni1	31
+櫃員機	kui5 rhun2 gi1	31
+比卡超	bi3 ka2 chau1	31
+比堅尼	bi3 gien1 ni2	31
+泥土	ni2 tu3	31
+活生生	fad8 sang1 sang1	31
+清一色	cin1 rhid7 sied7	31
+無差別	vu2 ca1 pied8	31
+營養師	rhang2 rhong1 sii1	31
+物語	vud8 ni1	31
+玻璃心	bo1 li2 siung1	31
+生日會	sang1 nid7 fi5	31
+申請表	shin1 ciang3 biau3	31
+疑兇	ni2 shung1	31
+示好	shii5 hau3	31
+示愛	shii5 oi5	31
+稀有	shii1 pang5	31
+義氣	ni5 shii5	31
+老百姓	lau3 bag7 siang5	31
+而家係	rhii2 ga1 he5	31
+聽證會	tin5 zhin5 fi5	31
+能成爲	nien2 chang2 vi2	31
+膽固醇	dang3 gu5 shun2	31
+自信心	cii5 sin5 siung1	31
+自由身	cii5 rhu2 shin1	31
+舉手	gi3 shu3	31
+莫過於	mog8 go5 rhii1	31
+落馬洲	log8 ma1 zhu1	31
+西遊記	si1 rhu2 gi5	31
+覺得你	gog7 died7 ni1	31
+計落	gi5 log8	31
+調理	tiau2 li1	31
+講句	gong3 gi5	31
+議程	ni5 chin2	31
+議長	ni5 zhong3	31
+議院	ni5 rhen5	31
+買個	mai1 ge5	31
+超聲波	chau1 shang1 bo1	31
+軍機	gin1 gi1	31
+軍警	gin1 gin3	31
+轉個頭	zhon3 ge5 tio2	31
+逐個	chug8 ge5	31
+過濾	go5 li5	31
+都係要	du1 he5 rhau5	31
+都會有	du1 fi5 pang5	31
+都未必	du1 vi5 bud7	31
+金字塔	giung1 sii5 tag7	31
+金手指	giung1 shu3 zhii3	31
+雖然我	sui1 rhen2 ngo1	31
+離島	li2 dau3	31
+顯示卡	shen3 shii5 ka2	31
+香港有	shong1 gong3 pang5	31
+鴨脷洲	ag7 li5 zhu1	31
+鼻敏感	pi5 mun1 gang3	31
+群	kin2	31
+牠	ta1	29
+祂	ta1	29
+下星期	ha5 sin1 ki2	28
+不單止	bud7 dan1 zhii3	28
+世界觀	shii5 gai5 gon1	28
+中南海	zhung1 nang2 hoi3	28
+之不過	zhii1 bud7 go5	28
+二十	ni5 shug8	28
+交學費	gau1 hog8 fi5	28
+人世	nin2 shii5	28
+人大	nin2 tai5	28
+人情味	nin2 cin2 mi5	28
+企定定	ki1 tin5 tin5	28
+伙記	fo3 gi5	28
+似你	sii5 ni1	28
+依家都	rhii3 ga1 du1	28
+係應該	he5 rhin5 goi1	28
+保良局	bau3 liong2 kiug8	28
+個地方	ge5 ti5 fong1	28
+個市	ge5 shii5	28
+傾電話	kin1 tien5 va5	28
+兩個都	liong3 ge5 du1	28
+兩句	liong3 gi5	28
+公開試	gung1 koi1 shii5	28
+共同體	kiung5 tung2 ti3	28
+其一	ki2 rhid7	28
+冒起	mau5 shii3	28
+出口術	chud7 kiu3 shud8	28
+出發點	chud7 fad7 diang3	28
+到目前	dau5 mug7 cien2	28
+勢頭	shii5 tio2	28
+午餐肉	ng3 con1 niug7	28
+原住民	nien2 chu5 mun2	28
+可以再	ko3 rhii1 zai5	28
+可以打	ko3 rhii1 da3	28
+吞拿魚	tun1 na1 ng2	28
+啓德	ki3 died7	28
+啓用	ki3 rhung5	28
+四個	si5 ge5	28
+回鄉證	fi2 shong1 zhin5	28
+因爲有	rhin1 vi2 pang5	28
+國際法	gied7 zi5 fag7	28
+基數	gi1 sii5	28
+基本功	gi1 bun3 gung1	28
+報平安	bau5 pun2 on1	28
+大前提	tai5 cien2 ti2	28
+大問題	tai5 vun5 ti2	28
+大小姐	tai5 siau3 zia3	28
+大滿貫	tai5 man1 shii5	28
+大龍鳳	tai5 liung2 fung5	28
+天涯	tien1 ngai2	28
+女人味	ni3 nin2 mi5	28
+女巫	ni3 vu2	28
+女排	ni3 pai2	28
+好似話	hau3 sii5 va5	28
+好似都	hau3 sii5 du1	28
+好奇心	hau5 ki2 siung1	28
+好氣	hau3 shii5	28
+好重要	hau3 chung5 rhau5	28
+妒忌	du5 ki5	28
+婚外情	fun1 ngoi5 cin2	28
+存在感	sun2 cai5 gang3	28
+孟加拉	mien5 ga1 la1	28
+客貨車	hag7 fo5 cha1	28
+寄生蟲	gi5 sang1 chung2	28
+寓意	ni5 rhii5	28
+小女	siau3 ni3	28
+小提琴	siau3 ti2 kiung2	28
+就做	ciu5 zo5	28
+就得	ciu5 died7	28
+就應該	ciu5 rhin5 goi1	28
+就死	ciu5 si3	28
+尾二	mi1 ni5	28
+巴拿馬	ba1 na1 ma1	28
+希望你	shii1 vong5 ni1	28
+平安鐘	pun2 on1 zhung1	28
+幾多個	gi3 do1 ge5	28
+幾年前	gi3 nien2 cien2	28
+幾時先	gi3 shii5 sien1	28
+幾有	gi3 pang5	28
+律師行	lud8 sii1 hong2	28
+後樓梯	hiu5 liu2 toi1	28
+得幾好	died7 gi3 hau3	28
+心理	siung1 li1	28
+心裏	siung1 li3	28
+性侵犯	sin5 ciung1 fang1	28
+意思係	rhii5 sii1 he5	28
+愛你	oi5 ni1	28
+成效	chang2 hau5	28
+所有人	so5 pang5 nin2	28
+拍得住	pag7 died7 chu5	28
+捱打	ngai2 da3	28
+排長龍	pai2 chong2 liung2	28
+摩天輪	mo2 tien1 lun2	28
+擺到明	bai3 dau5 mun2	28
+攝影機	niag7 rhang3 gi1	28
+收視率	shu1 shii5 sud7	28
+放大鏡	fong5 tai5 giang5	28
+政治犯	zhin5 chii5 fang1	28
+救世主	giu5 shii5 zhu3	28
+日本人	nid7 bun3 nin2	28
+會好	fi5 hau3	28
+有效期	pang5 hau5 ki2	28
+有時間	pang5 shii5 gan1	28
+期日	ki2 nid7	28
+未婚夫	vi5 fun1 fu1	28
+未見過	vi5 gien5 go5	28
+未試過	vi5 shii5 go5	28
+本就	bun3 ciu5	28
+本身就	bun3 shin1 ciu5	28
+根本係	gien1 bun3 he5	28
+棟篤笑	dung5 dug7 siau5	28
+機組	gi1 zii1	28
+權利	kien2 li5	28
+死全家	si3 cien2 ga1	28
+每個人	mi1 ge5 nin2	28
+毛巾	mau1 gin1	28
+民主黨	mun2 zhu3 dong3	28
+永遠都	rhun1 rhen3 du1	28
+波士頓	bo1 sii5 dun3	28
+派出所	pai5 chud7 so5	28
+消防局	siau1 fong2 kiug8	28
+清水灣	cin1 shui3 van1	28
+潛意識	ciang2 rhii5 shid7	28
+瀏覽器	liu2 lang5 shii5	28
+無意中	vu2 rhii5 zhung1	28
+爲香港	vi2 shong1 gong3	28
+父親節	fu5 cin1 zied7	28
+玻璃樽	bo1 li2 zun1	28
+班主任	ban1 zhu3 niung5	28
+班仆街	ban1 bug8 gai1	28
+甚至乎	shung5 zhii5 fu2	28
+異議	rhii5 ni5	28
+登基	dien1 gi1	28
+百分比	bag7 fun5 bi3	28
+真係想	zhin1 he5 siong3	28
+石油氣	shag8 rhu2 shii5	28
+私生活	sii1 sang1 fad8	28
+稱之爲	chin1 zhii1 vi2	28
+空手道	kung1 shu3 tau5	28
+立陶宛	liug8 tau2 von3	28
+第二朝	ti5 ni5 zhau1	28
+紐西蘭	niu3 si1 lan2	28
+終於有	zhung1 rhii1 pang5	28
+經典	gin1 dien3	28
+綜合症	zung1 hag8 zhin5	28
+緊記	gin3 gi5	28
+總公司	zung3 gung1 sii1	28
+聖誕樹	shin5 dan5 shu5	28
+良機	liong2 gi1	28
+薄扶林	pog8 fu2 chong3	28
+被譽爲	pi1 rhii5 vi2	28
+裝甲車	zong1 gag7 cha1	28
+西人	si1 nin2	28
+西營盤	si1 rhang2 pan2	28
+西雅圖	si1 nga3 tu2	28
+見到你	gien5 dau5 ni1	28
+覺得我	gog7 died7 ngo1	28
+觀衆席	gon1 zhung5 ciag8	28
+解像度	gai3 siong5 tu5	28
+記憶力	gi5 rhid7 lid8	28
+記錯	gi5 co5	28
+說明書	shod7 mun2 shu1	28
+調味料	tiau2 mi5 liau5	28
+調景嶺	tiau2 gin3 liang1	28
+趕時間	gon3 shii5 gan1	28
+農產品	nung2 san3 pun3	28
+通常都	tung1 shong2 du1	28
+連身裙	lien2 shin1 kin2	28
+都一樣	du1 rhid7 rhong5	28
+都好過	du1 hau3 go5	28
+重點係	chung5 diang3 he5	28
+除非你	chu2 fi1 ni1	28
+際遇	zi5 ni5	28
+離岸	li2 ngan5	28
+音效	rhung1 hau5	28
+高跟鞋	gau1 gien1 hai2	28
+魔術師	mo2 shud8 sii1	28
+麻麻地	ma2 ma2 ti5	28
+黃竹坑	vong2 zhug7 hang1	28
+滙	fi5	26
+彙	fi5	26
+秘	bi5	25
+牀	cong2	25
+峰	fung1	25
+一世	rhid7 shii5	24
+一貫	rhid7 shii5	24
+下人	ha5 nin2	24
+主要係	zhu3 rhau5 he5	24
+京都	gin1 du1	24
+以你	rhii1 ni1	24
+佳麗	ga1 li5	24
+來回	loi2 fi2	24
+依據	rhii3 gi3	24
+係好正	he5 hau3 zhang5	24
+係鬼	he5 gui3	24
+俾個	bi1 ge5	24
+先好	sien1 hau3	24
+勇氣	rhung3 shii5	24
+卡通片	ka2 tung1 pien3	24
+句號	gi5 hau5	24
+可以試	ko3 rhii1 shii5	24
+同期	tung2 ki2	24
+咖喱	ga1 li1	24
+啓動	ki3 tung5	24
+喫飯	gie3 fan5	24
+回來	fi2 loi2	24
+基於	gi1 rhii1	24
+大利	tai5 li5	24
+女校	ni3 gau3	24
+家居	ga1 gi1	24
+家裏	ga1 li2	24
+容許	rhung2 shii3	24
+尼康	ni2 kong1	24
+左翼	zo3 rhid8	24
+市盈率	shii5 rhin2 sud7	24
+廣東人	gong3 dung1 nin2	24
+得一個	died7 rhid7 ge5	24
+成件事	chang2 kien5 sii5	24
+成日話	chang2 nid7 va5	24
+成本價	chang2 bun3 ga5	24
+時日	shii5 nid7	24
+有料	pang5 liau5	24
+未夠班	vi5 giu5 ban1	24
+李白	li3 pag8	24
+機電	gi1 tien5	24
+水警	shui3 gin3	24
+汽水	shii5 shui3	24
+洗禮	sie3 li1	24
+淺水灣	cien3 shui3 van1	24
+無線電	vu2 sien5 tien5	24
+用緊	rhung5 gin3	24
+真人	zhin1 nin2	24
+移居	rhii2 gi1	24
+簽名會	ciang1 miang2 fi5	24
+繼而	gi5 rhii2	24
+美麗	mi1 li5	24
+聖公會	shin5 gung1 fi5	24
+良好	liong2 hau3	24
+藥劑師	rhog8 zi5 sii1	24
+試用	shii5 rhung5	24
+認證	nin5 zhin5	24
+證人	zhin5 nin2	24
+識人	shid7 nin2	24
+議論	ni5 lun5	24
+起用	shii3 rhung5	24
+跌勢	died7 shii5	24
+跌市	died7 shii5	24
+軍用	gin1 rhung5	24
+都市	du1 shii5	24
+都幾好	du1 gi3 hau3	24
+陰莖	rhung1 gin1	24
+電機	tien5 gi1	24
+驅動	ki1 tung5	24
+麥記	mag8 gi5	24
+乘機	shin5 gi1	20
+佔據	zhang5 gi3	20
+先人	sien1 nin2	20
+兩人	liong3 nin2	20
+其間	ki2 gan1	20
+利申	li5 shin1	20
+剛好	gong1 hau3	20
+勁多	gin5 do1	20
+勝利	shin5 li5	20
+區間	ki1 gan1	20
+千幾	cien1 gi3	20
+去街	ki5 gai1	20
+四時	si5 shii5	20
+基地	gi1 ti5	20
+多時	do1 shii5	20
+奇怪	ki2 gai5	20
+好話	hau3 va5	20
+專利	zhon1 li5	20
+巨大	ki1 tai5	20
+幾千	gi3 cien1	20
+幾正	gi3 zhang5	20
+幾萬	gi3 van5	20
+幾錢	gi3 cien2	20
+後繼	hiu5 gi5	20
+後記	hiu5 gi5	20
+您好	ni1 hau3	20
+憂慮	rhu1 li5	20
+打動	da3 tung5	20
+打得	da3 died7	20
+打死	da3 si3	20
+打通	da3 tung1	20
+機型	gi1 shin2	20
+機身	gi1 shin1	20
+法語	fag7 ni1	20
+無機	vu2 gi1	20
+無理	vu2 li1	20
+看看	kon5 kon5	20
+絲毫	sii1 hau2	20
+線人	sien5 nin2	20
+繼承	gi5 shin2	20
+聊聊	liau2 liau2	20
+肌肉	gi1 niug7	20
+記賬	gi5 zhong5	20
+許多	shii3 do1	20
+請您	ciang3 ni1	20
+趁機	shin5 gi1	20
+轉機	zhon3 gi1	20
+遊記	rhu2 gi5	20
+釐米	li2 mi3	20
+金句	giung1 gi5	20
+世間	shii5 gan1	17
+中計	zhung5 gi5	17
+主機	zhu3 gi1	17
+人事	nin2 sii5	17
+人壽	nin2 shu5	17
+人手	nin2 shu3	17
+仇人	shu2 nin2	17
+做雞	zo5 gai1	17
+到來	dau5 loi2	17
+勵志	li5 zhii5	17
+十幾	shug8 gi3	17
+去食	ki5 shid8	17
+另計	lang5 gi5	17
+和好	fo2 hau3	17
+回去	fi2 ki5	17
+地利	ti5 li5	17
+地理	ti5 li1	17
+境界	gin5 gai5	17
+大勢	tai5 shii5	17
+大市	tai5 shii5	17
+大軍	tai5 gin1	17
+好受	hau3 shu5	17
+好手	hau3 shu3	17
+好玩	hau3 ngan5	17
+學好	hog8 hau3	17
+定居	tin5 gi1	17
+容貌	rhung2 mau5	17
+寄望	gi5 vong5	17
+寄生	gi5 sang1	17
+少人	shau3 nin2	17
+就正	ciu5 zhin5	17
+就真	ciu5 zhin1	17
+屆時	gai5 shii5	17
+幾場	gi3 chong2	17
+情侶	cin2 li3	17
+成就	chang2 ciu5	17
+扭計	niu3 gi5	17
+旗下	ki2 ha5	17
+既定	gi5 tin5	17
+智利	zhii5 li5	17
+會去	fi5 ki5	17
+有多	pang5 do1	17
+有用	pang5 rhung5	17
+機制	gi1 zhii5	17
+機械	gi1 hai5	17
+機製	gi1 zhii5	17
+清理	cin1 li1	17
+狐狸	fu2 li2	17
+理工	li1 gung1	17
+理智	li1 zhii5	17
+理財	li1 coi2	17
+瑞典	shui5 dien3	17
+生機	sang1 gi1	17
+生計	sang1 gi5	17
+用料	rhung5 liau5	17
+矛頭	mau2 tio2	17
+知己	zhii1 gi3	17
+素人	sii5 nin2	17
+肌膚	gi1 fu1	17
+舉重	gi3 chung2	17
+荔枝	li5 zhii1	17
+華麗	fa2 li5	17
+落區	log8 ki1	17
+號召	hau5 shau5	17
+街市	gai1 shii5	17
+話人	va5 nin2	17
+認出	nin5 chud7	17
+認輸	nin5 shu1	17
+警戒	gin3 gai5	17
+警誡	gin3 gai5	17
+護理	fu5 li1	17
+路人	lu5 nin2	17
+都有	du1 pang5	17
+釐清	li2 cin1	17
+離地	li2 ti5	17
+離場	li2 chong2	17
+離隊	li2 dui5	17
+頭等	tio2 dien3	17
+顧慮	gu5 li5	17
+鼓勵	gu3 li5	17
 一一	rhid7 rhid7	14
 一本	rhid7 bun3	14
 下世	ha5 shii5	14
@@ -3684,7 +3725,7 @@ columns:
 全無	cien2 vu2	4
 全盛	cien2 shin5	4
 全盤	cien2 pan2	4
-全省	cien2 siang3	4
+全省	cien2 sien3	4
 全程	cien2 chin2	4
 全線	cien2 sien5	4
 全職	cien2 zhid7	4
@@ -4252,7 +4293,7 @@ columns:
 反智	fan3 zhii5	4
 反正	fan3 zhin5	4
 反派	fan3 pai5	4
-反省	fan3 siang3	4
+反省	fan3 sien3	4
 反覆	fan3 fug7	4
 反觀	fan3 gon1	4
 反轉	fan3 zhon3	4
@@ -6409,7 +6450,7 @@ columns:
 接種	ziag7 zhung5	4
 接管	ziag7 gon3	4
 接納	ziag7 nag8	4
-接聽	ziag7 tang5	4
+接聽	ziag7 tin5	4
 接見	ziag7 gien5	4
 接軌	ziag7 gui3	4
 接載	ziag7 zoi5	4
@@ -8659,7 +8700,7 @@ columns:
 箭頭	zien5 tio2	4
 節奏	zied7 ziu5	4
 節日	zied7 nid7	4
-節省	zied7 siang3	4
+節省	zied7 sien3	4
 篇幅	pien1 fug7	4
 篤灰	dug7 foi1	4
 篩選	sai1 son3	4
@@ -9031,11 +9072,11 @@ columns:
 職工	zhid7 gung1	4
 職業	zhid7 niag8	4
 職責	zhid7 zid7	4
-聽取	tang5 ci3	4
+聽取	tin5 ci3	4
 聽晚	tang5 van3	4
 聽朝	tang5 zhau1	4
 聽歌	tang5 go1	4
-聽聞	tang5 vun2	4
+聽聞	tin5 vun2	4
 聽衆	tin5 zhung5	4
 聽見	tang5 gien5	4
 聽說	tin5 shod7	4
@@ -10817,11 +10858,11 @@ columns:
 音頻	rhung1 pun2	4
 響應	shong3 rhin5	4
 響起	shong3 shii3	4
-頂住	dang3 chu5	4
-頂多	dang3 do1	4
-頂尖	dang3 ziang1	4
+頂住	din3 chu5	4
+頂多	din3 do1	4
+頂尖	din3 ziang1	4
 頂樓	dang3 liu2	4
-頂級	dang3 giug7	4
+頂級	din3 giug7	4
 項羽	hong5 shen1	4
 順便	shun5 pien5	4
 順勢	shun5 shii5	4

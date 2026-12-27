@@ -5,7 +5,7 @@
 
 ---
 name: hakka_huiyang_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -16,9 +16,13 @@ columns:
 
 兒子	i2 zu3	7657
 投資	teu2 zu1	6767
+灶	zau5	6482
 如果	i2 go3	3858
+邨	cun1	3691
 透過	teu5 go5	3384
 香港	hiong1 gong3	3027
+眞	zin1	2907
+綫	sien5	2498
 可以	ko3 i1	2463
 自己	cu5 gi3	2345
 以來	i1 loi2	2078
@@ -38,10 +42,13 @@ columns:
 公開	gung1 hoi1	1306
 而家	i2 ga1	1306
 都係	du1 he5	1306
+滙	fui5	1269
 可能	ko3 nen2	1217
+够	geu5	1211
 公司	gung1 su1	1128
 其他	ki2 ta1	1128
 於是	i1 si5	1128
+敎	gau5	1118
 大家	tai5 ga1	1098
 之前	zu1 cien2	1068
 希望	hi1 mong5	1068
@@ -52,8 +59,10 @@ columns:
 雖然	sui1 ien2	979
 個人	go5 ngin2	950
 日本	ngid7 bun3	950
+群	kiun2	939
 女子	ng3 zu3	920
 支持	zi1 ci2	920
+値	cid8	899
 繼續	gi5 sug8	890
 女兒	ng3 i2	861
 資訊	zu1 sin5	861
@@ -148,6 +157,8 @@ columns:
 計劃	ge5 vag8	505
 開心	hoi1 sim1	505
 關係	gan1 he5	505
+恒	hen2	481
+秘	bi5	476
 例如	li5 i2	475
 去年	hi5 ngien2	475
 呼籲	fu1 i5	475
@@ -303,6 +314,7 @@ columns:
 電腦	tien5 nau3	356
 韓國	hon2 ged7	356
 風險	fung1 hiam3	356
+麪	mien5	352
 一半	id7 ban5	326
 亞洲	a1 ziu1	326
 人員	ngin2 ien2	326
@@ -468,6 +480,7 @@ columns:
 進入	zin5 ngib8	297
 配合	pui5 hab8	297
 預期	i5 ki2	297
+峰	fung1	272
 一步	id7 pu5	267
 一起	id7 hi3	267
 一路	id7 lu5	267
@@ -586,6 +599,7 @@ columns:
 雙方	sung1 fong1	267
 項目	hong5 mug8	267
 預計	i5 ge5	267
+祂	ta1	258
 一向	id7 hiong5	237
 一陣	id7 cin5	237
 下次	ha5 cu5	237
@@ -817,6 +831,7 @@ columns:
 餘下	i2 ha5	119
 麻麻	ma2 ma2	119
 黃大仙	vong2 tai5 sien1	119
+敎	gau1	111
 一一	id7 id7	89
 一來	id7 loi2	89
 一口氣	id7 keu3 hi5	89

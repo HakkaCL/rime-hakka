@@ -5,7 +5,7 @@
 
 ---
 name: hakka_hk_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,11 +14,20 @@ columns:
   - weight
 ...
 
+邨	cun1	10126
+綫	sien5	9164
+眞	zin1	5517
+滙	fui5	5425
+爲	vui2	4932
 香港	hiong1 gong3	4258
 可以	ko3 i1	3488
 自己	cu5 gi3	3334
+爲	vui5	3086
 一個	id7 go5	2770
+啓	ki3	2762
 不過	bud7 go5	2616
+値	cid8	2601
+衆	zung5	2585
 其實	ki2 sid8	2206
 如果	i2 go3	2052
 問題	mun5 ti2	1949
@@ -28,8 +37,10 @@ columns:
 可能	ko3 len2	1744
 公司	gung1 su1	1642
 其他	ki2 ta1	1590
+够	geu5	1570
 大家	tai5 ga1	1539
 希望	hi1 mong5	1488
+秘	bi5	1477
 朋友	pen2 iu1	1436
 雖然	sui1 ien2	1385
 大陸	tai5 lug8	1385
@@ -136,6 +147,7 @@ columns:
 第二	ti5 ngi5	667
 未來	vui5 loi2	667
 終於	zung1 i1	667
+敎	gau1	623
 壓力	ab7 lid8	616
 比賽	bi3 soi5	616
 自由	cu5 iu2	616
@@ -267,6 +279,7 @@ columns:
 組織	zu3 zid7	513
 最高	zui5 gau1	513
 最終	zui5 zung1	513
+麪	mien5	485
 亞洲	a1 ziu1	462
 澳門	au5 mun2	462
 澳洲	au5 ziu1	462
@@ -488,6 +501,9 @@ columns:
 主角	zu3 gog7	410
 最佳	zui5 ga1	410
 中文	zung1 vun2	410
+祂	ta1	392
+峰	fung1	392
+敎	gau5	385
 奧運	au5 iun5	359
 爸爸	ba1 ba1	359
 巴西	ba1 si1	359

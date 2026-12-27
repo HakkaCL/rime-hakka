@@ -5,7 +5,7 @@
 
 ---
 name: hakka_dabu_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,15 +14,21 @@ columns:
   - weight
 ...
 
+眞	zhin1	6951
 香港	xiong1 gong3	5295
 可以	kou3 rhii2	4331
 自己	cii5 gi3	4109
+敎	gau1	3615
 不過	bud7 gou5	3263
+邨	cun1	2979
 因爲	rhin1 vui2	2863
+墻	ciong2	2772
 其實	ki2 shid8	2729
+綫	sien5	2697
 真係	zhin1 hei5	2670
 已經	i5 gen1	2596
 如果	rhu2 gou3	2536
+為	vui2	2407
 所以	sou3 rhii2	2403
 政府	zhin5 fu3	2358
 中國	zhung1 gued7	2344
@@ -44,6 +50,7 @@ columns:
 一定	rhid7 ten5	1483
 之前	zii1 cien2	1483
 一樣	rhid7 rhong5	1468
+群	kiun2	1426
 今次	gim1 cii5	1424
 影響	rhang3 xiong3	1409
 發現	fad7 xien5	1379
@@ -68,7 +75,9 @@ columns:
 需要	si1 rhau5	1157
 包括	bau1 guad7	1142
 市場	shii5 chong2	1142
+纔	cai2	1128
 市民	shii5 min2	1127
+够	geu5	1115
 一起	rhid7 ki3	1112
 其中	ki2 zhung1	1112
 特別	ted8 pied8	1112
@@ -133,6 +142,7 @@ columns:
 直接	chid8 ziab7	890
 突然	tud8 rheen2	890
 關係	guan1 hei5	890
+檯	toi2	888
 最近	zui5 kiun1	875
 至於	zhii5 rhii2	875
 進行	zin5 hang2	875
@@ -186,6 +196,7 @@ columns:
 最好	zui5 hou3	756
 服務	fug8 v5	756
 被告	pi1 gou5	756
+錶	biau3	754
 主席	zhu3 sid8	742
 個個	gei5 gei5	742
 合作	hab8 zog7	742
@@ -251,6 +262,7 @@ columns:
 證明	zhin5 min2	667
 身體	shin1 ti3	667
 顯示	xien3 shii5	667
+値	chid8	665
 北京	bed7 gin1	653
 參與	cam1 rhii2	653
 反應	fan3 en5	653
@@ -263,6 +275,7 @@ columns:
 歷史	led8 sii3	653
 英超	rhin1 chau1	653
 選舉	sion3 gi3	653
+恒	hen2	645
 了解	lei1 gai3	638
 做到	zou5 dou5	638
 健康	kien5 kong1	638
@@ -309,6 +322,7 @@ columns:
 訪問	fong3 mun5	623
 附近	fu5 kiun1	623
 集團	sib8 ton2	623
+灶	zou5	621
 一場	rhid7 chong2	608
 今晚	gim1 van3	608
 內容	nui5 rhung2	608
@@ -613,6 +627,7 @@ columns:
 身邊	shin1 bien1	475
 鏡頭	giang5 teu2	475
 預計	rhii5 gi5	475
+滙	fui5	470
 一時	rhid7 shii2	460
 上市	shong5 shii5	460
 上次	shong5 cii5	460
@@ -717,6 +732,7 @@ columns:
 限制	heen5 zhii5	445
 隊友	tui3 rhiu1	445
 高級	gou1 kib7	445
+衞	vui3	443
 一向	rhid7 xiong5	430
 上年	shong5 neen2	430
 中間	zhung1 gien1	430
@@ -869,8 +885,10 @@ columns:
 高達	gou1 tad8	400
 將軍澳	ziong1 giun1 ou5	386
 發言人	fad7 ngien2 ngin2	386
+敎	gau5	363
 基本法	gi1 bun3 fab7	356
 星期一	sen1 ki2 rhid7	356
+蹟	ziag7	354
 信用卡	sin5 rhung5 ka2	341
 利物浦	li5 vud8 pu3	341
 女朋友	ngi3 pen2 rhiu1	341
@@ -1020,6 +1038,8 @@ columns:
 電視劇	teen5 shii5 kiag7	133
 香港地	xiong1 gong3 ti5	133
 麥當勞	mag8 dong1 lou2	133
+牠	ta1	122
+祂	ta1	122
 上個月	shong5 gei5 ngied8	119
 下個月	ha5 gei5 ngied8	119
 不得不	bud7 ded7 bud7	119
@@ -1052,6 +1072,8 @@ columns:
 蔡英文	cai5 rhin1 vun2	119
 辦事處	pan5 sii5 chu3	119
 領事館	liang1 sii5 guan3	119
+秘	bi5	109
+峰	fung1	105
 一系列	rhid7 xi3 lied8	104
 不一定	bud7 rhid7 ten5	104
 主客和	zhu3 kag7 fou2	104
@@ -1096,6 +1118,10 @@ columns:
 阿拉伯	a1 la1 bag7	104
 集中營	sib8 zhung1 rhang2	104
 馬體會	ma1 ti3 fui5	104
+啓	ki3	102
+麪	mien5	102
+歎	tan5	100
+桿	gon1	98
 一下子	rhid7 ha5 zii3	89
 一定係	rhid7 ten5 hei5	89
 三文魚	sam1 vun2 ngi2	89
@@ -3162,7 +3188,7 @@ columns:
 全無	cion2 mou2	15
 全盛	cion2 shin5	15
 全盤	cion2 pan2	15
-全省	cion2 sang3	15
+全省	cion2 sen3	15
 全程	cion2 chin2	15
 全線	cion2 sien5	15
 全能	cion2 nen2	15
@@ -3807,7 +3833,7 @@ columns:
 反智	fan3 zhii5	15
 反正	fan3 zhin5	15
 反派	fan3 pai5	15
-反省	fan3 sang3	15
+反省	fan3 sen3	15
 反覆	fan3 fug8	15
 反轉	fan3 zhon3	15
 反面	fan3 mien5	15
@@ -4848,7 +4874,7 @@ columns:
 委員	rhei5 rheen2	15
 委屈	rhei5 kiud7	15
 委託	rhei5 tog7	15
-姚明	rhau2 miang2	15
+姚明	rhau2 min2	15
 姻緣	rhim1 vien2	15
 姿勢	zii1 shii5	15
 威力	vui1 lid8	15
@@ -6756,7 +6782,7 @@ columns:
 明智	min2 zhii5	15
 明月	min2 ngied8	15
 明朗	min2 long3	15
-明朝	miang2 zhau1	15
+明朝	min2 zhau1	15
 明珠	min2 zhu1	15
 明知	min2 di1	15
 明確	min2 kog7	15
@@ -7648,7 +7674,7 @@ columns:
 添加	teem1 ga1	15
 清倉	cin1 cong1	15
 清光	cin1 guong1	15
-清北	ciang1 bed7	15
+清北	cin1 bed7	15
 清單	cin1 dan1	15
 清場	cin1 chong2	15
 清拆	cin1 cag7	15
@@ -7665,7 +7691,7 @@ columns:
 清盤	cin1 pan2	15
 清算	cin1 son5	15
 清純	cin1 shun2	15
-清華	ciang1 fa2	15
+清華	cin1 fa2	15
 清貨	cin1 fou5	15
 清醒	cin1 siang3	15
 清除	cin1 chu2	15
@@ -8800,7 +8826,7 @@ columns:
 箭頭	zien5 teu2	15
 節奏	zied7 zhau5	15
 節日	zied7 ngid7	15
-節省	zied7 sang3	15
+節省	zied7 sen3	15
 範圍	fam5 vui2	15
 篇幅	pien1 fug7	15
 篤灰	dug7 foi1	15

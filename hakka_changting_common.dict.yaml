@@ -5,7 +5,7 @@
 
 ---
 name: hakka_changting_common
-version: "0.2.7"
+version: "0.2.8"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,27 +14,46 @@ columns:
   - weight
 ...
 
+妳	ni1	4907
+妳	ni3	1718
+綫	sing5	1110
+眞	zheng1	993
+敎	goo1	903
+妳	ni5	859
+佈	bu5	843
+台	tai2	814
 真係	zheng1 he6	811
+為	ve2	791
 如果	i2 go3	768
+墻	cioong2	700
 之後	zhii1 heu6	665
+錶	bioo3	634
+灶	zoo5	629
+够	geu5	627
 其他	qi2 ta1	598
+裡	di1	557
 今日	zheng1 ni2	538
+菸	ing1	535
 記者	ji5 zha3	448
+邨	ceng1	443
 今次	zheng1 cii5	432
 發現	fai2 xing6	418
+蹟	zia2	413
 英國	ieng1 gue2	395
 香港人	xioong1 goong3 neng2	368
 接受	ze2 sheu6	361
 需要	si1 ioo5	352
+週	zheu1	349
 市民	shii5 meng2	344
 其中	qi2 zhong1	338
 另一	leng6 i1	329
+纔	cue2	326
 然後	ing2 heu6	321
 另外	leng6 ngue6	319
 警方	zheng3 foong1	318
 下午	ha6 ung3	313
 活動	hue2 tong6	312
-成爲	shang2 ve2	308
+成爲	cheng2 ve2	308
 知道	zhii1 too6	308
 一齊	i1 ci2	305
 球員	qiu2 ing2	298
@@ -47,6 +66,7 @@ columns:
 申請	sheng1 ciang3	272
 直接	chii6 ze2	271
 同時	tong2 shii2	269
+眾	zhong5	269
 進行	zeng5 heng2	266
 開心	kue1 seng1	263
 同埋	tong2 me2	262
@@ -62,10 +82,13 @@ columns:
 民主	meng2 zhu3	241
 外國	ngue6 gue2	236
 目標	mu2 bioo1	236
+値	chii6	235
 現在	xing6 cai6	234
+峰	fong1	234
 被告	pi6 goo5	231
 非常	fi1 shoong2	226
 回應	fe2 ieng5	225
+秘	bi2	225
 以及	i3 qi6	222
 現場	xing6 choong2	222
 離開	li2 kue1	220
@@ -91,6 +114,7 @@ columns:
 反應	fang3 ieng5	198
 歐洲	eu1 zheu1	198
 英超	ieng1 choo1	198
+衞	ve5	198
 了解	lioo3 gai3	195
 基金	ji1 zheng1	195
 即使	zi2 sii3	194
@@ -111,7 +135,7 @@ columns:
 價值	ga5 chii6	188
 提出	ti2 che2	188
 附近	fu6 keng1	188
-成員	shang2 ing2	186
+成員	cheng2 ing2	186
 竟然	zheng5 ing2	186
 至少	zhii5 shoo3	186
 同樣	tong2 nioong6	185
@@ -126,6 +150,8 @@ columns:
 放棄	foong5 qi5	183
 除了	chu2 lioo3	183
 風險	fong1 xing3	183
+滙	fe6	183
+彙	fe6	183
 當地	doong1 ti6	181
 系統	xi5 tong3	180
 人員	neng2 ing2	179
@@ -134,6 +160,7 @@ columns:
 中場	zhong1 choong2	178
 受到	sheu6 doo5	178
 律師	li6 sii1	178
+啟	qi3	177
 主場	zhu3 choong2	176
 慢慢	mang6 mang6	176
 出席	che2 si6	175
@@ -149,12 +176,13 @@ columns:
 透露	teu5 lu5	172
 餐廳	cang1 teng1	172
 必須	bi2 si1	171
-成交	shang2 goo1	171
+成交	cheng2 goo1	171
 紀錄	ji3 deu6	171
 相關	sioong1 guang1	170
 大部份	tai6 pu6 feng6	169
 數據	su5 ji5	169
 明白	meng2 pa6	169
+占	jing5	169
 推介	tue1 gai5	167
 日前	ni2 cing2	167
 無論	vu2 leng6	167
@@ -187,6 +215,7 @@ columns:
 被捕	pi6 pu3	161
 事實	she6 shii6	160
 至今	zhii5 zheng1	160
+桿	guang1	160
 上升	shoong6 sheng1	158
 主角	zhu3 go2	158
 信心	seng5 seng1	158
@@ -245,7 +274,7 @@ columns:
 前線	cing2 sing5	146
 半場	bang5 choong2	146
 形容	sheng2 iong2	146
-成立	shang2 li6	146
+成立	cheng2 li6	146
 指數	zhii3 su5	146
 最佳	zue5 ga1	146
 狀態	coong6 tai5	146
@@ -264,6 +293,7 @@ columns:
 公衆	gong1 zhong5	142
 制度	zhii5 tu6	142
 聖誕	sheng5 dang5	142
+群	cheng2	141
 上市	shoong6 shii5	140
 合約	ho6 io2	140
 尤其	iu2 qi2	140
@@ -334,6 +364,7 @@ columns:
 爆發	boo5 fai2	132
 物業	ve2 ne6	132
 證據	zheng5 ji5	132
+汙	vu1	132
 品牌	peng3 pe2	130
 東京	dong1 zheng1	130
 法庭	fa2 teng2	130
@@ -412,6 +443,7 @@ columns:
 足夠	zu2 geu5	123
 高達	goo1 da2	123
 共產黨	chong6 cang3 doong3	120
+為	vi6	120
 發言人	fai2 ing2 neng2	116
 銅鑼灣	tong2 lo2 vang1	115
 記者會	ji5 zha3 fe6	114
@@ -430,6 +462,7 @@ columns:
 英格蘭	ieng1 ga2 lang2	92
 大學生	tai6 ho6 seng1	91
 天水圍	ting1 shu3 vi2	91
+敎	goo5	90
 候選人	heu6 sing3 neng2	89
 星期五	seng1 qi2 ung3	89
 車路士	cha1 lu6 sii6	89
@@ -459,12 +492,14 @@ columns:
 電單車	ding5 dang1 cha1	68
 八達通	ba2 da2 tong1	66
 菲律賓	fi1 li6 beng1	66
+裡	le5	66
 例子	le6 zii3	64
 支持者	zhii1 chii2 zha3	64
 爲甚麼	vi6 song3 mu2	64
 裁判官	cue2 pung5 gung1	64
 影響力	iang3 xioong3 di1	63
 消防員	sioo1 foong2 ing2	63
+裡	li1	62
 以色列	i3 se2 le6	61
 出黎	che2 le2	60
 受害人	sheu6 hue6 neng2	60
@@ -498,7 +533,8 @@ columns:
 打工仔	da3 gong1 zai3	51
 星期四	seng1 qi2 si5	51
 科學家	ko1 ho6 ga1	51
-精神病	ziang1 sheng2 piang6	51
+精神病	zeng1 sheng2 piang6	51
+裡	li3	50
 九龍灣	jiu3 dong2 vang1	49
 價值觀	ga5 chii6 gung1	49
 好似係	hoo3 sii1 he6	49
@@ -507,6 +543,7 @@ columns:
 比利時	bi3 li6 shii2	49
 英國人	ieng1 gue2 neng2	49
 青少年	ceng1 shoo5 ning2	49
+歎	tang5	48
 五毛	ung3 moo1	47
 新世界	seng1 shii5 gai5	47
 李嘉誠	li3 ga1 cheng2	47
@@ -528,7 +565,7 @@ columns:
 九龍城	jiu3 dong2 shang2	42
 供應商	jiong5 ieng5 shoong1	42
 就讀	ciu6 tu6	42
-成交價	shang2 goo1 ga5	42
+成交價	cheng2 goo1 ga5	42
 救護員	jiu5 fu2 ing2	42
 電視劇	ding5 shii5 xi5	42
 工程師	gong1 chang2 sii1	41
@@ -614,7 +651,7 @@ columns:
 得益	de2 i2	31
 意欲	i5 iu5	31
 申請人	sheng1 ciang3 neng2	31
-精神科	ziang1 sheng2 ko1	31
+精神科	zeng1 sheng2 ko1	31
 行人路	heng2 neng2 lu6	31
 衛生署	ve5 seng1 shu5	31
 賣廣告	me6 goong3 goo5	31
@@ -762,6 +799,7 @@ columns:
 說服力	sho2 fu6 di1	22
 陰謀論	ieng1 meu2 leng6	22
 高峯期	goo1 fong1 qi2	22
+秘	bi5	22
 不過我	be2 go5 ngo3	20
 中國人	zhong1 gue2 neng2	20
 係可以	he6 ko3 i3	20
@@ -786,6 +824,7 @@ columns:
 體育館	ti3 iu2 gung3	20
 點解要	ding3 gai3 ioo5	20
 點都好	ding3 du1 hoo3	20
+妳	ni6	20
 一面倒	i1 ming6 doo3	19
 下午茶	ha6 ung3 ca2	19
 中小企	zhong1 sioo3 qi1	19
@@ -823,6 +862,7 @@ columns:
 財政司	cue2 zheng5 sii1	19
 遊樂場	iu2 lo6 choong2	19
 遷就	cing1 ciu6	19
+占	zang5	19
 一連串	i1 ling2 cho5	18
 交易日	goo1 i6 ni2	18
 以示	i3 shii5	18
@@ -880,7 +920,7 @@ columns:
 心理學	seng1 li3 ho6	17
 快餐店	kue5 cang1 ding5	17
 成日都	chang2 ni2 du1	17
-搞清楚	goo3 ciang1 cu3	17
+搞清楚	goo3 ceng1 cu3	17
 最緊要	zue5 zheng3 ioo5	17
 有少少	iu1 shoo3 shoo3	17
 根本就	geng1 beng3 ciu6	17
@@ -901,6 +941,7 @@ columns:
 透明度	teu5 meng2 tu6	17
 遊戲機	iu2 xi5 ji1	17
 髮型師	be2 sheng2 sii1	17
+桿	guang3	16
 一直都	i1 chii6 du1	15
 一點點	i1 ding3 ding3	15
 三角形	sang1 go2 sheng2	15
@@ -1127,7 +1168,7 @@ columns:
 律師信	li6 sii1 seng5	11
 從業員	cong2 ne6 ing2	11
 懸崖	ving6 ngai2	11
-成績表	shang2 zi2 bioo3	11
+成績表	cheng2 zi2 bioo3	11
 戴眼鏡	dai5 ngang3 jiang5	11
 承建商	sheng2 jing5 shoong1	11
 攻擊力	gong1 ji2 di1	11
@@ -1141,7 +1182,7 @@ columns:
 油尖旺	iu2 zing1 voong6	11
 洗頭水	se3 teu2 shu3	11
 淨係識	ciang6 he6 shii2	11
-清真寺	ciang1 zheng1 cii6	11
+清真寺	ceng1 zheng1 cii6	11
 漢堡包	hung5 boo3 boo1	11
 狗仔隊	geu3 zai3 due5	11
 現代化	xing6 tue6 fa5	11
@@ -1259,7 +1300,7 @@ columns:
 比卡超	bi3 ka2 choo1	10
 比堅尼	bi3 jing1 ni2	10
 活生生	hue2 seng1 seng1	10
-清一色	ciang1 i1 se2	10
+清一色	ceng1 i1 se2	10
 無差別	vu2 ca1 pe6	10
 營養師	iang2 ioong3 sii1	10
 爲香港	vi6 xioong1 goong3	10
@@ -1269,7 +1310,7 @@ columns:
 示好	shii5 hoo3	10
 稱之爲	cheng1 zhii1 ve2	10
 聽證會	teng1 zheng5 fe6	10
-能成爲	neng2 shang2 ve2	10
+能成爲	neng2 cheng2 ve2	10
 自信心	cii6 seng5 seng1	10
 自由身	cii6 iu2 sheng1	10
 花費	fa1 fe5	10
@@ -1380,7 +1421,7 @@ columns:
 意思係	i5 sii1 he6	9
 成件事	shang2 qing6 she6	9
 成日話	chang2 ni2 fa6	9
-成本價	shang2 beng3 ga5	9
+成本價	cheng2 beng3 ga5	9
 所有人	su3 iu1 neng2	9
 打出	da3 che2	9
 打擾	da3 ioo3	9
@@ -1413,7 +1454,7 @@ columns:
 派出所	pai5 che2 su3	9
 消防局	sioo1 foong2 qiu6	9
 淺水灣	cing3 shu3 vang1	9
-清水灣	ciang1 shu3 vang1	9
+清水灣	ceng1 shu3 vang1	9
 激烈	ji2 le6	9
 無意	vu2 i5	9
 無意中	vu2 i5 zhong1	9
@@ -1737,6 +1778,8 @@ columns:
 鮮血	sing1 fe2	5
 黑客	he2 ka2	5
 黑心	he2 seng1	5
+牠	ta1	5
+祂	ta1	5
 一同	i1 tong2	4
 一季	i1 ji5	4
 一隊	i1 due5	4
@@ -2042,7 +2085,7 @@ columns:
 去邊	he5 bing1	3
 又真	iu3 zheng1	3
 友邦	iu3 bang1	3
-反省	fang3 sang3	3
+反省	fang3 seng3	3
 古人	gu3 neng2	3
 句號	ji5 hoo6	3
 叫人	jioo5 neng2	3
@@ -2257,9 +2300,9 @@ columns:
 私下	sii1 ha6	3
 私有	sii1 iu1	3
 筆試	bi2 shii5	3
-精子	ziang1 zii3	3
-精彩	ziang1 cai3	3
-精采	ziang1 cai3	3
+精子	zeng1 zii3	3
+精彩	zeng1 cai3	3
+精采	zeng1 cai3	3
 紅豆	fong2 teu6	3
 納米	na6 mi3	3
 素有	su5 iu1	3
@@ -2460,7 +2503,7 @@ columns:
 不必	be2 bi2	1
 不惜	be2 sia2	1
 不慎	be2 sheng6	1
-不成	be2 shang2	1
+不成	be2 cheng2	1
 不支	be2 zhii1	1
 不敵	be2 di2	1
 不料	be2 lioo6	1
@@ -2732,7 +2775,7 @@ columns:
 係靠	he6 koo5	1
 係點	he6 ding3	1
 促使	cu2 sii3	1
-促成	cu2 shang2	1
+促成	cu2 cheng2	1
 促請	cu2 ciang3	1
 促進	cu2 zeng5	1
 俄國	ngo2 gue2	1
@@ -2977,7 +3020,7 @@ columns:
 全無	cing2 vu2	1
 全盛	cing2 sheng6	1
 全盤	cing2 pang2	1
-全省	cing2 sang3	1
+全省	cing2 seng3	1
 全程	cing2 chang2	1
 全線	cing2 sing5	1
 全職	cing2 zhii2	1
@@ -3052,7 +3095,7 @@ columns:
 冷凍	leng1 dong5	1
 冷感	leng1 gang3	1
 冷戰	leng1 jing5	1
-冷清	leng1 ciang1	1
+冷清	leng1 ceng1	1
 冷門	leng1 meng2	1
 冷靜	leng1 ceng6	1
 凌厲	leng2 li6	1
@@ -3092,7 +3135,7 @@ columns:
 分工	feng1 gong1	1
 分店	feng1 ding5	1
 分心	feng1 seng1	1
-分成	feng1 shang2	1
+分成	feng1 cheng2	1
 分拆	feng1 ca2	1
 分擔	feng1 dang1	1
 分支	feng1 zhii1	1
@@ -3477,7 +3520,7 @@ columns:
 合共	ho6 chong6	1
 合力	ho6 di1	1
 合唱	ho6 choong5	1
-合成	ho6 shang2	1
+合成	ho6 cheng2	1
 合拍	ho6 po2	1
 合演	ho6 ing3	1
 合照	ho6 zhoo5	1
@@ -3555,7 +3598,7 @@ columns:
 周街	zheu1 je1	1
 周身	zheu1 sheng1	1
 周邊	zheu1 bing1	1
-味精	vi6 ziang1	1
+味精	vi6 zeng1	1
 呼叫	fu1 jioo5	1
 呼應	fu1 ieng5	1
 呼聲	fu1 sheng1	1
@@ -4240,7 +4283,7 @@ columns:
 射手	sha6 sheu3	1
 射波	sha6 bo1	1
 射程	sha6 chang2	1
-射精	sha6 ziang1	1
+射精	sha6 zeng1	1
 射門	sha6 meng2	1
 將至	zioong1 zhii5	1
 將近	zioong1 keng1	1
@@ -4561,7 +4604,7 @@ columns:
 彈開	tang2 kue1	1
 彌補	mi2 bu3	1
 形態	sheng2 tai5	1
-形成	sheng2 shang2	1
+形成	sheng2 cheng2	1
 形狀	sheng2 coong6	1
 彩虹	cai3 goong5	1
 影像	iang3 sioong5	1
@@ -4786,18 +4829,18 @@ columns:
 戀人	ling2 neng2	1
 戀情	ling2 ceng2	1
 成世	chang2 shii5	1
-成份	shang2 feng6	1
-成全	shang2 cing2	1
-成分	shang2 feng6	1
-成品	shang2 peng3	1
-成因	shang2 ieng1	1
-成年	shang2 ning2	1
-成效	shang2 hoo6	1
-成數	shang2 su5	1
+成份	cheng2 feng6	1
+成全	cheng2 cing2	1
+成分	cheng2 feng6	1
+成品	cheng2 peng3	1
+成因	cheng2 ieng1	1
+成年	cheng2 ning2	1
+成效	cheng2 hoo6	1
+成數	cheng2 su5	1
 成晚	chang2 uang3	1
-成果	shang2 go3	1
+成果	cheng2 go3	1
 成班	chang2 bang1	1
-成長	shang2 zhoong3	1
+成長	cheng2 zhoong3	1
 成隊	shang2 due5	1
 我國	ngo3 gue2	1
 戒備	gai5 pi6	1
@@ -5990,27 +6033,27 @@ columns:
 混戰	feng5 jing5	1
 混血	feng5 fe2	1
 淺色	cing3 se2	1
-清倉	ciang1 coong1	1
-清光	ciang1 goong1	1
+清倉	ceng1 coong1	1
+清光	ceng1 goong1	1
 清北	ceng1 be2	1
-清單	ciang1 dang1	1
-清場	ciang1 choong2	1
-清拆	ciang1 ca2	1
-清新	ciang1 seng1	1
-清晨	ciang1 sheng2	1
-清晰	ciang1 sia3	1
-清泉	ciang1 cing2	1
-清洗	ciang1 se3	1
-清淡	ciang1 tang1	1
-清潔	ciang1 je2	1
-清爽	ciang1 soong3	1
-清理	ciang1 li3	1
-清盤	ciang1 pang2	1
-清算	ciang1 sung5	1
-清純	ciang1 sheng2	1
+清單	ceng1 dang1	1
+清場	ceng1 choong2	1
+清拆	ceng1 ca2	1
+清新	ceng1 seng1	1
+清晨	ceng1 sheng2	1
+清晰	ceng1 sia3	1
+清泉	ceng1 cing2	1
+清洗	ceng1 se3	1
+清淡	ceng1 tang1	1
+清潔	ceng1 je2	1
+清爽	ceng1 soong3	1
+清理	ceng1 li3	1
+清盤	ceng1 pang2	1
+清算	ceng1 sung5	1
+清純	ceng1 sheng2	1
 清華	ceng1 fa2	1
-清貨	ciang1 fo5	1
-清醒	ciang1 ciang3	1
+清貨	ceng1 fo5	1
+清醒	ceng1 ciang3	1
 減刑	gang3 sheng2	1
 減壓	gang3 a2	1
 減弱	gang3 nio6	1
@@ -6392,7 +6435,7 @@ columns:
 生動	seng1 tong6	1
 生存	seng1 ceng2	1
 生態	seng1 tai5	1
-生成	seng1 shang2	1
+生成	seng1 cheng2	1
 生果	seng1 go3	1
 生機	seng1 ji1	1
 生物	seng1 ve2	1
@@ -6858,16 +6901,16 @@ columns:
 粗暴	cu1 poo6	1
 粟米	siu2 mi3	1
 粵劇	ie3 xi5	1
-精力	ziang1 di1	1
-精品	ziang1 peng3	1
-精心	ziang1 seng1	1
-精明	ziang1 meng2	1
-精準	ziang1 zheng3	1
-精英	ziang1 ieng1	1
-精華	ziang1 fa2	1
-精通	ziang1 tong1	1
-精選	ziang1 sing3	1
-精靈	ziang1 leng2	1
+精力	zeng1 di1	1
+精品	zeng1 peng3	1
+精心	zeng1 seng1	1
+精明	zeng1 meng2	1
+精準	zeng1 zheng3	1
+精英	zeng1 ieng1	1
+精華	zeng1 fa2	1
+精通	zeng1 tong1	1
+精選	zeng1 sing3	1
+精靈	zeng1 leng2	1
 糖果	toong2 go3	1
 糖水	toong2 shu3	1
 糞便	beng5 ping6	1
@@ -6922,7 +6965,7 @@ columns:
 終身	zhong1 sheng1	1
 組別	zu3 pe6	1
 組團	zu3 tung2	1
-組成	zu3 shang2	1
+組成	zu3 cheng2	1
 結尾	je2 me1	1
 結局	je2 qiu6	1
 結晶	je2 zeng1	1
@@ -7018,7 +7061,7 @@ columns:
 罔顧	mioong3 gu5	1
 罪名	cue6 miang2	1
 罪惡	cue6 o2	1
-罪成	cue6 shang2	1
+罪成	cue6 cheng2	1
 罪犯	cue6 fang6	1
 罪行	cue6 hang2	1
 置業	zhii5 ne6	1
@@ -7741,7 +7784,7 @@ columns:
 賽道	sai5 too6	1
 賽馬	sai5 ma1	1
 贊同	zang5 tong2	1
-贊成	zang5 shang2	1
+贊成	zang5 cheng2	1
 贏到	iang2 doo5	1
 贏面	iang2 ming6	1
 赤字	cha2 cii6	1
@@ -8063,7 +8106,7 @@ columns:
 道出	too6 che2	1
 道別	too6 pe6	1
 道路	too6 lu6	1
-達成	da2 shang2	1
+達成	da2 cheng2	1
 違憲	ve2 xing5	1
 違約	ve2 io2	1
 違背	ve2 be5	1
@@ -8148,7 +8191,7 @@ columns:
 配音	pe5 ieng1	1
 配額	pe5 na2	1
 酒樓	ziu3 leu2	1
-酒精	ziu3 ziang1	1
+酒精	ziu3 zeng1	1
 酬金	cheu2 zheng1	1
 酷刑	ku2 sheng2	1
 醉酒	zi5 ziu3	1
@@ -8159,7 +8202,7 @@ columns:
 醫治	i1 chii6	1
 醫護	i1 fu2	1
 醬汁	zioong5 zhii2	1
-釀成	ioong6 shang2	1
+釀成	ioong6 cheng2	1
 里數	li3 su5	1
 重傷	chong2 shoong1	1
 重判	chong2 pung5	1
@@ -8189,7 +8232,7 @@ columns:
 野餐	ia3 cang1	1
 量化	lioong6 fa5	1
 量度	dioong2 tu6	1
-釐清	li2 ciang1	1
+釐清	li2 ceng1	1
 釐米	li2 mi3	1
 金主	zheng1 zhu3	1
 金句	zheng1 ji5	1
@@ -8680,7 +8723,7 @@ columns:
 高昂	goo1 ngang2	1
 高明	goo1 meng2	1
 高校	goo1 goo5	1
-高清	goo1 ciang1	1
+高清	goo1 ceng1	1
 高溫	goo1 veng1	1
 高漲	goo1 zhoong5	1
 高潮	goo1 choo2	1
