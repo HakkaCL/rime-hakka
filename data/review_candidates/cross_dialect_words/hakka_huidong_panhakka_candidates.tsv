@@ -1,0 +1,759 @@
+詞條	擬推客拼	信心度	推導方式	獨立粵臺腔數	總來源腔數	語料跨源數	語料頻次	來源方言	來源讀音對照	審校狀態
+唔使	m2 su3	high	non_mc_cognate+mc_slot	7	7	7	66	baoan,dabu,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:m1 su3;dabu:m2 sii3;danshui:m1 sii3;hk:m1 su3;huiyang:m1 su3;meixian:m2 sii3;wuhua:m2 sii3;xingning:m2 sii3	待審
+洗面	se3 men5	high	unique+mc_slot	6	6	8	16	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:se3 men5;danshui:se3 men5;hk:se3 mien5;huiyang:se3 mien5;meixian:se3 mien5;wuhua:se3 mien5;xingning:sie3 mien5	待審
+耳屎	ngi3 si3	medium	mc_slot+mc_slot	6	6	8	13	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:ngi3 si3;danshui:ngi3 si3;hk:ngi3 si3;huiyang:ngi3 si3;meixian:ngi3 sii3;wuhua:ngi3 shi3;xingning:ni3 shii3	待審
+腳下	giog7 ha1	high	mc_slot+mc_slot	6	6	7	21	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:giog7 ha1;danshui:giog7 ha1;hk:giog7 ha1;huiyang:giog7 ha1;meixian:giog7 ha1;wuhua:giog7 ha1;xingning:giog7 ha1	待審
+牛牯	ngiu2 gu3	high	mc_slot+mc_slot	6	7	7	16	baoan,changting,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:ngiu2 gu3;changting:ngeu2 gu3;danshui:ngiu2 gu3;hk:ngiu2 gu1;huiyang:ngiu2 gu1;meixian:ngiu2 gu3;wuhua:ngiu2 gu3;xingning:niu2 gu3	待審
+狗牯	geu3 gu3	high	mc_slot+mc_slot	6	7	7	16	baoan,changting,dabu,danshui,hk,huiyang,meixian,wuhua	baoan:giu3 gu3;changting:geu3 gu3;dabu:geu3 gu3;danshui:geu3 gu3;hk:geu3 gu3;huiyang:geu3 gu3;meixian:geu3 gu3;wuhua:geu3 gu3	待審
+後背	heu5 boi5	medium	mc_slot+mc_slot	6	7	7	15	changting,dabu,danshui,hk,huiyang,meixian,wuhua,xingning	changting:heu6 bue5;dabu:heu5 boi5;danshui:heu5 boi5;hk:heu5 boi5;huiyang:heu5 boi5;meixian:heu5 boi5;wuhua:heu3 boi5;xingning:hiu5 boi5	待審
+牛嫲	ngiu2 ma2	high	mc_slot+unique	6	7	7	10	baoan,changting,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:ngiu2 ma2;changting:ngeu2 ma2;danshui:ngiu2 ma2;hk:ngiu2 ma2;huiyang:ngiu2 ma2;meixian:ngiu2 ma2;wuhua:ngiu2 ma2;xingning:niu2 ma2	待審
+舊飯	kiu5 fan5	medium	mc_slot+mc_slot	6	6	7	9	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:kiu3 fan3;danshui:kiu5 fan5;hk:kiu5 fan5;huiyang:kiu5 fan5;meixian:kiu5 fan5;wuhua:kiu3 fan3;xingning:kiu5 fan5	待審
+狗尾粟	geu3 mui1 siug7	high	mc_slot+mc_slot+mc_slot	6	7	7	8	baoan,changting,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:giu3 mui1 siug7;changting:geu3 me1 siu2;danshui:geu3 mui1 siug7;hk:geu3 mui1 sug7;huiyang:geu3 mui1 sug7;meixian:geu3 mi1 siug7;wuhua:geu3 mi1 siug7;xingning:giu3 mi1 siug7	待審
+屙尿	o1 ngiau5	high	unique+mc_slot	6	6	6	21	baoan,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:o1 ngiau3;dabu:ou1 neeu5;hk:o1 ngiau5;huiyang:o1 ngiau5;meixian:o1 ngiau5;wuhua:o1 niau3;xingning:o1 niau5	待審
+頂高	dang3 gau1	high	mc_slot+mc_slot	6	6	6	17	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:dang3 gau1;danshui:dang2 gau1;hk:dang3 gau1;huiyang:dang3 gau1;meixian:dang3 gau1;wuhua:dang3 gau1;xingning:dang3 gau1	待審
+被單	pi1 dan1	high	mc_slot+mc_slot	6	7	6	11	baoan,changting,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:pi1 dan1;changting:pi1 dang1;dabu:pi1 dan1;hk:pi1 dan1;huiyang:pi1 dan1;meixian:pi1 dan1;wuhua:pi1 dan1;xingning:pi1 dan1	待審
+發風	bod7 fung1	high	unique+mc_slot	6	7	6	10	baoan,changting,dabu,danshui,hk,huiyang,meixian,xingning	baoan:bod7 fung1;changting:bue2 fong1;dabu:bud7 fung1;danshui:bod7 fung1;hk:da3 fung1;huiyang:da3 fung1;meixian:bod7 fung1;xingning:bod7 fung1	待審
+阿嫂	ag8 sau3	high	non_mc_cognate+mc_slot	6	6	6	6	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:a1 sau3;danshui:a1 sau3;hk:a1 sau3;huiyang:a1 sau3;meixian:a1 sau3;wuhua:a1 sau3;xingning:a1 sau3	待審
+唔聲	m2 sang1	high	non_mc_cognate+mc_slot	6	6	5	21	baoan,dabu,danshui,hk,huiyang,meixian,xingning	baoan:m1 sang1;dabu:m2 shang1;danshui:m1 sang1;hk:m1 sang1;huiyang:m1 sang1;meixian:m2 sang1;xingning:m2 shang1	待審
+命水	miang5 sui3	high	mc_slot+mc_slot	6	6	5	12	baoan,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:miang3 sui3;dabu:miang5 shui3;hk:miang5 sui3;huiyang:miang5 sui3;meixian:miang5 sui3;wuhua:miang3 shui3;xingning:miang5 shui3	待審
+姨丈	i2 cong1	high	mc_slot+mc_slot	6	6	5	8	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:i2 cong1;danshui:i2 cong1;hk:i2 cong1;huiyang:i2 cong1;meixian:i2 cong1;wuhua:i2 chong1;xingning:rhii2 chong1	待審
+煙筒	ian1 tung2	high	unique+mc_slot	6	7	5	8	baoan,changting,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:ien1 tung2;changting:ing1 tong2;dabu:rheen1 tung1;hk:ien1 tung2;huiyang:ien1 tung2;meixian:ian1 tung2;wuhua:ien1 tung2;xingning:rhen1 tung2	待審
+豬紅	zu1 fung2	high	mc_slot+mc_slot	6	6	5	8	baoan,danshui,hk,huiyang,meixian,wuhua,xingning	baoan:zu1 fung2;danshui:ziu1 fung2;hk:zu1 fung2;huiyang:zu1 fung2;meixian:zu1 fung2;wuhua:zhu1 fung2;xingning:zu1 fung2	待審
+頭名	teu2 miang2	high	mc_slot+mc_slot	6	6	5	8	baoan,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:tiu2 miang2;dabu:teu2 miang2;hk:teu2 miang2;huiyang:teu2 miang2;meixian:teu2 miang2;wuhua:teu2 miang2;xingning:tio2 miang2	待審
+番客	fan1 hag7	high	mc_slot+mc_slot	6	6	5	7	baoan,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:fan1 hag7;dabu:fan1 kag7;hk:fan1 hag7;huiyang:fan1 hag7;meixian:fan1 hag7;wuhua:fan1 kag7;xingning:fan1 hag7	待審
+鎖頭	so3 teu2	high	mc_slot+mc_slot	6	6	4	6	baoan,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:so3 tiu2;dabu:sou3 teu2;hk:so3 teu2;huiyang:so3 teu2;meixian:so3 teu2;wuhua:so3 teu2;xingning:so3 tio2	待審
+電火	ten5 fo3	high	mc_slot+mc_slot	6	6	4	5	baoan,dabu,hk,huiyang,meixian,wuhua,xingning	baoan:ten3 fo3;dabu:teen5 fou3;hk:tien5 fo3;huiyang:tien5 fo3;meixian:tien5 fo3;wuhua:tien3 fo3;xingning:tien5 fo3	待審
+得人惜	ded7 ngin2 siag7	high	mc_slot+mc_slot+mc_slot	5	6	7	25	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:ded7 ngin2 siag7;changting:de2 neng2 sia2;hk:ded7 ngin2 siag7;huiyang:ded7 ngin2 siag7;meixian:ded7 ngin2 siag7;wuhua:ded7 ngin2 siag7;xingning:died7 nin2 siag7	待審
+食茶	sid8 ca2	high	mc_slot+mc_slot	5	5	7	14	baoan,danshui,hk,huiyang,meixian,wuhua	baoan:sid8 ca2;danshui:sid8 ca2;hk:sid8 ca2;huiyang:sid8 ca2;meixian:siid8 ca2;wuhua:shid8 ca2	待審
+松毛	cung2 mau1	high	unique+unique	5	6	7	13	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:cung2 mau1;changting:cong2 moo1;hk:cung2 mau1;huiyang:cung2 mau1;meixian:ciung2 mau1;wuhua:ciung2 mau1;xingning:ciung2 mau1	待審
+八月半	bad7 nged8 ban5	high	mc_slot+mc_slot+mc_slot	5	5	7	7	baoan,danshui,hk,huiyang,meixian,wuhua	baoan:bad7 ngied8 ban5;danshui:bad7 nged8 ban5;hk:bad7 ngied8 ban5;huiyang:bad7 ngied8 ban5;meixian:bad7 ngiad8 ban5;wuhua:bad7 ngied8 ban5	待審
+屙屎	o1 si3	high	unique+mc_slot	5	5	6	28	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:o1 si3;hk:o1 si3;huiyang:o1 si3;meixian:o1 sii3;wuhua:o1 shi3;xingning:o1 sii3	待審
+頭擺	teu2 bai3	high	mc_slot+mc_slot	5	5	6	21	baoan,dabu,meixian,wuhua,xingning	baoan:tiu2 bai3;dabu:teu2 bai3;meixian:teu2 bai3;wuhua:teu2 bai3;xingning:tio2 bai3	待審
+轉側	zon3 zed7	high	mc_slot+mc_slot	5	6	6	10	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:zon3 zed7;changting:zhung3 ze2;hk:zon5 zed7;huiyang:zon5 zed7;meixian:zon3 zed7;wuhua:zhon3 zed7;xingning:zon3 zied7	待審
+大前日	tai5 cen2 ngid7	high	mc_slot+mc_slot+mc_slot	5	6	6	8	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:tai3 cen2 ngid7;changting:tai6 cing2 ni2;hk:tai5 cien2 ngid7;huiyang:tai5 cien2 ngid7;meixian:tai5 cien2 ngid7;wuhua:tai3 cien2 ngid7;xingning:tai5 cien2 nid7	待審
+面衫	men5 sam1	high	mc_slot+mc_slot	5	5	6	8	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:men5 sam1;hk:mien5 sam1;huiyang:mien5 sam1;meixian:mien5 sam1;wuhua:mien5 sam1;xingning:mien5 sang1	待審
+大後日	tai5 heu5 ngid7	medium	mc_slot+mc_slot+mc_slot	5	6	6	8	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:tai3 hiu3 ngid7;changting:tai6 heu6 ni2;hk:tai5 heu5 ngid7;huiyang:tai5 heu5 ngid7;meixian:tai5 heu1 ngid7;wuhua:tai3 heu3 ngid7;xingning:tai5 hiu5 nid7	待審
+雞籠	gai1 lung2	medium	mc_slot+unique	5	6	6	7	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:gai1 lung1;changting:je1 long1;hk:gai1 lung1;huiyang:gai1 lung1;meixian:ge1 lung2;wuhua:gai1 lung1;xingning:gai1 lung2	待審
+打赤腳	da3 cag7 giog7	high	unique+mc_slot+mc_slot	5	6	5	18	baoan,changting,dabu,hk,huiyang,meixian,xingning	baoan:da3 cag7 giog7;changting:da3 cha2 jio2;dabu:da3 chag7 giog7;hk:da3 cag7 giog7;huiyang:da3 cag7 giog7;meixian:da3 cag7 giog7;xingning:da3 chag7 giog7	待審
+正月	zang5 nged8	review	missing_mc_slot+mc_slot	5	5	5	16	baoan,dabu,hk,huiyang,meixian,wuhua	baoan:zang1 ngied8;dabu:zhang1 ngied8;hk:zang1 ngied8;huiyang:zang1 ngied8;meixian:zang1 ngiad8;wuhua:zhang1 ngied8	待審
+大姨	tai5 i2	high	mc_slot+mc_slot	5	5	5	13	baoan,danshui,hk,huiyang,meixian,wuhua	baoan:tai3 i2;danshui:tai5 i2;hk:tai5 i2;huiyang:tai5 i2;meixian:tai5 i2;wuhua:tai3 i2	待審
+褲頭	fu5 teu2	high	unique+mc_slot	5	6	5	12	baoan,changting,dabu,meixian,wuhua,xingning	baoan:fu5 tiu2;changting:fu5 teu2;dabu:ku5 teu2;meixian:fu5 teu2;wuhua:fu5 teu2;xingning:fu5 tio2	待審
+貓公	miau5 gung1	high	unique+mc_slot	5	5	5	12	baoan,dabu,meixian,wuhua,xingning	baoan:miau5 gung1;dabu:miau5 gung1;meixian:miau1 gung1;wuhua:miau5 gung1;xingning:miau5 gung1	待審
+天狗食日	ten1 geu3 sid8 ngid7	high	mc_slot+mc_slot+mc_slot+mc_slot	5	6	5	10	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:ten1 giu3 sid8 ngid7;changting:ting1 geu3 shii6 ni2;hk:tien1 geu3 sid8 ngid7;huiyang:tien1 geu3 sid8 ngid7;meixian:tien1 geu3 siid8 ngid7;wuhua:tien1 geu3 shid8 ngid7;xingning:tien1 giu3 shid8 nid7	待審
+大姑	tai5 gu1	high	mc_slot+mc_slot	5	5	5	9	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:tai3 gu1;hk:dai5 gu1;huiyang:dai5 gu1;meixian:tai5 gu1;wuhua:tai3 gu1;xingning:tai5 gu1	待審
+滿月	man1 nged8	high	mc_slot+mc_slot	5	6	5	9	baoan,changting,dabu,hk,huiyang,meixian,wuhua	baoan:man1 ngied8;changting:mang1 ie6;dabu:man1 ngied8;hk:man1 ngied8;huiyang:man1 ngied8;meixian:man1 ngiad8;wuhua:man1 ngied8	待審
+底衫	dai3 sam1	high	mc_slot+mc_slot	5	5	5	8	baoan,danshui,hk,huiyang,meixian,xingning	baoan:dai3 sam1;danshui:dai3 sam1;hk:dai3 sam1;huiyang:dai3 sam1;meixian:dai3 sam1;xingning:dai3 sang1	待審
+褲頭帶	fu5 teu2 dab7	review	unique+mc_slot+missing_mc_slot	5	5	5	8	baoan,dabu,meixian,wuhua,xingning	baoan:fu5 tiu2 dai5;dabu:ku5 teu3 dai5;meixian:fu5 teu2 dai5;wuhua:fu5 teu2 dai5;xingning:fu5 tio2 dai5	待審
+唔通氣	m2 tung1 hi5	high	non_mc_cognate+mc_slot+mc_slot	5	5	5	7	baoan,dabu,meixian,wuhua,xingning	baoan:m1 tung1 hi5;dabu:m2 tung1 ki5;meixian:m2 tung1 hi5;wuhua:m2 tung1 shi5;xingning:m2 tung1 sii5	待審
+着火	cog8 fo3	high	non_mc_cognate+mc_slot	5	5	5	7	baoan,dabu,hk,huiyang,meixian,xingning	baoan:cog8 fo3;dabu:chog8 fou3;hk:cog8 fo3;huiyang:cog8 fo3;meixian:cog8 fo3;xingning:cog8 fo3	待審
+硬氣	ngang5 hi5	high	mc_slot+mc_slot	5	5	5	5	baoan,dabu,meixian,wuhua,xingning	baoan:ngang3 hi5;dabu:ngang5 ki5;meixian:ngang5 hi5;wuhua:ngang3 shi5;xingning:ngan5 sii5	待審
+唔做得	m2 zo5 ded7	high	non_mc_cognate+unique+mc_slot	5	5	4	15	baoan,dabu,meixian,wuhua,xingning	baoan:m1 zo5 ded7;dabu:m2 zou5 ded7;meixian:m2 zo5 ded7;wuhua:m2 zo5 ded7;xingning:m2 zo5 died7	待審
+舅公	kiu1 gung1	high	mc_slot+mc_slot	5	6	4	15	baoan,changting,dabu,meixian,wuhua,xingning	baoan:kiu1 gung1;changting:qiu1 gong1;dabu:kiu1 gung1;meixian:kiu1 gung1;wuhua:kiu1 gung1;xingning:kiu1 gung1	待審
+知得	di1 ded7	high	non_mc_cognate+mc_slot	5	5	4	11	dabu,danshui,meixian,wuhua,xingning	dabu:di1 ded7;danshui:di1 ded7;meixian:di1 ded7;wuhua:di1 ded7;xingning:di1 died7	待審
+打空手	da3 kung1 siu3	high	unique+mc_slot+mc_slot	5	6	4	9	baoan,changting,dabu,meixian,wuhua,xingning	baoan:da3 kung1 su3;changting:da3 kong1 sheu3;dabu:da3 gung1 shiu3;meixian:da3 kung1 su3;wuhua:da3 kung1 shiu3;xingning:da3 kung1 shu3	待審
+目汁	mug7 zib7	high	mc_slot+mc_slot	5	6	4	9	baoan,changting,dabu,meixian,wuhua,xingning	baoan:mug7 zib7;changting:mu2 zhii2;dabu:mug7 zhib7;meixian:mug7 ziib7;wuhua:mug7 zhib7;xingning:mug7 zhug7	待審
+冷天	lang1 ten1	medium	mc_slot+mc_slot	5	5	4	9	baoan,danshui,meixian,wuhua,xingning	baoan:lang1 ten1;danshui:lang1 ten1;meixian:lang1 tien1;wuhua:lang2 tien1;xingning:lang1 tien1	待審
+天狗食月	ten1 geu3 sid8 nged8	high	mc_slot+mc_slot+mc_slot+mc_slot	5	5	4	8	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:ten1 giu3 sid8 ngied8;hk:tien1 geu3 sid8 ngied8;huiyang:tien1 geu3 sid8 ngied8;meixian:tien1 geu3 siid8 ngiad8;wuhua:tien1 geu3 shid8 ngied8;xingning:tien1 giu3 shid8 nied8	待審
+寒毛	hon2 mau1	high	mc_slot+unique	5	6	4	8	baoan,changting,dabu,hk,huiyang,meixian,wuhua	baoan:hon2 mau1;changting:hung2 moo1;dabu:hon2 mou1;hk:hon2 mau1;huiyang:hon2 mau1;meixian:hon2 mau1;wuhua:hon2 mau1	待審
+發冷	bod7 lang1	high	unique+mc_slot	5	5	4	8	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:fad7 lang1;hk:bod7 lang1;huiyang:bod7 lang1;meixian:fad7 lang1;wuhua:bod7 lang1;xingning:bod7 lang1	待審
+白食	pag8 sid8	high	mc_slot+mc_slot	5	6	4	8	baoan,changting,dabu,hk,huiyang,meixian,xingning	baoan:pag8 sid8;changting:pa6 shii6;dabu:pag8 shid8;hk:pag8 sid8;huiyang:pag8 sid8;meixian:pag8 siid8;xingning:pag8 shid8	待審
+狗蝨	geu3 sid7	high	mc_slot+mc_slot	5	5	4	7	baoan,dabu,danshui,meixian,xingning	baoan:giu3 sid7;dabu:geu3 sed7;danshui:geu3 sid7;meixian:geu3 sed7;xingning:giu3 sid7	待審
+打醮	da3 ziau5	high	unique+mc_slot	5	6	4	6	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:da3 ziau5;changting:da3 zioo5;hk:da3 ziau5;huiyang:da3 ziau5;meixian:da3 ziau5;wuhua:da3 ziau5;xingning:da3 ziau5	待審
+死睡	si3 soi5	high	mc_slot+unique	5	5	4	6	baoan,dabu,meixian,wuhua,xingning	baoan:si3 soi3;dabu:si3 shoi5;meixian:si3 soi5;wuhua:si3 shoi3;xingning:si3 shoi5	待審
+水車	sui3 ca1	high	mc_slot+mc_slot	5	6	4	6	baoan,changting,danshui,hk,huiyang,meixian,wuhua	baoan:sui3 ca1;changting:shu3 cha1;danshui:sui3 ca1;hk:sui3 ca1;huiyang:sui3 ca1;meixian:sui3 ca1;wuhua:shui3 cha1	待審
+沙壩	sa1 ba5	high	mc_slot+unique	5	5	4	6	baoan,dabu,hk,huiyang,meixian,xingning	baoan:sa1 ba5;dabu:sa1 ba5;hk:sa1 ba5;huiyang:sa1 ba5;meixian:sa1 ba5;xingning:sa1 ba5	待審
+見笑	gen5 siau5	high	mc_slot+mc_slot	5	5	4	6	baoan,dabu,hk,huiyang,meixian,xingning	baoan:gen5 siau5;dabu:gien5 siau5;hk:gien5 siau5;huiyang:gien5 siau5;meixian:gian5 siau5;xingning:gien5 siau5	待審
+角菜	gog7 coi5	high	mc_slot+mc_slot	5	5	4	6	baoan,danshui,hk,huiyang,meixian,wuhua	baoan:gog7 coi5;danshui:gog7 coi5;hk:gog7 coi5;huiyang:gog7 coi5;meixian:gog7 coi5;wuhua:gog7 coi5	待審
+貓牯	miau5 gu3	high	unique+mc_slot	5	5	4	6	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:miau5 gu3;hk:miau5 gu3;huiyang:miau5 gu3;meixian:miau1 gu3;wuhua:miau5 gu3;xingning:miau5 gu3	待審
+轉潤	zon3 iun5	high	mc_slot+unique	5	5	4	6	baoan,danshui,hk,huiyang,meixian,xingning	baoan:zon3 iun3;danshui:zon3 iun5;hk:zon3 cau2;huiyang:zon3 cau2;meixian:zon3 iun5;xingning:zon3 rhun5	待審
+大前年	tai5 cen2 ngen2	high	mc_slot+mc_slot+mc_slot	5	6	4	5	baoan,changting,hk,huiyang,meixian,wuhua,xingning	baoan:tai3 cen2 ngien2;changting:tai6 cing2 ning2;hk:tai5 cien2 ngien2;huiyang:tai5 cien2 ngien2;meixian:tai5 cien2 ngian2;wuhua:tai3 cien2 nien2;xingning:tai5 cien2 nien2	待審
+天河	ten1 ho2	high	mc_slot+mc_slot	5	5	4	5	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:ten1 ho2;hk:tien1 ho2;huiyang:tien1 ho2;meixian:tien1 ho2;wuhua:tien1 ho2;xingning:tien1 ho2	待審
+打單	da3 dan1	high	unique+mc_slot	5	5	4	5	baoan,dabu,hk,huiyang,meixian,xingning	baoan:da3 dan1;dabu:da3 dan1;hk:da3 dan1;huiyang:da3 dan1;meixian:da3 dan1;xingning:da3 dan1	待審
+打落	da3 log8	high	unique+mc_slot	5	5	4	5	baoan,dabu,meixian,wuhua,xingning	baoan:da3 log8;dabu:da3 log8;meixian:da3 log8;wuhua:da3 log8;xingning:da3 log8	待審
+舅婆	kiu1 po2	high	mc_slot+mc_slot	5	6	4	5	baoan,changting,dabu,meixian,wuhua,xingning	baoan:kiu1 po2;changting:qiu1 po2;dabu:kiu1 pou2;meixian:kiu1 po2;wuhua:kiu1 po2;xingning:kiu1 po2	待審
+電油	ten5 iu2	high	mc_slot+mc_slot	5	6	4	5	baoan,changting,danshui,hk,huiyang,meixian,xingning	baoan:ten3 iu2;changting:ding5 iu2;danshui:ten5 iu2;hk:tien5 iu2;huiyang:tien5 iu2;meixian:tien5 iu2;xingning:tien5 rhu2	待審
+鴨公	ab7 gung1	high	mc_slot+mc_slot	5	6	4	5	baoan,changting,dabu,meixian,wuhua,xingning	baoan:ab7 gung1;changting:a2 gong1;dabu:ab7 gung1;meixian:ab7 gung1;wuhua:ab7 gung1;xingning:ag7 gung1	待審
+黃糖	vong2 tong2	high	mc_slot+mc_slot	5	5	4	5	dabu,hk,huiyang,meixian,wuhua,xingning	dabu:vong2 tong2;hk:vong2 tong2;huiyang:vong2 tong2;meixian:vong2 tong2;wuhua:vong2 tong2;xingning:vong2 tong2	待審
+好命	hau3 miang5	high	mc_slot+mc_slot	5	6	3	7	baoan,changting,dabu,hk,huiyang,meixian,xingning	baoan:hau3 miang3;changting:hoo3 miang6;dabu:hou3 miang5;hk:hau3 miang5;huiyang:hau3 miang5;meixian:hau3 miang5;xingning:hau3 miang5	待審
+過門	go5 mun2	high	mc_slot+mc_slot	5	6	3	6	baoan,changting,dabu,meixian,wuhua,xingning	baoan:go5 mun2;changting:go5 meng2;dabu:gou5 mun2;meixian:guo5 mun2;wuhua:go5 mun2;xingning:go5 mun2	待審
+手指尾	siu3 zi3 mui1	high	mc_slot+mc_slot+mc_slot	5	6	3	5	baoan,changting,dabu,meixian,wuhua,xingning	baoan:su3 zi3 mui1;changting:sheu3 zhii5 me1;dabu:shiu3 zhii3 mui1;meixian:su3 zii3 mi1;wuhua:shiu3 zhi3 mi1;xingning:shu3 zhii3 mi1	待審
+羊牯	iong2 gu3	high	mc_slot+mc_slot	5	6	3	5	baoan,changting,dabu,hk,huiyang,meixian,xingning	baoan:iong2 gu3;changting:ioong2 gu3;dabu:rhong2 gu3;hk:iong2 gu3;huiyang:iong2 gu3;meixian:iong2 gu3;xingning:rhong2 gu3	待審
+田缺	ten2 ked7	medium	mc_slot+mc_slot	5	5	3	5	baoan,dabu,meixian,wuhua,xingning	baoan:ten2 ked7;dabu:teen2 kied7;meixian:tien2 kiad7;wuhua:tien2 kied7;xingning:tien2 kied7	待審
+河背	ho2 boi5	high	mc_slot+mc_slot	5	5	3	4	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:ho2 boi5;hk:ho2 boi5;huiyang:ho2 boi5;meixian:ho2 boi5;wuhua:ho2 boi5;xingning:ho2 boi5	待審
+轉角	zon3 gog7	high	mc_slot+mc_slot	5	5	3	4	baoan,dabu,hk,huiyang,meixian,xingning	baoan:zon3 gog7;dabu:zhon3 gog7;hk:zon5 gog7;huiyang:zon5 gog7;meixian:zon3 gog7;xingning:zon3 gog7	待審
+樹頭	su5 teu2	medium	mc_slot+mc_slot	5	5	2	4	baoan,dabu,hk,huiyang,meixian,xingning	baoan:su3 tiu2;dabu:shu5 teu2;hk:su5 teu2;huiyang:su5 teu2;meixian:su5 teu2;xingning:shu5 tio2	待審
+大食懶	tai5 sid8 lan1	high	mc_slot+mc_slot+mc_slot	5	5	2	3	baoan,hk,huiyang,meixian,wuhua,xingning	baoan:tai3 sid8 lan1;hk:tai5 sid8 lan1;huiyang:tai5 sid8 lan1;meixian:tai5 siid8 lan1;wuhua:tai3 shid8 lan1;xingning:tai5 shid8 lan1	待審
+下擺	ha1 bai3	high	mc_slot+mc_slot	5	5	1	5	baoan,dabu,meixian,wuhua,xingning	baoan:ha3 bai3;dabu:ha5 bai3;meixian:ha1 bai3;wuhua:ha3 bai3;xingning:ha5 bai3	待審
+冷水	lang1 sui3	high	mc_slot+mc_slot	4	4	8	17	baoan,danshui,hk,huiyang,meixian	baoan:lang1 sui3;danshui:lang1 sui3;hk:lang1 sui3;huiyang:lang1 sui3;meixian:lang1 sui3	待審
+唔係	m2 he5	high	non_mc_cognate+unique	4	5	7	122	baoan,changting,dabu,hk,huiyang,meixian	baoan:m1 me5;changting:ung2 he6;dabu:m2 hei5;hk:m1 he5;huiyang:m1 he5;meixian:m2 me5	待審
+食酒	sid8 ziu3	high	mc_slot+mc_slot	4	5	7	42	baoan,changting,hk,huiyang,meixian,wuhua	baoan:sid8 siu3;changting:shii6 ziu3;hk:sid8 ziu3;huiyang:sid8 ziu3;meixian:siid8 ziu3;wuhua:shid8 ziu3	待審
+爛泥	lan5 nai2	high	mc_slot+unique	4	4	7	18	baoan,hk,huiyang,meixian,wuhua	baoan:lan3 lai2;hk:lan5 lai2;huiyang:lan5 nai2;meixian:lan5 nai2;wuhua:lan3 nai2	待審
+水牛	sui3 ngiu2	high	mc_slot+mc_slot	4	4	7	16	baoan,hk,huiyang,meixian,wuhua	baoan:sui3 ngiu2;hk:sui3 ngiu2;huiyang:sui3 ngiu2;meixian:sui3 ngiu2;wuhua:shui3 ngiu2	待審
+唔着	m2 cog8	high	non_mc_cognate+non_mc_cognate	4	5	6	80	changting,dabu,hk,huiyang,meixian,xingning	changting:ung2 cho6;dabu:m2 chog8;hk:m1 cog8;huiyang:m1 cog8;meixian:m2 cog8;xingning:m2 cog8	待審
+松樹	cung2 su5	medium	unique+mc_slot	4	4	6	21	baoan,hk,huiyang,meixian,wuhua	baoan:cung2 su3;hk:cung2 su5;huiyang:cung2 su5;meixian:ciung2 su5;wuhua:ciung2 shu3	待審
+剃頭	tai5 teu2	high	mc_slot+mc_slot	4	5	6	20	baoan,changting,hk,huiyang,meixian,wuhua	baoan:tai5 tiu2;changting:te5 teu2;hk:tai5 teu2;huiyang:tai5 teu2;meixian:ti5 teu2;wuhua:tai5 teu2	待審
+炙火	zag7 fo3	high	mc_slot+mc_slot	4	4	6	15	baoan,hk,huiyang,meixian,wuhua	baoan:zag7 fo3;hk:zag7 fo3;huiyang:zag7 fo3;meixian:zag7 fo3;wuhua:zhag7 fo3	待審
+毛筆	mau1 bid7	high	unique+mc_slot	4	4	6	14	baoan,danshui,hk,huiyang,meixian	baoan:mau1 bid7;danshui:mau1 bid7;hk:mau1 bid7;huiyang:mau1 bid7;meixian:mau1 bid7	待審
+豬欄	zu1 lan2	high	mc_slot+mc_slot	4	4	6	14	baoan,hk,huiyang,meixian,xingning	baoan:zu1 lan2;hk:zu1 lan2;huiyang:zu1 lan2;meixian:zu1 lan2;xingning:zu1 lan2	待審
+燒酒	sau1 ziu3	high	mc_slot+mc_slot	4	5	6	13	baoan,changting,hk,huiyang,meixian,wuhua	baoan:sau1 siu3;changting:shoo1 ziu3;hk:sau1 ziu3;huiyang:sau1 ziu3;meixian:sau1 ziu3;wuhua:shau1 ziu3	待審
+水缸	sui3 gong1	high	mc_slot+unique	4	4	6	12	baoan,hk,huiyang,meixian,wuhua	baoan:sui3 gong1;hk:sui3 gong1;huiyang:sui3 gong1;meixian:sui3 gong1;wuhua:shui3 gong1	待審
+腳跡	giog7 ziag7	high	mc_slot+mc_slot	4	4	6	9	baoan,hk,huiyang,meixian,xingning	baoan:giog7 ziag7;hk:giog7 ziag7;huiyang:giog7 ziag7;meixian:giog7 ziag7;xingning:giog7 ziag7	待審
+做媒人	zo5 moi2 ngin2	high	unique+mc_slot+mc_slot	4	5	6	7	baoan,changting,hk,huiyang,meixian,xingning	baoan:zo5 moi2 ngin2;changting:zo5 mue2 neng2;hk:zo5 moi2 ngin2;huiyang:zo5 moi2 ngin2;meixian:zo5 moi2 ngin2;xingning:zo5 moi2 nin2	待審
+兩子嫂	liong3 zai3 sau3	high	mc_slot+mc_slot+mc_slot	4	4	5	30	baoan,meixian,wuhua,xingning	baoan:liong3 zu3 sau3;meixian:liong3 zii3 sau3;wuhua:liong3 zii3 sau3;xingning:liong3 zii3 sau3	待審
+朝晨	zau1 sin2	medium	mc_slot+mc_slot	4	5	5	29	changting,danshui,meixian,wuhua,xingning	changting:zhoo1 sheng2;danshui:zau1 sin2;meixian:zau1 siin2;wuhua:zhau1 shin2;xingning:zau1 shin2	待審
+兩姊妹	liong3 zi3 moi5	high	mc_slot+mc_slot+mc_slot	4	4	5	24	baoan,hk,huiyang,meixian,xingning	baoan:liong3 zi3 moi5;hk:liong3 zi3 moi5;huiyang:liong3 zi3 moi5;meixian:liong3 zi3 moi5;xingning:liong3 zi3 moi5	待審
+得閒	ded7 ham2	high	mc_slot+unique	4	5	5	23	baoan,changting,hk,huiyang,meixian,xingning	baoan:ded7 han2;changting:de2 hang2;hk:ded7 han2;huiyang:ded7 han2;meixian:ded7 han2;xingning:died7 han2	待審
+書桌	su1 zog7	high	mc_slot+unique	4	4	5	22	baoan,hk,huiyang,meixian,xingning	baoan:su1 zog7;hk:su1 zog7;huiyang:su1 zog7;meixian:su1 zog7;xingning:shu1 zog7	待審
+放學	fong5 hog8	high	mc_slot+mc_slot	4	4	5	20	baoan,hk,huiyang,meixian,wuhua	baoan:fong5 hog8;hk:fong5 hog8;huiyang:fong5 hog8;meixian:fong5 hog8;wuhua:fong5 hog8	待審
+工錢	gung1 cen2	high	mc_slot+mc_slot	4	4	5	19	baoan,meixian,wuhua,xingning	baoan:gung1 cen2;meixian:gung1 cien2;wuhua:gung1 cien2;xingning:gun1 cien2	待審
+浸死	zim5 si3	high	mc_slot+mc_slot	4	5	5	18	baoan,changting,hk,huiyang,meixian,xingning	baoan:zim5 si3;changting:zeng5 si3;hk:zim5 si3;huiyang:zim5 si3;meixian:zim5 sii3;xingning:ziung5 si3	待審
+忒過	tai5 go5	review	missing_mc_slot+mc_slot	4	4	5	18	hk,huiyang,meixian,wuhua,xingning	hk:ted7 go5;huiyang:ted7 go5;meixian:tied7 guo5;wuhua:ted7 go5;xingning:tied7 go5	待審
+羊毛衫	iong2 mau1 sam1	high	mc_slot+unique+mc_slot	4	4	5	17	baoan,hk,huiyang,meixian,xingning	baoan:iong2 mau1 sam1;hk:iong2 mau1 sam1;huiyang:iong2 mau1 sam1;meixian:iong2 mau1 sam1;xingning:rhong2 mau1 sang1	待審
+火燒屋	fo3 sau1 vug7	high	mc_slot+mc_slot+mc_slot	4	5	5	14	baoan,changting,hk,huiyang,meixian,xingning	baoan:fo3 sau1 vug7;changting:fo3 shoo1 vu2;hk:fo3 sau1 vug7;huiyang:fo3 sau1 vug7;meixian:fo3 sau1 vug7;xingning:fo3 shau1 vug7	待審
+唔知死	m2 di1 si3	high	non_mc_cognate+non_mc_cognate+mc_slot	4	5	5	13	baoan,changting,meixian,wuhua,xingning	baoan:m1 di1 si3;changting:ung2 di1 si3;meixian:m2 di1 si3;wuhua:m2 di1 si3;xingning:m2 di1 si3	待審
+梳頭	so1 teu2	high	mc_slot+mc_slot	4	4	5	13	baoan,hk,huiyang,meixian,wuhua	baoan:so1 tiu2;hk:so1 teu2;huiyang:so1 teu2;meixian:sii1 teu2;wuhua:so1 teu2	待審
+石灰	sag8 foi1	high	mc_slot+mc_slot	4	5	5	13	baoan,changting,danshui,hk,huiyang,meixian	baoan:sag8 foi1;changting:sha6 hue1;danshui:sag8 foi1;hk:sag8 foi1;huiyang:sag8 foi1;meixian:sag8 foi1	待審
+山豬	san1 zu1	high	mc_slot+mc_slot	4	4	5	12	baoan,meixian,wuhua,xingning	baoan:san1 zu1;meixian:san1 zu1;wuhua:san1 zhu1;xingning:san1 zhu1	待審
+過番	go5 fan1	high	mc_slot+mc_slot	4	5	5	12	baoan,changting,meixian,wuhua,xingning	baoan:go5 fan1;changting:go5 fang1;meixian:guo5 fan1;wuhua:go5 fan1;xingning:go5 fan1	待審
+鼻水	pi5 sui3	high	mc_slot+mc_slot	4	5	5	10	baoan,changting,danshui,meixian,xingning	baoan:pi3 sui3;changting:pi6 shu3;danshui:pi5 sui3;meixian:pi5 sui3;xingning:pi5 sui3	待審
+山腳下	san1 giog7 ha1	high	mc_slot+mc_slot+mc_slot	4	4	5	9	hk,huiyang,meixian,wuhua,xingning	hk:san1 giog7 ha1;huiyang:san1 giog7 ha1;meixian:san1 giog7 ha1;wuhua:san1 giog7 ha1;xingning:san1 giog7 ha1	待審
+硬頸	ngang5 giang3	high	unique+mc_slot	4	4	5	9	baoan,hk,huiyang,meixian,xingning	baoan:ngang3 giang3;hk:ngang5 giang3;huiyang:ngang5 giang3;meixian:ngang5 giang3;xingning:ngan5 giang3	待審
+窗門	cung1 mun2	high	unique+mc_slot	4	4	5	9	baoan,danshui,hk,huiyang,meixian	baoan:cung1 mun2;danshui:cung1 mun2;hk:cung1 mun2;huiyang:cung1 mun2;meixian:cung1 mun2	待審
+伙食	fo3 sid8	high	unique+mc_slot	4	5	5	8	baoan,changting,hk,huiyang,meixian,wuhua	baoan:fo3 sid8;changting:fo3 shii6;hk:fo3 sid8;huiyang:fo3 sid8;meixian:fo3 sii5;wuhua:fo3 shid8	待審
+巴結	ba1 ged7	high	mc_slot+mc_slot	4	4	5	8	baoan,dabu,hk,huiyang,meixian	baoan:ba1 ged7;dabu:ba1 gied7;hk:ba1 gied7;huiyang:ba1 gied7;meixian:ba1 giad7	待審
+搭信	dab7 sin5	high	unique+mc_slot	4	5	5	8	baoan,changting,dabu,meixian,xingning	baoan:dab7 sin5;changting:da2 seng5;dabu:dab7 sin5;meixian:dab7 sin5;xingning:dag7 sin5	待審
+貓嫲	miau5 ma2	high	unique+unique	4	4	5	8	hk,huiyang,meixian,wuhua,xingning	hk:miau5 ma2;huiyang:miau5 ma2;meixian:miau5 ma2;wuhua:miau5 ma3;xingning:miau5 ma2	待審
+烏雲	vu1 iun2	high	mc_slot+mc_slot	4	4	5	7	baoan,hk,huiyang,meixian,wuhua	baoan:vu1 iun2;hk:vu1 iun2;huiyang:vu1 iun2;meixian:vu1 iun2;wuhua:vu1 iun2	待審
+牽頭	ken1 teu2	high	unique+mc_slot	4	4	5	7	baoan,dabu,meixian,xingning	baoan:ken1 tiu2;dabu:kien1 teu2;meixian:kian1 teu2;xingning:kien1 tio2	待審
+狗嫲	geu3 ma2	high	mc_slot+unique	4	5	5	7	changting,danshui,hk,huiyang,wuhua,xingning	changting:geu3 ma2;danshui:geu3 ma2;hk:geu3 ma2;huiyang:geu3 ma2;wuhua:geu3 ma2;xingning:giu3 ma2	待審
+龍眼	lung2 ngan3	high	mc_slot+mc_slot	4	4	5	7	baoan,danshui,hk,huiyang,wuhua	baoan:lung2 ngan3;danshui:lung2 ngan3;hk:lung2 ngan3;huiyang:lung2 ngan3;wuhua:liung2 ngan3	待審
+包菜	bau1 coi5	high	mc_slot+mc_slot	4	4	5	6	baoan,meixian,wuhua,xingning	baoan:bau1 coi5;meixian:bau1 coi5;wuhua:bau1 coi5;xingning:bau1 coi5	待審
+好死唔死	hau3 si3 m2 si3	high	mc_slot+mc_slot+non_mc_cognate+mc_slot	4	5	5	6	baoan,changting,meixian,wuhua,xingning	baoan:hau3 si3 m1 si3;changting:hoo3 si3 ung2 si3;meixian:hau3 si3 m2 si3;wuhua:hau3 si3 m2 si3;xingning:hau3 si3 m2 si3	待審
+水田	sui3 ten2	high	mc_slot+mc_slot	4	4	5	6	baoan,hk,huiyang,meixian,wuhua	baoan:sui3 ten2;hk:sui3 tien2;huiyang:sui3 tien2;meixian:sui3 tien2;wuhua:shui3 tien2	待審
+牛肉乾	ngiu2 ngiug7 gon1	high	mc_slot+unique+mc_slot	4	4	5	6	baoan,hk,huiyang,meixian,xingning	baoan:ngiu2 ngiug7 gon1;hk:ngiu2 ngiug7 gon1;huiyang:ngiu2 ngiug7 gon1;meixian:ngiu2 ngiug7 gon1;xingning:niu2 niug7 gon1	待審
+老姑婆	lau3 gu1 po2	high	mc_slot+mc_slot+mc_slot	4	4	5	6	hk,huiyang,meixian,wuhua,xingning	hk:lau3 gu1 po2;huiyang:lau3 gu1 po2;meixian:lau3 gu1 po2;wuhua:lau3 gu1 po2;xingning:lau3 gu1 po2	待審
+鬼打鬼	gui3 da3 gui3	high	mc_slot+unique+mc_slot	4	5	5	6	baoan,changting,hk,huiyang,meixian,xingning	baoan:gui3 da3 gui3;changting:gui3 da3 gui3;hk:gui3 da3 gui3;huiyang:gui3 da3 gui3;meixian:gui3 da3 gui3;xingning:gui3 da3 gui3	待審
+鮮甜	sen1 tam2	high	mc_slot+unique	4	4	5	6	baoan,hk,huiyang,meixian,wuhua	baoan:sen1 tiam2;hk:sien1 tiam2;huiyang:sien1 tiam2;meixian:sien1 tiam2;wuhua:sien1 tiam2	待審
+半鹹淡	ban5 ham2 tam1	high	mc_slot+mc_slot+mc_slot	4	4	5	5	baoan,hk,huiyang,meixian,wuhua	baoan:ban5 ham2 tam1;hk:ban5 ham2 tam1;huiyang:ban5 ham2 tam1;meixian:ban5 ham2 tam1;wuhua:ban3 ham2 tam1	待審
+唔聲唔氣	m2 sang1 m2 hi5	medium	non_mc_cognate+mc_slot+non_mc_cognate+mc_slot	4	4	5	5	baoan,meixian,wuhua,xingning	baoan:m1 sang1 m1 hi5;meixian:m2 sang1 m2 hi5;wuhua:m2 shang1 m2 shi5;xingning:m2 shang1 m2 shii5	待審
+外背	ngoi5 boi5	high	mc_slot+mc_slot	4	4	4	37	dabu,meixian,wuhua,xingning	dabu:nguai5 boi5;meixian:ngoi5 boi5;wuhua:ngoi3 boi5;xingning:ngoi5 boi5	待審
+短命	don3 miang5	high	mc_slot+mc_slot	4	4	4	31	baoan,dabu,hk,huiyang,meixian	baoan:don3 miang3;dabu:don3 miang5;hk:don3 miang5;huiyang:don3 miang5;meixian:don3 miang5	待審
+婦人家	bu1 ngin2 ga1	high	unique+unique+mc_slot	4	4	4	29	baoan,meixian,wuhua,xingning	baoan:fu3 ngin2 ga1;meixian:fu5 ngin2 ga1;wuhua:fu3 ngin2 ga1;xingning:fu5 nin2 ga1	待審
+洗身	se3 sin1	high	unique+mc_slot	4	4	4	24	dabu,meixian,wuhua,xingning	dabu:sei3 shin1;meixian:se3 siin1;wuhua:se3 shin1;xingning:sie3 shin1	待審
+聽倒	ten5 dau3	high	unique+mc_slot	4	4	4	23	baoan,dabu,meixian,xingning	baoan:tang5 dau3;dabu:ten1 dou3;meixian:tang1 dau3;xingning:tang5 dau3	待審
+親家	cin1 ga1	high	mc_slot+mc_slot	4	4	4	20	baoan,dabu,hk,huiyang,meixian	baoan:cin1 ga1;dabu:cin1 ga1;hk:cin1 ga1;huiyang:cin1 ga1;meixian:cin1 ga1	待審
+唔當	m2 dong1	review	non_mc_cognate+missing_mc_slot	4	4	4	19	baoan,meixian,wuhua,xingning	baoan:m1 dong5;meixian:m2 dong5;wuhua:m2 dong5;xingning:m2 dong1	待審
+老屋	lau3 vug7	high	mc_slot+mc_slot	4	4	4	17	baoan,dabu,meixian,xingning	baoan:lau3 vug7;dabu:lou3 vug7;meixian:lau3 vug7;xingning:lau3 vug7	待審
+唔抵	m2 dai3	high	non_mc_cognate+mc_slot	4	5	4	16	baoan,changting,meixian,wuhua,xingning	baoan:m1 dai3;changting:ung2 di3;meixian:m2 di3;wuhua:m2 dai3;xingning:m2 di3	待審
+老酒	lau3 ziu3	high	mc_slot+mc_slot	4	5	4	14	baoan,changting,meixian,wuhua,xingning	baoan:lau3 siu3;changting:loo3 ziu3;meixian:lau3 ziu3;wuhua:lau3 ziu3;xingning:lau3 ziu3	待審
+屋背	vug7 boi5	high	mc_slot+mc_slot	4	4	4	12	baoan,meixian,wuhua,xingning	baoan:vug7 boi5;meixian:vug7 boi5;wuhua:vug7 boi5;xingning:vug7 boi5	待審
+蛇哥	sa2 go1	high	mc_slot+mc_slot	4	4	4	11	baoan,dabu,hk,huiyang,meixian	baoan:sa2 go1;dabu:sha2 gou1;hk:sa2 go1;huiyang:sa2 go1;meixian:sa2 go1	待審
+時興	si2 hin3	review	mc_slot+missing_mc_slot	4	5	4	11	baoan,changting,dabu,hk,huiyang,meixian	baoan:si2 hin1;changting:shii2 sheng1;dabu:shii2 xin1;hk:si2 hin1;huiyang:si2 hin1;meixian:sii2 hin1	待審
+地泥下	ti5 nai2 ha1	high	mc_slot+unique+mc_slot	4	4	4	10	baoan,meixian,wuhua,xingning	baoan:ti3 lai2 ha1;meixian:ti5 nai2 ha1;wuhua:tin3 nai2 ha1;xingning:ti5 nai2 ha1	待審
+打點	da3 diam3	high	unique+mc_slot	4	4	4	10	baoan,dabu,meixian,xingning	baoan:da3 diam3;dabu:da3 deem3;meixian:da3 diam3;xingning:da3 diang3	待審
+白菜	pag8 coi5	high	mc_slot+mc_slot	4	5	4	10	baoan,changting,danshui,meixian,wuhua	baoan:pag8 coi5;changting:pa6 cue5;danshui:pag8 coi5;meixian:pag8 coi5;wuhua:pag8 coi5	待審
+寒背	hon2 boi5	high	mc_slot+mc_slot	4	4	4	9	baoan,hk,huiyang,meixian,xingning	baoan:hon2 boi5;hk:hon2 boi5;huiyang:hon2 boi5;meixian:hon2 boi5;xingning:hon2 boi5	待審
+手指甲	siu3 zi3 gab7	high	mc_slot+mc_slot+mc_slot	4	4	4	9	baoan,danshui,hk,huiyang,meixian	baoan:su3 zi3 gab7;danshui:siu3 zi3 gab7;hk:siu3 zi3 gab7;huiyang:siu3 zi3 gab7;meixian:su3 zii3 gab7	待審
+河瀝	ho2 li5	high	mc_slot+unique	4	4	4	9	hk,huiyang,meixian,wuhua,xingning	hk:ho2 lag7;huiyang:ho2 lag7;meixian:ho2 lag7;wuhua:ho2 lag7;xingning:ho2 lag7	待審
+門背	mun2 boi5	high	mc_slot+mc_slot	4	4	4	9	baoan,danshui,hk,huiyang,meixian	baoan:mun2 boi5;danshui:mun2 boi5;hk:mun2 boi5;huiyang:mun2 boi5;meixian:mun2 boi5	待審
+傍飯	bong3 fan5	medium	unique+mc_slot	4	4	4	9	baoan,hk,huiyang,meixian,wuhua	baoan:bong3 fan3;hk:bong3 fan5;huiyang:bong3 fan5;meixian:bong3 fan5;wuhua:bong3 fan3	待審
+山坑	san1 hang1	high	mc_slot+unique	4	4	4	8	baoan,meixian,wuhua,xingning	baoan:san1 hang1;meixian:san1 hang1;wuhua:san1 hang1;xingning:san1 hang1	待審
+斷氣	ton1 hi5	high	mc_slot+mc_slot	4	5	4	8	baoan,changting,hk,huiyang,meixian,xingning	baoan:ton1 hi5;changting:tung1 xi5;hk:ton1 hi5;huiyang:ton1 hi5;meixian:ton1 hi5;xingning:ton1 shii5	待審
+泡茶	piau5 ca2	high	unique+mc_slot	4	5	4	8	baoan,changting,hk,huiyang,meixian,wuhua	baoan:pau5 ca2;changting:poo5 ca2;hk:pau5 ca2;huiyang:pau5 ca2;meixian:pau5 ca2;wuhua:pau5 ca2	待審
+稈堆	gon3 doi1	high	mc_slot+unique	4	5	4	8	baoan,changting,meixian,wuhua,xingning	baoan:gon3 doi1;changting:gung3 due1;meixian:gon3 doi1;wuhua:gon3 doi1;xingning:gon3 doi1	待審
+菜腳	coi5 giog7	high	mc_slot+mc_slot	4	5	4	8	baoan,changting,dabu,meixian,xingning	baoan:coi5 giog7;changting:cue5 jio2;dabu:coi5 giog7;meixian:coi5 giog7;xingning:coi5 giog7	待審
+鼻屎	pi5 si3	high	mc_slot+mc_slot	4	5	4	8	baoan,changting,hk,huiyang,meixian,xingning	baoan:pi3 si3;changting:pi6 shii3;hk:pi5 si3;huiyang:pi5 si3;meixian:pi5 sii3;xingning:pi5 shii3	待審
+上擺	song5 bai3	medium	mc_slot+mc_slot	4	4	4	8	baoan,meixian,wuhua,xingning	baoan:song3 bai3;meixian:song5 bai3;wuhua:shong3 bai3;xingning:shong5 bai3	待審
+公太	gung1 tai5	high	mc_slot+mc_slot	4	4	4	7	baoan,hk,huiyang,meixian,xingning	baoan:gung1 tai5;hk:gung1 tai5;huiyang:gung1 tai5;meixian:gung1 tai5;xingning:gung1 tai5	待審
+公白	gung1 pag8	high	mc_slot+mc_slot	4	4	4	7	baoan,danshui,meixian,xingning	baoan:gung1 pag8;danshui:gung1 pag8;meixian:gung1 pag8;xingning:gung1 pag8	待審
+屋舍	vug7 sa5	high	mc_slot+mc_slot	4	5	4	7	baoan,changting,dabu,meixian,xingning	baoan:vug7 sa5;changting:vu2 sha5;dabu:vug7 sha5;meixian:vug7 sa5;xingning:vug7 sha5	待審
+打功夫	da3 gung1 fu1	high	unique+mc_slot+mc_slot	4	4	4	7	baoan,hk,huiyang,wuhua,xingning	baoan:da3 gung1 fu1;hk:da3 gung1 fu1;huiyang:da3 gung1 fu1;wuhua:da3 gung1 fu1;xingning:da3 gung1 fu1	待審
+湖洋田	fu2 iong2 ten2	high	mc_slot+mc_slot+mc_slot	4	4	4	7	baoan,meixian,wuhua,xingning	baoan:fu2 iong2 ten2;meixian:fu2 iong2 tien2;wuhua:fu2 iong2 tien2;xingning:fu2 rhong2 tien2	待審
+爛仔	lan5 zai3	high	mc_slot+unique	4	4	4	7	baoan,hk,huiyang,meixian,xingning	baoan:lan3 zai3;hk:lan5 zai3;huiyang:lan5 zai3;meixian:lan5 zai3;xingning:lan5 zai3	待審
+老腳	lau3 giog7	high	mc_slot+mc_slot	4	5	4	7	baoan,changting,dabu,meixian,xingning	baoan:lau3 giog7;changting:loo3 jio2;dabu:lou3 giog7;meixian:lau3 giog7;xingning:lau3 giog7	待審
+見功	gen5 gung1	high	mc_slot+mc_slot	4	4	4	7	baoan,dabu,hk,huiyang,xingning	baoan:gen5 gung1;dabu:gien5 gung1;hk:gien5 gung1;huiyang:gien5 gung1;xingning:gien5 gung1	待審
+駁腳	bog7 giog7	high	mc_slot+mc_slot	4	4	4	7	baoan,meixian,wuhua,xingning	baoan:bog7 giog7;meixian:bog7 giog7;wuhua:bog7 giog7;xingning:bog7 giog7	待審
+一生人	id7 sang1 ngin2	high	mc_slot+unique+mc_slot	4	4	4	6	dabu,meixian,wuhua,xingning	dabu:rhid7 sen1 ngin2;meixian:id7 sang1 ngin2;wuhua:id7 sang1 ngin2;xingning:rhid7 sang1 nin2	待審
+半條命	ban5 tiau2 miang5	high	mc_slot+mc_slot+mc_slot	4	5	4	6	baoan,changting,hk,huiyang,meixian,xingning	baoan:ban5 tiau2 miang3;changting:bang5 tioo2 miang6;hk:ban5 tiau2 miang5;huiyang:ban5 tiau2 miang5;meixian:ban5 tiau2 miang5;xingning:ban5 tiau2 miang5	待審
+打尾	da3 mui1	high	unique+mc_slot	4	4	4	6	dabu,meixian,wuhua,xingning	dabu:da3 mui1;meixian:da3 mi1;wuhua:da3 mi1;xingning:da3 mi1	待審
+添丁	tiam1 den1	high	mc_slot+unique	4	5	4	6	baoan,changting,dabu,hk,huiyang,meixian	baoan:tiam1 den1;changting:ting1 deng1;dabu:teem1 den1;hk:tiam1 den1;huiyang:tiam1 den1;meixian:tiam1 den1	待審
+番話	fan1 va5	high	mc_slot+unique	4	4	4	6	baoan,hk,huiyang,meixian,xingning	baoan:fan1 va3;hk:fan1 va5;huiyang:fan1 va5;meixian:fan1 fa5;xingning:fan1 va5	待審
+發雞盲	bod7 gai1 mang2	high	unique+unique+mc_slot	4	4	4	6	baoan,danshui,hk,huiyang,xingning	baoan:bod7 gai1 mang2;danshui:bod7 gai1 mang2;hk:bod7 gai1 mang2;huiyang:bod7 gai1 mang2;xingning:bod7 gai1 mang2	待審
+腳趾尾	giog7 zi3 mui1	high	mc_slot+mc_slot+mc_slot	4	4	4	6	baoan,meixian,wuhua,xingning	baoan:giog7 zi3 mui1;meixian:giog7 zii3 mi1;wuhua:giog7 zhi3 mi1;xingning:giog7 zhii3 mi1	待審
+賣豬仔	mai5 zu1 zai3	high	mc_slot+mc_slot+unique	4	4	4	6	baoan,hk,huiyang,meixian,xingning	baoan:mai3 zu1 zai3;hk:mai5 zu1 zai3;huiyang:mai5 zu1 zai3;meixian:mai5 zu1 zai3;xingning:mai5 zhu1 zai3	待審
+過家	go5 ga1	high	mc_slot+mc_slot	4	5	4	6	baoan,changting,danshui,meixian,xingning	baoan:go5 ga1;changting:go5 ga1;danshui:go5 ga1;meixian:guo5 ga1;xingning:go5 ga1	待審
+長衫	cong2 sam1	high	mc_slot+mc_slot	4	4	4	6	baoan,hk,huiyang,meixian,xingning	baoan:cong2 sam1;hk:cong2 sam1;huiyang:cong2 sam1;meixian:cong2 sam1;xingning:cong2 sang1	待審
+雞毛掃	gai1 mau1 sau5	high	unique+unique+mc_slot	4	4	4	6	baoan,meixian,wuhua,xingning	baoan:gai1 mau1 sau5;meixian:ge1 mau1 sau5;wuhua:gai1 mau1 sau5;xingning:gai1 mau1 sau5	待審
+頭胎	teu2 toi1	high	mc_slot+mc_slot	4	4	4	6	baoan,meixian,wuhua,xingning	baoan:tiu2 toi1;meixian:teu2 toi1;wuhua:teu2 toi1;xingning:tio2 toi1	待審
+雞公髻花	gai1 gung1 gi5 fa1	medium	mc_slot+mc_slot+mc_slot+mc_slot	4	5	4	6	baoan,changting,meixian,wuhua,xingning	baoan:gai1 gung1 gi5 fa1;changting:je1 gong1 ji5 fa1;meixian:ge1 gung1 gi5 fa1;wuhua:gai1 gung1 gi5 fa1;xingning:gai1 gung1 gi5 fa1	待審
+做滿月	zo5 man1 nged8	high	unique+mc_slot+mc_slot	4	4	4	5	baoan,hk,huiyang,meixian,xingning	baoan:zo5 man1 ngied8;hk:zo5 man1 ngied8;huiyang:zo5 man1 ngied8;meixian:zo5 man1 ngiad8;xingning:zo5 man1 nied8	待審
+姜嫲	giong1 ma2	high	mc_slot+unique	4	4	4	5	danshui,meixian,wuhua,xingning	danshui:giang1 ma2;meixian:giong1 ma2;wuhua:giong1 ma2;xingning:giong1 ma2	待審
+屋契	vug7 ke5	high	mc_slot+unique	4	4	4	5	baoan,meixian,wuhua,xingning	baoan:vug7 ke5;meixian:vug7 ke5;wuhua:vug7 ke5;xingning:vug7 kie5	待審
+新腳	sim1 giog7	high	unique+mc_slot	4	5	4	5	baoan,changting,dabu,meixian,xingning	baoan:sin1 giog7;changting:seng1 jio2;dabu:sin1 giog7;meixian:sin1 giog7;xingning:sin1 giog7	待審
+潑婦	pad7 bu1	high	unique+unique	4	4	4	5	baoan,dabu,hk,huiyang,meixian	baoan:pad7 fu3;dabu:pad7 fu5;hk:pad7 fu5;huiyang:pad7 fu5;meixian:pad7 fu5	待審
+白淨	pag8 ciang5	high	mc_slot+mc_slot	4	5	4	5	baoan,changting,dabu,meixian,xingning	baoan:pag8 ciang3;changting:pa6 ciang6;dabu:pag8 ciang5;meixian:pag8 ciang5;xingning:pag8 ciang5	待審
+秤盤	cin5 pan2	high	mc_slot+mc_slot	4	4	4	5	baoan,meixian,wuhua,xingning	baoan:cin5 pan2;meixian:ciin5 pan2;wuhua:chin5 pan2;xingning:cin5 pan2	待審
+細茶	se5 ca2	high	unique+mc_slot	4	4	4	5	baoan,danshui,meixian,xingning	baoan:se5 ca2;danshui:se5 ca2;meixian:se5 ca2;xingning:sie5 ca2	待審
+藠頭	kiau1 teu2	high	unique+mc_slot	4	4	4	5	baoan,meixian,wuhua,xingning	baoan:kiau1 tiu2;meixian:kiau1 teu2;wuhua:kiau1 teu2;xingning:kiau1 tio2	待審
+衣車	i1 ca1	high	mc_slot+mc_slot	4	4	4	5	baoan,danshui,hk,huiyang,meixian	baoan:i1 ca1;danshui:i1 ca1;hk:i1 ca1;huiyang:i1 ca1;meixian:i1 ca1	待審
+賴死	lai5 si3	high	mc_slot+mc_slot	4	4	4	5	baoan,hk,huiyang,meixian,xingning	baoan:lai3 si3;hk:lai5 si3;huiyang:lai5 si3;meixian:lai5 si3;xingning:lai5 si3	待審
+長工	cong2 gung1	high	mc_slot+mc_slot	4	4	4	5	baoan,danshui,hk,huiyang,meixian	baoan:cong2 gung1;danshui:cong2 gung2;hk:cong2 gung1;huiyang:cong2 gung1;meixian:cong2 gung1	待審
+頂指	din3 zi3	high	mc_slot+mc_slot	4	4	4	5	baoan,hk,huiyang,meixian,xingning	baoan:din3 zi3;hk:din3 zi3;huiyang:din3 zi3;meixian:din3 zii3;xingning:din3 zhii3	待審
+戲棚	hi5 pang2	medium	mc_slot+mc_slot	4	4	4	5	baoan,dabu,meixian,wuhua	baoan:hi5 pang2;dabu:xi5 pang2;meixian:hi5 pang2;wuhua:shi5 pang2	待審
+兩子阿公	liong3 zai3 ag8 gung1	high	mc_slot+mc_slot+non_mc_cognate+mc_slot	4	4	4	4	baoan,meixian,wuhua,xingning	baoan:liong3 zu3 a1 gung1;meixian:liong3 zii3 a1 gung1;wuhua:liong3 zii3 a1 gung1;xingning:liong3 zii3 a1 gung1	待審
+兩頭蛇	liong3 teu2 sa2	high	mc_slot+mc_slot+mc_slot	4	5	4	4	changting,hk,huiyang,meixian,wuhua,xingning	changting:dioong3 teu2 sha2;hk:liong3 teu2 sa2;huiyang:liong3 teu2 sa2;meixian:liong3 teu2 sa2;wuhua:liong3 teu2 sha2;xingning:liong3 tio2 sha2	待審
+年三夜四	ngen2 sam1 ia5 si5	high	mc_slot+mc_slot+mc_slot+mc_slot	4	5	4	4	baoan,changting,meixian,wuhua,xingning	baoan:ngien2 sam1 ia3 si5;changting:ning2 sang1 ia6 si5;meixian:ngian2 sam1 ia5 si5;wuhua:nien2 sam1 ia3 si5;xingning:nien2 sang1 rha5 si5	待審
+打頭陣	da3 teu2 cin5	high	unique+mc_slot+mc_slot	4	4	4	4	baoan,hk,huiyang,meixian,xingning	baoan:da3 tiu2 cin3;hk:da3 teu2 cin5;huiyang:da3 teu2 cin5;meixian:da3 teu2 ciin5;xingning:da3 tio2 chin5	待審
+推三推四	deu5 sam1 deu5 si5	high	unique+mc_slot+unique+mc_slot	4	4	4	4	baoan,hk,huiyang,meixian,wuhua	baoan:toi1 sam1 toi1 si5;hk:tui1 sam1 tui1 si5;huiyang:tui1 sam1 tui1 si5;meixian:toi1 sam1 toi1 si5;wuhua:toi1 sam1 toi1 si5	待審
+水煙筒	sui3 ian1 tung2	high	mc_slot+unique+mc_slot	4	5	4	4	baoan,changting,hk,huiyang,meixian,xingning	baoan:sui3 ien1 tung2;changting:shu3 ing1 tong2;hk:sui3 ien1 tung2;huiyang:sui3 ien1 tung2;meixian:sui3 ian1 tung2;xingning:shui3 rhen1 tung2	待審
+落鑊	log8 vog8	high	mc_slot+mc_slot	4	4	4	4	dabu,hk,huiyang,meixian,xingning	dabu:log8 vog8;hk:log8 vog8;huiyang:log8 vog8;meixian:log8 vog8;xingning:log8 vog8	待審
+豬條	zu1 tiau2	high	mc_slot+mc_slot	4	5	4	4	baoan,changting,meixian,wuhua,xingning	baoan:zu1 tiau2;changting:zhu1 tioo2;meixian:zu1 tiau2;wuhua:zhu1 tiau2;xingning:zu1 tiau2	待審
+趕早	gon3 zau3	high	unique+mc_slot	4	4	4	4	baoan,dabu,meixian,xingning	baoan:gon3 zau3;dabu:gon3 zou3;meixian:gon3 zau3;xingning:gon3 zau3	待審
+車前草	ca1 cen2 cau3	high	mc_slot+mc_slot+mc_slot	4	5	4	4	baoan,changting,hk,huiyang,meixian,xingning	baoan:ca1 cen2 cau3;changting:cha1 cing2 coo3;hk:ca1 cien2 cau3;huiyang:ca1 cien2 cau3;meixian:ca1 cien2 cau3;xingning:ca1 cien2 cau3	待審
+晨朝日	sin2 zau1 ngid7	high	unique+mc_slot+mc_slot	4	4	3	39	hk,huiyang,meixian,wuhua,xingning	hk:sin1 zau1 ngid7;huiyang:sin1 zau1 ngid7;meixian:siin2 zau1 ngid7;wuhua:shin2 zhau1 ngid7;xingning:sin2 zhau1 nid7	待審
+紅包	fung2 bau1	high	mc_slot+mc_slot	4	5	3	34	baoan,changting,dabu,meixian,xingning	baoan:fung2 bau1;changting:fong2 boo1;dabu:fung2 bau1;meixian:fung2 bau1;xingning:fung2 bau1	待審
+對唔住	doi5 m2 cu5	high	mc_slot+non_mc_cognate+mc_slot	4	4	3	22	baoan,dabu,meixian,xingning	baoan:dui5 m1 cu3;dabu:dui5 m2 chu5;meixian:dui5 m2 cu5;xingning:dui5 m2 chu5	待審
+兩子娘	liong3 zai3 ngiong2	high	mc_slot+mc_slot+unique	4	4	3	10	dabu,meixian,wuhua,xingning	dabu:liong3 zii3 oi1;meixian:liong3 zii3 oi1;wuhua:liong3 zii3 oi1;xingning:liong3 zii3 oi1	待審
+泥蛇	nai2 sa2	medium	mc_slot+mc_slot	4	5	3	8	baoan,changting,meixian,wuhua,xingning	baoan:lai2 sa2;changting:ne2 sha2;meixian:nai2 sa2;wuhua:nai2 sha2;xingning:nai2 sha2	待審
+夜壺	ia5 fu2	high	mc_slot+mc_slot	4	5	3	7	baoan,changting,meixian,wuhua,xingning	baoan:ia3 fu2;changting:ia6 fu2;meixian:ia5 fu2;wuhua:ia3 fu2;xingning:rha5 fu2	待審
+打米	da3 mi3	high	unique+mc_slot	4	4	3	7	baoan,dabu,hk,huiyang,meixian	baoan:da3 mi3;dabu:da3 mi3;hk:da3 mi3;huiyang:da3 mi3;meixian:da3 mi3	待審
+硬心	ngang5 sim1	high	unique+mc_slot	4	5	3	7	baoan,changting,dabu,meixian,xingning	baoan:ngang3 sim1;changting:ngang6 seng1;dabu:ngang5 sim1;meixian:ngang5 sim1;xingning:ngan5 siung1	待審
+做手腳	zo5 siu3 giog7	high	unique+mc_slot+mc_slot	4	5	3	6	baoan,changting,dabu,meixian,xingning	baoan:zo5 su3 giog7;changting:zo5 sheu3 jio2;dabu:zou5 shiu3 giog7;meixian:zo5 su3 giog7;xingning:zo5 shu3 giog7	待審
+打側睡	da3 zed7 soi5	high	unique+mc_slot+unique	4	4	3	6	baoan,hk,huiyang,meixian,wuhua	baoan:da3 zed7 soi3;hk:da3 zed7 soi5;huiyang:da3 zed7 soi5;meixian:da3 zed7 soi5;wuhua:da3 zed7 shoi3	待審
+水腳	sui3 giog7	high	mc_slot+mc_slot	4	4	3	6	baoan,hk,huiyang,meixian,xingning	baoan:sui3 giog7;hk:sui3 giog7;huiyang:sui3 giog7;meixian:sui3 giog7;xingning:shui3 giog7	待審
+麻石	ma2 sag8	high	mc_slot+mc_slot	4	5	3	6	baoan,changting,dabu,meixian,xingning	baoan:ma2 sag8;changting:ma2 sha6;dabu:ma2 shag8;meixian:ma2 sag8;xingning:ma2 shag8	待審
+啄目睡	dug7 mug7 soi5	high	mc_slot+mc_slot+unique	4	4	3	5	baoan,hk,huiyang,meixian,wuhua	baoan:dug7 mug7 soi3;hk:dug7 mug7 soi5;huiyang:dug7 mug7 soi5;meixian:dug7 mug7 soi5;wuhua:dug7 mug7 shoi3	待審
+打眼拐	da3 ngan3 gai3	high	unique+mc_slot+unique	4	4	3	5	baoan,meixian,wuhua,xingning	baoan:da3 ngan3 gai3;meixian:da3 ngian3 guai3;wuhua:da3 ngan3 gai3;xingning:da3 ngan3 gai3	待審
+投人	teu2 ngin2	high	mc_slot+mc_slot	4	4	3	5	baoan,dabu,meixian,xingning	baoan:tiu2 ngin2;dabu:teu2 ngin2;meixian:teu2 ngin2;xingning:tiu2 nin2	待審
+早禾	zau3 vo2	high	mc_slot+mc_slot	4	5	3	5	baoan,changting,meixian,wuhua,xingning	baoan:zau3 vo2;changting:zoo3 vo2;meixian:zau3 vo2;wuhua:zau3 vo2;xingning:zau3 vo2	待審
+灰春	foi1 cun1	high	mc_slot+mc_slot	4	4	3	5	baoan,meixian,wuhua,xingning	baoan:foi1 cun1;meixian:foi1 cun1;wuhua:foi1 chun1;xingning:foi1 chun1	待審
+番鴨	fan1 ab7	high	mc_slot+mc_slot	4	5	3	5	baoan,changting,dabu,meixian,xingning	baoan:fan1 ab7;changting:fang1 a2;dabu:fan1 ab7;meixian:fan1 ab7;xingning:fan1 ag7	待審
+粉腸	fun3 cong2	high	mc_slot+mc_slot	4	4	3	5	baoan,meixian,wuhua,xingning	baoan:fun3 cong2;meixian:fun3 cong2;wuhua:fun3 chong2;xingning:fun3 chong2	待審
+肉豬	ngiug7 zu1	high	unique+mc_slot	4	5	3	5	changting,hk,huiyang,meixian,wuhua,xingning	changting:niu2 zhu1;hk:ngiug7 zu1;huiyang:ngiug7 zu1;meixian:ngiug7 zu1;wuhua:ngiug7 zhu1;xingning:niug7 zhu1	待審
+豆腐花	teu5 fu5 fa1	high	mc_slot+mc_slot+mc_slot	4	4	3	5	baoan,hk,huiyang,meixian,xingning	baoan:tiu3 fu3 fa1;hk:teu5 fu5 fa1;huiyang:teu5 fu5 fa1;meixian:teu5 fu5 fa1;xingning:tiu5 fu5 fa1	待審
+轉肩	zon3 gen1	high	mc_slot+mc_slot	4	4	3	5	baoan,meixian,wuhua,xingning	baoan:zon3 gen1;meixian:zon3 gin1;wuhua:zhon3 gien1;xingning:zon3 gien1	待審
+金針	gim1 zim1	high	mc_slot+mc_slot	4	4	3	5	baoan,dabu,wuhua,xingning	baoan:gim1 zim1;dabu:gim1 zhim1;wuhua:gim1 zhim1;xingning:giung1 zhung1	待審
+橫屋	vang2 vug7	medium	mc_slot+mc_slot	4	5	3	5	changting,dabu,meixian,wuhua,xingning	changting:vang2 vu2;dabu:vang2 vug7;meixian:vang2 vug7;wuhua:vang2 vug7;xingning:vang2 vug7	待審
+共家	kung5 ga1	high	mc_slot+mc_slot	4	4	3	4	baoan,dabu,meixian,xingning	baoan:kiung3 ga1;dabu:kung5 ga1;meixian:kiung5 ga1;xingning:kiung5 ga1	待審
+半晝	ban5 ziu5	high	mc_slot+mc_slot	4	4	3	4	baoan,dabu,meixian,wuhua	baoan:ban5 zu5;dabu:ban5 zhiu5;meixian:ban5 zu5;wuhua:ban5 zhiu5	待審
+四腳蛇	si5 giog7 sa2	high	mc_slot+mc_slot+mc_slot	4	4	3	4	baoan,hk,huiyang,meixian,xingning	baoan:si5 giog7 sa2;hk:si5 giog7 sa2;huiyang:si5 giog7 sa2;meixian:si5 giog7 sa2;xingning:si5 giog7 sha2	待審
+大婆	tai5 po2	high	mc_slot+mc_slot	4	5	3	4	baoan,changting,danshui,meixian,xingning	baoan:tai3 po2;changting:tai6 po2;danshui:tai5 po2;meixian:tai5 po2;xingning:tai5 po2	待審
+婆白	po2 pag8	high	mc_slot+mc_slot	4	4	3	4	baoan,danshui,meixian,xingning	baoan:po2 pag8;danshui:po2 pag8;meixian:po2 pag8;xingning:po2 pag8	待審
+山背	san1 boi5	high	mc_slot+mc_slot	4	4	3	4	baoan,meixian,wuhua,xingning	baoan:san1 boi5;meixian:san1 boi5;wuhua:san1 boi5;xingning:san1 boi5	待審
+氣色	hi5 sed7	high	mc_slot+mc_slot	4	5	3	4	baoan,changting,dabu,meixian,wuhua	baoan:hi5 sed7;changting:xi5 se2;dabu:ki5 sed7;meixian:hi5 sed7;wuhua:shi5 sed7	待審
+泥鴨	nai2 ab7	high	unique+mc_slot	4	4	3	4	baoan,danshui,meixian,xingning	baoan:lai2 ab7;danshui:lai2 ab7;meixian:nai2 ab7;xingning:nai2 ag7	待審
+生雞	sang1 gai1	high	mc_slot+unique	4	4	3	4	baoan,meixian,wuhua,xingning	baoan:sang1 gai1;meixian:sang1 ge1;wuhua:sang1 gai1;xingning:sang1 gai1	待審
+粗蠻	cu1 man2	high	unique+mc_slot	4	4	3	4	baoan,dabu,meixian,xingning	baoan:cu1 man2;dabu:cii1 man2;meixian:cii1 man2;xingning:cii1 man2	待審
+舅娘	kiu1 ngiong2	high	mc_slot+unique	4	4	3	4	baoan,danshui,wuhua,xingning	baoan:kiu1 ngiong2;danshui:kiu1 ngiong2;wuhua:kiu1 niong2;xingning:kiu1 niong2	待審
+表姊妹	biau3 zi3 moi5	high	mc_slot+mc_slot+mc_slot	4	4	3	4	baoan,hk,huiyang,meixian,wuhua	baoan:biau3 zi3 moi5;hk:biau3 zi3 moi5;huiyang:biau3 zi3 moi5;meixian:biau3 zi3 moi5;wuhua:biau3 zi3 moi3	待審
+貓頭鳥	miau5 teu2 diau1	high	unique+mc_slot+unique	4	4	3	4	baoan,hk,huiyang,meixian,xingning	baoan:miau5 tiu2 diau1;hk:miau5 teu2 diau1;huiyang:miau5 teu2 diau1;meixian:miau1 teu2 diau1;xingning:miau5 tio2 diau1	待審
+頭帕	teu2 pa5	high	mc_slot+unique	4	4	3	4	baoan,meixian,wuhua,xingning	baoan:tiu2 pa5;meixian:teu2 pa5;wuhua:teu2 pa5;xingning:tio2 pa5	待審
+天棚	ten1 pang2	medium	mc_slot+mc_slot	4	5	3	4	baoan,changting,hk,huiyang,meixian,xingning	baoan:ten1 pang2;changting:ting1 pong2;hk:tien1 pang2;huiyang:tien1 pang2;meixian:tien1 pang2;xingning:tien1 pang2	待審
+掛名	ga5 miang2	medium	mc_slot+mc_slot	4	5	3	4	baoan,changting,dabu,hk,huiyang,meixian	baoan:ga5 miang2;changting:gua5 miang2;dabu:gua5 miang2;hk:ga5 miang2;huiyang:ga5 miang2;meixian:gua5 miang2	待審
+大後年	tai5 heu5 ngen2	high	mc_slot+mc_slot+mc_slot	4	5	3	3	changting,hk,huiyang,meixian,wuhua,xingning	changting:tai6 heu6 ning2;hk:tai5 heu5 ngien2;huiyang:tai5 heu5 ngien2;meixian:tai5 heu1 ngian2;wuhua:tai3 heu3 nien2;xingning:tai5 hiu5 nien2	待審
+尾名	mui1 miang2	high	mc_slot+mc_slot	4	4	3	3	dabu,meixian,wuhua,xingning	dabu:mui1 miang2;meixian:mi1 miang2;wuhua:mi1 miang2;xingning:mi1 miang2	待審
+日搭夜	ngid7 dab7 ia5	high	unique+unique+mc_slot	4	4	3	3	baoan,meixian,wuhua,xingning	baoan:ngid7 dab7 ia3;meixian:ngid7 dab7 ia5;wuhua:ngid7 dab7 ia3;xingning:nid7 dag7 rha5	待審
+死氣	si3 hi5	high	mc_slot+mc_slot	4	4	3	3	dabu,meixian,wuhua,xingning	dabu:si3 ki5;meixian:si3 hi5;wuhua:si3 shi5;xingning:si3 shii5	待審
+氣脈	hi5 mag7	high	mc_slot+unique	4	4	3	3	dabu,meixian,wuhua,xingning	dabu:ki5 mag7;meixian:hi5 mag7;wuhua:shi5 mag7;xingning:shii5 mag7	待審
+洗米	se3 mi3	high	unique+mc_slot	4	4	3	3	baoan,hk,huiyang,meixian,xingning	baoan:se3 mi3;hk:se3 mi1;huiyang:se3 mi1;meixian:se3 mi3;xingning:sie3 mi3	待審
+涿水	dug7 sui3	high	unique+mc_slot	4	4	3	3	baoan,dabu,danshui,hk,huiyang	baoan:dug7 sui3;dabu:dug7 shui3;danshui:dug7 sui3;hk:dug7 sui3;huiyang:dug7 sui3	待審
+結針	ged7 zim1	high	mc_slot+mc_slot	4	4	3	3	hk,huiyang,meixian,wuhua,xingning	hk:gied7 zim1;huiyang:gied7 zim1;meixian:giad7 zam1;wuhua:gied7 zhim1;xingning:gied7 zhung1	待審
+親房	cin1 fong2	high	mc_slot+mc_slot	4	5	3	3	changting,dabu,meixian,wuhua,xingning	changting:ceng1 foong2;dabu:cin1 fong2;meixian:cin1 fong2;wuhua:cin1 fong2;xingning:cin1 fong2	待審
+魚鱗雲	ng2 lin1 iun2	high	unique+unique+mc_slot	4	4	3	3	baoan,meixian,wuhua,xingning	baoan:ng2 lin1 iun2;meixian:ng2 lin1 iun2;wuhua:ng2 lin1 iun2;xingning:ng2 lin1 rhun2	待審
+龍脈	lung2 mag7	high	mc_slot+unique	4	4	3	3	baoan,meixian,wuhua,xingning	baoan:lung2 mag7;meixian:liung2 mag7;wuhua:liung2 mag7;xingning:liung2 mag7	待審
+着涼	cog8 liong2	medium	non_mc_cognate+mc_slot	4	4	3	3	baoan,dabu,hk,huiyang,wuhua	baoan:cog8 liong2;dabu:chog8 liong2;hk:cog8 liong2;huiyang:cog8 liong2;wuhua:chog8 lion2	待審
+肚屎	du3 si3	high	mc_slot+mc_slot	4	4	2	12	dabu,meixian,wuhua,xingning	dabu:du3 shii3;meixian:du3 sii3;wuhua:du3 shi3;xingning:du3 shii3	待審
+舊屋	kiu5 vug7	high	mc_slot+mc_slot	4	4	2	5	baoan,dabu,meixian,xingning	baoan:kiu3 vug7;dabu:kiu5 vug7;meixian:kiu5 vug7;xingning:kiu5 vug7	待審
+轉色	zon3 sed7	high	mc_slot+mc_slot	4	4	2	5	baoan,dabu,meixian,xingning	baoan:zon3 sed7;dabu:zhon3 sed7;meixian:zon3 sed7;xingning:zon3 sied7	待審
+打團	da3 ton2	high	unique+mc_slot	4	4	2	4	baoan,dabu,meixian,xingning	baoan:da3 ton2;dabu:da3 ton2;meixian:da3 ton2;xingning:da3 ton2	待審
+珠被	zu1 pi1	high	mc_slot+mc_slot	4	4	2	4	baoan,hk,huiyang,meixian,xingning	baoan:zu1 pi1;hk:zu1 pi1;huiyang:zu1 pi1;meixian:zu1 pi1;xingning:zu1 pi1	待審
+番背	fan1 boi5	high	mc_slot+mc_slot	4	4	2	4	baoan,dabu,meixian,wuhua	baoan:fan1 boi5;dabu:fan1 boi5;meixian:fan1 boi5;wuhua:fan1 boi5	待審
+砧板	zen1 ban3	high	unique+mc_slot	4	4	2	4	baoan,dabu,hk,huiyang,meixian	baoan:zem1 ban3;dabu:zhem1 ban3;hk:ziem1 ban3;huiyang:ziem1 ban3;meixian:zem1 ban3	待審
+耕田佬	gang1 ten2 lau3	high	mc_slot+mc_slot+unique	4	4	2	4	baoan,hk,huiyang,meixian,xingning	baoan:gang1 ten2 lau3;hk:gang1 tien2 lau3;huiyang:gang1 tien2 lau3;meixian:gang1 tien2 lau3;xingning:gang1 tien2 lau3	待審
+後生哥	heu5 sang1 go1	medium	mc_slot+unique+mc_slot	4	4	2	4	baoan,dabu,meixian,xingning	baoan:hiu3 sang1 go1;dabu:heu5 sang1 gou1;meixian:heu5 sang1 go1;xingning:hiu5 sang1 go1	待審
+出月	cud7 nged8	high	mc_slot+mc_slot	4	4	2	3	baoan,dabu,danshui,meixian	baoan:cud7 ngied8;dabu:chud7 ngied8;danshui:cud7 nged8;meixian:cud7 ngiad8	待審
+脈門	mag7 mun2	high	unique+mc_slot	4	4	2	3	baoan,hk,huiyang,meixian,xingning	baoan:mag7 mun2;hk:mag7 mun2;huiyang:mag7 mun2;meixian:mag7 mun2;xingning:mag7 mun2	待審
+食祿痣	sid8 lug7 zi5	high	mc_slot+mc_slot+mc_slot	4	4	2	3	baoan,meixian,wuhua,xingning	baoan:sid8 lug7 zi5;meixian:siid8 lug7 zii5;wuhua:shid8 lug7 zhi5;xingning:shid8 lug8 zhii5	待審
+麻竹	ma2 zug7	high	mc_slot+mc_slot	4	4	2	3	baoan,meixian,wuhua,xingning	baoan:ma2 zug7;meixian:ma2 zug7;wuhua:ma2 zhug7;xingning:ma2 zhug7	待審
+麻衫	ma2 sam1	high	mc_slot+mc_slot	4	4	2	3	baoan,dabu,meixian,xingning	baoan:ma2 sam1;dabu:ma2 sam1;meixian:ma2 sam1;xingning:ma2 sang1	待審
+通氣	tung1 hi5	medium	mc_slot+mc_slot	4	4	2	3	baoan,dabu,meixian,xingning	baoan:tung1 hi5;dabu:tung1 ki5;meixian:tung1 hi5;xingning:tung1 shii5	待審
+兩點水	liong3 diam3 sui3	high	mc_slot+mc_slot+mc_slot	4	4	2	2	baoan,hk,huiyang,meixian,xingning	baoan:liong3 diam3 sui3;hk:liong3 diam3 sui3;huiyang:liong3 diam3 sui3;meixian:liong3 diam3 sui3;xingning:liong3 diang3 shui3	待審
+姊丈	zi3 cong1	high	mc_slot+mc_slot	4	5	2	2	changting,dabu,meixian,wuhua,xingning	changting:zi3 choong1;dabu:zi3 chong1;meixian:zi3 cong1;wuhua:zi3 chong1;xingning:zi3 chong1	待審
+白行	pag8 hang2	high	mc_slot+mc_slot	4	4	2	2	baoan,dabu,meixian,xingning	baoan:pag8 hang2;dabu:pag8 hang2;meixian:pag8 hang2;xingning:pag8 hang2	待審
+腳踏車	giog7 tab7 ca1	high	mc_slot+unique+mc_slot	4	5	2	2	baoan,changting,hk,huiyang,wuhua,xingning	baoan:giog7 tab8 ca1;changting:jio2 ta6 cha1;hk:giog7 tab8 ca1;huiyang:giog7 tab8 ca1;wuhua:giog7 tab8 cha1;xingning:giog7 tag8 ca1	待審
+落肉	log8 ngiug7	high	mc_slot+unique	4	4	2	2	baoan,dabu,meixian,xingning	baoan:log8 ngiug7;dabu:log8 ngiug7;meixian:log8 ngiug7;xingning:log8 niug7	待審
+講三講四	gong3 sam1 gong3 si5	high	mc_slot+mc_slot+mc_slot+mc_slot	4	4	2	2	baoan,meixian,wuhua,xingning	baoan:gong3 sam1 gong3 si5;meixian:gong3 sam1 gong3 si5;wuhua:gong3 sam1 gong3 si5;xingning:gong3 sang1 gong3 si5	待審
+着力	cog8 lid8	medium	non_mc_cognate+mc_slot	4	4	2	2	baoan,dabu,hk,huiyang,meixian	baoan:cog8 lid8;dabu:chog8 lid8;hk:cog8 lid8;huiyang:cog8 lid8;meixian:zog7 lid8	待審
+背角	boi5 gog7	review	missing_mc_slot+mc_slot	4	4	2	2	baoan,hk,huiyang,meixian,xingning	baoan:poi3 gog7;hk:poi5 gog7;huiyang:poi5 gog7;meixian:poi5 gog7;xingning:poi5 gog7	待審
+上隻月	song5 co5 nged8	review	mc_slot+missing_mc_slot+mc_slot	4	4	1	4	baoan,meixian,wuhua,xingning	baoan:song3 zag7 ngied8;meixian:song5 zag7 ngiad8;wuhua:shong3 zhag7 ngied8;xingning:shong5 zhag7 nied8	待審
+轉水	zon3 sui3	high	mc_slot+mc_slot	4	4	1	3	baoan,dabu,meixian,xingning	baoan:zon3 sui3;dabu:zhon3 shui3;meixian:zon3 sui3;xingning:zon3 shui3	待審
+作水	zog7 sui3	high	mc_slot+mc_slot	4	4	1	1	baoan,dabu,meixian,xingning	baoan:zog7 sui3;dabu:zog7 shui3;meixian:zog7 sui3;xingning:zog7 shui3	待審
+野老公	ia1 lau3 gung1	high	mc_slot+mc_slot+mc_slot	4	4	1	1	dabu,meixian,wuhua,xingning	dabu:rha1 lou3 gung1;meixian:ia1 lau3 gung1;wuhua:ia1 lau3 gung1;xingning:rha1 lau3 gung1	待審
+床刀	cong2 dau1	high	unique+mc_slot	4	4	0	0	danshui,meixian,wuhua,xingning	danshui:cong2 dau1;meixian:cong2 dau1;wuhua:cong2 dau1;xingning:cong2 dau1	待審
+唔怕	m1 pa5	high	non_mc_cognate+mc_slot	3	3	6	113	baoan,dabu,hk,huiyang	baoan:m1 pa5;dabu:m2 pa5;hk:m1 pa5;huiyang:m1 pa5	待審
+轉來	zon3 loi2	high	mc_slot+mc_slot	3	4	6	99	baoan,changting,hk,huiyang,xingning	baoan:zon3 loi2;changting:zhung3 lai2;hk:zon3 loi2;huiyang:zon3 loi2;xingning:zon3 loi2	待審
+食藥	sid8 iog8	high	mc_slot+mc_slot	3	3	6	17	baoan,hk,huiyang,wuhua	baoan:sid8 iog8;hk:sid8 iog8;huiyang:sid8 iog8;wuhua:shid8 iog8	待審
+難看	nen5 kon5	review	missing_mc_slot+mc_slot	3	3	6	14	baoan,hk,huiyang,wuhua	baoan:lan2 kon5;hk:lan2 kon5;huiyang:nan2 kon5;wuhua:nan2 kon5	待審
+好衰	hau3 soi1	high	mc_slot+unique	3	3	6	11	baoan,hk,huiyang,xingning	baoan:hau3 soi1;hk:hau3 soi1;huiyang:hau3 soi1;xingning:hau3 soi1	待審
+石板	sag8 ban3	medium	mc_slot+mc_slot	3	4	6	7	baoan,changting,meixian,wuhua	baoan:sag8 ban3;changting:sha6 bing3;meixian:sag8 ban3;wuhua:shag8 ban3	待審
+唔知	m2 di1	high	non_mc_cognate+non_mc_cognate	3	4	5	160	baoan,changting,meixian,xingning	baoan:m1 di1;changting:ung2 di1;meixian:m2 di1;xingning:m2 di1	待審
+幾時	gi3 si2	high	mc_slot+mc_slot	3	3	5	36	baoan,hk,huiyang,meixian	baoan:gi3 si2;hk:gid7 si2;huiyang:gid7 si2;meixian:gi3 sii2	待審
+特事	ted8 su5	high	unique+unique	3	4	5	32	changting,dabu,meixian,wuhua	changting:te2 sii5;dabu:ted8 sii5;meixian:tid8 sii5;wuhua:tid8 sii3	待審
+跌落	ded7 log8	high	unique+mc_slot	3	3	5	32	baoan,hk,huiyang,meixian	baoan:ded7 log8;hk:died7 log8;huiyang:died7 log8;meixian:died7 log8	待審
+燒火	sau1 fo3	high	mc_slot+mc_slot	3	4	5	28	baoan,changting,dabu,meixian	baoan:sau1 fo3;changting:shoo1 fo3;dabu:shau1 fou3;meixian:sau1 fo3	待審
+桌上	zog7 song5	high	unique+unique	3	3	5	25	baoan,hk,huiyang,meixian	baoan:zog7 song3;hk:zog7 song5;huiyang:zog7 song5;meixian:zog7 hong5	待審
+鄰舍	lin2 sa5	high	mc_slot+mc_slot	3	3	5	23	hk,huiyang,meixian,xingning	hk:lin2 sa5;huiyang:lin2 sa5;meixian:lin2 sa5;xingning:lin2 sha5	待審
+做好事	zo5 hau3 su5	high	unique+mc_slot+unique	3	3	5	15	baoan,wuhua,xingning	baoan:zo5 hau3 su3;wuhua:zo5 hau3 sii3;xingning:zo5 hau3 sii5	待審
+開店	hoi1 diam5	high	mc_slot+mc_slot	3	3	5	15	baoan,meixian,wuhua	baoan:koi1 diam5;meixian:koi1 diam5;wuhua:koi1 diam5	待審
+兩頭	liong3 teu2	high	mc_slot+mc_slot	3	3	5	14	baoan,dabu,hk,huiyang	baoan:liong3 tiu2;dabu:liong3 teu2;hk:liong3 teu2;huiyang:liong3 teu2	待審
+黃豆	vong2 teu5	high	mc_slot+mc_slot	3	3	5	13	hk,huiyang,meixian,wuhua	hk:vong2 teu5;huiyang:vong2 teu5;meixian:vong2 teu5;wuhua:vong2 teu3	待審
+半路	ban5 lu5	high	mc_slot+mc_slot	3	3	5	12	baoan,dabu,meixian	baoan:ban5 lu3;dabu:ban5 lu5;meixian:ban5 lu5	待審
+屋檐	vug7 iam2	high	mc_slot+mc_slot	3	3	5	12	baoan,meixian,wuhua	baoan:vug7 iam2;meixian:vug7 iam2;wuhua:vug7 iam2	待審
+神氣	sin2 hi5	high	mc_slot+mc_slot	3	3	5	11	baoan,dabu,wuhua	baoan:sin2 hi5;dabu:shin2 ki5;wuhua:shin2 shi5	待審
+潑水	pad7 sui3	high	unique+mc_slot	3	4	5	10	baoan,changting,meixian,wuhua	baoan:pad7 sui3;changting:pai2 shui3;meixian:fag7 sui3;wuhua:pad7 shui3	待審
+爛衫	lan5 sam1	high	mc_slot+mc_slot	3	3	5	10	baoan,meixian,xingning	baoan:lan3 sam1;meixian:lan5 sam1;xingning:lan5 sang1	待審
+着衫	zog7 sam1	high	non_mc_cognate+mc_slot	3	3	5	10	baoan,hk,huiyang,meixian	baoan:zog7 sam1;hk:zog7 sam1;huiyang:zog7 sam1;meixian:zog7 sam1	待審
+前幾日	cen2 gi3 ngid7	high	mc_slot+mc_slot+mc_slot	3	3	5	9	meixian,wuhua,xingning	meixian:cien2 gi3 ngid7;wuhua:cien2 gi3 ngid7;xingning:cien2 gi3 nid7	待審
+臘鴨	lab8 ab7	high	mc_slot+mc_slot	3	4	5	9	baoan,changting,meixian,xingning	baoan:lab8 ab7;changting:la6 a2;meixian:lab8 ab7;xingning:lag8 ag7	待審
+豬肝	zu1 gon1	high	mc_slot+mc_slot	3	3	5	9	baoan,hk,huiyang,meixian	baoan:zu1 gon1;hk:zu1 gon1;huiyang:zu1 gon1;meixian:zu1 gon1	待審
+人丁	ngin2 den1	high	mc_slot+unique	3	4	5	8	baoan,changting,dabu,meixian	baoan:ngin2 den1;changting:neng2 deng1;dabu:ngin2 den1;meixian:ngin2 den1	待審
+做生日	zo5 sang1 ngid7	high	unique+mc_slot+unique	3	3	5	8	baoan,meixian,wuhua	baoan:zo5 sang1 ngid7;meixian:zo5 sang1 ngid7;wuhua:zo5 sang1 ngid7	待審
+單衫	dan1 sam1	high	mc_slot+mc_slot	3	4	5	8	baoan,changting,wuhua,xingning	baoan:dan1 sam1;changting:dang1 sang1;wuhua:dan1 sam1;xingning:dan1 sang1	待審
+大房	tai5 fong2	high	mc_slot+mc_slot	3	4	5	8	baoan,changting,meixian,xingning	baoan:tai3 fong2;changting:tai6 foong2;meixian:tai5 fong2;xingning:tai5 fong2	待審
+好死	hau3 si3	high	mc_slot+mc_slot	3	3	5	8	dabu,hk,huiyang,xingning	dabu:hou3 si2;hk:hau3 si3;huiyang:hau3 si3;xingning:hau3 si3	待審
+手背	siu3 boi5	high	mc_slot+mc_slot	3	3	5	8	baoan,hk,huiyang,meixian	baoan:su3 boi5;hk:siu3 boi5;huiyang:siu3 boi5;meixian:su3 boi5	待審
+耙田	pa2 ten2	high	unique+mc_slot	3	4	5	8	baoan,changting,meixian,xingning	baoan:pa2 ten2;changting:pa2 ting2;meixian:pa2 tien2;xingning:pa2 tien2	待審
+車衫	ca1 sam1	high	mc_slot+mc_slot	3	3	5	8	baoan,hk,huiyang,wuhua	baoan:ca1 sam1;hk:ca1 sam1;huiyang:ca1 sam1;wuhua:cha1 sam1	待審
+灰塵	foi1 cin2	high	mc_slot+mc_slot	3	3	5	7	baoan,dabu,wuhua	baoan:foi1 cin2;dabu:foi1 chin2;wuhua:foi1 chin2	待審
+發子	bod7 zai3	high	unique+mc_slot	3	3	5	7	baoan,hk,huiyang,meixian	baoan:bod7 zu3;hk:bod7 zu3;huiyang:bod7 zu3;meixian:bod7 zii3	待審
+發大水	bod7 tai5 sui3	high	unique+mc_slot+mc_slot	3	4	5	6	changting,danshui,meixian,wuhua	changting:fai2 tai6 shu3;danshui:bod7 tai5 sui3;meixian:bod7 tai5 sui3;wuhua:bod7 tai3 shui3	待審
+屋下	vug7 ha1	high	mc_slot+unique	3	4	4	264	changting,dabu,hk,huiyang,xingning	changting:vu2 ha1;dabu:vug7 ka1;hk:vug7 ka1;huiyang:vug7 ka1;xingning:vug7 ha1	待審
+有滴	iu1 did8	high	mc_slot+unique	3	4	4	168	baoan,changting,hk,huiyang,meixian	baoan:iu1 did8;changting:iu1 di2;hk:iu1 tid8;huiyang:iu1 tid8;meixian:iu1 did7	待審
+目珠	mug7 zu1	high	mc_slot+mc_slot	3	3	4	54	dabu,meixian,wuhua	dabu:mug7 zhu1;meixian:mug7 zu1;wuhua:mug7 zhu1	待審
+過日	go5 ngid7	high	mc_slot+mc_slot	3	3	4	34	baoan,danshui,meixian	baoan:go5 ngid7;danshui:go5 ngid7;meixian:guo5 ngid7	待審
+早先	zau3 sen1	high	mc_slot+mc_slot	3	4	4	29	changting,meixian,wuhua,xingning	changting:zoo3 sing1;meixian:zau3 sien1;wuhua:zau3 sien1;xingning:zau3 sien1	待審
+唔定	m1 tin5	high	non_mc_cognate+mc_slot	3	3	4	24	baoan,hk,huiyang,xingning	baoan:m1 tin3;hk:m1 tin5;huiyang:m1 tin5;xingning:m2 tin5	待審
+滿身	man1 sin1	high	mc_slot+mc_slot	3	3	4	23	baoan,dabu,wuhua	baoan:man1 sin1;dabu:man1 shin1;wuhua:man1 shin1	待審
+老哥	lau3 go1	high	mc_slot+mc_slot	3	4	4	19	baoan,changting,hk,huiyang,wuhua	baoan:lau3 go1;changting:loo3 go1;hk:lau3 go1;huiyang:lau3 go1;wuhua:lau3 go1	待審
+唔得閒	m2 ded7 ham2	high	non_mc_cognate+mc_slot+unique	3	3	4	16	hk,huiyang,meixian,xingning	hk:m1 ded7 han2;huiyang:m1 ded7 han2;meixian:m2 ded7 han2;xingning:m2 died7 han2	待審
+前背	cen2 boi5	high	mc_slot+mc_slot	3	3	4	15	meixian,wuhua,xingning	meixian:cien2 boi5;wuhua:cien2 boi5;xingning:cien2 boi5	待審
+得人怕	ded7 ngin2 pa5	high	mc_slot+mc_slot+mc_slot	3	4	4	15	baoan,changting,hk,huiyang,xingning	baoan:ded7 ngin2 pa5;changting:de2 neng2 pa5;hk:ded7 ngin2 pa5;huiyang:ded7 ngin2 pa5;xingning:died7 nin2 pa5	待審
+火氣	fo3 hi5	high	mc_slot+mc_slot	3	4	4	15	baoan,changting,meixian,xingning	baoan:fo3 hi5;changting:fo3 xi5;meixian:fo3 hi5;xingning:fo3 shii5	待審
+涼茶	liong2 ca2	high	mc_slot+mc_slot	3	3	4	12	baoan,meixian,xingning	baoan:liong2 ca2;meixian:liong2 ca2;xingning:liong2 ca2	待審
+做夜	zo5 ia5	high	unique+mc_slot	3	3	4	10	baoan,meixian,wuhua	baoan:zo5 ia3;meixian:zo5 ia5;wuhua:zo5 ia3	待審
+鞋底	hai2 dai3	medium	mc_slot+mc_slot	3	3	4	10	baoan,hk,huiyang,meixian	baoan:hai2 dai3;hk:hai2 dai3;huiyang:hai2 dai3;meixian:hai2 dai3	待審
+今擺	gim1 bai3	high	mc_slot+mc_slot	3	3	4	9	meixian,wuhua,xingning	meixian:gim1 bai3;wuhua:gim1 bai3;xingning:gin1 bai3	待審
+兩子家娘	liong3 zai3 ga1 ngiong2	high	mc_slot+mc_slot+mc_slot+unique	3	3	4	9	baoan,meixian,xingning	baoan:liong3 zu3 ga1 ngiong2;meixian:liong3 zii3 ga1 ngiong2;xingning:liong3 zii3 ga1 niong2	待審
+屙屎唔出	o1 si3 m1 cud7	high	unique+mc_slot+non_mc_cognate+mc_slot	3	3	4	9	baoan,hk,huiyang,meixian	baoan:o1 si3 m1 cud7;hk:o1 si3 m1 cud7;huiyang:o1 si3 m1 cud7;meixian:o1 sii3 m2 cud7	待審
+暗晡夜	am5 bu1 ia5	high	mc_slot+mc_slot+mc_slot	3	3	4	9	dabu,meixian,xingning	dabu:am5 bu1 rha5;meixian:am5 bu1 ia5;xingning:ang5 bu1 rha5	待審
+好食懶做	hau3 sid8 lan1 zo5	review	missing_mc_slot+mc_slot+mc_slot+unique	3	4	4	9	baoan,changting,meixian,xingning	baoan:hau5 sid8 lan1 zo5;changting:hoo5 shii6 lang1 zo5;meixian:hau5 siid8 lan1 zo5;xingning:hau5 shid8 lan1 zo5	待審
+正月半	zang5 nged8 ban5	review	missing_mc_slot+mc_slot+mc_slot	3	4	4	9	changting,meixian,wuhua,xingning	changting:zhang1 ie6 bang5;meixian:zang1 ngiad8 ban5;wuhua:zhang1 ngied8 ban5;xingning:zang1 nied8 ban5	待審
+唔得死	m2 ded7 si3	high	non_mc_cognate+mc_slot+mc_slot	3	4	4	8	baoan,changting,meixian,xingning	baoan:m1 ded7 si3;changting:ung2 de2 si3;meixian:m2 ded7 si3;xingning:m2 died7 si3	待審
+打水	da3 sui3	high	unique+mc_slot	3	3	4	8	baoan,hk,huiyang,meixian	baoan:da3 sui3;hk:da3 sui3;huiyang:da3 sui3;meixian:da3 sui3	待審
+打藥	da3 iog8	high	unique+mc_slot	3	4	4	8	baoan,changting,meixian,xingning	baoan:da3 iog8;changting:da3 io6;meixian:da3 iog8;xingning:da3 rhog8	待審
+舊菜	kiu5 coi5	high	mc_slot+mc_slot	3	4	4	8	baoan,changting,meixian,xingning	baoan:kiu3 coi5;changting:qiu6 cue5;meixian:kiu5 coi5;xingning:kiu5 coi5	待審
+天色	ten1 sed7	high	mc_slot+mc_slot	3	3	4	7	baoan,meixian,xingning	baoan:ten1 sed7;meixian:tien1 sed7;xingning:tien1 sied7	待審
+婆太	po2 tai5	high	mc_slot+mc_slot	3	4	4	7	baoan,changting,hk,huiyang,meixian	baoan:po2 tai5;changting:po2 tai5;hk:po2 tai5;huiyang:po2 tai5;meixian:po2 tai5	待審
+怕係	pa5 he5	high	mc_slot+unique	3	3	4	7	baoan,hk,huiyang,meixian	baoan:pa5 he5;hk:fa5 he5;huiyang:fa5 he5;meixian:pa5 he5	待審
+春光	cun1 gong1	high	mc_slot+mc_slot	3	3	4	7	baoan,dabu,xingning	baoan:cun1 gong1;dabu:chun1 guong1;xingning:cun1 gong1	待審
+水筆	sui3 bid7	high	mc_slot+mc_slot	3	4	4	7	baoan,changting,danshui,hk,huiyang	baoan:sui3 bid7;changting:shu3 bi2;danshui:sui3 bid7;hk:sui3 bid7;huiyang:sui3 bid7	待審
+生食	sang1 sid8	high	mc_slot+mc_slot	3	3	4	7	baoan,hk,huiyang,meixian	baoan:sang1 sid8;hk:sang1 sid8;huiyang:sang1 sid8;meixian:sang1 siid8	待審
+白糖	pag8 tong2	high	mc_slot+mc_slot	3	3	4	7	baoan,hk,huiyang,meixian	baoan:pag8 tong2;hk:pag8 tong2;huiyang:pag8 tong2;meixian:pag8 tong2	待審
+精豬肉	ziang1 zu1 ngiug7	high	mc_slot+mc_slot+unique	3	3	4	7	hk,huiyang,wuhua,xingning	hk:ziang1 zu1 ngiug7;huiyang:ziang1 zu1 ngiug7;wuhua:ziang1 zhu1 ngiug7;xingning:ziang1 zhu1 niug7	待審
+蛇頭	sa2 teu2	high	mc_slot+mc_slot	3	3	4	7	baoan,hk,huiyang,meixian	baoan:sa2 tiu2;hk:sa2 teu2;huiyang:sa2 teu2;meixian:sa2 teu2	待審
+賊婆	zud8 po2	high	unique+mc_slot	3	4	4	7	baoan,changting,meixian,xingning	baoan:ced8 po2;changting:ce6 po2;meixian:ced8 po2;xingning:cied8 po2	待審
+頭家	teu2 ga1	high	mc_slot+mc_slot	3	4	4	7	changting,dabu,meixian,xingning	changting:teu2 ga1;dabu:teu2 ga1;meixian:teu2 ga1;xingning:tio2 ga1	待審
+古板	gu3 ban3	high	mc_slot+mc_slot	3	4	4	6	baoan,changting,meixian,xingning	baoan:gu3 ban3;changting:gu3 bang3;meixian:gu3 ban3;xingning:gu3 ban3	待審
+大番薯	tai5 fan1 su2	high	mc_slot+mc_slot+unique	3	4	4	6	baoan,changting,meixian,xingning	baoan:tai3 fan1 su2;changting:tai6 fang1 shu2;meixian:tai5 fan1 su2;xingning:tai5 fan1 shu2	待審
+斤半	gin1 ban5	high	mc_slot+mc_slot	3	3	4	6	baoan,hk,huiyang,wuhua	baoan:gin1 ban5;hk:gin1 ban5;huiyang:gin1 ban5;wuhua:gin1 ban5	待審
+田契	ten2 ke5	high	mc_slot+unique	3	3	4	6	baoan,meixian,wuhua	baoan:ten2 ke5;meixian:tien2 ke5;wuhua:tien3 ke5	待審
+草帽	cau3 mau5	high	mc_slot+mc_slot	3	3	4	6	baoan,hk,huiyang,meixian	baoan:cau3 mau3;hk:cau3 mau5;huiyang:cau3 mau5;meixian:cau3 mau5	待審
+菜乾	coi5 gon1	high	mc_slot+mc_slot	3	3	4	6	baoan,hk,huiyang,xingning	baoan:coi5 gon1;hk:coi5 gon1;huiyang:coi5 gon1;xingning:coi5 gon1	待審
+踏碓	tab7 tab7	high	unique+non_mc_cognate	3	3	4	6	baoan,wuhua,xingning	baoan:tab8 doi5;wuhua:tab8 doi5;xingning:dag8 doi5	待審
+轉屋下	zon3 vug7 ha1	high	mc_slot+mc_slot+unique	3	3	4	6	hk,huiyang,meixian,wuhua	hk:zon3 vug7 ka1;huiyang:zon3 vug7 ka1;meixian:zon3 vug7 kua1;wuhua:zhon3 vug7 ga1	待審
+酒娘	ziu3 ngiong2	high	mc_slot+unique	3	3	4	6	hk,huiyang,meixian,xingning	hk:ziu3 ngiong2;huiyang:ziu3 ngiong2;meixian:ziu3 ngiong2;xingning:ziu3 niong2	待審
+雞髻	gai1 gi5	high	mc_slot+mc_slot	3	3	4	6	baoan,meixian,wuhua	baoan:gai1 gi5;meixian:ge1 gi5;wuhua:gai1 gi5	待審
+駁火	bog7 fo3	high	mc_slot+mc_slot	3	4	4	6	baoan,changting,meixian,xingning	baoan:bog7 fo3;changting:bo2 fo3;meixian:bog7 fo3;xingning:bog7 fo3	待審
+鴨嫲	ab7 ma2	high	mc_slot+unique	3	4	4	6	changting,meixian,wuhua,xingning	changting:a2 ma2;meixian:ab7 ma2;wuhua:ab7 ma2;xingning:ag7 ma2	待審
+唔使客氣	m1 su3 hag7 hi5	high	non_mc_cognate+mc_slot+mc_slot+mc_slot	3	3	4	5	baoan,hk,huiyang,wuhua	baoan:m1 su3 hag7 hi5;hk:m1 su3 hag7 hi5;huiyang:m1 su3 hag7 hi5;wuhua:m2 sii3 kag7 shi5	待審
+炙日頭	zag7 ngid7 teu2	high	mc_slot+unique+mc_slot	3	3	4	5	baoan,meixian,wuhua	baoan:zag7 ngid7 tiu2;meixian:zag7 ngid7 teu2;wuhua:zhag7 ngid7 teu3	待審
+結疤	ged7 ban1	high	mc_slot+unique	3	3	4	5	baoan,hk,huiyang,wuhua	baoan:ged7 ba1;hk:gied7 ba1;huiyang:gied7 ba1;wuhua:gied7 ba1	待審
+結石	ged7 sag8	high	mc_slot+mc_slot	3	3	4	5	baoan,hk,huiyang,meixian	baoan:ged7 sag8;hk:gied7 sag8;huiyang:gied7 sag8;meixian:giad7 sag8	待審
+蝦米	ha2 mi3	high	unique+mc_slot	3	4	4	5	baoan,changting,dabu,hk,huiyang	baoan:ha2 mi3;changting:ha2 mi3;dabu:ha1 mi3;hk:ha1 mi3;huiyang:ha1 mi3	待審
+起風	hi3 fung1	high	mc_slot+mc_slot	3	3	4	5	baoan,meixian,wuhua	baoan:hi3 fung1;meixian:hi3 fung1;wuhua:shi3 fung1	待審
+長凳	cong2 den5	high	mc_slot+mc_slot	3	4	4	5	baoan,changting,hk,huiyang,wuhua	baoan:cong2 den5;changting:choong2 deng5;hk:cong2 den5;huiyang:cong2 den5;wuhua:chong2 den5	待審
+額門	ngiag7 mun2	high	unique+mc_slot	3	4	4	5	changting,dabu,wuhua,xingning	changting:nia2 meng2;dabu:ngiag7 mun2;wuhua:ngiag7 mun2;xingning:niag7 mun2	待審
+飽滿	bau3 man1	high	mc_slot+mc_slot	3	3	4	5	baoan,dabu,hk,huiyang	baoan:bau3 man1;dabu:bau3 man1;hk:bau3 man1;huiyang:bau3 man1	待審
+冷落	lang1 log8	medium	mc_slot+mc_slot	3	3	4	5	baoan,dabu,hk,huiyang	baoan:lang1 log8;dabu:len1 log8;hk:lang1 log8;huiyang:lang1 log8	待審
+淋菜	lin3 coi5	review	missing_mc_slot+mc_slot	3	3	4	5	baoan,danshui,hk,huiyang	baoan:lim2 coi5;danshui:lim3 coi5;hk:lim2 coi2;huiyang:lim2 coi2	待審
+哪裏	nai5 di1	high	unique+unique	3	3	4	4	baoan,hk,huiyang,wuhua	baoan:la3 li3;hk:lai5 li1;huiyang:nai5 li1;wuhua:nai3 li1	待審
+尿缸	ngiau5 gong1	high	mc_slot+unique	3	3	4	4	baoan,meixian,wuhua	baoan:ngiau3 gong1;meixian:ngiau5 gong1;wuhua:niau3 gong1	待審
+平洋	pin2 iong2	high	mc_slot+mc_slot	3	4	4	4	baoan,changting,meixian,xingning	baoan:piang2 iong2;changting:piang2 ioong2;meixian:piang2 iong2;xingning:piang2 rhong2	待審
+投河	teu2 ho2	high	mc_slot+mc_slot	3	3	4	4	baoan,hk,huiyang,wuhua	baoan:tiu2 ho2;hk:teu2 ho2;huiyang:teu2 ho2;wuhua:teu2 ho2	待審
+斷火煙	ton1 fo3 ian1	high	mc_slot+mc_slot+unique	3	3	4	4	baoan,meixian,wuhua	baoan:ton1 fo3 ien1;meixian:ton1 fo3 ian1;wuhua:ton1 fo3 ien1	待審
+月食	nged8 sid8	high	mc_slot+mc_slot	3	3	4	4	baoan,hk,huiyang,meixian	baoan:ngied8 sid8;hk:ngied8 sid8;huiyang:ngied8 sid8;meixian:ngiad8 siid8	待審
+解酒	gai3 ziu3	high	mc_slot+mc_slot	3	3	4	4	hk,huiyang,meixian,xingning	hk:gai3 ziu3;huiyang:gai3 ziu3;meixian:giai3 ziu3;xingning:gai3 ziu3	待審
+哪個	nai5 gai5	high	unique+mc_slot	3	3	3	60	baoan,hk,huiyang,meixian	baoan:la3 go5;hk:lai5 go5;huiyang:nai5 go5;meixian:ngai5 ge5	待審
+大齊家	tai5 ci1 ga1	review	mc_slot+missing_mc_slot+mc_slot	3	3	3	43	baoan,hk,huiyang,meixian	baoan:tai3 ce2 ga1;hk:tai5 ci2 ga1;huiyang:tai5 ci2 ga1;meixian:tai5 ce2 ga1	待審
+賊古	zud8 gu3	high	unique+mc_slot	3	3	3	24	dabu,meixian,xingning	dabu:ced8 gu3;meixian:ced8 gu3;xingning:cied8 gu3	待審
+打鐵	da3 ted7	high	unique+mc_slot	3	3	3	14	baoan,hk,huiyang,meixian	baoan:da3 ted7;hk:da3 tied7;huiyang:da3 tied7;meixian:da3 tied7	待審
+有兜	iu1 deu1	high	mc_slot+mc_slot	3	3	3	14	baoan,meixian,xingning	baoan:iu1 diu1;meixian:iu1 deu1;xingning:rhu1 diu1	待審
+目睡	mug7 soi5	high	mc_slot+unique	3	4	3	14	baoan,changting,meixian,xingning	baoan:mug7 soi3;changting:mu2 shue6;meixian:mug7 soi5;xingning:mug7 shoi5	待審
+側角	zed7 gog7	high	mc_slot+mc_slot	3	4	3	12	changting,dabu,meixian,xingning	changting:ze2 go2;dabu:zed7 gog7;meixian:zed7 gog7;xingning:zied7 gog7	待審
+手帕	siu3 pa5	high	mc_slot+unique	3	4	3	12	baoan,changting,meixian,wuhua	baoan:su3 pa5;changting:sheu3 pa5;meixian:su3 pa5;wuhua:shiu3 pa5	待審
+打早	da3 zau3	high	unique+mc_slot	3	4	3	11	baoan,changting,meixian,xingning	baoan:da3 zau3;changting:da3 zoo3;meixian:da3 zau3;xingning:da3 zau3	待審
+學行	hog8 hang2	high	mc_slot+mc_slot	3	4	3	10	baoan,changting,meixian,xingning	baoan:hog8 hang2;changting:ho6 hang2;meixian:hog8 hang2;xingning:hog8 hang2	待審
+好搞	hau3 gau3	medium	mc_slot+non_mc_cognate	3	4	3	10	baoan,changting,meixian,xingning	baoan:hau3 gau3;changting:hoo5 goo3;meixian:hau5 gau3;xingning:hau3 gau3	待審
+名望	miang2 mong5	high	mc_slot+mc_slot	3	3	3	9	baoan,dabu,hk,huiyang	baoan:miang2 mong3;dabu:miang2 vong5;hk:min2 mong5;huiyang:min2 mong5	待審
+唔使講	m1 su3 gong3	high	non_mc_cognate+mc_slot+mc_slot	3	3	3	9	baoan,hk,huiyang,xingning	baoan:m1 su3 gong3;hk:m1 su3 gong3;huiyang:m1 su3 gong3;xingning:m2 sii3 gong3	待審
+圓桌	ian2 zog7	high	unique+unique	3	3	3	9	baoan,meixian,wuhua	baoan:ien2 zog7;meixian:ian2 zog7;wuhua:ien2 zog7	待審
+地泥	ti5 nai2	high	mc_slot+mc_slot	3	3	3	9	dabu,meixian,xingning	dabu:ti2 nei2;meixian:ti5 nai2;xingning:ti5 nai2	待審
+墟日	hi1 ngid7	high	unique+mc_slot	3	3	3	9	baoan,meixian,wuhua	baoan:hi1 ngid7;meixian:hi1 ngid7;wuhua:shi1 nid7	待審
+手盤	siu3 pan2	high	mc_slot+mc_slot	3	4	3	9	baoan,changting,meixian,xingning	baoan:su3 pan2;changting:sheu3 pang2;meixian:su3 pan2;xingning:shu3 pan2	待審
+盲知	mang2 di1	high	mc_slot+non_mc_cognate	3	3	3	9	dabu,meixian,xingning	dabu:mang3 di1;meixian:mang2 di1;xingning:mang2 di1	待審
+禾稈	vo2 gon3	high	mc_slot+mc_slot	3	4	3	9	baoan,changting,meixian,xingning	baoan:vo2 gon3;changting:vo2 gung3;meixian:vo2 gon3;xingning:vo2 gon3	待審
+钁鋤	giog7 co2	high	unique+unique	3	3	3	9	baoan,hk,huiyang,wuhua	baoan:giog7 co2;hk:giog7 co2;huiyang:giog7 co2;wuhua:giog7 co2	待審
+三牲	sam1 sang1	high	mc_slot+unique	3	4	3	8	baoan,changting,meixian,xingning	baoan:sam1 sang1;changting:sang1 seng1;meixian:sam1 sen1;xingning:sang1 sang1	待審
+公婆	gung1 po2	high	mc_slot+mc_slot	3	4	3	8	baoan,changting,meixian,xingning	baoan:gung1 po2;changting:gong1 po2;meixian:gung1 po2;xingning:gung1 po2	待審
+唔得倒	m2 ded7 dau3	high	non_mc_cognate+mc_slot+mc_slot	3	3	3	8	baoan,meixian,xingning	baoan:m1 ded7 dau3;meixian:m2 ded7 dau3;xingning:m2 died7 dau3	待審
+定着	tin5 cog8	high	mc_slot+non_mc_cognate	3	3	3	8	dabu,meixian,xingning	dabu:ten5 chog8;meixian:tin5 cog8;xingning:tin5 cog8	待審
+打腳	da3 giog7	high	unique+mc_slot	3	3	3	8	baoan,meixian,xingning	baoan:da3 giog7;meixian:da3 giog7;xingning:da3 giog7	待審
+死死	si3 si3	high	mc_slot+mc_slot	3	3	3	8	dabu,meixian,xingning	dabu:si2 si3;meixian:si3 si3;xingning:si3 si3	待審
+臭火煙	ciu5 fo3 ian1	high	mc_slot+mc_slot+unique	3	3	3	8	baoan,meixian,wuhua	baoan:ciu5 fo3 ien1;meixian:cu5 fo3 ian1;wuhua:chiu5 fo3 ien1	待審
+起頭	hi3 teu2	high	mc_slot+mc_slot	3	3	3	8	baoan,meixian,xingning	baoan:hi3 tiu2;meixian:hi3 teu2;xingning:shii3 tio2	待審
+陰間	im1 gan5	high	mc_slot+non_mc_cognate	3	3	3	8	baoan,hk,huiyang,meixian	baoan:im1 gan1;hk:im1 gan1;huiyang:im1 gan1;meixian:im1 gian1	待審
+電風扇	ten5 fung1 sen5	high	mc_slot+mc_slot+mc_slot	3	3	3	8	baoan,meixian,xingning	baoan:ten3 fung1 sen5;meixian:tien5 fung1 san5;xingning:tien5 fung1 shien5	待審
+面巾	men5 gin1	high	mc_slot+mc_slot	3	3	3	8	baoan,danshui,xingning	baoan:men5 gin1;danshui:men5 gin1;xingning:mien5 gin1	待審
+側門	zed7 mun2	high	mc_slot+mc_slot	3	3	3	7	baoan,hk,huiyang,xingning	baoan:zed7 mun2;hk:zed7 mun2;huiyang:zed7 mun2;xingning:zied7 mun2	待審
+火燭	fo3 zug7	high	mc_slot+mc_slot	3	4	3	7	baoan,changting,hk,huiyang,meixian	baoan:fo3 zug7;changting:fo3 zhu2;hk:fo3 zug7;huiyang:fo3 zug7;meixian:fo3 zug7	待審
+禾稈草	vo2 gon3 cau3	high	mc_slot+mc_slot+mc_slot	3	3	3	7	baoan,hk,huiyang,meixian	baoan:vo2 gon3 cau3;hk:vo2 gon3 cau3;huiyang:vo2 gon3 cau3;meixian:vo2 gon3 cau3	待審
+結恭	ged7 giung1	high	mc_slot+unique	3	3	3	7	baoan,hk,huiyang,xingning	baoan:ged7 giung1;hk:gied7 giung1;huiyang:gied7 giung1;xingning:gied7 gong1	待審
+腳毛	giog7 mau1	high	mc_slot+unique	3	4	3	7	baoan,changting,hk,huiyang,xingning	baoan:giog7 mau1;changting:jio2 moo1;hk:giog7 mau1;huiyang:giog7 mau1;xingning:giog7 mau1	待審
+雜貨店	cab8 fo5 diam5	high	mc_slot+mc_slot+mc_slot	3	3	3	7	baoan,meixian,wuhua	baoan:cab8 fo5 diam5;meixian:cab8 fo5 diam5;wuhua:cab8 fo5 diam5	待審
+出目汁	cud7 mug7 zib7	medium	mc_slot+mc_slot+mc_slot	3	4	3	7	changting,meixian,wuhua,xingning	changting:che2 mu2 zhii2;meixian:cud7 mug7 ziib7;wuhua:chud7 mug7 zhib7;xingning:cud7 mug7 zug7	待審
+耳背	ngi3 boi5	medium	unique+mc_slot	3	4	3	7	baoan,changting,hk,huiyang,meixian	baoan:ngi3 poi3;changting:ni3 pue6;hk:ngi3 boi5;huiyang:ngi3 boi5;meixian:ngi3 boi5	待審
+三長兩短	sam1 cong2 liong3 don3	high	mc_slot+mc_slot+mc_slot+mc_slot	3	4	3	6	baoan,changting,hk,huiyang,meixian	baoan:sam1 cong2 liong3 don3;changting:sang1 choong2 dioong3 dung3;hk:sam1 cong2 liong3 don3;huiyang:sam1 cong2 liong3 don3;meixian:sam1 cong2 liong3 don3	待審
+做朝	zo5 zau1	high	unique+mc_slot	3	3	3	6	baoan,meixian,wuhua	baoan:zo5 zau1;meixian:zo5 zau1;wuhua:zo5 zhau1	待審
+傍酒	bong3 ziu3	high	unique+mc_slot	3	3	3	6	baoan,hk,huiyang,meixian	baoan:bong3 siu3;hk:bong3 ziu3;huiyang:bong3 ziu3;meixian:bong3 ziu3	待審
+凳腳	den5 giog7	high	mc_slot+mc_slot	3	4	3	6	baoan,changting,meixian,xingning	baoan:den5 giog7;changting:deng5 jio2;meixian:den5 giog7;xingning:dien5 giog7	待審
+日頭下	ngid7 teu2 ha1	high	mc_slot+mc_slot+mc_slot	3	3	3	6	baoan,meixian,xingning	baoan:ngid7 tiu2 ha1;meixian:ngid7 teu2 ha1;xingning:nid7 tio2 ha1	待審
+番豆仁	fan1 teu5 in2	high	mc_slot+mc_slot+unique	3	3	3	6	meixian,wuhua,xingning	meixian:fan1 teu5 in2;wuhua:fan1 teu3 in2;xingning:fan1 tiu5 rhin2	待審
+睡當晝	soi5 dong1 ziu5	high	unique+mc_slot+mc_slot	3	3	3	6	meixian,wuhua,xingning	meixian:soi5 dong1 zu5;wuhua:shoi3 dong1 zhiu5;xingning:shoi5 dong1 zhu5	待審
+脫色	tod7 sed7	high	mc_slot+mc_slot	3	3	3	6	baoan,dabu,meixian	baoan:tod7 sed7;dabu:tod7 sed7;meixian:tod7 sed7	待審
+藥丸	iog8 ien2	high	mc_slot+unique	3	3	3	6	baoan,dabu,hk,huiyang	baoan:iog8 ien2;dabu:rhog8 vien2;hk:iog8 ien2;huiyang:iog8 ien2	待審
+衣櫥	i1 cu2	high	mc_slot+unique	3	3	3	6	meixian,wuhua,xingning	meixian:i1 cu2;wuhua:i1 chu2;xingning:rhii1 chu2	待審
+衰鬼	soi1 gui3	high	unique+mc_slot	3	4	3	6	baoan,changting,meixian,xingning	baoan:soi1 gui3;changting:sue1 gui3;meixian:soi1 gui3;xingning:soi1 gui3	待審
+豆腐頭	teu5 fu5 teu2	high	mc_slot+mc_slot+mc_slot	3	3	3	6	baoan,meixian,wuhua	baoan:tiu3 fu3 tiu2;meixian:teu5 fu5 teu2;wuhua:teu3 fu3 teu2	待審
+豬肚	zu1 du3	high	mc_slot+mc_slot	3	3	3	6	baoan,meixian,xingning	baoan:zu1 du3;meixian:zu1 du3;xingning:zu1 du3	待審
+車針	ca1 zim1	high	mc_slot+mc_slot	3	3	3	6	baoan,meixian,xingning	baoan:ca1 zim1;meixian:ca1 ziim1;xingning:ca1 zung1	待審
+針眼	zim1 ngan3	high	mc_slot+mc_slot	3	4	3	6	baoan,changting,meixian,wuhua	baoan:zim1 ngan3;changting:zheng1 ngang3;meixian:ziim1 ngian3;wuhua:zhim1 ngan3	待審
+佢兜	gi2 deu1	high	unique+mc_slot	3	3	3	5	hk,huiyang,wuhua,xingning	hk:gia1 deu1;huiyang:gia1 deu1;wuhua:gi2 deu1;xingning:gi2 diu1	待審
+做賊	zo5 zud8	high	unique+unique	3	3	3	5	baoan,meixian,xingning	baoan:zo5 ced8;meixian:zo5 ced8;xingning:zo5 cied8	待審
+叔伯姊妹	sug7 bag7 zi3 moi5	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	5	baoan,meixian,wuhua	baoan:sug7 bag7 zi3 moi5;meixian:sug7 bag7 zi3 moi5;wuhua:shug7 bag7 zi3 moi3	待審
+叔伯阿哥	sug7 bag7 ag8 go1	high	mc_slot+mc_slot+non_mc_cognate+mc_slot	3	3	3	5	baoan,meixian,xingning	baoan:sug7 bag7 a1 go1;meixian:sug7 bag7 a1 go1;xingning:shug7 bag7 a1 go1	待審
+土話	tu3 va5	high	mc_slot+unique	3	4	3	5	baoan,changting,hk,huiyang,meixian	baoan:tu3 va3;changting:tu3 fa6;hk:tu3 va5;huiyang:tu3 va5;meixian:tu3 fa5	待審
+家生	ga1 sang1	high	mc_slot+mc_slot	3	3	3	5	baoan,meixian,xingning	baoan:ga1 sang1;meixian:ga1 sang1;xingning:ga1 sang1	待審
+手巾仔	siu3 gin1 zai3	high	mc_slot+mc_slot+unique	3	3	3	5	baoan,danshui,hk,huiyang	baoan:su3 gin1 zai3;danshui:siu3 gin1 zai3;hk:siu3 gin1 zai3;huiyang:siu3 gin1 zai3	待審
+打種	da3 zung3	high	unique+mc_slot	3	3	3	5	baoan,hk,huiyang,xingning	baoan:da3 zung3;hk:da3 zung3;huiyang:da3 zung3;xingning:da3 zhung3	待審
+斷尾	ton1 mui1	high	mc_slot+mc_slot	3	3	3	5	baoan,hk,huiyang,xingning	baoan:ton1 mui1;hk:ton1 mui1;huiyang:ton1 mui1;xingning:ton1 mi1	待審
+橫直	vang2 cid8	high	mc_slot+mc_slot	3	4	3	5	baoan,changting,meixian,xingning	baoan:vang2 cid8;changting:vang2 chii6;meixian:vang2 ciid8;xingning:vang2 chid8	待審
+油麻	iu2 ma2	high	mc_slot+mc_slot	3	3	3	5	baoan,danshui,hk,huiyang	baoan:iu2 ma2;danshui:iu2 ma2;hk:iu2 ma2;huiyang:iu2 ma2	待審
+火煙	fo3 ian1	high	mc_slot+unique	3	3	3	5	baoan,meixian,xingning	baoan:fo3 ien1;meixian:fo3 ian1;xingning:fo3 rhen1	待審
+火酒	fo3 ziu3	high	mc_slot+mc_slot	3	4	3	5	baoan,changting,meixian,xingning	baoan:fo3 siu3;changting:fo3 ziu3;meixian:fo3 ziu3;xingning:fo3 ziu3	待審
+煙屎	ian1 si3	high	unique+mc_slot	3	4	3	5	baoan,changting,meixian,xingning	baoan:ien1 si3;changting:ing1 shii3;meixian:ian1 sii3;xingning:rhen1 shii3	待審
+爛命	lan5 miang5	high	mc_slot+mc_slot	3	3	3	5	baoan,hk,huiyang,xingning	baoan:lan3 miang3;hk:lan5 miang5;huiyang:lan5 miang5;xingning:lan5 miang5	待審
+米汁水	mi3 zib7 sui3	high	mc_slot+mc_slot+mc_slot	3	3	3	5	baoan,meixian,xingning	baoan:mi3 zib7 sui3;meixian:mi3 ziib7 sui3;xingning:mi3 zhug7 shui1	待審
+粉仔	fun3 zai3	high	mc_slot+unique	3	3	3	5	baoan,danshui,hk,huiyang	baoan:fun3 zai3;danshui:fun3 zai3;hk:fun3 zai3;huiyang:fun3 zai3	待審
+興頭	hin3 teu2	high	unique+mc_slot	3	4	3	5	baoan,changting,meixian,xingning	baoan:him5 tiu2;changting:sheng5 teu2;meixian:hin5 teu2;xingning:sin3 tio2	待審
+落貨	log8 fo5	high	mc_slot+mc_slot	3	3	3	5	baoan,hk,huiyang,xingning	baoan:log8 fo5;hk:log8 fo5;huiyang:log8 fo5;xingning:log8 fo5	待審
+蠻牛	man2 ngiu2	high	mc_slot+mc_slot	3	4	3	5	baoan,changting,meixian,xingning	baoan:man2 ngiu2;changting:mang2 ngeu2;meixian:man2 ngiu2;xingning:man2 niu2	待審
+角頭	gog7 teu2	high	mc_slot+mc_slot	3	3	3	5	baoan,meixian,xingning	baoan:gog7 tiu2;meixian:gog7 teu2;xingning:gog7 tio2	待審
+酒壺	ziu3 fu2	high	mc_slot+mc_slot	3	3	3	5	baoan,meixian,xingning	baoan:siu3 fu2;meixian:ziu3 fu2;xingning:ziu3 fu2	待審
+長生板	cong2 sang1 ban3	high	mc_slot+mc_slot+mc_slot	3	3	3	5	hk,huiyang,meixian,xingning	hk:cong2 sang1 ban3;huiyang:cong2 sang1 ban3;meixian:cong2 sang1 ban3;xingning:cong2 sang1 ban3	待審
+閒錢	ham2 cen2	high	unique+mc_slot	3	4	3	5	baoan,changting,dabu,meixian	baoan:han2 cen2;changting:hang2 cing2;dabu:heen2 cien2;meixian:han2 cien2	待審
+頷頭	ngam3 teu2	high	unique+mc_slot	3	4	3	5	baoan,changting,meixian,wuhua	baoan:ngam3 tiu2;changting:ngang3 teu2;meixian:ngam3 teu2;wuhua:dam1 teu2	待審
+馬腳	ma1 giog7	high	mc_slot+mc_slot	3	4	3	5	baoan,changting,dabu,meixian	baoan:ma1 giog7;changting:ma1 jio2;dabu:ma1 giog7;meixian:ma1 giog7	待審
+麻糖	ma2 tong2	high	mc_slot+mc_slot	3	3	3	5	baoan,hk,huiyang,meixian	baoan:ma2 tong2;hk:ma2 tong2;huiyang:ma2 tong2;meixian:ma2 tong2	待審
+芒種	miong1 zung3	medium	unique+mc_slot	3	4	3	5	baoan,changting,hk,huiyang,meixian	baoan:mong2 zung3;changting:mioong2 zhong5;hk:mong2 zung3;huiyang:mong2 zung3;meixian:mong1 zung5	待審
+敗家仔	pad7 ga1 zai3	review	missing_mc_slot+mc_slot+unique	3	3	3	5	baoan,hk,huiyang,meixian	baoan:pai3 ga1 zai3;hk:pai5 ga1 zai3;huiyang:pai5 ga1 zai3;meixian:pai5 ga1 zai3	待審
+淋水	lin3 sui3	review	missing_mc_slot+mc_slot	3	4	3	5	baoan,changting,meixian,wuhua	baoan:lim2 sui3;changting:deng2 shu3;meixian:lim2 sui3;wuhua:lim2 shui3	待審
+湊陣	ceu3 cin5	review	missing_mc_slot+mc_slot	3	3	3	5	baoan,meixian,wuhua	baoan:ciu5 cin3;meixian:ceu5 ciin5;wuhua:ceu5 chin3	待審
+三角尺	sam1 gog7 cag7	high	mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:sam1 gog7 cag7;hk:sam1 gog7 cag7;huiyang:sam1 gog7 cag7;meixian:sam1 gog7 zag7	待審
+半斤八兩	ban5 gin1 bad7 liong3	high	mc_slot+mc_slot+mc_slot+mc_slot	3	4	3	4	baoan,changting,hk,huiyang,meixian	baoan:ban5 gin1 bad7 liong1;changting:bang5 geng1 be2 dioong1;hk:ban5 gin1 bad7 liong1;huiyang:ban5 gin1 bad7 liong1;meixian:ban5 gin1 bad7 liong1	待審
+唔對路	m2 doi5 lu5	high	non_mc_cognate+mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:m1 dui5 lu3;meixian:m2 dui5 lu5;xingning:m2 dui5 lu5	待審
+大命	tai5 miang5	high	mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:tai3 miang3;hk:tai5 miang5;huiyang:tai5 miang5;xingning:tai5 miang5	待審
+大舅	tai5 kiu1	high	mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:tai3 kiu1;hk:tai5 kiu1;huiyang:tai5 kiu1;meixian:tai5 kiu1	待審
+大花面	tai5 fa1 men5	high	mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:tai3 fa1 men5;meixian:tai5 fa1 mien5;xingning:tai5 fa1 mien5	待審
+契家佬	ke5 ga1 lau3	high	unique+mc_slot+unique	3	3	3	4	baoan,danshui,hk,huiyang	baoan:ke5 ga1 lau3;danshui:ke5 ga1 lau3;hk:ke5 ga1 lau3;huiyang:ke5 ga1 lau3	待審
+好運氣	hau3 iun5 hi5	high	mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:hau3 iun3 hi5;meixian:hau3 iun5 hi5;xingning:hau3 rhun5 shii5	待審
+好閒	hau3 ham2	high	mc_slot+unique	3	3	3	4	baoan,hk,huiyang,xingning	baoan:hau3 han2;hk:hau3 han2;huiyang:hau3 han2;xingning:hau3 han2	待審
+定神	tin5 sin2	high	mc_slot+mc_slot	3	4	3	4	baoan,changting,dabu,hk,huiyang	baoan:tin3 sin2;changting:teng6 sheng2;dabu:ten5 shin2;hk:tin5 sin2;huiyang:tin5 sin2	待審
+寡婦	gua3 bu1	high	unique+unique	3	3	3	4	baoan,hk,huiyang,meixian	baoan:ga3 fu3;hk:ga3 fu5;huiyang:ga3 fu5;meixian:gua3 fu5	待審
+打地氣	da3 ti5 hi5	high	unique+mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:da3 ti3 hi5;hk:da3 ti5 hi5;huiyang:da3 ti5 hi5;xingning:da3 ti5 shii5	待審
+打本	da3 bun3	high	unique+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:da3 bun3;hk:da3 bun3;huiyang:da3 bun3;xingning:da3 bun3	待審
+抵錢	dai3 cen2	high	mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:dai3 cen2;meixian:di3 cien2;xingning:di3 cien2	待審
+撞板	cong5 ban3	high	mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:cong3 ban3;meixian:cong5 ban3;xingning:cong5 ban3	待審
+斟茶	zim1 ca2	high	mc_slot+mc_slot	3	3	3	4	baoan,meixian,wuhua	baoan:zim1 ca2;meixian:ziim1 ca2;wuhua:zhim1 ca2	待審
+松仁	cung2 in2	high	unique+unique	3	3	3	4	baoan,meixian,xingning	baoan:cung2 in2;meixian:ciung2 in2;xingning:ciung2 rhin2	待審
+毛布	mau1 bu5	high	unique+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:mau1 bu5;hk:mau1 bu5;huiyang:mau1 bu5;xingning:mau1 bu5	待審
+泥沙	nai2 sa1	high	unique+mc_slot	3	3	3	4	baoan,danshui,meixian	baoan:lai2 sa1;danshui:lai2 sa1;meixian:nai2 sa1	待審
+漏夜	leu5 ia5	high	mc_slot+mc_slot	3	4	3	4	baoan,changting,dabu,meixian	baoan:liu3 ia3;changting:leu6 ia6;dabu:leu5 rha5;meixian:leu5 ia5	待審
+烏天暗地	vu1 ten1 am5 ti5	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:vu1 ten1 am5 ti3;meixian:vu1 tien1 am5 ti5;xingning:vu1 tien1 ang5 ti5	待審
+爛打	lan5 da3	high	mc_slot+unique	3	3	3	4	baoan,hk,huiyang,xingning	baoan:lan3 da3;hk:lan5 da3;huiyang:lan5 da3;xingning:lan5 da3	待審
+牙尖嘴利	nga2 ziam1 zui3 li5	high	mc_slot+mc_slot+non_mc_cognate+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:nga2 ziam1 zui3 li3;meixian:nga2 ziam1 zui3 li5;xingning:nga2 ziang1 zui3 li5	待審
+牙腳	nga2 giog7	high	mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:nga2 giog7;meixian:nga2 giog7;xingning:nga2 giog7	待審
+瓜仁	ga1 in2	high	mc_slot+unique	3	3	3	4	baoan,meixian,xingning	baoan:ga1 in2;meixian:gua1 in2;xingning:ga1 rhin2	待審
+看唔起	kon5 m2 hi3	high	mc_slot+non_mc_cognate+mc_slot	3	3	3	4	baoan,meixian,wuhua	baoan:kon5 m1 hi3;meixian:kon5 m2 hi3;wuhua:gon5 m2 shi3	待審
+短命鬼	don3 miang5 gui3	high	mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:don3 miang3 gui3;hk:don3 miang5 gui3;huiyang:don3 miang5 gui3;xingning:don3 miang5 gui3	待審
+硬打硬	ngang5 da3 ngang5	high	mc_slot+unique+mc_slot	3	3	3	4	hk,huiyang,meixian,xingning	hk:ngang5 da3 ngang5;huiyang:ngang5 da3 ngang5;meixian:ngang5 da3 ngang5;xingning:ngan5 da3 ngan5	待審
+結親	ged7 cin1	high	mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:ged7 cin1;hk:gied7 cin1;huiyang:gied7 cin1;meixian:giad7 cin1	待審
+脫毛	tod7 mau1	high	mc_slot+unique	3	3	3	4	baoan,meixian,xingning	baoan:tod7 mau1;meixian:tod7 mau1;xingning:tod7 mau1	待審
+茶樓	ca2 leu2	high	mc_slot+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:ca2 liu2;meixian:ca2 leu2;xingning:ca2 liu2	待審
+荷花	ho2 fa1	high	mc_slot+mc_slot	3	4	3	4	baoan,changting,hk,huiyang,meixian	baoan:ho2 fa1;changting:ho2 fa1;hk:ho2 fa1;huiyang:ho2 fa1;meixian:ho2 fa1	待審
+落本	log8 bun3	high	mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:log8 bun3;hk:log8 bun3;huiyang:log8 bun3;xingning:log8 bun3	待審
+落難	log8 nen5	high	mc_slot+unique	3	4	3	4	baoan,changting,hk,huiyang,meixian	baoan:log8 lan3;changting:lo6 nang6;hk:log8 lan5;huiyang:log8 nan5;meixian:log8 nan5	待審
+行衰運	hang2 soi1 iun5	high	mc_slot+unique+mc_slot	3	3	3	4	baoan,meixian,xingning	baoan:hang2 soi1 iun3;meixian:hang2 soi1 iun5;xingning:hang2 soi1 rhun5	待審
+郎當	long2 dong1	high	mc_slot+mc_slot	3	3	3	4	dabu,meixian,xingning	dabu:long2 dong1;meixian:long2 dong1;xingning:long1 dong1	待審
+長日	cong2 ngid7	high	mc_slot+mc_slot	3	3	3	4	dabu,hk,huiyang,meixian	dabu:chong2 ngid7;hk:cong2 ngid7;huiyang:cong2 ngid7;meixian:cong2 ngid7	待審
+長氣	cong2 hi5	high	mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,xingning	baoan:cong2 hi5;hk:cong2 hi5;huiyang:cong2 hi5;xingning:cong2 shii5	待審
+額門頭	ngiag7 mun2 teu2	high	unique+mc_slot+mc_slot	3	3	3	4	baoan,danshui,hk,huiyang	baoan:ngiag7 mun2 tiu2;danshui:ngiab7 mun2 teu2;hk:ngiag7 mun2 teu2;huiyang:ngiag7 mun2 teu2	待審
+魚鱗	ng2 lin1	high	unique+unique	3	3	3	4	baoan,hk,huiyang,meixian	baoan:ng2 lin1;hk:ng2 lin1;huiyang:ng2 lin1;meixian:ng2 lin1	待審
+麻索	ma2 sog7	high	mc_slot+mc_slot	3	4	3	4	baoan,changting,dabu,meixian	baoan:ma2 sog7;changting:ma2 so2;dabu:ma2 sog7;meixian:ma2 sog7	待審
+上半年	song5 ban5 ngen2	medium	mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:song3 ban5 ngien2;hk:song5 ban5 ngien2;huiyang:song5 ban5 ngien2;meixian:song5 ban5 ngian2	待審
+稈棚	gon3 pang2	medium	mc_slot+mc_slot	3	3	3	4	meixian,wuhua,xingning	meixian:gon3 pang2;wuhua:gon3 pang2;xingning:gon3 pang2	待審
+老氣	lau3 hi5	medium	mc_slot+mc_slot	3	3	3	4	dabu,meixian,xingning	dabu:lou3 ki5;meixian:lau3 hi5;xingning:lau3 shii5	待審
+飯勺	fan5 sog8	medium	mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:fan3 sog8;hk:fan5 sog8;huiyang:fan5 sog8;meixian:fan5 sog8	待審
+外行	ngoi5 hang2	review	mc_slot+missing_mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:ngoi3 hong2;hk:ngoi5 hong2;huiyang:ngoi5 hong2;meixian:ngoi5 hong2	待審
+操行	cau5 hang2	review	missing_mc_slot+unique	3	3	3	4	baoan,hk,huiyang,meixian	baoan:cau5 hang3;hk:cau1 hang2;huiyang:cau1 hang2;meixian:cau1 hen5	待審
+督目睡	dug8 mug7 soi5	review	missing_mc_slot+mc_slot+unique	3	3	3	4	danshui,meixian,xingning	danshui:dug7 mug7 soi5;meixian:dug7 mug7 soi5;xingning:dug7 mug7 shoi5	待審
+丈婆	cong1 po2	high	unique+mc_slot	3	3	3	3	baoan,wuhua,xingning	baoan:cong1 po2;wuhua:chong1 po2;xingning:cong1 po2	待審
+假使	ga3 su3	high	mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,wuhua	baoan:ga3 su3;hk:ga3 si3;huiyang:ga3 si3;wuhua:ga3 sii3	待審
+吊望	diau5 mong5	high	unique+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:diau5 mong5;wuhua:diau5 mong3;xingning:diau5 mong5	待審
+啞佬	a3 lau3	high	mc_slot+unique	3	3	3	3	baoan,dabu,hk,huiyang	baoan:a3 lau3;dabu:a3 lou3;hk:a3 lau3;huiyang:a3 lau3	待審
+四平八穩	si5 pin2 bad7 vun3	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,meixian	baoan:si5 pin2 bad7 vun3;hk:si5 pin2 bad7 vun3;huiyang:si5 pin2 bad7 vun3;meixian:si5 piang2 bad7 vun3	待審
+壁角	biag7 gog7	high	mc_slot+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:biag7 gog7;meixian:biag7 gog7;xingning:biag7 gog7	待審
+壅泥	vung1 nai2	high	unique+unique	3	3	3	3	baoan,hk,huiyang,meixian	baoan:vung1 lai2;hk:vung1 lai2;huiyang:vung1 nai2;meixian:iung1 nai2	待審
+契家婆	ke5 ga1 po2	high	unique+mc_slot+mc_slot	3	3	3	3	baoan,danshui,hk,huiyang	baoan:ke5 ga1 po2;danshui:ke5 ga1 po3;hk:ke5 ga1 po2;huiyang:ke5 ga1 po2	待審
+姐夫	zia3 fu1	high	mc_slot+mc_slot	3	3	3	3	baoan,danshui,hk,huiyang	baoan:zia3 fu1;danshui:zia3 fu1;hk:zia3 fu1;huiyang:zia3 fu1	待審
+客車	hag7 ca1	high	mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,meixian	baoan:hag7 ca1;hk:hag7 ca1;huiyang:hag7 ca1;meixian:hag7 ca1	待審
+將將就就	ziong1 ziong1 ciu5 ciu5	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	hk,huiyang,meixian,xingning	hk:ziong1 ziong1 ciu5 ciu5;huiyang:ziong1 ziong1 ciu5 ciu5;meixian:ziong1 ziong1 ciu5 ciu5;xingning:ziong1 ziong1 ciu5 ciu5	待審
+對頭	doi5 teu2	high	mc_slot+mc_slot	3	4	3	3	baoan,changting,dabu,meixian	baoan:dui5 tiu2;changting:due5 teu2;dabu:dui5 teu2;meixian:dui5 teu2	待審
+屎烏蠅	si3 vu1 in2	high	mc_slot+mc_slot+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:sii3 vu1 in2;wuhua:shi3 vu1 in2;xingning:shii3 vu1 rhin2	待審
+心淡	sim1 tam1	high	mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,xingning	baoan:sim1 tam1;hk:sim1 tam1;huiyang:sim1 tam1;xingning:siung1 tang1	待審
+打潑賴	da3 pad7 lai5	high	unique+unique+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:da3 pad7 lai5;wuhua:da3 pad7 lai3;xingning:da3 pad7 lai5	待審
+抵命	dai3 miang5	high	mc_slot+mc_slot	3	3	3	3	baoan,dabu,hk,huiyang	baoan:di3 miang3;dabu:di3 miang5;hk:dai3 miang5;huiyang:dai3 miang5	待審
+新娘公	sim1 ngiong2 gung1	high	unique+unique+mc_slot	3	3	3	3	danshui,hk,huiyang,meixian	danshui:sin1 ngiong2 gung1;hk:sin1 long2 gung1;huiyang:sin1 nong2 gung1;meixian:sin1 ngiong2 gung1	待審
+毛管	mau1 gon3	high	unique+mc_slot	3	3	3	3	hk,huiyang,meixian,xingning	hk:mau1 gon3;huiyang:mau1 gon3;meixian:mau1 guon3;xingning:mau1 gon3	待審
+滿姨	man1 i2	high	mc_slot+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:man1 i2;wuhua:man1 i2;xingning:man1 rhii2	待審
+牛高馬大	ngiu2 gau1 ma1 tai5	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:ngiu2 gau1 ma1 tai3;meixian:ngiu2 gau1 ma1 tai5;xingning:niu2 gau1 ma1 tai5	待審
+發豬頭皮	bod7 zu1 teu2 pi2	high	unique+mc_slot+mc_slot+mc_slot	3	3	3	3	baoan,meixian,wuhua	baoan:bod7 zu1 tiu2 pi2;meixian:bod7 zu1 teu2 pi2;wuhua:bod7 zhu1 teu2 pi2	待審
+白話	pag8 va5	high	mc_slot+unique	3	3	3	3	baoan,hk,huiyang,xingning	baoan:pag8 va3;hk:pag8 va5;huiyang:pag8 va5;xingning:pag8 va5	待審
+看衰	kon5 soi1	high	mc_slot+unique	3	3	3	3	baoan,dabu,wuhua	baoan:kon5 soi1;dabu:kon5 sui1;wuhua:kon5 soi1	待審
+精工	zin1 gung1	high	mc_slot+mc_slot	3	3	3	3	baoan,dabu,hk,huiyang	baoan:zin1 gung1;dabu:zin1 gung1;hk:zin1 gung1;huiyang:zin1 gung1	待審
+紙媒	zi3 moi2	high	mc_slot+mc_slot	3	4	3	3	changting,meixian,wuhua,xingning	changting:zhii3 mue2;meixian:zii3 moi2;wuhua:zhi3 moi2;xingning:zii3 moi2	待審
+結親家	ged7 cin1 ga1	high	mc_slot+mc_slot+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:ged7 cin1 ga1;meixian:giad7 cin1 ga1;xingning:gied7 cin1 ga1	待審
+老鬼	lau3 gui3	high	mc_slot+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:lau3 gui3;meixian:lau3 gui3;xingning:lau3 gui3	待審
+腳囊肚	giog7 nong5 du3	high	mc_slot+non_mc_cognate+mc_slot	3	3	3	3	baoan,hk,huiyang,wuhua	baoan:giog7 lang2 du3;hk:giog7 lang2 du3;huiyang:giog7 nang2 du3;wuhua:giog7 nang2 du3	待審
+舊事	kiu5 su5	high	mc_slot+unique	3	3	3	3	baoan,meixian,xingning	baoan:kiu3 su3;meixian:kiu5 sii5;xingning:kiu5 sii5	待審
+色水	sed7 sui3	high	mc_slot+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:sed7 sui3;meixian:sed7 sui3;xingning:sied7 shui3	待審
+落手落腳	log8 siu3 log8 giog7	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,xingning	baoan:log8 su3 log8 giog7;hk:log8 siu3 log8 giog7;huiyang:log8 siu3 log8 giog7;xingning:log8 shu3 log8 giog7	待審
+蛇頭鼠眼	sa2 teu2 cu3 ngan3	high	mc_slot+mc_slot+unique+mc_slot	3	3	3	3	baoan,hk,huiyang,xingning	baoan:sa2 tiu2 cu3 ngan3;hk:sa2 teu2 cu3 ngan3;huiyang:sa2 teu2 cu3 ngan3;xingning:sha2 tio2 shu3 ngan3	待審
+解藥	gai3 iog8	high	mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,meixian	baoan:gai3 iog8;hk:gai3 iog8;huiyang:gai3 iog8;meixian:giai3 iog8	待審
+講衰人	gong3 soi1 ngin2	high	mc_slot+unique+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:gong3 soi1 ngin2;wuhua:gong3 soi1 ngin2;xingning:gong3 soi1 nin2	待審
+車大炮	ca1 tai5 pau5	high	mc_slot+mc_slot+mc_slot	3	3	3	3	hk,huiyang,meixian,xingning	hk:ca1 tai5 pau5;huiyang:ca1 tai5 pau5;meixian:ca1 tai5 pau5;xingning:ca1 tai5 pau5	待審
+鐵鏟	ted7 can3	high	mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,xingning	baoan:ted7 can3;hk:tied7 can3;huiyang:tied7 can3;xingning:tied7 can3	待審
+鑊鏟	vog8 can3	high	mc_slot+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:vog8 can3;wuhua:vog8 can3;xingning:vog8 can3	待審
+黃腫	vong2 zung3	high	mc_slot+mc_slot	3	3	3	3	danshui,meixian,xingning	danshui:vong2 zung3;meixian:vong2 zung3;xingning:vong2 zhung3	待審
+黃酒	vong2 ziu3	high	mc_slot+mc_slot	3	3	3	3	dabu,hk,huiyang,meixian	dabu:vong2 ziu3;hk:vong2 ziu3;huiyang:vong2 ziu3;meixian:vong2 ziu3	待審
+後年	heu5 ngen2	medium	mc_slot+mc_slot	3	4	3	3	changting,hk,huiyang,meixian,wuhua	changting:heu6 ning2;hk:heu5 ngien2;huiyang:heu5 ngien2;meixian:heu5 ngian2;wuhua:heu3 nien2	待審
+扯飯	ca3 fan5	medium	unique+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:ca3 fan3;meixian:ca3 fan5;xingning:ca3 fan5	待審
+灰水	foi1 sui3	medium	mc_slot+mc_slot	3	4	3	3	baoan,changting,meixian,xingning	baoan:foi1 sui3;changting:hue1 shu3;meixian:foi1 sui3;xingning:foi1 shui3	待審
+飯勺蛇	fan5 sog8 sa2	medium	mc_slot+mc_slot+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:fan5 sog8 sa2;wuhua:fan3 shog8 sha2;xingning:fan5 shog8 sha2	待審
+淋肥	lin3 pi2	review	missing_mc_slot+mc_slot	3	3	3	3	baoan,meixian,xingning	baoan:lim2 pui2;meixian:lim2 pi2;xingning:liung2 pi2	待審
+門路	mun2 lu5	high	mc_slot+mc_slot	3	3	2	10	baoan,dabu,meixian	baoan:mun2 lu3;dabu:mun2 lu5;meixian:mun2 lu5	待審
+草鞋	cau3 hai2	high	mc_slot+mc_slot	3	4	2	9	baoan,changting,dabu,meixian	baoan:cau3 hai2;changting:coo3 hai2;dabu:cou3 hei2;meixian:cau3 hai2	待審
+番片	fan1 ben5	medium	mc_slot+non_mc_cognate	3	3	2	8	baoan,meixian,xingning	baoan:fan1 pen3;meixian:fan1 pien3;xingning:fan1 pien3	待審
+心舅	sim1 kiu1	high	mc_slot+mc_slot	3	3	2	7	danshui,meixian,xingning	danshui:sim1 kiu1;meixian:sim1 kiu1;xingning:siung1 kiu1	待審
+隻半	co5 ban5	review	missing_mc_slot+mc_slot	3	3	2	7	baoan,meixian,wuhua	baoan:zag7 ban5;meixian:zag7 ban5;wuhua:zhag7 ban5	待審
+上工	song5 gung1	high	mc_slot+mc_slot	3	3	2	6	baoan,meixian,xingning	baoan:song1 gung1;meixian:song1 gung1;xingning:shong1 gung1	待審
+孤老	gu1 lau3	high	mc_slot+mc_slot	3	4	2	6	changting,dabu,meixian,xingning	changting:gu1 loo3;dabu:gu1 lou3;meixian:gu1 lau3;xingning:gu1 lau3	待審
+洋油	iong2 iu2	high	mc_slot+mc_slot	3	4	2	6	changting,meixian,wuhua,xingning	changting:ioong2 iu2;meixian:iong2 iu2;wuhua:iong2 iu2;xingning:rhong2 rhu2	待審
+面紅耳赤	men5 fung2 ngi3 cag7	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	2	6	baoan,meixian,xingning	baoan:men5 fung2 ngi3 cag7;meixian:mien5 fung2 ngi3 cag7;xingning:mien5 fung2 ni3 cag7	待審
+麻布	ma2 bu5	high	mc_slot+mc_slot	3	4	2	6	baoan,changting,dabu,meixian	baoan:ma2 bu5;changting:ma2 bu5;dabu:ma2 bu5;meixian:ma2 bu5	待審
+做晝	zo5 ziu5	high	unique+mc_slot	3	3	2	5	baoan,meixian,wuhua	baoan:zo5 zu5;meixian:zo5 zu5;wuhua:zo5 zhiu5	待審
+打脫	da3 tod7	high	unique+mc_slot	3	3	2	5	baoan,meixian,xingning	baoan:da3 tod7;meixian:da3 tod7;xingning:da3 tod7	待審
+放工	fong5 gung1	high	mc_slot+mc_slot	3	4	2	5	baoan,changting,meixian,xingning	baoan:fong5 gung1;changting:bioong5 gong1;meixian:fong5 gung1;xingning:fong5 gung1	待審
+死絕種	si3 ced8 zung3	high	mc_slot+mc_slot+mc_slot	3	3	2	5	baoan,hk,huiyang,xingning	baoan:si3 ced8 zung3;hk:si3 cied8 zung3;huiyang:si3 cied8 zung3;xingning:si3 cied8 zung3	待審
+水客	sui3 hag7	high	mc_slot+mc_slot	3	3	2	5	baoan,meixian,xingning	baoan:sui3 hag7;meixian:sui3 hag7;xingning:shui3 hag7	待審
+水衣	sui3 i1	high	mc_slot+mc_slot	3	3	2	5	baoan,meixian,xingning	baoan:sui3 i1;meixian:sui3 i1;xingning:shui3 rhii1	待審
+爛屋	lan5 vug7	high	mc_slot+mc_slot	3	3	2	5	baoan,dabu,xingning	baoan:lan3 vug7;dabu:lan5 vug7;xingning:lan5 vug7	待審
+老嫩	lau3 nun5	high	mc_slot+mc_slot	3	3	2	5	baoan,meixian,xingning	baoan:lau3 lun3;meixian:lau3 nun5;xingning:lau3 nun5	待審
+零工	lang2 gung1	high	mc_slot+mc_slot	3	3	2	5	baoan,meixian,wuhua	baoan:lang2 gung1;meixian:lang2 gung1;wuhua:lang2 gung1	待審
+叔伯老弟	sug7 bag7 lau3 tai1	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	2	4	baoan,meixian,xingning	baoan:sug7 bag7 lau3 tai1;meixian:sug7 bag7 lau3 tai1;xingning:shug7 bag7 lau3 tai1	待審
+地頭蛇	ti5 teu2 sa2	high	mc_slot+mc_slot+mc_slot	3	3	2	4	baoan,hk,huiyang,meixian	baoan:ti3 tiu2 sa2;hk:ti5 teu2 sa2;huiyang:ti5 teu2 sa2;meixian:ti5 teu2 sa2	待審
+對歲	doi5 soi5	high	mc_slot+unique	3	3	2	4	danshui,meixian,xingning	danshui:doi5 soi5;meixian:dui5 se5;xingning:dui5 soi5	待審
+橫門	vang2 mun2	high	mc_slot+mc_slot	3	3	2	4	baoan,meixian,xingning	baoan:vang2 mun2;meixian:vang2 mun2;xingning:vang2 mun2	待審
+毛路	mau1 lu5	high	unique+mc_slot	3	3	2	4	baoan,meixian,xingning	baoan:mau1 lu3;meixian:mau1 lu5;xingning:mau1 lu5	待審
+洋樓	iong2 leu2	high	mc_slot+mc_slot	3	3	2	4	baoan,meixian,xingning	baoan:iong2 liu2;meixian:iong2 leu2;xingning:rhong2 liu2	待審
+發姣	bod7 hoi2	high	unique+unique	3	4	2	4	baoan,changting,meixian,xingning	baoan:fad7 hau2;changting:fai2 xioo2;meixian:bod7 hiau2;xingning:bod7 hau2	待審
+紙鷂	zi3 iau5	high	mc_slot+mc_slot	3	3	2	4	baoan,dabu,danshui	baoan:zi3 iau3;dabu:zhii3 rhau5;danshui:zi3 iau5	待審
+跌下頷	ded7 ha1 ngam3	high	unique+mc_slot+unique	3	3	2	4	baoan,meixian,xingning	baoan:ded7 ha1 ngam1;meixian:died7 ha1 ngam1;xingning:died7 ha1 ngan1	待審
+轉夜	zon3 ia5	high	mc_slot+mc_slot	3	3	2	4	baoan,meixian,wuhua	baoan:zon3 ia3;meixian:zon3 ia5;wuhua:zhon3 ia3	待審
+雜貨	cab8 fo5	high	mc_slot+mc_slot	3	3	2	4	baoan,dabu,meixian	baoan:cab8 fo5;dabu:cab8 fou5;meixian:cab8 fo5	待審
+𠊎兜	ngai2 deu1	high	unique+mc_slot	3	3	2	4	baoan,wuhua,xingning	baoan:ngai2 diu1;wuhua:ngai2 deu1;xingning:ngai2 diu1	待審
+硬板	ngang5 ban3	medium	mc_slot+mc_slot	3	4	2	4	changting,meixian,wuhua,xingning	changting:ngang6 bang3;meixian:ngang5 ban3;wuhua:ngang3 ban3;xingning:ngan5 ban3	待審
+起工	hi3 gung1	medium	mc_slot+mc_slot	3	4	2	4	changting,dabu,meixian,xingning	changting:xi3 gong1;dabu:ki3 gung1;meixian:hi3 gung1;xingning:shii3 gung1	待審
+三點水	sam1 diam3 sui3	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,hk,huiyang,meixian	baoan:sam1 diam3 sui3;hk:sam1 diam3 sui3;huiyang:sam1 diam3 sui3;meixian:sam1 diam3 sui3	待審
+上肩	song5 gen1	high	mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:song1 gen1;meixian:song1 gin1;xingning:shong1 gien1	待審
+力水	lid8 sui3	high	mc_slot+mc_slot	3	3	2	3	dabu,meixian,xingning	dabu:lid8 shui3;meixian:lid8 sui3;xingning:lid8 shui3	待審
+叔伯老妹	sug7 bag7 lau3 moi5	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:sug7 bag7 lau3 moi5;meixian:sug7 bag7 lau3 moi5;xingning:shug7 bag7 lau3 moi5	待審
+唔多知	m2 do1 di1	high	non_mc_cognate+mc_slot+non_mc_cognate	3	3	2	3	meixian,wuhua,xingning	meixian:m2 do1 di1;wuhua:m2 do1 di1;xingning:m2 do1 di1	待審
+小滿	siau3 man1	high	mc_slot+mc_slot	3	3	2	3	baoan,hk,huiyang,meixian	baoan:siau3 man1;hk:siau3 man1;huiyang:siau3 man1;meixian:siau3 man1	待審
+小菜	siau3 coi5	high	mc_slot+mc_slot	3	4	2	3	changting,meixian,wuhua,xingning	changting:sioo3 cue5;meixian:siau3 coi5;wuhua:siau3 coi5;xingning:siau3 coi5	待審
+山雞	san1 gai1	high	mc_slot+unique	3	3	2	3	baoan,meixian,xingning	baoan:san1 gai1;meixian:san1 ge1;xingning:san1 gai1	待審
+底底下	dai3 dai3 ha1	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,dabu,wuhua	baoan:dai3 dai3 ha1;dabu:dei3 dei3 ha1;wuhua:dai3 dai3 ha1	待審
+打荷包	da3 ho2 bau1	high	unique+mc_slot+mc_slot	3	3	2	3	baoan,hk,huiyang,xingning	baoan:da3 ho2 bau1;hk:da3 ho2 bau1;huiyang:da3 ho2 bau1;xingning:da3 ho2 bau1	待審
+打路	da3 lu5	high	unique+mc_slot	3	3	2	3	dabu,meixian,xingning	dabu:da3 lu5;meixian:da3 lu5;xingning:da3 lu5	待審
+暖壺	non1 fu2	high	mc_slot+mc_slot	3	3	2	3	baoan,danshui,meixian	baoan:lon1 fu2;danshui:lon1 vu2;meixian:non1 fu2	待審
+毛腳	mau1 giog7	high	unique+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:mau1 giog7;meixian:mau1 giog7;xingning:mau1 giog7	待審
+河壩	ho2 ba5	high	mc_slot+unique	3	3	2	3	baoan,meixian,xingning	baoan:ho2 ba5;meixian:ho2 ba5;xingning:ho2 ba5	待審
+煙灰	ian1 foi1	high	unique+mc_slot	3	3	2	3	baoan,hk,huiyang,meixian	baoan:ien1 foi1;hk:ien1 foi1;huiyang:ien1 foi1;meixian:ian1 foi1	待審
+生手	sang1 siu3	high	mc_slot+mc_slot	3	4	2	3	baoan,changting,dabu,meixian	baoan:sang1 su3;changting:sang1 sheu3;dabu:sang1 shiu3;meixian:sang1 su3	待審
+生死佬	sang1 si3 lau3	high	mc_slot+mc_slot+unique	3	3	2	3	meixian,wuhua,xingning	meixian:sang1 si3 lau3;wuhua:sang1 si3 lau3;xingning:sang1 si3 lau3	待審
+痹藥	bi5 iog8	high	mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:bi5 iog8;meixian:bi5 iog8;xingning:bi5 rhog8	待審
+白蟻	pag8 ngi1	high	mc_slot+unique	3	3	2	3	baoan,dabu,wuhua	baoan:pag8 li1;dabu:pag8 ngei5;wuhua:pag8 ngi1	待審
+看得起	kon5 ded7 hi3	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,meixian,wuhua	baoan:kon5 ded7 hi3;meixian:kon5 ded7 hi3;wuhua:gon5 ned7 shi3	待審
+看風水	kon5 fung1 sui3	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,meixian,wuhua	baoan:kon5 fung1 sui3;meixian:kon5 fung1 sui3;wuhua:gon5 fung1 shui3	待審
+硬撐	ngang5 cang5	high	unique+unique	3	3	2	3	baoan,meixian,xingning	baoan:ngang3 cang5;meixian:ngang5 cang1;xingning:ngan5 cang5	待審
+空心肚	kung1 sim1 du3	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,dabu,meixian	baoan:kung1 sim1 du3;dabu:kung1 sim1 du3;meixian:kung1 sim1 du3	待審
+脫手	tod7 siu3	high	mc_slot+mc_slot	3	3	2	3	baoan,dabu,meixian	baoan:tod7 su3;dabu:tod7 shiu3;meixian:tod7 su3	待審
+腐竹	fu5 zug7	high	mc_slot+mc_slot	3	3	2	3	baoan,meixian,wuhua	baoan:fu3 zug7;meixian:fu5 zug7;wuhua:fu3 zhug7	待審
+花面	fa1 men5	high	mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:fa1 men5;meixian:fa1 mien5;xingning:fa1 mien5	待審
+茶盤	ca2 pan2	high	mc_slot+mc_slot	3	3	2	3	baoan,dabu,meixian	baoan:ca2 pan2;dabu:ca2 pan2;meixian:ca2 pan2	待審
+藥粉	iog8 fun3	high	mc_slot+mc_slot	3	3	2	3	baoan,hk,huiyang,meixian	baoan:iog8 fun3;hk:iog8 fun3;huiyang:iog8 fun3;meixian:iog8 fun3	待審
+行房	hang2 fong2	high	mc_slot+mc_slot	3	3	2	3	baoan,dabu,hk,huiyang	baoan:hang2 fong2;dabu:hang2 fong2;hk:hang2 fong2;huiyang:hang2 fong2	待審
+講鬼話	gong3 gui3 va5	high	mc_slot+mc_slot+unique	3	3	2	3	baoan,hk,huiyang,xingning	baoan:gong3 gui3 va3;hk:gong3 gui3 va5;huiyang:gong3 gui3 va5;xingning:gong3 gui3 va5	待審
+起鑊	hi3 vog8	high	mc_slot+mc_slot	3	3	2	3	dabu,meixian,xingning	dabu:ki3 vog8;meixian:hi3 vog8;xingning:shii3 vog8	待審
+趕路	gon3 lu5	high	unique+mc_slot	3	3	2	3	baoan,dabu,meixian	baoan:gon3 lu3;dabu:gon3 lu5;meixian:gon3 lu5	待審
+轉晝	zon3 ziu5	high	mc_slot+mc_slot	3	3	2	3	baoan,meixian,wuhua	baoan:zon3 zu5;meixian:zon3 zu5;wuhua:zhon3 zhiu5	待審
+鐵索	ted7 sog7	high	mc_slot+mc_slot	3	3	2	3	baoan,hk,huiyang,meixian	baoan:ted7 sog7;hk:tied7 sog7;huiyang:tied7 sog7;meixian:tied7 sog7	待審
+雜食	cab8 sid8	high	mc_slot+mc_slot	3	4	2	3	changting,dabu,hk,huiyang,meixian	changting:ca6 shii6;dabu:cab8 shid8;hk:cab8 sid8;huiyang:cab8 sid8;meixian:cab8 siid8	待審
+雞僆	gai1 lon5	high	unique+unique	3	3	2	3	baoan,dabu,hk,huiyang	baoan:gai1 lon5;dabu:gei1 lon5;hk:gai1 lon5;huiyang:gai1 lon5	待審
+風水先生	fung1 sui3 sen1 sang1	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:fung1 sui3 sen1 sang1;meixian:fung1 sui3 sin1 sang1;xingning:fung1 shui3 sien1 sang1	待審
+食穀種	sid8 gug7 zung3	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,hk,huiyang,xingning	baoan:sid8 gug7 zung3;hk:sid8 gug7 zung3;huiyang:sid8 gug7 zung3;xingning:shid8 gug7 gung3	待審
+鴨公聲	ab7 gung1 sang1	high	mc_slot+mc_slot+mc_slot	3	4	2	3	baoan,changting,wuhua,xingning	baoan:ab7 gung1 sang1;changting:a2 gong1 shang1;wuhua:ab7 gung1 shang1;xingning:ag7 gung1 sang1	待審
+鴨腳粟	ab7 giog7 siug7	high	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,danshui,meixian	baoan:ab7 giog7 siug7;danshui:ab7 giog7 siug7;meixian:ab7 giog7 siug7	待審
+樹頭下	su5 teu2 ha1	medium	mc_slot+mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:su3 tiu2 ha1;meixian:su5 teu2 ha1;xingning:shu5 tio2 ha1	待審
+爛飯	lan5 fan5	medium	mc_slot+mc_slot	3	3	2	3	baoan,meixian,xingning	baoan:lan3 fan3;meixian:lan5 fan5;xingning:lan5 fan5	待審
+行嫁	hang2 ga1	review	mc_slot+missing_mc_slot	3	3	2	3	meixian,wuhua,xingning	meixian:hang2 ga3;wuhua:hang2 ga5;xingning:hang2 ga5	待審
+三頭兩日	sam1 teu2 liong3 ngid7	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	2	2	hk,huiyang,meixian,xingning	hk:sam1 teu2 liong3 ngid7;huiyang:sam1 teu2 liong3 ngid7;meixian:sam1 teu2 liong3 ngid7;xingning:sang1 tio2 liong3 nid7	待審
+人力車	ngin2 lid8 ca1	high	mc_slot+mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:ngin2 lid8 ca1;hk:ngin2 lid8 ca1;huiyang:ngin2 lid8 ca1;meixian:ngin2 lid8 ca1	待審
+來路貨	loi2 lu5 fo5	high	mc_slot+mc_slot+mc_slot	3	3	2	2	baoan,meixian,wuhua	baoan:loi2 lu3 fo5;meixian:loi2 lu5 fo5;wuhua:loi2 lu3 fo5	待審
+假定	ga3 tin5	high	mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:ga3 tin3;hk:ga3 tin5;huiyang:ga3 tin5;meixian:ga3 tin5	待審
+做媒	zo5 moi2	high	unique+mc_slot	3	3	2	2	baoan,meixian,wuhua	baoan:zo5 moi2;meixian:zo5 moi2;wuhua:zo5 moi2	待審
+做頭	zo5 teu2	high	unique+mc_slot	3	3	2	2	dabu,meixian,xingning	dabu:zou5 teu2;meixian:zo5 teu2;xingning:zo5 tio2	待審
+光頂	gong1 dang3	high	mc_slot+mc_slot	3	3	2	2	meixian,wuhua,xingning	meixian:guong1 dang3;wuhua:gong1 dang3;xingning:gong1 dang3	待審
+冒名	mau5 miang2	high	mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:mau3 miang2;hk:mau5 min2;huiyang:mau5 min2;meixian:mau5 miang2	待審
+半過	ban5 go5	high	mc_slot+mc_slot	3	3	2	2	baoan,meixian,wuhua	baoan:ban5 go5;meixian:ban5 guo5;wuhua:ban5 go5	待審
+唔單淨	m2 dan1 ciang5	high	non_mc_cognate+mc_slot+mc_slot	3	3	2	2	meixian,wuhua,xingning	meixian:m2 dan1 ciang5;wuhua:m2 dan1 ciang3;xingning:m2 dan1 ciang5	待審
+唔打粗	m2 da3 cu1	high	non_mc_cognate+unique+mc_slot	3	3	2	2	dabu,meixian,xingning	dabu:m2 da3 cii1;meixian:m2 da3 cii1;xingning:m2 da3 cii1	待審
+單丁	dan1 den1	high	mc_slot+unique	3	3	2	2	hk,huiyang,meixian,xingning	hk:dan1 den1;huiyang:dan1 den1;meixian:dan1 den1;xingning:dan1 dien1	待審
+外江人	ngoi5 gong1 ngin2	high	mc_slot+mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:ngoi3 gong1 ngin2;meixian:ngoi5 gong1 ngin2;xingning:ngoi5 gong1 nin2	待審
+夜哺頭	ia5 bu2 teu2	high	mc_slot+unique+mc_slot	3	3	2	2	danshui,wuhua,xingning	danshui:ia5 bu1 teu2;wuhua:ia3 bu1 teu2;xingning:rha5 bu1 tio2	待審
+好聲好氣	hau3 sang1 hau3 hi5	high	mc_slot+mc_slot+mc_slot+mc_slot	3	4	2	2	baoan,changting,hk,huiyang,xingning	baoan:hau3 sang1 hau3 hi5;changting:hoo3 shang1 hoo3 xi5;hk:hau3 sang1 hau3 hi5;huiyang:hau3 sang1 hau3 hi5;xingning:hau3 shang1 hau3 shii5	待審
+撐門面	cang5 mun2 men5	high	unique+mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:cang5 mun2 men5;hk:cang1 mun2 mien5;huiyang:cang1 mun2 mien5;meixian:cang5 mun2 mien5	待審
+日打日	ngid7 da3 ngid7	high	mc_slot+unique+mc_slot	3	3	2	2	meixian,wuhua,xingning	meixian:ngid7 da3 ngid7;wuhua:ngid7 da3 ngid7;xingning:nid7 da3 nid7	待審
+有搞	iu1 gau3	high	mc_slot+non_mc_cognate	3	3	2	2	dabu,meixian,xingning	dabu:rhiu1 gau3;meixian:iu1 gau3;xingning:rhu1 gau3	待審
+檐頭	iam2 teu2	high	mc_slot+mc_slot	3	3	2	2	meixian,wuhua,xingning	meixian:iam2 teu2;wuhua:iam2 teu2;xingning:rhang2 tio2	待審
+毛毛雨	mau1 mau1 i3	high	unique+unique+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:mau1 mau1 i3;hk:mau1 mau1 i3;huiyang:mau1 mau1 i3;meixian:mau1 mau1 i3	待審
+毛瓜	mau1 ga1	high	unique+mc_slot	3	3	2	2	hk,huiyang,wuhua,xingning	hk:mau1 ga1;huiyang:mau1 ga1;wuhua:mau1 ga1;xingning:mau1 ga1	待審
+沙梨	sa1 li2	high	mc_slot+mc_slot	3	3	2	2	danshui,meixian,xingning	danshui:sa1 li3;meixian:sa1 li2;xingning:sa1 li2	待審
+洗米水	se3 mi3 sui3	high	unique+mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:se3 mi3 sui3;hk:se3 mi3 sui3;huiyang:se3 mi3 sui3;meixian:se3 mi3 sui3	待審
+洗衫板	se3 sam1 ban3	high	unique+mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:se3 sam1 ban3;meixian:se3 sam1 ban3;xingning:sie3 sang1 ban3	待審
+火頭	fo3 teu2	high	mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:fo3 tiu2;meixian:fo3 teu2;xingning:fo3 tio2	待審
+牛屎	ngiu2 si3	high	mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:ngiu2 si3;meixian:ngiu2 sii3;xingning:niu2 shii3	待審
+皺風鬼	ziu5 fung1 gui3	high	unique+mc_slot+mc_slot	3	3	2	2	hk,huiyang,meixian,xingning	hk:zeu5 fung1 gui3;huiyang:zeu5 fung1 gui3;meixian:ziu5 fung1 gui3;xingning:ziu5 fung1 gui3	待審
+盤錢	pan2 cen2	high	mc_slot+mc_slot	3	4	2	2	changting,meixian,wuhua,xingning	changting:pang2 cing2;meixian:pan2 cien2;wuhua:pan2 cien2;xingning:pan2 cien2	待審
+竈神	zau5 sin2	high	mc_slot+mc_slot	3	3	2	2	meixian,wuhua,xingning	meixian:zau5 siin2;wuhua:zau3 shin2;xingning:zau5 shin2	待審
+竹衣	zug7 i1	high	mc_slot+mc_slot	3	3	2	2	hk,huiyang,meixian,xingning	hk:zug7 i1;huiyang:zug7 i1;meixian:zug7 i1;xingning:zug7 rhii1	待審
+竹頭	zug7 teu2	high	mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:zug7 tiu2;meixian:zug7 teu2;xingning:zug7 tio2	待審
+細風	se5 fung1	high	unique+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:se5 fung1;meixian:se5 fung1;xingning:sie5 fung1	待審
+行年	hang2 ngen2	high	mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:hang2 ngien2;hk:hang2 ngien2;huiyang:hang2 ngien2;meixian:hang2 ngian2	待審
+解手	gai3 siu3	high	mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:gai3 siu3;hk:gai3 siu3;huiyang:gai3 siu3;meixian:giai3 su3	待審
+講夢話	gong3 mung5 va5	high	mc_slot+mc_slot+unique	3	3	2	2	hk,huiyang,meixian,wuhua	hk:gong3 mung5 va5;huiyang:gong3 mung5 va5;meixian:gong3 mu5 fa5;wuhua:gong3 mung3 va3	待審
+路費	lu5 fui5	high	mc_slot+unique	3	3	2	2	baoan,danshui,meixian	baoan:lu3 fui5;danshui:lu5 fui5;meixian:lu5 fi5	待審
+轉性	zon3 sian5	high	mc_slot+unique	3	3	2	2	baoan,meixian,xingning	baoan:zon3 sin5;meixian:zon3 sin5;xingning:zon3 sin5	待審
+鐵定	ted7 tin5	high	mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:ted7 tin3;hk:tied7 tin5;huiyang:tied7 tin5;meixian:tied7 tin5	待審
+陰涼	im1 liong2	high	mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:im1 liong2;hk:im1 liong2;huiyang:im1 liong2;meixian:im1 liong2	待審
+風色	fung1 sed7	high	mc_slot+mc_slot	3	3	2	2	baoan,dabu,meixian	baoan:fung1 sed7;dabu:fung1 sed7;meixian:fung1 sed7	待審
+馬牯	ma1 gu3	high	mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:ma1 gu3;meixian:ma1 gu3;xingning:ma1 gu3	待審
+麻皮	ma2 pi2	high	mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:ma2 pi2;meixian:ma2 pi2;xingning:ma2 pi2	待審
+片糖	ben5 tong2	medium	non_mc_cognate+mc_slot	3	3	2	2	hk,huiyang,meixian,wuhua	hk:pien3 tong2;huiyang:pien3 tong2;meixian:pien3 tong2;wuhua:pien3 tong2	待審
+片面	ben5 men5	medium	non_mc_cognate+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:pen3 men5;hk:pien5 mien5;huiyang:pien5 mien5;meixian:pien3 mien5	待審
+肚褡	du3 dab7	medium	mc_slot+mc_slot	3	3	2	2	baoan,dabu,meixian	baoan:du3 dab7;dabu:du3 dab7;meixian:du3 dab7	待審
+背光	boi5 gong1	medium	mc_slot+mc_slot	3	4	2	2	baoan,changting,hk,huiyang,meixian	baoan:boi5 gong1;changting:pue6 goong1;hk:boi5 gong1;huiyang:boi5 gong1;meixian:poi5 guong1	待審
+野雞	ia1 gai1	medium	mc_slot+mc_slot	3	4	2	2	changting,hk,huiyang,meixian,xingning	changting:ia1 je1;hk:ia1 gai1;huiyang:ia1 gai1;meixian:ia1 ge1;xingning:rha1 gai1	待審
+食軟飯	sid8 ngion1 fan5	medium	mc_slot+unique+mc_slot	3	3	2	2	baoan,hk,huiyang,xingning	baoan:sid8 ngion1 fan3;hk:sid8 ngion1 fan5;huiyang:sid8 ngion1 fan5;xingning:shid8 non1 fan5	待審
+半推半就	ban5 deu5 ban5 ciu5	review	mc_slot+missing_mc_slot+mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:ban5 tui1 ban5 ciu3;hk:ban5 tui1 ban5 ciu5;huiyang:ban5 tui1 ban5 ciu5;meixian:ban5 cui1 ban5 ciu5	待審
+斷定	ton1 tin5	review	missing_mc_slot+mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:don5 tin3;hk:don5 tin5;huiyang:don5 tin5;meixian:ton1 tin5	待審
+海參	hoi3 cam1	review	mc_slot+missing_mc_slot	3	3	2	2	baoan,hk,huiyang,meixian	baoan:hoi3 sem1;hk:hoi3 sem1;huiyang:hoi3 sem1;meixian:hoi3 siim1	待審
+消食	siu5 sid8	review	missing_mc_slot+mc_slot	3	3	2	2	baoan,meixian,xingning	baoan:siau1 sid8;meixian:siau1 siid8;xingning:siau1 shid8	待審
+開行	hoi1 hang2	review	mc_slot+missing_mc_slot	3	3	2	2	baoan,meixian,wuhua	baoan:koi1 hong2;meixian:koi1 hong2;wuhua:koi1 hong2	待審
+朝晨早	zau1 sin2 zau3	high	mc_slot+unique+mc_slot	3	3	1	8	baoan,dabu,xingning	baoan:zau1 sin2 zau3;dabu:zhau1 shun2 zou3;xingning:zau1 shin2 zau3	待審
+下隻月	ha1 co5 nged8	review	mc_slot+missing_mc_slot+mc_slot	3	3	1	7	baoan,meixian,wuhua	baoan:ha3 zag7 ngied8;meixian:ha1 zag7 ngiad8;wuhua:ha3 zhag7 ngied8	待審
+佢兜人	gi2 deu1 ngin2	high	unique+mc_slot+mc_slot	3	3	1	6	dabu,meixian,xingning	dabu:gi2 deu1 ngin2;meixian:gi2 deu1 ngin2;xingning:gi2 diu1 nin2	待審
+介隻	gai5 co5	review	mc_slot+missing_mc_slot	3	3	1	4	baoan,wuhua,xingning	baoan:gai5 zag7;wuhua:gai5 zhag7;xingning:gai5 zhag7	待審
+土地伯公	tu3 ti5 bag7 gung1	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	1	3	baoan,meixian,xingning	baoan:tu3 ti3 bag7 gung1;meixian:tu3 ti5 bag7 gung1;xingning:tu3 ti5 bag7 gung1	待審
+烏鬼	vu1 gui3	high	mc_slot+mc_slot	3	3	1	3	baoan,meixian,xingning	baoan:vu1 gui3;meixian:vu1 gui3;xingning:vu1 gui3	待審
+礱穀	lung2 gug7	high	mc_slot+mc_slot	3	4	1	3	baoan,changting,meixian,xingning	baoan:lung2 gug7;changting:long2 gu2;meixian:lung2 gug7;xingning:lung2 gug7	待審
+上晝頭	song5 ziu5 teu2	medium	mc_slot+mc_slot+mc_slot	3	3	1	3	meixian,wuhua,xingning	meixian:song5 zu5 teu2;wuhua:shong3 zhiu5 teu2;xingning:shong5 zhu5 tio2	待審
+樹山	su5 san1	medium	mc_slot+mc_slot	3	3	1	3	baoan,dabu,meixian	baoan:su3 san1;dabu:shu5 san1;meixian:su5 san1	待審
+番薯乾	fan1 su2 gon1	high	mc_slot+unique+mc_slot	3	3	1	2	baoan,meixian,xingning	baoan:fan1 su2 gon1;meixian:fan1 su2 gon1;xingning:fan1 shu2 gon1	待審
+盲妹	mang2 moi5	high	mc_slot+mc_slot	3	3	1	2	baoan,meixian,xingning	baoan:mang2 moi5;meixian:mang2 moi5;xingning:mang2 moi5	待審
+石路	sag8 lu5	high	mc_slot+mc_slot	3	3	1	2	baoan,meixian,xingning	baoan:sag8 lu3;meixian:sag8 lu5;xingning:shag8 lu5	待審
+老鼠耳	lau3 cu3 ngi3	high	mc_slot+unique+mc_slot	3	3	1	2	baoan,meixian,xingning	baoan:lau3 cu3 ngi3;meixian:lau3 cu3 ngi3;xingning:lau3 shu3 ni3	待審
+通融	tung1 iung2	high	mc_slot+mc_slot	3	3	1	2	baoan,dabu,meixian	baoan:tung1 iung2;dabu:tung1 rhung2;meixian:tung1 iung2	待審
+駁腳嫲	bog7 giog7 ma2	high	mc_slot+mc_slot+unique	3	3	1	2	meixian,wuhua,xingning	meixian:bog7 giog7 ma2;wuhua:bog7 giog7 ma2;xingning:bog7 giog7 ma2	待審
+高櫥	gau1 cu2	high	mc_slot+unique	3	3	1	2	baoan,meixian,wuhua	baoan:gau1 cu2;meixian:gau1 cu2;wuhua:gau1 chu2	待審
+魚乾	ng2 gon1	high	unique+mc_slot	3	3	1	2	baoan,meixian,xingning	baoan:ng2 gon1;meixian:ng2 gon1;xingning:ng2 gon1	待審
+油耳	iu2 ngi3	medium	mc_slot+mc_slot	3	4	1	2	baoan,changting,meixian,xingning	baoan:iu2 ngi3;changting:iu2 ni3;meixian:iu2 ngi3;xingning:rhu2 ni3	待審
+糠耳	hong1 ngi3	medium	mc_slot+mc_slot	3	4	1	2	baoan,changting,meixian,xingning	baoan:hong1 ngi3;changting:hoong1 ni3;meixian:hong1 ngi3;xingning:hong1 ni3	待審
+缺牙耙	ked7 nga2 pa2	medium	mc_slot+mc_slot+unique	3	3	1	2	baoan,meixian,xingning	baoan:ked7 nga2 pa2;meixian:kiad7 nga2 pa2;xingning:kied7 nga2 pa2	待審
+襪帶	mad7 dab7	review	mc_slot+missing_mc_slot	3	4	1	2	baoan,changting,meixian,xingning	baoan:mad7 dai5;changting:mai2 dai5;meixian:mad7 dai5;xingning:mad7 dai5	待審
+乾薑	gon1 giong1	high	mc_slot+mc_slot	3	3	1	1	hk,huiyang,meixian,xingning	hk:gon1 giong1;huiyang:gon1 giong1;meixian:gon1 giong1;xingning:gon1 giong1	待審
+刀板豆	dau1 ban3 teu5	high	mc_slot+mc_slot+mc_slot	3	3	1	1	dabu,wuhua,xingning	dabu:dou1 been3 teu5;wuhua:dau1 ban3 teu3;xingning:dau1 ban3 tiu5	待審
+圍龍屋	vui2 lung2 vug7	high	mc_slot+mc_slot+mc_slot	3	4	1	1	changting,meixian,wuhua,xingning	changting:vi2 dong2 vu2;meixian:vi2 liung2 vug7;wuhua:vi2 liung2 vug7;xingning:vi2 liung2 vug7	待審
+壁背	biag7 boi5	high	mc_slot+mc_slot	3	3	1	1	baoan,meixian,wuhua	baoan:biag7 boi5;meixian:biag7 boi5;wuhua:biag7 boi5	待審
+大半日	tai5 ban5 ngid7	high	mc_slot+mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:tai3 ban5 ngid7;meixian:tai5 ban5 ngid7;xingning:tai5 ban5 nid7	待審
+契哥	ke5 go1	high	unique+mc_slot	3	3	1	1	meixian,wuhua,xingning	meixian:ke5 go1;wuhua:ke5 go1;xingning:kie5 go1	待審
+寒心	hon2 sim1	high	mc_slot+mc_slot	3	3	1	1	baoan,dabu,meixian	baoan:hon2 sim1;dabu:hon2 sim1;meixian:hon2 sim1	待審
+拖刀	to1 dau1	high	unique+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:to1 dau1;meixian:to1 dau1;xingning:to1 dau1	待審
+拳頭古	ken2 teu2 gu3	high	mc_slot+mc_slot+mc_slot	3	3	1	1	dabu,danshui,xingning	dabu:kien2 teu2 gu3;danshui:ken3 teu2 gu3;xingning:kien2 tio2 gu3	待審
+搞新娘	gau3 sim1 ngiong2	high	non_mc_cognate+unique+unique	3	3	1	1	dabu,meixian,xingning	dabu:gau3 sin1 ngiong2;meixian:gau3 sin1 ngiong2;xingning:gau3 sin1 niong2	待審
+摸欄	mo1 lan2	high	unique+mc_slot	3	3	1	1	meixian,wuhua,xingning	meixian:mo1 lan2;wuhua:mo1 lan2;xingning:mo1 lan2	待審
+時菜	si2 coi5	high	mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:si2 coi5;meixian:sii2 coi5;xingning:shii2 coi5	待審
+月光生毛	nged8 gong1 sang1 mau1	high	mc_slot+mc_slot+mc_slot+unique	3	3	1	1	meixian,wuhua,xingning	meixian:ngiad8 guong1 sang1 mau1;wuhua:ngied8 gong1 sang1 mau1;xingning:nied8 gong1 sang1 mau1	待審
+條桌	tiau2 zog7	high	mc_slot+mc_slot	3	3	1	1	meixian,wuhua,xingning	meixian:tiau2 zog7;wuhua:tiau2 zog7;xingning:tiau2 zog7	待審
+水牛牯	sui3 ngiu2 gu3	high	mc_slot+mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:sui3 ngiu2 gu3;meixian:sui3 ngiu2 gu3;xingning:shui3 niu2 gu3	待審
+爛貨	lan5 fo5	high	mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:lan3 fo5;meixian:lan5 fo5;xingning:lan5 fo5	待審
+牽新娘	ken1 sim1 ngiong2	high	unique+unique+unique	3	3	1	1	baoan,meixian,xingning	baoan:ken1 sin1 ngiong2;meixian:kian1 sin1 ngiong2;xingning:kien1 sin1 niong1	待審
+番鬼	fan1 gui3	high	mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:fan1 gui3;meixian:fan1 gui3;xingning:fan1 gui3	待審
+皺毛	ziu5 mau1	high	unique+unique	3	3	1	1	baoan,meixian,xingning	baoan:ziu5 mau1;meixian:ziu5 mau1;xingning:ziu5 mau1	待審
+硬領	ngang5 liang1	high	unique+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:ngang3 liang1;meixian:ngang5 liang1;xingning:ngan5 liang1	待審
+竹字頭	zug7 su5 teu2	high	mc_slot+unique+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:zug7 su3 tiu2;meixian:zug7 sii5 teu2;xingning:zug7 sii5 tio2	待審
+米店	mi3 diam5	high	mc_slot+mc_slot	3	3	1	1	meixian,wuhua,xingning	meixian:mi3 diam5;wuhua:mi3 diam5;xingning:mi3 diang5	待審
+精穀	zin1 gug7	high	mc_slot+mc_slot	3	3	1	1	baoan,meixian,wuhua	baoan:zin1 gug7;meixian:zin1 gug7;wuhua:zin1 gug7	待審
+羊嫲	iong2 ma2	high	mc_slot+unique	3	3	1	1	hk,huiyang,meixian,xingning	hk:iong2 ma2;huiyang:iong2 ma2;meixian:iong2 ma2;xingning:rhong2 ma2	待審
+芋荷乾	vu5 ho2 gon1	high	unique+mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:vu3 ho2 gon1;meixian:vu5 ho2 gon1;xingning:vu5 ho2 gon1	待審
+豬舌嫲	zu1 sed8 ma2	high	mc_slot+mc_slot+unique	3	3	1	1	hk,huiyang,meixian,wuhua	hk:zu1 sed8 ma2;huiyang:zu1 sed8 ma2;meixian:zu1 sed8 ma2;wuhua:zhu1 shed8 ma2	待審
+食唔落肚	sid8 m2 log8 du3	high	mc_slot+non_mc_cognate+mc_slot+mc_slot	3	3	1	1	baoan,meixian,xingning	baoan:sid8 m1 log8 du3;meixian:siid8 m2 log8 du3;xingning:shid8 m2 log8 du3	待審
+東片	dung1 ben5	medium	mc_slot+non_mc_cognate	3	3	1	1	dabu,meixian,wuhua	dabu:dung1 peen3;meixian:dung1 pen3;wuhua:dung1 pien3	待審
+子薑	zai3 giong1	high	mc_slot+mc_slot	3	4	0	0	changting,meixian,wuhua,xingning	changting:zii3 jioong1;meixian:zii3 giong1;wuhua:zii2 giong1;xingning:zii3 giong1	待審
+影跡	ian3 ziag7	high	mc_slot+mc_slot	3	3	0	0	dabu,meixian,xingning	dabu:rhang3 ziag7;meixian:iang3 ziag7;xingning:rhang3 ziag7	待審
+滿舅	man1 kiu1	high	mc_slot+mc_slot	3	3	0	0	dabu,meixian,xingning	dabu:man1 kiu1;meixian:man1 kiu1;xingning:man1 kiu1	待審
+炙酒	zag7 ziu3	high	mc_slot+mc_slot	3	3	0	0	meixian,wuhua,xingning	meixian:zag7 ziu3;wuhua:zhag7 ziu3;xingning:zag7 ziu3	待審
+禾頭	vo2 teu2	high	mc_slot+mc_slot	3	3	0	0	dabu,meixian,xingning	dabu:vou2 teu2;meixian:vo2 teu2;xingning:vo2 tio2	待審
+豬哥	zu1 go1	high	mc_slot+mc_slot	3	3	0	0	dabu,meixian,xingning	dabu:zhu1 gou1;meixian:zu1 go1;xingning:zu1 go1	待審
+頭那暈	teu2 na2 vin2	high	mc_slot+unique+unique	3	3	0	0	hk,huiyang,meixian,xingning	hk:teu2 la1 vin2;huiyang:teu2 na1 vin2;meixian:teu2 na2 in1;xingning:tio2 na2 fun2	待審
+後娘	heu5 ngiong2	medium	mc_slot+unique	3	3	0	0	dabu,meixian,wuhua	dabu:heu5 oi1;meixian:heu5 oi1;wuhua:heu3 oi1	待審
+爬灰	pag7 foi1	review	missing_mc_slot+mc_slot	3	3	0	0	dabu,meixian,xingning	dabu:pa2 foi1;meixian:pa2 foi1;xingning:pa2 foi1	待審
