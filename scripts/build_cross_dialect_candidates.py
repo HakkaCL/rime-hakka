@@ -354,7 +354,7 @@ def project_word_reading(
     # Deduplicate Huiyang/HK shared pool into 1 independent vote.
     lineage_counts: Counter[str] = Counter()
     valid_sources: list[tuple[str, list[str], str]] = []
-    for s_sid, s_code in source_readings.items():
+    for s_sid, s_code in sorted(source_readings.items()):
         syls = s_code.split()
         if len(syls) == len(word):
             lk = _lineage_key(s_sid)
@@ -403,7 +403,7 @@ def project_word_reading(
             if exact_slots:
                 pos_set = {p for p, _sl in exact_slots}
                 pw = w / float(len(pos_set))
-                for p in pos_set:
+                for p in sorted(pos_set):
                     stratum_ballot[p] += pw
                 sw = w / float(len(exact_slots))
                 for pair in exact_slots:
@@ -424,7 +424,7 @@ def project_word_reading(
         tot_ballot = max(1e-9, sum(stratum_ballot.values()))
         non_mc_share = stratum_ballot.get("NON_MC", 0.0) / tot_ballot
         mc_items = [(k, v) for k, v in stratum_ballot.items() if k != "NON_MC"]
-        best_mc_pos, best_mc_w = max(mc_items, key=lambda kv: kv[1]) if mc_items else ("", 0.0)
+        best_mc_pos, best_mc_w = min(mc_items, key=lambda kv: (-kv[1], kv[0])) if mc_items else ("", 0.0)
         best_mc_share = best_mc_w / tot_ballot
         tot_mc_only = max(1e-9, sum(v for _, v in mc_items))
         best_mc_cond_share = best_mc_w / tot_mc_only if mc_items else 0.0
@@ -442,7 +442,7 @@ def project_word_reading(
                 slot_totals: dict[int, float] = defaultdict(float)
                 for (_p, sl), vw in slot_votes.items():
                     slot_totals[sl] += vw
-                best_slot = max(cand_slots, key=lambda kv: (kv[1], slot_totals[kv[0]]))[0]
+                best_slot = min(cand_slots, key=lambda kv: (-kv[1], -slot_totals[kv[0]], kv[0]))[0]
 
         # Check 1: Missing single-char MC slot guard (runs EVEN when len(recs) == 1!)
         # Only triggers on genuine missing tone/MC positions — skips monophonic or
@@ -472,7 +472,7 @@ def project_word_reading(
                 if tshet_expected and not same_tone_unclaimed:
                     # Pick best core fallback (prefer same tone class as winning MC pos if any, else Reading Mass)
                     tc_map = tone_class_votes_yt if (has_yt_ru and target_branch == "yuetai") else tone_class_votes
-                    best_tc = max(tc_map.items(), key=lambda kv: kv[1])[0] if tc_map else None
+                    best_tc = min(tc_map.items(), key=lambda kv: (-kv[1], kv[0]))[0] if tc_map else None
                     fallback_pool = list(recs)
                     fallback_pool.sort(
                         key=lambda kv: (
@@ -550,7 +550,7 @@ def project_word_reading(
                     # Within same (MC_pos, slot_idx), tie-break by rime stratum (-ang vs -in/-en)
                     # and target dialect's own Reading Mass — NEVER raw surface strings (koi vs hoi)!
                     tot_rst = max(1e-9, sum(rime_stratum_votes.values()))
-                    best_rst, best_rst_w = max(rime_stratum_votes.items(), key=lambda kv: kv[1])
+                    best_rst, best_rst_w = min(rime_stratum_votes.items(), key=lambda kv: (-kv[1], kv[0]))
                     rst_matched = [(c, wt) for c, wt in pool if _rime_stratum(c) == best_rst]
                     if len(rst_matched) == 1 and best_rst != "other" and (best_rst_w / tot_rst) >= 0.60:
                         chosen = rst_matched[0][0]
@@ -573,7 +573,7 @@ def project_word_reading(
                 tc_map = tone_class_votes_yt if (has_yt_ru and target_branch == "yuetai") else tone_class_votes
                 if tc_map:
                     tot_tc = max(1e-9, sum(tc_map.values()))
-                    best_tc, best_tcw = max(tc_map.items(), key=lambda kv: kv[1])
+                    best_tc, best_tcw = min(tc_map.items(), key=lambda kv: (-kv[1], kv[0]))
                     tc_share = best_tcw / tot_tc
                     tc_matched = [(c, wt) for c, wt in recs if _tone_class(c) == best_tc]
                     if len(tc_matched) == 1:

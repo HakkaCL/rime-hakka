@@ -158,7 +158,7 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 | **惠東大嶺腔** | `huidong` | 967 | 760 | +2,585 | 地方土語精簡詞庫 |
 | **惠陽淡水腔** | `danshui` | 790 | 607 | +2,396 | 地方土語精簡詞庫；`ii→i` |
 
-> **說明**：東風破配方為 `recipes/<代碼>`，方案 ID 為 `hakka_<代碼>`，選單顯示名稱均為「客家話·\<方言點\>」。除長汀腔為五調無入聲（`12356`）外，其餘均為六調（`123578`），各附 2.23–2.45 MB `.gram` 語法模型；`zh/ch/sh/rh` 表示相容 `zh/ch/sh→z/c/s` 與 `rh→r`。
+> **說明**：東風破配方為 `recipes/<代碼>`，方案 ID 為 `hakka_<代碼>`，選單顯示名稱均為「客家話·\<方言點\>」。除長汀腔為五調無入聲（`12356`）外，其餘均為六調（`123578`），各附 2.31–2.65 MB `.gram` 語法模型；`zh/ch/sh/rh` 表示相容 `zh/ch/sh→z/c/s` 與 `rh→r`。
 
 ---
 
@@ -180,7 +180,7 @@ python3 scripts/build_predict_db.py --input <corpus.jsonl.gz> --out data/hakka_p
 ### 附屬資料資源
 
 - **`data/hakka_predict.tsv`**：`librime-predict` 相容之 1–3 字聯想預測表（0.45 MiB，21,513 條上下文），可由 `scripts/build_predict_db.py` 由開放語料獨立重建。
-- **`data/review_candidates/`**：惠東大嶺腔與惠陽淡水腔之中古音＋泛粵台片優先人工審校候選表（獨立於已核驗 `.dict.yaml`，須經母語者確認後方可併入正式詞表）。
+- **`data/review_candidates/`**：含惠東大嶺腔與惠陽淡水腔之中古音＋泛粵台片優先人工審校單字表（`hakka_{huidong,danshui}_mc_candidates.tsv`），以及由 `scripts/build_cross_dialect_candidates.py` 生成的十腔跨腔候選詞表與 118 組單字缺位檢核表（`cross_dialect_words/`；獨立於已核驗 `.dict.yaml`，須經母語者確認後方可併入正式詞表）。
 
 ## 授權
 

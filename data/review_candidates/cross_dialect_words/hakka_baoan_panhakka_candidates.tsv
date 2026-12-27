@@ -186,12 +186,12 @@
 發疳積	bod7 gam1 zid7	high	non_mc_cognate+unique+mc_slot	3	3	3	4	huidong,wuhua,xingning	huidong:bod7 gam1 zid7;wuhua:bod7 gam1 zid7;xingning:bod7 gang1 zid7	待審
 發癱風	bod7 tan1 fung1	high	non_mc_cognate+unique+mc_slot	3	3	3	4	hk,huiyang,meixian,xingning	hk:bod7 tan1 fung1;huiyang:bod7 tan1 fung1;meixian:bod7 tan1 fung1;xingning:bod7 tan1 fung1	待審
 督目睡	dug7 mug7 soi3	high	mc_slot+mc_slot+unique	3	3	3	4	danshui,meixian,xingning	danshui:dug7 mug7 soi5;meixian:dug7 mug7 soi5;xingning:dug7 mug7 shoi5	待審
+硬打硬	ngang3 da3 ngang3	high	unique+non_mc_cognate+unique	3	3	3	4	hk,huiyang,meixian,xingning	hk:ngang5 da3 ngang5;huiyang:ngang5 da3 ngang5;meixian:ngang5 da3 ngang5;xingning:ngan5 da3 ngan5	待審
 郎當	long2 dong1	high	mc_slot+mc_slot	3	3	3	4	dabu,meixian,xingning	dabu:long2 dong1;meixian:long2 dong1;xingning:long1 dong1	待審
 長日	cong2 ngid7	high	mc_slot+unique	3	3	3	4	dabu,hk,huiyang,meixian	dabu:chong2 ngid7;hk:cong2 ngid7;huiyang:cong2 ngid7;meixian:cong2 ngid7	待審
 馬步	ma1 pu3	high	mc_slot+mc_slot	3	3	3	4	dabu,meixian,xingning	dabu:ma1 pu5;meixian:ma1 pu5;xingning:ma1 pu5	待審
 稈棚	gon3 pang2	medium	mc_slot+mc_slot	3	3	3	4	meixian,wuhua,xingning	meixian:gon3 pang2;wuhua:gon3 pang2;xingning:gon3 pang2	待審
 老氣	lau3 hi5	medium	mc_slot+mc_slot	3	3	3	4	dabu,meixian,xingning	dabu:lou3 ki5;meixian:lau3 hi5;xingning:lau3 shii5	待審
-硬打硬	ngang3 da3 ngang3	review	missing_mc_slot+non_mc_cognate+missing_mc_slot	3	3	3	4	hk,huiyang,meixian,xingning	hk:ngang5 da3 ngang5;huiyang:ngang5 da3 ngang5;meixian:ngang5 da3 ngang5;xingning:ngan5 da3 ngan5	待審
 七姑星	cid7 gu1 sin1	high	mc_slot+mc_slot+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:cid7 gu1 sen1;wuhua:cid7 gu1 sin1;xingning:cid7 gu1 sin1	待審
 天理良心	ten1 li1 liong2 sim1	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	meixian,wuhua,xingning	meixian:tien1 li1 liong2 sim1;wuhua:tien1 li1 liong2 sim1;xingning:tien1 li1 liong2 siung1	待審
 將將就就	ziong1 ziong1 ciu3 ciu3	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	hk,huiyang,meixian,xingning	hk:ziong1 ziong1 ciu5 ciu5;huiyang:ziong1 ziong1 ciu5 ciu5;meixian:ziong1 ziong1 ciu5 ciu5;xingning:ziong1 ziong1 ciu5 ciu5	待審

@@ -409,7 +409,7 @@
 上半年	shong5 ban5 nien2	medium	mc_slot+mc_slot+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:song3 ban5 ngien2;hk:song5 ban5 ngien2;huiyang:song5 ban5 ngien2;meixian:song5 ban5 ngian2	待審
 探病	tang5 piang5	medium	non_mc_cognate+mc_slot	3	3	3	4	baoan,hk,huiyang,meixian	baoan:tam5 piang3;hk:tam5 piang5;huiyang:tam5 piang5;meixian:tam3 piang5	待審
 額門頭	niag7 mun2 tio2	medium	non_mc_cognate+mc_slot+unique	3	3	3	4	baoan,danshui,hk,huiyang	baoan:ngiag7 mun2 tiu2;danshui:ngiab7 mun2 teu2;hk:ngiag7 mun2 teu2;huiyang:ngiag7 mun2 teu2	待審
-操行	cau5 hang2	review	missing_mc_slot+tone_cognate	3	3	3	4	baoan,hk,huiyang,meixian	baoan:cau5 hang3;hk:cau1 hang2;huiyang:cau1 hang2;meixian:cau1 hen5	待審
+操行	cau5 hang2	review	missing_mc_slot+prior_fallback	3	3	3	4	baoan,hk,huiyang,meixian	baoan:cau5 hang3;hk:cau1 hang2;huiyang:cau1 hang2;meixian:cau1 hen5	待審
 假使	ga3 sii3	high	mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,wuhua	baoan:ga3 su3;hk:ga3 si3;huiyang:ga3 si3;wuhua:ga3 sii3	待審
 啞佬	a3 lau3	high	mc_slot+unique	3	3	3	3	baoan,dabu,hk,huiyang	baoan:a3 lau3;dabu:a3 lou3;hk:a3 lau3;huiyang:a3 lau3	待審
 四平八穩	si5 pun2 bad7 vun3	high	mc_slot+mc_slot+mc_slot+mc_slot	3	3	3	3	baoan,hk,huiyang,meixian	baoan:si5 pin2 bad7 vun3;hk:si5 pin2 bad7 vun3;huiyang:si5 pin2 bad7 vun3;meixian:si5 piang2 bad7 vun3	待審

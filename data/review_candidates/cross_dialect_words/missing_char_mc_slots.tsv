@@ -6,7 +6,7 @@ hakka_dabu	氣	曉開三C微去	xi5	ki5	斷氣,打地氣,長氣,好聲好氣,火
 hakka_changting	命	明三B庚去	miang5	miang6	命水,大命,爛命,抵命,短命鬼,耐命	6
 hakka_baoan	鑊	匣合一唐入	vog7	vog8	鑊頭,鑊蓋,落鑊,起鑊,鑊鏟	5
 hakka_huidong	隻	章開三清入	zag7	co5	上隻月,下隻月,隻半,介隻	4
-hakka_wuhua	妹	明一灰去	mi3	moi5	兩姊妹,妹家,叔伯老妹,盲妹	4
+hakka_wuhua	妹	明一灰去	mi3/moi3	moi5	兩姊妹,妹家,叔伯老妹,盲妹	4
 hakka_baoan	舅	羣三C尤上	kiu5	kiu1	舅爺,滿舅,心舅	3
 hakka_changting	病	並三B庚去	biang5	piang6	看病,探病,翻病	3
 hakka_changting	覺	見開二肴去	goo5	cho2/qio2/go2	睡唔落覺,睡落覺,一覺目	3
@@ -20,7 +20,6 @@ hakka_xingning	氣	溪開三C微去	ki5	pied7/shii5	唔使客氣,氣色,小氣	3
 hakka_baoan	石	常開三清入	sag7	sag8	碑石,鵝卵石	2
 hakka_baoan	粗	從一模上	zu5	cu1	唔打粗,打粗	2
 hakka_changting	望	明三C陽去	mioong5	mong6	坐一望二,吊望	2
-hakka_changting	硬	疑開二耕去	ngang5	ngang6	拍硬檔,硬打硬	2
 hakka_changting	語	疑開三C魚上	nge1	i3	三言兩語,老古言語	2
 hakka_dabu	撩	來開四蕭平	leeu2	liau1	撩刁,撩人	2
 hakka_danshui	不	幫三C文入	bud7	dun3	時不時,巴不得	2
@@ -42,7 +41,6 @@ hakka_baoan	孱	崇開二山上	can3	zan1	孱頭	1
 hakka_baoan	徛	羣開三B支上	ki5	ki1	徛堂	1
 hakka_baoan	望	明三C陽去	mong5	mong3	坐一望二	1
 hakka_baoan	淨	從開三清去	ziang5	ciang3	唔單淨	1
-hakka_baoan	硬	疑開二耕去	ngang5	ngang3	硬打硬	1
 hakka_changting	二	日開三脂去	ni5	dioong3/e3/ni6	二婚親	1
 hakka_changting	代	定開一咍去	due5	tue6	傳代	1
 hakka_changting	囊	泥開一唐平	noong2	nang5/noong1	背囊骨	1
@@ -53,9 +51,9 @@ hakka_changting	徛	羣開三B支上	qi5	qi1	徛堂	1
 hakka_changting	旱	匣開一寒上	hung5	hung1	天旱	1
 hakka_changting	晚	明三C元上	mang1	uang3	年三十晚	1
 hakka_changting	淡	定開一談上	dang5	tang1/ting1	心淡	1
-hakka_changting	滑	匣合二山入	va2	vai6	滑哥	1
 hakka_changting	炎	云開三B鹽平	ing2	ing1	火炎蟲	1
 hakka_changting	瓤	孃開三陽平	noong2	noong1	篾瓤	1
+hakka_changting	硬	疑開二耕去	ngang5	ngang6	拍硬檔	1
 hakka_changting	筲	生開二肴平	soo1	soo2	筲箕	1
 hakka_changting	粗	從一模上	cu5	cu1	唔打粗	1
 hakka_changting	莧	匣開二山去	hang6	hang1	野莧菜	1
