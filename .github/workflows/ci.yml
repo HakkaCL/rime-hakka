@@ -25,7 +25,15 @@ jobs:
           pip install pyyaml PyHakka
 
       - name: Validate YAML, H++ syllables, algebra traps, Traditional-only & rankings
-        run: python3 scripts/validate_rime.py
+        run: python3 scripts/validate_rime.py --audit-grams
+
+      - name: Build hakka_gram_tool and verify compiler CLI
+        run: |
+          python3 scripts/build_rime.py --help > /dev/null
+          g++ -O3 -std=c++17 tools/hakka_gram_tool.cpp -o /tmp/hakka_gram_tool
+          printf "你好\t2.5\n你$\t1.8\n" | /tmp/hakka_gram_tool build - /tmp/smoke.gram
+          /tmp/hakka_gram_tool query /tmp/smoke.gram 你 好 0 4 2 -1.5 -1.5 -1.5
+          /tmp/hakka_gram_tool query hakka_huiyang.gram 𠊎 係 0 4 2 -1.5 -1.5 -1.5
 
       - name: Install librime-bin, rime-prelude & rime-data-luna-pinyin
         run: |

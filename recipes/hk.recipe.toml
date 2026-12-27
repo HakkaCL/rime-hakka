@@ -1,0 +1,18 @@
+[recipe]
+id = "hakka-hk"
+name = "客家話·香港新界腔"
+description = "客家話·香港新界腔 Rime 輸入方案 v0.2.7（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）"
+dependencies = ["prelude", "luna-pinyin"]
+
+[install]
+source = [
+  "hakka_hk.schema.yaml",
+  "hakka_hk.dict.yaml",
+  "hakka_hk_common.dict.yaml",
+]
+assets = [
+  "hakka_hk.gram",
+]
+
+[[steps]]
+add = ["hakka_hk"]

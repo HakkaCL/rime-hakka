@@ -7,3 +7,6 @@ dist/
 build/
 *.bin
 *.userdb/
+/tools/hakka_gram_tool
+/tools/*.dylib
+/tools/*.so

@@ -4,7 +4,7 @@
 # with `iu` input compatibility).
 
 schema_version: 1
-repo_version: "0.2.6"
+repo_version: "0.2.7"
 
 dialects:
   - id: hakka_huiyang
@@ -14,9 +14,9 @@ dialects:
     tier: main
     default_recommended: true
     subgroup: 粵臺片·梅惠小片（標準惠陽）
-    source_mode: to_hakka_huiyang
-    char_table: null
-    word_table: null
+    source_mode: to_hakka_standard
+    char_table: standard/惠陽標準_chars.tsv
+    word_table: standard/惠陽標準_words.tsv
     tones: ["1", "2", "3", "5", "7", "8"]
     tone_values:
       "1": "44"

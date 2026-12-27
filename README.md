@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml/badge.svg)](https://github.com/HakkaCL/rime-hakka/actions/workflows/ci.yml)
 
-適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.6**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 純田野原生詞彙，另掛載 9,880 條現代常用詞增補、75 條語料解碼短語與 2.64 MB 官方客語語法模型）。
+適用於 Rime（鼠鬚管 Squirrel／小狼毫 Weasel／中州韻 Fcitx5-Rime／同文 Trime／倉輸入法）的客家話拼音輸入方案（**v0.2.7**），預設採用**標準惠陽腔**（`hakka_huiyang`，收錄 9,852 單字、26,634 純田野原生詞彙，另掛載 9,880 條現代常用詞增補、75 條語料解碼短語與 2.64 MB 官方客語語法模型）。
 
 - **全繁體詞庫＋港臺繁體字形切換**：單字與詞彙均為繁體中文，不含簡體詞條；自 **v0.2.6** 起內建預設關閉的 OpenCC 區域繁體字形開關（`原生繁體 / 香港繁體 t2hk / 臺灣繁體 t2tw`），預設保持客語原生繁體不動。
 - **H++ 1–8 調詞典＋純字母無調輸入**：詞典完整保留 H++ 1–8 調（用於候選標調提示與普通話反查），日常直接無調連打，數字鍵 `1–9` 專心選詞。
@@ -16,6 +16,10 @@
   - **香港新界腔分散度門控校準（`All9_eta0.50`）**：對跨支系單一語料主導字進行分散度門控降權，降低跨片區虛詞滲漏，於現行 `v0.2.5` `.gram` 基準上提升 `LearnHakka-HK`（`75.20% → 75.46%`）與 `HKI-Stories-20 OOV`（`68.62% → 69.04%`, `p=0.0002`）。
   - **可選港臺繁體字形切換**：全方案新增預設關閉（`reset: 0`）的 `原生繁體 / 香港繁體 (t2hk) / 臺灣繁體 (t2tw)` 切換，嚴禁簡體轉換。
   - **Plum 2.0 `recipe.toml` 支援**：新增根目錄 `recipe.toml`，相容新版 `rime-cli` 與傳統 `recipe.yaml`。
+- **v0.2.7 工程收口與上游同構升級**：
+  - **十腔上游 Schema 全面同構（方式 B）**：標準惠陽腔改讀 `to-hakka/data/standard/惠陽標準_{chars,words}.tsv`（與 `Hakka-Char-Tables`／`Hakka-Word-Tables` 完全同構的有表頭 10 欄／7 欄 TSV），徹底移除無表頭與跨表反推特判，同時保留田野倉的學術純度。
+  - **Plum 2.0（`rime-cli`）全套配方補齊**：根目錄 `recipe.toml` 補齊 `[[steps]] add = ["hakka_huiyang"]`，並新增全部 10 腔、`all` 與參數化 `nl_fuzzy` 的 `.recipe.toml`（與 `.recipe.yaml` 雙軌並存）。
+  - **模組化編譯鏈收編**：重構 `scripts/compiler/`（`upstream`、`weights`、`frag`、`panlex`、`gram`、`render`）並納管官方 `Rime::Grammar/1.0` 編譯工具 `tools/hakka_gram_tool.cpp`（內含 `darts.h`），`validate_rime.py --audit-grams` 可一鍵完成 `.gram` 字典樹 roundtrip 與可達性健檢。
 - **相容常見拼寫習慣**：`y-`/`w-` 零聲母、`-p/-t/-k` 入聲尾、`v-→w-` 與首字母簡拼皆可直輸。
 - **普通話反查**：按 `` ` `` 鍵輸入普通話拼音，即時查出對應漢字與客拼讀音。
 - **客語專屬詞頻**：停用官話預設詞頻，總權重對齊 `librime` 內部 10⁸ 尺度，`𠊎、佢、係、唔、食、屋下` 等日常客語字詞優先排序（校準框架與說明見 [`docs/weighting-algorithm.md`](docs/weighting-algorithm.md)）。
@@ -24,7 +28,24 @@
 
 ## 安裝方式
 
-### 方式一：東風破（Plum）安裝（推薦）
+### 方式一：東風破（`rime-cli` / Plum）安裝（推薦）
+
+#### 新版 `rime-cli`（Plum 2.0，自動加入方案列表並部署）
+
+```bash
+# 預設安裝標準惠陽腔並自動探測本機前端（鼠鬚管、小狼毫、ibus-rime 等）部署
+rime install HakkaCL/rime-hakka --deploy --frontend auto
+
+# 按需安裝單一方言點（例：梅縣腔）
+rime install HakkaCL/rime-hakka:recipes/meixian --deploy --frontend auto
+
+# 啟用泥來混同（單向 n- → l-，參數化補丁）
+rime install HakkaCL/rime-hakka:recipes/nl_fuzzy schema=hakka_meixian --deploy --frontend auto
+```
+
+> `--frontend auto` 會自動探測本機安裝的 Rime 前端並寫入用戶目錄重新部署；省略則僅安裝至 `~/.rime/target`。
+
+#### 傳統東風破（`rime-install`）
 
 ```bash
 # 預設僅安裝標準惠陽腔（hakka_huiyang）
@@ -139,13 +160,17 @@ bash rime-install HakkaCL/rime-hakka:recipes/all
 
 ## 參與開發與本地重建
 
-詞庫由同級目錄的 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) 與 [`to-hakka`](https://github.com/HakkaCL/to-hakka) 生成：
+詞庫由同級目錄的 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) 與 [`to-hakka`](https://github.com/HakkaCL/to-hakka)（`data/standard/` 同構標準表）生成，編譯邏輯模組化於 `scripts/compiler/`：
 
 ```bash
-python3 scripts/build_rime.py      # 重新生成方案、詞典與 Plum 配方
-python3 scripts/validate_rime.py   # 執行方案、音節與排序校驗
+python3 scripts/build_rime.py --mode sync      # 確定性同步 .schema.yaml、Plum 1.0/2.0 配方與詞典版本號
+python3 scripts/build_rime.py --mode public    # 僅用公開上游表＋data/corpus_priors.tsv 重建 HEB-V 詞典
+python3 scripts/build_rime.py --mode full --corpora-dir <dir> --build-grams  # 含語料短語挖掘與 .gram 重訓
+python3 scripts/validate_rime.py --strict-upstream --audit-grams  # 全量校驗（含 L1 純度與 .gram 可達性）
 python3 scripts/build_predict_db.py --input <corpus.jsonl.gz> --out data/hakka_predict.tsv  # 重建聯想預測表
 ```
+
+`tools/hakka_gram_tool.cpp`（搭配內置 `tools/darts.h`）可用 `g++ -O3 -std=c++17 tools/hakka_gram_tool.cpp -o tools/hakka_gram_tool` 直接編譯，產生與官方 `librime-octagram` 位元組相容的 `.gram` 模型。
 
 ### 附屬資料資源
 

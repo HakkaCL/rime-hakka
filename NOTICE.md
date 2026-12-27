@@ -1,6 +1,6 @@
 # 資料來源與授權聲明（NOTICE）
 
-`HakkaCL/rime-hakka` 的輸入方案設定檔（`*.schema.yaml`）、Plum 配方（`recipe.yaml`、`recipes/*.recipe.yaml`）與構建腳本（`scripts/`）以 [MIT License](LICENSE) 開源發佈。
+`HakkaCL/rime-hakka` 的輸入方案設定檔（`*.schema.yaml`）、Plum 1.0/2.0 配方（`recipe.yaml`、`recipe.toml`、`recipes/*.recipe.{yaml,toml}`）、構建腳本（`scripts/`、`scripts/compiler/`）與 `.gram` 編譯工具（`tools/hakka_gram_tool.cpp`）以 [MIT License](LICENSE) 開源發佈；內置標頭檔 `tools/darts.h`（`Darts-clone 0.32`）依其原始 [BSD-3-Clause](https://github.com/s-yata/darts-clone) 條款授權。
 
 本倉庫產出的 Rime 詞典（`*.dict.yaml`）僅收錄**客觀「繁體字／詞—讀音—詞頻權重」對應事實**，不含任何原書釋義、普通話對譯、例句正文或書面版面，依各上游開源資料授權編譯：
 

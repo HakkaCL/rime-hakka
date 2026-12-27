@@ -12,7 +12,7 @@
 
 - [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)：十個方言腔單字音表（CC BY 4.0，嚴格限定單點田野文獻）
 - [`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables)：九個方言腔田野詞表（CC BY 4.0，嚴格限定單點田野文獻，已區分 `詞 / 熟語 / 諺語 / 歇後語 / 框式`）
-- [`to-hakka`](https://github.com/HakkaCL/to-hakka)：標準惠陽腔音系規範化衍生字詞表（`data/huiyang_chars.tsv`、`data/huiyang_words.tsv`；**非原始單點田調**，故不併入上述田野表倉庫）
+- [`to-hakka`](https://github.com/HakkaCL/to-hakka)：標準惠陽腔音系規範化衍生字詞表（`data/standard/惠陽標準_chars.tsv`、`data/standard/惠陽標準_words.tsv`；已與上述田野表完全同構為有表頭 10 欄／7 欄 TSV，**非原始單點田調**，故不併入田野表倉庫）
 
 > 凡屬田野調查／方言志正字正音之修訂，請直接提交至 Layer 1 上游倉庫。
 
@@ -43,8 +43,8 @@
 
 ---
 
-## 二、v0.3.0（第二階段）路線圖
+## 二、路線圖狀態（v0.2.7）
 
-1. **方式 B（保留學術邊界、統一表格 Schema）**：標準惠陽腔表繼續留在 `to-hakka`（不混入 `Hakka-Char-Tables` / `Hakka-Word-Tables` 純田調單點文獻倉），但將其匯出格式升級為與 `Hakka-Char-Tables` / `Hakka-Word-Tables` 完全同構的有表頭 10 欄／7 欄 TSV（含 `字形`、`類型`、`來源` 等欄位），以徹底移除無表頭解析與借香港表反推的特判邏輯。
-2. 將 MT-LCRF 權重訓練、PanLex `*_common`、語料短語挖掘 `*_frag` 與 `.gram` 編譯統一收編進 `rime-hakka/scripts/`，實現 **Layer 1 + Layer 2 → 四層產物** 單命令端到端可重現建構。
-3. 視社區需求啟動 `upstream/proper_nouns.tsv`、`upstream/lettered.tsv` 與 `upstream/overrides/`。
+1. **已完成 — 方式 B（保留學術邊界、統一表格 Schema）**：標準惠陽腔表留在 `to-hakka`（精簡兩欄運行時表保持原樣），並已額外匯出與 `Hakka-Char-Tables` / `Hakka-Word-Tables` 完全同構的 `data/standard/惠陽標準_{chars,words}.tsv`（有表頭 10 欄／7 欄），徹底移除無表頭與跨表反推特判。
+2. **已完成 — 模組化編譯鏈與 Plum 2.0 配方收編**：已建立 `scripts/compiler/`（`upstream`、`weights`、`frag`、`panlex`、`gram`、`render`）、納管 `tools/hakka_gram_tool.cpp`（含 `tools/darts.h`），並補齊全部 13 份 Plum 2.0 `.recipe.toml`（含 `[[steps]]` 與 `[params]`）。
+3. **未來可選**：視社區需求啟動 `upstream/proper_nouns.tsv`、`upstream/lettered.tsv` 與 `upstream/overrides/`，以及進一步實驗文白異讀規則與零 Lua 普客混打可選方案。

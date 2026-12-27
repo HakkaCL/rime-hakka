@@ -1,0 +1,16 @@
+[recipe]
+id = "hakka-nl-fuzzy"
+name = "客家話泥來混同補丁（n- → l-）"
+description = "啟用泥來混同（單向 n- → l- 懶音，預設應用於標準惠陽腔，不影響 ng-）"
+
+[params.schema]
+default = "hakka_huiyang"
+values = ["hakka_huiyang", "hakka_meixian", "hakka_changting", "hakka_xingning", "hakka_wuhua", "hakka_dabu", "hakka_huidong"]
+description = "要啟用泥來混同補丁的泥來分立方言方案 ID"
+
+[install]
+source = ["hakka_nl_fuzzy.yaml"]
+assets = []
+
+[[steps]]
+patch = { config = "{schema}", key = "__include", value = "hakka_nl_fuzzy:/patch" }

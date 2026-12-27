@@ -1,0 +1,18 @@
+[recipe]
+id = "hakka-huidong"
+name = "客家話·惠東大嶺腔"
+description = "客家話·惠東大嶺腔 Rime 輸入方案 v0.2.7（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）"
+dependencies = ["prelude", "luna-pinyin"]
+
+[install]
+source = [
+  "hakka_huidong.schema.yaml",
+  "hakka_huidong.dict.yaml",
+  "hakka_huidong_common.dict.yaml",
+]
+assets = [
+  "hakka_huidong.gram",
+]
+
+[[steps]]
+add = ["hakka_huidong"]

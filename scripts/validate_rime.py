@@ -36,6 +36,16 @@ from typing import Any
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+_SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS_DIR))
+
+from compiler.gram import audit_gram_binary  # noqa: E402
+from compiler.upstream import (  # noqa: E402
+    FRAG_DIALECTS,
+    load_fieldwork_word_set,
+    resolve_dialect_paths,
+)
 
 # Unambiguous mainland-only simplified characters (excluding classical Traditional
 # homographs with independent Kangxi/Guangyun readings like 种 cung1 and 机 gi1).
@@ -43,45 +53,22 @@ STRICT_SIMP_ONLY: frozenset[str] = frozenset(
     "国华语东车马风龙门见贝长鸟鱼们这为发时会对说经过来进还没样点关开头实现问题学义电场动产务应当该认识书记写读话请让给无"
 )
 
-FRAG_DIALECTS: frozenset[str] = frozenset(
-    {
-        "hakka_huiyang",
-        "hakka_meixian",
-        "hakka_changting",
-        "hakka_xingning",
-        "hakka_wuhua",
-        "hakka_dabu",
-    }
-)
 FRAG_CANARY_WORDS: tuple[str, ...] = ("去看電", "係兩", "用下好", "落屎窖")
 ALLOWED_OPENCC_CONFIGS: dict[str, str] = {
     "variants_hk": "t2hk.json",
     "trad_tw": "t2tw.json",
 }
+ALLOWED_RECIPE_TOML_KEYS: frozenset[str] = frozenset({"recipe", "install", "params", "steps"})
 
 
 def load_upstream_fieldwork_words(repo_root: Path, dialect: dict[str, Any]) -> set[str]:
-    """Load Layer-1 fieldwork word surfaces from sibling upstream repos."""
-    words: set[str] = set()
-    if dialect["source_mode"] == "to_hakka_huiyang":
-        # Headerless TSV: line 1 is a valid entry (`一一映射\tid7 id7 iang3 sa5`).
-        tsv_path = repo_root.parent / "to-hakka" / "data" / "huiyang_words.tsv"
-        with tsv_path.open(encoding="utf-8-sig") as f:
-            for line in f:
-                s = line.strip()
-                if not s or s.startswith("#"):
-                    continue
-                w = s.split("\t", 1)[0].strip()
-                if w:
-                    words.add(w)
-    else:
-        tsv_path = repo_root.parent / "Hakka-Word-Tables" / "data" / dialect["word_table"]
-        with tsv_path.open(encoding="utf-8-sig") as f:
-            for row in csv.DictReader(f, delimiter="\t"):
-                w = (row.get("詞條") or row.get("詞彙") or next(iter(row.values()))).strip()
-                if w:
-                    words.add(w)
-    return words
+    """Load Layer-1 word surfaces via the unified headed 7-column TSV loader."""
+    return load_fieldwork_word_set(
+        dialect,
+        repo_root.parent / "Hakka-Word-Tables",
+        repo_root.parent / "to-hakka",
+        char_tables_dir=repo_root.parent / "Hakka-Char-Tables",
+    )
 
 
 def parse_rime_rule(rule: str) -> tuple[str, str, str]:
@@ -145,18 +132,19 @@ def validate_repo(
     repo_root: Path,
     check_pyhakka: bool = True,
     strict_upstream: bool = False,
+    audit_grams: bool = False,
 ) -> list[str]:
     errors: list[str] = []
     cfg = yaml.safe_load((repo_root / "presets/dialects.yaml").read_text(encoding="utf-8"))
     dialects: list[dict[str, Any]] = cfg["dialects"]
 
     word_tables_dir = repo_root.parent / "Hakka-Word-Tables" / "data"
-    to_hakka_words = repo_root.parent / "to-hakka" / "data" / "huiyang_words.tsv"
+    to_hakka_words = repo_root.parent / "to-hakka" / "data" / "standard" / "惠陽標準_words.tsv"
     has_upstream = word_tables_dir.is_dir() and to_hakka_words.is_file()
     if strict_upstream and not has_upstream:
         errors.append(
             f"--strict-upstream requested, but sibling upstream repos missing "
-            f"(word_tables={word_tables_dir}, to_hakka={to_hakka_words})"
+            f"(word_tables={word_tables_dir}, to_hakka_standard={to_hakka_words})"
         )
 
     pyhakka_mod = None
@@ -189,6 +177,17 @@ def validate_repo(
             continue
         if gram_path.read_bytes()[:17] != b"Rime::Grammar/1.0":
             errors.append(f"{sid}: invalid Rime::Grammar/1.0 header in {gram_path.name}")
+        elif audit_grams:
+            ga = audit_gram_binary(gram_path)
+            if ga["entries"] <= 0:
+                errors.append(f"{sid}: empty .gram binary {gram_path.name}")
+            if ga["rear_alive"] <= 0:
+                errors.append(f"{sid}: no reachable rear ($) entries in {gram_path.name}")
+            print(
+                f"  [GRAM] {sid:16s} | entries={ga['entries']:7,d} | "
+                f"L3_alive={ga['l3_alive']:6,d}/{ga['l3_total']:6,d} ({ga['l3_alive_pct']:5.1f}%) | "
+                f"rear_alive={ga['rear_alive']:5,d}/{ga['rear_total']:5,d} ({ga['rear_alive_pct']:5.1f}%)"
+            )
 
         schema = yaml.safe_load(schema_path.read_text(encoding="utf-8"))
 
@@ -540,21 +539,33 @@ def validate_repo(
                             f"{rf.name}: {f} imports `{imp}` but {imp_file} is missing from install_files"
                         )
 
-    recipe_toml_path = repo_root / "recipe.toml"
-    if not recipe_toml_path.exists():
-        errors.append("Missing Plum 2.0 recipe.toml")
-    else:
-        rtoml = tomllib.loads(recipe_toml_path.read_text(encoding="utf-8"))
-        if rtoml.get("recipe", {}).get("id") != "hakka":
-            errors.append(f"recipe.toml: recipe.id must be 'hakka', got {rtoml.get('recipe', {}).get('id')!r}")
+    # Validate all Plum 2.0 `.recipe.toml` manifests (root + recipes/*.recipe.toml)
+    all_ids = [d["id"] for d in dialects]
+    expected_toml_paths = [
+        repo_root / "recipe.toml",
+        repo_root / "recipes" / "all.recipe.toml",
+        repo_root / "recipes" / "nl_fuzzy.recipe.toml",
+        *[repo_root / "recipes" / f"{sid.removeprefix('hakka_')}.recipe.toml" for sid in all_ids],
+    ]
+    for rtp in expected_toml_paths:
+        if not rtp.exists():
+            errors.append(f"Missing Plum 2.0 recipe: {rtp.relative_to(repo_root)}")
+            continue
+        rtoml = tomllib.loads(rtp.read_text(encoding="utf-8"))
+        unknown_keys = set(rtoml.keys()) - ALLOWED_RECIPE_TOML_KEYS
+        if unknown_keys:
+            errors.append(f"{rtp.name}: unknown top-level TOML key(s): {sorted(unknown_keys)}")
+        rec_meta = rtoml.get("recipe", {})
+        if not rec_meta.get("id"):
+            errors.append(f"{rtp.name}: missing recipe.id")
         src_files = list(rtoml.get("install", {}).get("source") or [])
         asset_files = list(rtoml.get("install", {}).get("assets") or [])
         if not src_files:
-            errors.append("recipe.toml: install.source is empty")
+            errors.append(f"{rtp.name}: install.source is empty")
         src_set = set(src_files)
         for f in src_files + asset_files:
             if not (repo_root / f).exists():
-                errors.append(f"recipe.toml: referenced file does not exist: {f}")
+                errors.append(f"{rtp.name}: referenced file does not exist: {f}")
         for f in src_files:
             fp = repo_root / f
             if f.endswith(".dict.yaml") and fp.exists():
@@ -563,8 +574,26 @@ def validate_repo(
                     imp_file = f"{imp}.dict.yaml"
                     if imp_file not in src_set:
                         errors.append(
-                            f"recipe.toml: {f} imports `{imp}` but {imp_file} is missing from install.source"
+                            f"{rtp.name}: {f} imports `{imp}` but {imp_file} is missing from install.source"
                         )
+        steps = list(rtoml.get("steps") or [])
+        if rtp.name == "recipe.toml":
+            if rec_meta.get("id") != "hakka":
+                errors.append(f"recipe.toml: recipe.id must be 'hakka', got {rec_meta.get('id')!r}")
+            if not any(s.get("add") == ["hakka_huiyang"] for s in steps if isinstance(s, dict)):
+                errors.append("recipe.toml: missing [[steps]] add = ['hakka_huiyang']")
+        elif rtp.name == "all.recipe.toml":
+            if not any(s.get("add") == all_ids for s in steps if isinstance(s, dict)):
+                errors.append("all.recipe.toml: missing [[steps]] add with all 10 schema IDs")
+        elif rtp.name == "nl_fuzzy.recipe.toml":
+            if "schema" not in (rtoml.get("params") or {}):
+                errors.append("nl_fuzzy.recipe.toml: missing [params.schema]")
+            if not any("patch" in s for s in steps if isinstance(s, dict)):
+                errors.append("nl_fuzzy.recipe.toml: missing [[steps]] patch entry")
+        else:
+            expected_sid = f"hakka_{rtp.name.removesuffix('.recipe.toml')}"
+            if not any(s.get("add") == [expected_sid] for s in steps if isinstance(s, dict)):
+                errors.append(f"{rtp.name}: missing [[steps]] add = [{expected_sid!r}]")
 
     # 7. Optional unidirectional n- -> l- lazy-sound patch validation
     nl_patch_path = repo_root / "hakka_nl_fuzzy.yaml"
@@ -623,12 +652,18 @@ def main() -> int:
         action="store_true",
         help="Fail if sibling Layer-1 upstream repos are absent when auditing core fieldwork purity",
     )
+    ap.add_argument(
+        "--audit-grams",
+        action="store_true",
+        help="Run full Darts-clone trie roundtrip and reachability audit on all 10 .gram files",
+    )
     args = ap.parse_args()
 
     errs = validate_repo(
         args.repo_root,
         check_pyhakka=not args.no_pyhakka,
         strict_upstream=args.strict_upstream,
+        audit_grams=args.audit_grams,
     )
     if errs:
         print(f"\nVALIDATION FAILED ({len(errs)} error(s)):", file=sys.stderr)
