@@ -34,7 +34,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 from compiler.frag import mine_training_phrases, split_core_and_frag  # noqa: E402
-from compiler.gram import build_backed_off_pmi_gram  # noqa: E402
+from compiler.gram import build_backed_off_pmi_gram, mirror_gram_orthography  # noqa: E402
 from compiler.panlex import (  # noqa: E402
     PROD_PANLEX_CFG,
     apply_wenbai_to_common,
@@ -42,6 +42,10 @@ from compiler.panlex import (  # noqa: E402
     filter_existing_common_entries,
     load_variant_borrow,
     load_wenbai_rules,
+)
+from compiler.v030_upgrade import (  # noqa: E402
+    apply_v030_dialect_upgrade,
+    load_open_frequency_resources,
 )
 from compiler.render import (  # noqa: E402
     bump_dict_version_in_place,
@@ -532,13 +536,194 @@ def run_build(
     return summary
 
 
+def run_v030(
+    *,
+    dialects: list[dict[str, Any]],
+    version: str,
+    out_dir: Path,
+    only_ids: set[str] | None,
+    priors_path: Path,
+    tshetuinh_path: Path,
+    typeduck_essay_path: Path,
+    rime_essay_path: Path,
+    variant_borrow_path: Path,
+    wenbai_path: Path,
+    tools_dir: Path,
+    common_top_k: int = 100_000,
+    max_len: int = 5,
+    beta: float = 0.65,
+    sup_alpha: float = 1.2,
+    word_scale_power: float = 0.78,
+    core_word_floor: int = 20_000,
+    build_ext_dir: Path | None = None,
+    ext_top_k: int = 240_000,
+    mirror_grams: bool = True,
+) -> dict[str, Any]:
+    """Run the v0.3.0 upgrade: P0 calibration + TshetUinh char completion + word-level
+    Traditional `_common v2` + idempotent `.gram` orthographic mirroring (plus optional `ext`)."""
+    import zipfile
+
+    pyhakka_mod = None
+    try:
+        import pyhakka  # type: ignore[import-not-found]
+        pyhakka_mod = pyhakka
+    except ImportError:
+        pyhakka_mod = None
+
+    tu_all = json.loads(tshetuinh_path.read_text(encoding="utf-8"))
+    resources = load_open_frequency_resources(
+        typeduck_essay_path, rime_essay_path, priors_path, max_len=max_len
+    )
+    variant_pairs = load_variant_borrow(variant_borrow_path) if variant_borrow_path.is_file() else []
+    wenbai_rules = load_wenbai_rules(wenbai_path) if wenbai_path.is_file() else []
+
+    report: dict[str, Any] = {
+        "mode": "v030",
+        "version": version,
+        "common_top_k": common_top_k,
+        "max_len": max_len,
+        "beta": beta,
+        "open_word_pool": len(resources["word_pool"]),
+        "hakka_corpus_words": len(resources["hakka_words"]),
+        "dialects": {},
+    }
+
+    if build_ext_dir is not None:
+        build_ext_dir.mkdir(parents=True, exist_ok=True)
+
+    for d in dialects:
+        sid = d["id"]
+        if only_ids and sid not in only_ids:
+            continue
+        core_path = out_dir / f"{sid}.dict.yaml"
+        common_path = out_dir / f"{sid}_common.dict.yaml"
+        frag_path = out_dir / f"{sid}_frag.dict.yaml"
+        gram_path = out_dir / f"{sid}.gram"
+
+        _c_hdr, core_entries = _read_dict_parts(core_path)
+        _m_hdr, common_entries = _read_dict_parts(common_path)
+        frag_entries = _read_dict_parts(frag_path)[1] if frag_path.exists() else []
+        tu_map = tu_all.get(sid, {})
+
+        c_s, w_s, m_s, f_s, stats = apply_v030_dialect_upgrade(
+            d,
+            core_entries,
+            common_entries,
+            frag_entries,
+            resources=resources,
+            tshetuinh_map=tu_map,
+            wenbai_rules=wenbai_rules,
+            variant_pairs=variant_pairs,
+            top_k=common_top_k,
+            max_len=max_len,
+            beta=beta,
+            sup_alpha=sup_alpha,
+            word_scale_power=word_scale_power,
+            core_word_floor=core_word_floor,
+            pyhakka_mod=pyhakka_mod,
+        )
+
+        # Rewrite core weights strictly in-place (preserving exact L1 entries & order).
+        core_all = {**c_s, **w_s}
+        _rewrite_dict_weights_in_place(core_path, core_all, version=version)
+        if frag_path.exists():
+            _rewrite_dict_weights_in_place(frag_path, f_s, version=version)
+
+        # Write upgraded L2 `_common.dict.yaml`.
+        m_rows = _sort_entries(m_s)
+        common_path.write_text(
+            render_dict_yaml(
+                name=f"{sid}_common",
+                version=version,
+                comment_line=(
+                    f"{d['name']}·現代常用詞與純繁體補字層 v2（H++ 1–8 調，含正統助詞 个、"
+                    f"Hakka-TshetUinh 缺字補全、文白精校與 {common_top_k // 1000}k 詞級繁體擴編）"
+                ),
+                import_tables=(),
+                sections=[("現代常用詞與繁體補字增補（v0.3.0）", m_rows)],
+            ),
+            encoding="utf-8",
+            newline="\n",
+        )
+
+        # Mirror `.gram` orthography idempotently (`個→个` + Kangxi→Modern Traditional).
+        if mirror_grams and gram_path.exists():
+            gstats = mirror_gram_orthography(gram_path, gram_path, tools_dir)
+            stats["gram_mirror"] = gstats
+
+        # Optional standalone `ext` 240k drop-in `_common.dict.yaml`.
+        if build_ext_dir is not None:
+            ec_s, ew_s, em_s, ef_s, estats = apply_v030_dialect_upgrade(
+                d,
+                core_entries,
+                common_entries,
+                frag_entries,
+                resources=resources,
+                tshetuinh_map=tu_map,
+                wenbai_rules=wenbai_rules,
+                variant_pairs=variant_pairs,
+                top_k=ext_top_k,
+                max_len=max_len,
+                beta=beta,
+                sup_alpha=sup_alpha,
+                word_scale_power=word_scale_power,
+                core_word_floor=core_word_floor,
+                pyhakka_mod=pyhakka_mod,
+            )
+            em_rows = _sort_entries(em_s)
+            ext_comm_path = build_ext_dir / f"{sid}_common.dict.yaml"
+            ext_comm_path.write_text(
+                render_dict_yaml(
+                    name=f"{sid}_common",
+                    version=f"{version}-ext",
+                    comment_line=(
+                        f"{d['name']}·大容量擴展包 ext（{ext_top_k // 1000}k 純繁體詞級擴編；"
+                        f"可替換同名 _common.dict.yaml，不改變 L1 核心詞表）"
+                    ),
+                    import_tables=(),
+                    sections=[(f"大容量擴展詞庫（ext {ext_top_k // 1000}k）", em_rows)],
+                ),
+                encoding="utf-8",
+                newline="\n",
+            )
+            stats["ext_common_entries"] = estats["common_entries"]
+
+        report["dialects"][sid] = stats
+
+    # Regenerate schemas, recipes, and README-consistent headers via run_sync.
+    sync_info = run_sync(
+        dialects=dialects,
+        version=version,
+        out_dir=out_dir,
+        only_ids=only_ids,
+        apply_common=False,
+    )
+    report["schemas_written"] = sync_info["schemas_written"]
+
+    if build_ext_dir is not None:
+        ext_readme = build_ext_dir / "README.txt"
+        ext_readme.write_text(
+            f"HakkaCL/rime-hakka v{version} Optional Extended Pack ({ext_top_k // 1000}k Pure-Traditional _common)\n"
+            "Drop any hakka_<dialect>_common.dict.yaml into your Rime user folder to replace the default 100k table,\n"
+            "then click Redeploy.\n",
+            encoding="utf-8",
+        )
+        zip_path = build_ext_dir / f"rime-hakka-v{version}-ext-{ext_top_k // 1000}k.zip"
+        with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+            zf.write(ext_readme, arcname="README.txt")
+            for p in sorted(build_ext_dir.glob("hakka_*_common.dict.yaml")):
+                zf.write(p, arcname=p.name)
+        report["ext_zip"] = str(zip_path)
+    return report
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument(
         "--mode",
-        choices=("sync", "public", "full"),
+        choices=("sync", "public", "full", "v030"),
         default="sync",
-        help="sync (schemas/recipes/dict versions), public (HEB-V rebuild), or full (with local corpora)",
+        help="sync, public, full, or v030 (Option A 100k _common v2 + TshetUinh + ortho-mirrored .gram)",
     )
     ap.add_argument(
         "--apply-upstream-common",
@@ -553,6 +738,10 @@ def main() -> None:
     ap.add_argument("--common-chars", type=Path, default=REPO_ROOT / "data/common_chars.txt")
     ap.add_argument("--variant-borrow", type=Path, default=REPO_ROOT / "upstream/variant_borrow.tsv")
     ap.add_argument("--wenbai", type=Path, default=REPO_ROOT / "upstream/wenbai_literary.tsv")
+    ap.add_argument("--tshetuinh-table", type=Path, default=REPO_ROOT / "dist/tshetuinh_toned.json")
+    ap.add_argument("--common-top-k", type=int, default=100_000)
+    ap.add_argument("--build-ext-dir", type=Path, default=None)
+    ap.add_argument("--ext-top-k", type=int, default=240_000)
     ap.add_argument("--corpora-dir", type=Path, default=None, help="Optional directory of <slug>.txt corpora for --mode full")
     ap.add_argument("--mc-pivot", type=Path, default=None, help="Optional mc_pivot_table.json for --mode full")
     ap.add_argument("--typeduck-dict", type=Path, default=None, help="Optional TypeDuck jyut6ping3.dict.yaml for --mode full")
@@ -567,7 +756,7 @@ def main() -> None:
     args = ap.parse_args()
 
     cfg = yaml.safe_load(args.presets.read_text(encoding="utf-8"))
-    version = str(cfg.get("repo_version", "0.2.8"))
+    version = str(cfg.get("repo_version", "0.3.0"))
     dialects: list[dict[str, Any]] = cfg["dialects"]
     only_ids = {s.strip() for s in args.only.split(",") if s.strip()} if args.only else None
 
@@ -580,6 +769,25 @@ def main() -> None:
             apply_common=args.apply_upstream_common,
             variant_borrow_path=args.variant_borrow,
             wenbai_path=args.wenbai,
+        )
+    elif args.mode == "v030":
+        if not args.typeduck_essay or not args.rime_essay:
+            raise SystemExit("--mode v030 requires --typeduck-essay and --rime-essay")
+        summary = run_v030(
+            dialects=dialects,
+            version=version,
+            out_dir=args.out_dir,
+            only_ids=only_ids,
+            priors_path=args.priors,
+            tshetuinh_path=args.tshetuinh_table,
+            typeduck_essay_path=args.typeduck_essay,
+            rime_essay_path=args.rime_essay,
+            variant_borrow_path=args.variant_borrow,
+            wenbai_path=args.wenbai,
+            tools_dir=args.tools_dir,
+            common_top_k=args.common_top_k,
+            build_ext_dir=args.build_ext_dir,
+            ext_top_k=args.ext_top_k,
         )
     else:
         summary = run_build(

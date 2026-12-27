@@ -5,7 +5,7 @@
 
 ---
 name: hakka_dabu_frag
-version: "0.2.8"
+version: "0.3.0"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -14,845 +14,845 @@ columns:
   - weight
 ...
 
-佢好	gi2 hau5	17725
-佢個	gi2 gei5	15041
-佢來	gi2 loi2	14937
-佢唔	gi2 m2	14922
-𠊎唔	ngai2 m2	14788
-佢去	gi2 ki5	13498
-裏個	li3 gei5	12845
-好唔	hau5 m2	11762
-去佢	ki5 gi2	11688
-佢一	gi2 rhid7	10516
-人唔	ngin2 m2	9923
-唔來	m2 loi2	9538
-佢有	gi2 rhiu1	8870
-去唔	ki5 m2	8826
-唔去	m2 ki5	8277
-得佢	de3 gi2	8128
-佢得	gi2 de3	7950
-起來	ki3 loi2	7372
-𠊎來	ngai2 loi2	7090
-唔食	m2 shid8	7046
-𠊎好	ngai2 hau5	6704
-人個	ngin2 gei5	6259
-𠊎個	ngai2 gei5	6037
-人去	ngin2 ki5	5874
-唔得	m2 de3	5874
-佢食	gi2 shid8	5770
-人好	ngin2 hau5	5740
-佢做	gi2 zou5	5696
-個好	gei5 hau5	5681
-𠊎去	ngai2 ki5	5666
-得唔	de3 m2	5651
-佢靠	gi2 kau5	5518
-人來	ngin2 loi2	5369
-來好	loi2 hau5	5088
-莫佢	mog8 gi2	4954
-愛佢	oi5 gi2	4687
-一個	rhid7 gei5	4554
-佢愛	gi2 oi5	4539
-佢頭	gi2 teu2	4524
-來一	loi2 rhid7	4405
-𠊎一	ngai2 rhid7	4287
-𠊎得	ngai2 de3	4287
-係佢	hei5 gi2	4272
-唔下	m2 ha1	4272
-個人	gei5 ngin2	4138
-倒佢	dou3 gi2	4124
-子唔	zii3 m2	4064
-佢係	gi2 hei5	3946
-佢出	gi2 chud7	3931
-佢屋	gi2 vug7	3916
-靠唔	kau5 m2	3857
-唔出	m2 chud7	3842
-得𠊎	de3 ngai2	3812
-唔倒	m2 dou3	3693
-人一	ngin2 rhid7	3456
-佢兩	gi2 liong3	3367
-做唔	zou5 m2	3278
-去一	ki5 rhid7	3263
-就唔	ciu5 m2	3263
-死佢	si2 gi2	3248
-𠊎有	ngai2 rhiu1	3219
-三個	sam1 gei5	3204
-得來	de3 loi2	3204
-有個	rhiu1 gei5	3204
-東西	dung1 si1	3204
-錢唔	cien2 m2	3189
-西唔	si1 m2	3174
-去好	ki5 hau5	3145
-都唔	dou1 m2	3056
-佢就	gi2 ciu5	3041
-來得	loi2 de3	2996
-得好	de3 hau5	2952
-人食	ngin2 shid8	2937
-緊佢	gin3 gi2	2937
-莫去	mog8 ki5	2937
-有人	rhiu1 ngin2	2907
-項唔	hong5 m2	2892
-下好	ha1 hau5	2848
-去得	ki5 de3	2848
-路唔	lu5 m2	2789
-子好	zii3 hau5	2774
-好有	hau5 rhiu1	2759
-得去	de3 ki5	2744
-人子	ngin2 zii3	2714
-個有	gei5 rhiu1	2714
-愛去	oi5 ki5	2670
-佢行	gi2 hang2	2655
-來食	loi2 shid8	2640
-個事	gei5 sii5	2640
-去食	ki5 shid8	2551
-唔行	m2 hang2	2418
-下個	ha1 gei5	2358
-去做	ki5 zou5	2358
-事唔	sii5 m2	2344
-佢還	gi2 han2	2344
-落去	log7 ki5	2344
-出去	chud7 ki5	2314
-來三	loi2 sam1	2284
-下去	ha5 ki5	2269
-食去	shid8 ki5	2269
-下來	ha1 loi2	2180
-佢落	gi2 log8	2136
-子人	zii3 ngin2	2136
-𠊎愛	ngai2 oi5	2136
-佢講	gi2 gong3	2121
-個東	gei5 dung1	2106
-事𠊎	sii5 ngai2	2091
-𠊎裏	ngai2 li3	2077
-唔開	m2 koi1	2047
-腳唔	giog7 m2	2017
-人愛	ngin2 oi5	1988
-西𠊎	si1 ngai2	1958
-食一	shid8 rhid7	1958
-愛來	oi5 loi2	1943
-𠊎係	ngai2 hei5	1943
-做人	zou5 ngin2	1928
-好出	hau5 chud7	1928
-唔入	m2 ngib8	1899
-就好	ciu5 hau5	1884
-唔敢	m2 gam3	1869
-係人	hei5 ngin2	1839
-好做	hau5 zou5	1824
-緊去	gin3 ki5	1824
-係𠊎	hei5 ngai2	1810
-個係	gei5 hei5	1810
-個錢	gei5 cien2	1765
-還唔	han2 m2	1765
-去出	ki5 chud7	1721
-莫人	mog8 ngin2	1721
-𠊎靠	ngai2 kau5	1721
-個就	gei5 ciu5	1706
-有三	rhiu1 sam1	1676
-過佢	gou5 gi2	1632
-出來	chud7 loi2	1617
-唔大	m2 tai5	1617
-就來	ciu5 loi2	1617
-等佢	den3 gi2	1602
-氣唔	ki5 m2	1587
-𠊎就	ngai2 ciu5	1587
-項去	hong5 ki5	1572
-唔落	m2 log8	1557
-倒人	dou3 ngin2	1543
-就去	ciu5 ki5	1543
-屋𠊎	vug7 ngai2	1543
-𠊎手	ngai2 shiu3	1528
-唔知	m2 di1	1513
-人就	ngin2 ciu5	1498
-佢真	gi2 zhin1	1498
-唔定	m2 ten5	1498
-理佢	li1 gi2	1498
-分唔	fun1 m2	1468
-死人	si2 ngin2	1454
-𠊎心	ngai2 sim1	1424
-風唔	fung1 m2	1409
-時唔	shii2 m2	1394
-𠊎兩	ngai2 liong3	1379
-儕唔	sa2 m2	1365
-兩個	liong1 gei5	1335
-路好	lu5 hau5	1335
-唔轉	m2 zhon3	1320
-理唔	li1 m2	1305
-開來	koi1 loi2	1305
-好多	hau5 dou1	1290
-佢上	gi2 shong1	1261
-裏得	li3 de3	1261
-唔認	m2 ngin5	1246
-還好	han2 hau5	1246
-事情	sii5 cin2	1231
-下有	ha1 rhiu1	1216
-得做	de3 zou5	1216
-項個	hong5 gei5	1216
-佢定	gi2 ten5	1201
-唔通	m2 tung1	1201
-家人	ga1 ngin2	1201
-西好	si1 hau5	1201
-認佢	ngin5 gi2	1201
-講個	gong3 gei5	1201
-項好	hong5 hau5	1201
-頭下	teu2 ha1	1187
-緊來	gin3 loi2	1172
-心去	sim1 ki5	1142
-書唔	shu1 m2	1127
-佢交	gi2 gau1	1112
-去打	ki5 da3	1112
-事得	sii5 de3	1098
-貨唔	fou5 m2	1098
-來過	loi2 gou5	1083
-落來	log7 loi2	1083
-氣好	ki5 hau5	1068
-唔對	m2 dui5	1053
-佢總	gi2 zung3	1038
-知佢	di1 gi2	1038
-問佢	mun5 gi2	1023
-完佢	van2 gi2	1023
-佢十	gi2 shib8	1009
-有靠	rhiu1 kau5	994
-身好	shin1 hau5	949
-項有	hong5 rhiu1	949
-𠊎到	ngai2 dou5	949
-三下	sam1 ha1	934
-佢走	gi2 zeu2	934
-只人	zhii3 ngin2	934
-都來	dou1 loi2	934
-人都	ngin2 dou1	920
-來定	loi2 ten5	905
-唔同	m2 tung2	890
-人講	ngin2 gong3	875
-頭靠	teu2 kau5	875
-𠊎看	ngai2 kon5	875
-佢硬	gi2 ngang5	860
-唔條	m2 teeu2	860
-在佢	cai5 gi2	860
-細人	sei5 ngin2	860
-過來	gou5 loi2	860
-得就	de3 ciu5	845
-𠊎定	ngai2 ten5	845
-看人	kon5 ngin2	831
-靠有	kau5 rhiu1	831
-做事	zou5 sii5	816
-藥唔	rhog8 m2	816
-下莫	ha1 mog8	801
-佢想	gi2 siong3	801
-倒來	dou3 loi2	801
-多人	dou1 ngin2	801
-𠊎分	ngai2 fun1	801
-來了	loi2 lei1	786
-來分	loi2 fun1	786
-子就	zii3 ciu5	786
-屎唔	shii3 m2	771
-來看	loi2 kon5	756
-久唔	giu3 m2	742
-去就	ki5 ciu5	742
-在唔	cai5 m2	742
-屋有	vug7 rhiu1	742
-讀書	teu8 shu1	742
-隔佢	gag7 gi2	742
-入去	ngib8 ki5	727
-唔自	m2 cii5	727
-日來	ngid7 loi2	727
-過去	gou5 ki5	727
-事愛	sii5 oi5	712
-倒好	dou3 hau5	712
-唔見	m2 gien5	712
-喊佢	hem5 gi2	712
-子愛	zii3 oi5	712
-看去	kon5 ki5	712
-頭項	teu2 hong5	712
-唔清	m2 ciang1	697
-數唔	sii3 m2	697
-事莫	sii5 mog8	682
-就愛	ciu5 oi5	682
-面好	mien5 hau5	682
-敢去	gam3 ki5	667
-裏事	li3 sii5	667
-𠊎全	ngai2 cion2	667
-下就	ha5 ciu5	653
-受唔	shiu5 m2	653
-西愛	si1 oi5	653
-轉去	zhon3 ki5	653
-還來	han2 loi2	653
-還有	han2 rhiu1	653
-得開	de3 koi1	638
-𠊎轉	ngai2 zhon3	638
-儕來	sa2 loi2	623
-神唔	shin2 m2	623
-行得	hang2 de3	623
-好敢	hau5 gam3	593
-等人	den3 ngin2	593
-衫去	sam1 ki5	593
-頭緊	teu2 gin3	593
-佢實	gi2 shid8	578
-唔贏	m2 rhang2	578
-好去	hou3 ki5	578
-緊得	gin3 de3	578
-佢讀	gi2 teu8	564
-個飯	gei5 pon5	564
-儕去	sa2 ki5	564
-唔順	m2 shun5	564
-家有	ga1 rhiu1	564
-腳頭	giog7 teu2	564
-衫好	sam1 hau5	564
-一家	rhid7 ga1	549
-好硬	hau5 ngang5	549
-好長	hau5 zhong3	549
-得落	de3 log8	549
-得靠	de3 kau5	549
-淨來	ciang5 loi2	549
-人敢	ngin2 gam3	534
-個間	gei5 gien1	534
-去上	ki5 shong1	519
-盲得	mang2 de3	519
-色唔	sed7 m2	519
-個話	gei5 fa5	504
-唔合	m2 hab8	504
-怕唔	pa5 m2	504
-打三	da3 sam1	504
-有時	rhiu1 shii2	504
-燈唔	den1 m2	489
-食落	shid8 log7	489
-𠊎總	ngai2 zung3	489
-好久	hau5 giu3	475
-直來	chid8 loi2	475
-行三	hang2 sam1	475
-道理	tou5 li1	475
-家食	ga1 shid8	460
-識來	shid7 loi2	460
-路莫	lu5 mog8	460
-𠊎帶	ngai2 dai5	460
-𠊎知	ngai2 di1	460
-個字	gei5 cii5	445
-唔服	m2 fug8	445
-帶來	dai5 loi2	445
-帶去	dai5 ki5	445
-拳頭	kien2 teu2	445
-拿去	na1 ki5	445
-人睡	ngin2 shoi5	430
-火去	fou3 ki5	430
-硬來	ngang5 loi2	430
-愛講	oi5 gong3	415
-裝唔	zong1 m2	415
-人帶	ngin2 dai5	400
-佢舞	gi2 mou3	400
-個口	gei5 keu3	400
-功夫	gung1 fu1	400
-講出	gong3 chud7	400
-兩家	liong1 ga1	386
-收支	shiu1 gi1	386
-塌佢	lab7 gi2	371
-好淺	hau5 cien3	371
-子時	zii3 shii2	371
-脾氣	bi2 ki5	371
-一塊	rhid7 kuai5	356
-佢好唔	gi2 hau5 m2	356
-做起	zou5 ki3	356
-去廣	ki5 guong3	356
-後來	heu1 loi2	356
-有肉	rhiu1 ngiug7	356
-爲佢	vui2 gi2	356
-行李	hang2 li3	356
-衰人	sui1 ngin2	356
-路項	lu5 hong5	356
-輕佢	kiang1 gi2	356
-食飯	shid8 pon5	356
-駁唔	bog7 m2	356
-下山	ha1 san1	341
-佢唔來	gi2 m2 loi2	341
-唔準	m2 zhun3	341
-手項	shiu3 hong5	341
-流唔	lau2 m2	341
-章唔	zhong1 m2	341
-覓去	med7 ki5	341
-買個	mai1 gei5	341
-𠊎先	ngai2 sien1	341
-出門	chud7 mun2	326
-別人	pied8 ngin2	326
-千銀	cien1 ngiun2	326
-唔夠	m2 geu5	326
-好疾	hau5 cid8	326
-好食	hou3 shid8	326
-蕃薯	fan1 shu2	326
-身子	shin1 zii3	326
-𠊎管	ngai2 guan3	326
-一擺	rhid7 bai3	311
-佢擔	gi2 dam1	311
-個藥	gei5 rhog8	311
-去管	ki5 guan3	311
-去覓	ki5 med7	311
-壓佢	ab7 gi2	311
-好難	hau5 nan2	311
-容易	rhung2 rhid8	311
-眠牀	min2 cong2	311
-脫來	tod7 loi2	311
-上山	shong1 san1	297
-也愛	rha1 oi5	297
-唔足	m2 ziug7	297
-梳頭	sii1 teu2	297
-裏只	li3 zhii3	297
-間項	gien1 hong5	297
-𠊎聽	ngai2 ten1	297
-一條	rhid7 teeu2	282
-三日	sam1 ngid7	282
-主意	zhu3 rhii5	282
-做身	zou5 shin1	282
-分三	fun1 sam1	282
-去攻	ki5 gung1	282
-叫人	giau5 ngin2	282
-尖唔	ziam1 m2	282
-山豬	san1 zhu1	282
-愛用	oi5 rhung5	282
-愛看	oi5 kon5	282
-文章	vun2 zhong1	282
-日子	ngid7 zii3	282
-莫看	mog8 kon5	282
-路行	lu5 hang2	282
-事都	sii5 dou1	267
-伙食	fou3 shid8	267
-勢好	shii5 hau5	267
-只間	zhii3 gien1	267
-壞人	fai5 ngin2	267
-好深	hau5 chim1	267
-好遠	hau5 vien3	267
-承認	shin2 ngin5	267
-講話	gong3 fa5	267
-豬肉	zhu1 ngiug7	267
-露出	lu5 chud7	267
-頭十	teu2 shib8	267
-一張	rhid7 zhong1	252
-人查	ngin2 ca2	252
-再來	zai5 loi2	252
-去精	ki5 zin1	252
-去難	ki5 nan2	252
-尾個	mui1 gei5	252
-幾多	gi3 dou1	252
-意思	rhii5 sii1	252
-有本	rhiu1 bun3	252
-濺去	zien1 ki5	252
-生理	sang1 li1	252
-衫褲	sam1 ku5	252
-裏種	li3 zhung3	252
-講都	gong3 dou1	252
-辦事	pan5 sii5	252
-靠大	kau5 tai5	252
-鳥人	deeu1 ngin2	252
-下全	ha1 cion2	237
-價錢	ga5 cien2	237
-全下	cion2 ha1	237
-好安	hau5 on1	237
-捉倒	zog7 dou3	237
-用刀	rhung5 dou1	237
-疾去	cid8 ki5	237
-石頭	shag8 teu2	237
-碰倒	pung5 dou3	237
-自家	cid7 ga1	237
-豆腐	teu5 fu3	237
-一份	rhid7 fun5	222
-一盤	rhid7 pan2	222
-三十	sam1 shib8	222
-公糧	gung1 liong2	222
-十分	shib8 fun1	222
-好幼	hau5 rhiu5	222
-山項	san1 hong5	222
-排三	pai2 sam1	222
-收錢	shiu1 cien2	222
-有燒	rhiu1 shau1	222
-梨子	li2 zii3	222
-牌子	pai2 zii3	222
-老師	lou3 sii1	222
-都愛	dou1 oi5	222
-關緊	guan1 gin3	222
-𠊎討	ngai2 tou3	222
-一斤	rhid7 gin1	208
-三年	sam1 neen2	208
-三股	sam1 gu3	208
-仙豆	sien1 teu5	208
-個月	gei5 ngied8	208
-倒盲	dou3 mang2	208
-偷抄	teu1 cau1	208
-口氣	keu3 ki5	208
-向𠊎	xiong5 ngai2	208
-向𠊎討	xiong5 ngai2 tou3	208
-好急	hau5 gib7	208
-好旺	hau5 vong5	208
-工廠	gung1 chong3	208
-年三	neen2 sam1	208
-彼此	pi3 cii3	208
-愛顧	oi5 gu5	208
-成一	chin2 rhid7	208
-政策	zhin5 ced7	208
-時就	shii2 ciu5	208
-時間	shii2 gien1	208
-歌子	gou1 zii3	208
-炒得	cau3 de3	208
-策佢	ced7 gi2	208
-翻過	fan1 gou5	208
-衫項	sam1 hong5	208
-裏件	li3 kien5	208
-裏條	li3 teeu2	208
-西生	si1 sang1	208
-開會	koi1 fui5	208
-食齋	shid8 zai1	208
-麻煩	ma2 fan2	208
-三段	sam1 ton5	193
-三餐	sam1 con1	193
-久見	giu3 gien5	193
-件事	kien5 sii5	193
-信教	sin5 gau1	193
-傳下	chon2 ha1	193
-只屋	zhii3 vug7	193
-只顧	zhii3 gu5	193
-各人	gog7 ngin2	193
-地方	ti2 fong1	193
-坐緊	cou1 gin3	193
-好寒	hau5 hon2	193
-好粗	hau5 cu1	193
-好迫	hau5 bed7	193
-有病	rhiu1 piang5	193
-桌項	zog7 hong5	193
-條歌	teeu2 gou1	193
-榨油	za5 rhiu2	193
-清楚	ciang1 cu3	193
-炸排	za5 pai2	193
-用火	rhung5 fou3	193
-督去	dug7 ki5	193
-竹篙	zhug7 gou1	193
-第三	ti5 sam1	193
-羊毛	rhong2 mou1	193
-肚裏	du3 li3	193
-講價	gong3 ga5	193
-載貨	zai3 fou5	193
-連𠊎	lien2 ngai2	193
-還盲	han2 mang2	193
-鄉長	xiong1 zhong3	193
-電話	teen5 fa5	193
-食煙	shid8 rheen1	193
-佢兩儕	gi2 liong3 sa2	178
-個東西	gei5 dung1 si1	178
-先行	sien1 hang2	178
-到廣	dou5 guong3	178
-唔好去	m2 hou3 ki5	178
-問題	mun5 ti2	178
-塊錢	kuai5 cien2	178
-好冤	hau5 vien1	178
-好冷	hau5 len1	178
-好凶	hau5 xiung1	178
-好拗	hau5 au5	178
-字墨	cii5 med8	178
-就問	ciu5 mun5	178
-山頂	san1 den3	178
-幅畫	fug7 fa5	178
-想事	siong3 sii5	178
-想辦	siong3 pan5	178
-愛拿	oi5 na1	178
-感冒	gam3 mou5	178
-揹債	ba2 zai5	178
-救命	giu5 miang5	178
-期限	ki2 heen1	178
-本書	bun3 shu1	178
-桃子	tou2 zii3	178
-條河	teeu2 hou2	178
-棉被	mien2 pi1	178
-樹枒	shu5 va1	178
-漏風	leu5 fung1	178
-灌藥	guan5 rhog8	178
-班人	ban1 ngin2	178
-畫圖	fa5 tu2	178
-盞燈	zan3 den1	178
-簡單	gien3 dan1	178
-胡椒	fu2 ziau1	178
-莫吵	mog8 cau2	178
-裏塊	li3 kuai5	178
-討錢	tou3 cien2	178
-講究	gong3 giu1	178
-賣貨	mai5 fou5	178
-起來好	ki3 loi2 hau5	178
-轉屋	zhon3 vug7	178
-辱人	rhug8 ngin2	178
-遇倒	ngi5 dou3	178
-配一	pui5 rhid7	178
-門口	mun2 keu3	178
-門親	mun2 cin1	178
-間門	gien1 mun2	178
-一下去	rhid7 ha5 ki5	163
-一步	rhid7 pu5	163
-一百	rhid7 bag7	163
-三份	sam1 fun5	163
-三塊	sam1 kuai5	163
-三夜	sam1 rha5	163
-三層	sam1 cen2	163
-三科	sam1 kou1	163
-久靠	giu3 kau5	163
-人畏	ngin2 vui5	163
-今年	gim1 neen2	163
-今日	gim1 ngid7	163
-佢好有	gi2 hau5 rhiu1	163
-佢屋下	gi2 vug7 ha1	163
-佢愛去	gi2 oi5 ki5	163
-來定手	loi2 ten5 shiu3	163
-便宜	pien5 ni2	163
-個道	gei5 tou5	163
-借書	zia5 shu1	163
-借錢	zia5 cien2	163
-做起來	zou5 ki3 loi2	163
-僅僅	giun3 giun3	163
-全家	cion2 ga1	163
-全村	cion2 cun1	163
-兩個人	liong1 gei5 ngin2	163
-兩日	liong1 ngid7	163
-力靠	lid8 kau5	163
-去廣州	ki5 guong3 zhiu1	163
-唔好講	m2 hou3 gong3	163
-唔好食	m2 hou3 shid8	163
-坐車	cou1 cha1	163
-多錢	dou1 cien2	163
-女多	ngi3 dou1	163
-好膿	hau5 nung2	163
-寫字	sia3 cii5	163
-尋倒	cim2 dou3	163
-小學	siau3 hog8	163
-山界	san1 gai5	163
-差了	ca1 lei1	163
-年級	neen2 kib7	163
-後排	heu1 pai2	163
-得佢去	de3 gi2 ki5	163
-忍緊	ngiun1 gin3	163
-惹倒	ngia1 dou3	163
-愛小	oi5 siau3	163
-戲看	xi3 kon5	163
-批貨	pei1 fou5	163
-撿柴	giam3 cai2	163
-有本事	rhiu1 bun3 sii5	163
-朋友	pen2 rhiu1	163
-木匠	mug7 ciong5	163
-杉樹	cam5 shu5	163
-村有	cun1 rhiu1	163
-杯茶	bui1 ca2	163
-桌面	zog7 mien5	163
-棉襖	mien2 ou3	163
-樹葉	shu5 rhab8	163
-比𠊎	bi3 ngai2	163
-派人	pai3 ngin2	163
-炸石	za5 shag8	163
-牛欄	ngiu2 lan2	163
-生活	sang1 fad8	163
-留下	liu2 ha1	163
-疊起	teeb8 ki3	163
-病有	piang5 rhiu1	163
-看戲	kon5 xi3	163
-真真還	zhin1 zhin1 han2	163
-知就	di1 ciu5	163
-碗飯	van3 pon5	163
-祖公	zu3 gung1	163
-秧苗	rhong1 miau2	163
-穿過	chon1 gou5	163
-細人子	sei5 ngin2 zii3	163
-縣城	xien5 shang2	163
-縣項	xien5 hong5	163
-聲啞	shang1 a3	163
-莫伸	mog8 chun1	163
-菜秧	coi5 rhong1	163
-蔗子	zha5 zii3	163
-親戚	cin1 cid7	163
-鉗子	kiam2 zii3	163
-陀出來	dou2 chud7 loi2	163
-限三	heen1 sam1	163
-靠贏	kau5 rhang2	163
-領衫	liang1 sam1	163
-齊人	cei2 ngin2	163
-一個人	rhid7 gei5 ngin2	148
-一團	rhid7 ton2	148
-一斤豬	rhid7 gin1 zhu1	148
-一片	rhid7 peen3	148
-一生	rhid7 sen1	148
-一隻	rhid7 zhag7	148
-三個人	sam1 gei5 ngin2	148
-三名	sam1 miang2	148
-下覓	ha1 med7	148
-事實	sii5 shid8	148
-佢做人	gi2 zou5 ngin2	148
-佢唔行	gi2 m2 hang2	148
-佢得𠊎	gi2 de3 ngai2	148
-佢真真	gi2 zhin1 zhin1	148
-佢自	gi2 cid7	148
-佢靠唔	gi2 kau5 m2	148
-佢靠有	gi2 kau5 rhiu1	148
-佢靠熟	gi2 kau5 shug8	148
-來一擺	loi2 rhid7 bai3	148
-係佢靠	hei5 gi2 kau5	148
-個人來	gei5 ngin2 loi2	148
-個極	gei5 kid8	148
-做差	zou5 ca1	148
-做生	zou5 sen1	148
-儕共	sa2 kiung5	148
-兄弟	xiung1 tei1	148
-冷水	len1 leem3	148
-到底係	dou5 dei3 hei5	148
-割禾	god7 vou2	148
-劃界	vag8 gai5	148
-十塊	shib8 kuai5	148
-十足	shib8 ziug7	148
-去塌	ki5 lab7	148
-去精光	ki5 zin1 guong1	148
-取東	ci3 dung1	148
-只人好	zhii3 ngin2 hau5	148
-唔好亂	m2 hou3 lon5	148
-唔好賴	m2 hou3 lai5	148
-唔對頭	m2 dui5 teu2	148
-唔清楚	m2 ciang1 cu3	148
-唸咒	neem5 zhiu5	148
-喊人	heem5 ngin2	148
-埋死	mai2 si3	148
-填表	tien2 biau3	148
-壁項	biag7 hong5	148
-壞了	fai5 lei1	148
-多少	dou1 shau3	148
-多少錢	dou1 shau3 cien2	148
-好亂	hou3 lon5	148
-好唔自	hau5 m2 cii5	148
-好多錢	hau5 dou1 cien2	148
-好嫩	hau5 nun5	148
-好殺	hau5 sad7	148
-好清	hau5 cin1	148
-好看	hou3 kon5	148
-好耐	hau5 nai5	148
-好講	hou3 gong3	148
-好賴	hou3 lai5	148
-好賴人	hou3 lai5 ngin2	148
-好郎	hau5 long2	148
-好闊	hau5 kuad7	148
-妹子	moi5 zii3	148
-子女	zii3 ngi3	148
-子弱	zii3 ngiog8	148
-少錢	shau3 cien2	148
-就拿	ciu5 na1	148
-就走	ciu5 zeu2	148
-局愛	kiug8 oi5	148
-屋下好	vug7 ha1 hau5	148
-屋肚	vug7 du3	148
-屋肚裏	vug7 du3 li3	148
-底係	dei3 hei5	148
-底係佢	dei3 hei5 gi2	148
-影倒	rhang3 dou3	148
-情總	cin2 zung3	148
-愛分	oi5 bun1	148
-愛去就	oi5 ki5 ciu5	148
-扇牆	sheen5 ciong2	148
-扇牆陀	sheen5 ciong2 dou2	148
-打幾	da3 gi3	148
-扔石	cou2 shag8	148
-扔石頭	cou2 shag8 teu2	148
-排隊	pai2 chui5	148
-揩桌	kai1 zog7	148
-揩身	kai1 shin1	148
-撿倒	giam3 dou3	148
-敢落	gam3 log8	148
-斤豬	gin1 zhu1	148
-斤豬肉	gin1 zhu1 ngiug7	148
-時都	shii2 dou1	148
-晡夜	bu1 rha5	148
-暗晡	am5 bu1	148
-有三個	rhiu1 sam1 gei5	148
-有人去	rhiu1 ngin2 ki5	148
-有力	rhiu1 lid8	148
-有水	rhiu1 leem3	148
-村肚	cun1 du3	148
-東西好	dung1 si1 hau5	148
-東西擺	dung1 si1 bai3	148
-東西𠊎	dung1 si1 ngai2	148
-樹項	shu5 hong5	148
-殮目	liam5 mug7	148
-殺人	sad7 ngin2	148
-水督	leem3 dug7	148
-水督去	leem3 dug7 ki5	148
-水管	leem3 guan3	148
-沒有	mud8 rhiu1	148
-牆壁	ciong2 biag7	148
-牆壁項	ciong2 biag7 hong5	148
-牆陀	ciong2 dou2	148
-牆陀出	ciong2 dou2 chud7	148
-生普	sang1 pu1	148
-百銀	bag7 ngiun2	148
-直行	chid8 hang2	148
-真還	zhin1 han2	148
-睡殮	shoi5 liam5	148
-知係	di1 hei5	148
-知天	di1 teen1	148
-石坎	shag8 kam3	148
-硬愛	ngang5 oi5	148
-穩贏	vun3 rhang2	148
-肚屎唔	du3 shii3 m2	148
-肝下	gon1 ha1	148
-肝下好	gon1 ha1 hau5	148
-自在	cii5 cai5	148
-自量	cii5 liong5	148
-莫亂	mog8 lon5	148
-莫作	mog8 zog7	148
-莫狂	mog8 kuong2	148
-莫畏	mog8 vui5	148
-落地	log7 ti2	148
-蓋印	goi5 rhin5	148
-血流	fied7 lau2	148
-裏件事	li3 kien5 sii5	148
-裏扇	li3 sheen5	148
-裏扇牆	li3 sheen5 ciong2	148
-裏陰	li3 rhim1	148
-裏領	li3 liang1	148
-裏領衫	li3 liang1 sam1	148
-西完	si1 van2	148
-西擺	si1 bai3	148
-西留	si1 liu2	148
-買東	mai1 dung1	148
-路算	lu5 son5	148
-路順	lu5 shun5	148
-身衫	shin1 sam1	148
-轉屋下	zhon3 vug7 ha1	148
-還缺	han2 kied7	148
-酒席	ziu3 sid8	148
-醜相	chiu3 sion5	148
-間項唔	gien1 hong5 m2	148
-陀出	dou2 chud7	148
-隻屋	zhag7 vug7	148
-靠慣	kau5 guan5	148
-靠輕	kau5 kiang1	148
-頑症	nguan2 zhin3	148
-頭斜	teu2 cia2	148
-餐食	con1 shid8	148
-齒等	chii3 den3	148
-𠊎兩儕	ngai2 liong3 sa2	148
-𠊎唔敢	ngai2 m2 gam3	148
-𠊎唔驚	ngai2 m2 giang1	148
-𠊎得佢	ngai2 de3 gi2	148
-𠊎特	ngai2 ted8	148
-一幅	rhid7 fug7	133
-一杯	rhid7 bui1	133
-丁好	den1 hau5	133
-人去廣	ngin2 ki5 guong3	133
-僅得	giun3 de3	133
-全村有	cion2 cun1 rhiu1	133
-兩儕唔	liong3 sa2 m2	133
-包東	bau1 dung1	133
-唔敢落	m2 gam3 log8	133
-廣州	guong3 zhiu1	133
-東西愛	dung1 si1 oi5	133
-條路	teeu2 lu5	133
-歇三	xied7 sam1	133
-裏盞	li3 zan3	133
-講清	gong3 ciang1	133
-辦法	pan5 fab7	133
-靠有本	kau5 rhiu1 bun3	133
-顧自	gu5 cid7	133
-𠊎討錢	ngai2 tou3 cien2	133
-人個東	ngin2 gei5 dung1	119
-去一身	ki5 rhid7 shin1	119
-意愛	rhii5 oi5	119
-抄文	cau1 vun2	119
-排骨	pai2 gud7	119
-椒粉	ziau1 fun3	119
-水好	leem3 hau5	119
-裏個東	li3 gei5 dung1	119
-佢做事	gi2 zou5 sii5	104
-學功	hog8 gung1	104
-書唔識	shu1 m2 shid7	104
-讀書唔	teu8 shu1 m2	104
+佢好	gi2 hau5	11216
+佢個	gi2 gei5	9517
+佢來	gi2 loi2	9451
+佢唔	gi2 m2	9442
+𠊎唔	ngai2 m2	14213
+佢去	gi2 ki5	8541
+裏個	li3 gei5	15749
+好唔	hau5 m2	7442
+去佢	ki5 gi2	7396
+佢一	gi2 rhid7	6654
+人唔	ngin2 m2	6279
+唔來	m2 loi2	6035
+佢有	gi2 rhiu1	5613
+去唔	ki5 m2	5585
+唔去	m2 ki5	5359
+得佢	de3 gi2	5143
+佢得	gi2 de3	5030
+起來	ki3 loi2	17015
+𠊎來	ngai2 loi2	4486
+唔食	m2 shid8	4458
+𠊎好	ngai2 hau5	4242
+人個	ngin2 gei5	3960
+𠊎個	ngai2 gei5	7139
+人去	ngin2 ki5	3717
+唔得	m2 de3	10626
+佢食	gi2 shid8	3943
+人好	ngin2 hau5	3632
+佢做	gi2 zou5	3604
+個好	gei5 hau5	3595
+𠊎去	ngai2 ki5	3585
+得唔	de3 m2	3576
+佢靠	gi2 kau5	3492
+人來	ngin2 loi2	3595
+來好	loi2 hau5	3219
+莫佢	mog8 gi2	3135
+愛佢	oi5 gi2	2966
+一個	rhid7 gei5	2882
+佢愛	gi2 oi5	2872
+佢頭	gi2 teu2	2863
+來一	loi2 rhid7	2787
+𠊎一	ngai2 rhid7	2713
+𠊎得	ngai2 de3	2713
+係佢	hei5 gi2	4644
+唔下	m2 ha1	2703
+個人	gei5 ngin2	8266
+倒佢	dou3 gi2	2609
+子唔	zii3 m2	2572
+佢係	gi2 hei5	9648
+佢出	gi2 chud7	2487
+佢屋	gi2 vug7	2478
+靠唔	kau5 m2	2441
+唔出	m2 chud7	2431
+得𠊎	de3 ngai2	2412
+唔倒	m2 dou3	2337
+人一	ngin2 rhid7	2187
+佢兩	gi2 liong3	2130
+做唔	zou5 m2	2074
+去一	ki5 rhid7	2065
+就唔	ciu5 m2	2065
+死佢	si2 gi2	2055
+𠊎有	ngai2 rhiu1	2037
+三個	sam1 gei5	28035
+得來	de3 loi2	2027
+有個	rhiu1 gei5	2511
+東西	dung1 si1	71525
+錢唔	cien2 m2	2018
+西唔	si1 m2	2008
+去好	ki5 hau5	1990
+都唔	dou1 m2	1934
+佢就	gi2 ciu5	1924
+來得	loi2 de3	1896
+得好	de3 hau5	1868
+人食	ngin2 shid8	2035
+緊佢	gin3 gi2	1858
+莫去	mog8 ki5	1858
+有人	rhiu1 ngin2	3250
+項唔	hong5 m2	1830
+下好	ha1 hau5	1802
+去得	ki5 de3	1802
+路唔	lu5 m2	1765
+子好	zii3 hau5	1755
+好有	hau5 rhiu1	1746
+得去	de3 ki5	1736
+人子	ngin2 zii3	1717
+個有	gei5 rhiu1	1717
+愛去	oi5 ki5	1689
+佢行	gi2 hang2	1680
+來食	loi2 shid8	1670
+個事	gei5 sii5	1670
+去食	ki5 shid8	1926
+唔行	m2 hang2	1530
+下個	ha1 gei5	1492
+去做	ki5 zou5	1492
+事唔	sii5 m2	1483
+佢還	gi2 han2	1483
+落去	log7 ki5	7978
+出去	chud7 ki5	4835
+來三	loi2 sam1	1445
+下去	ha5 ki5	1436
+食去	shid8 ki5	1436
+下來	ha1 loi2	19700
+佢落	gi2 log8	1352
+子人	zii3 ngin2	1352
+𠊎愛	ngai2 oi5	1352
+佢講	gi2 gong3	8747
+個東	gei5 dung1	1333
+事𠊎	sii5 ngai2	1323
+𠊎裏	ngai2 li3	1314
+唔開	m2 koi1	1295
+腳唔	giog7 m2	1276
+人愛	ngin2 oi5	1258
+西𠊎	si1 ngai2	1239
+食一	shid8 rhid7	1239
+愛來	oi5 loi2	1229
+𠊎係	ngai2 hei5	1229
+做人	zou5 ngin2	4315
+好出	hau5 chud7	1220
+唔入	m2 ngib8	1202
+就好	ciu5 hau5	4356
+唔敢	m2 gam3	13395
+係人	hei5 ngin2	1164
+好做	hau5 zou5	1357
+緊去	gin3 ki5	1154
+係𠊎	hei5 ngai2	1145
+個係	gei5 hei5	1145
+個錢	gei5 cien2	1117
+還唔	han2 m2	1117
+去出	ki5 chud7	2264
+莫人	mog8 ngin2	1089
+𠊎靠	ngai2 kau5	1089
+個就	gei5 ciu5	1079
+有三	rhiu1 sam1	1060
+過佢	gou5 gi2	1033
+出來	chud7 loi2	20330
+唔大	m2 tai5	1023
+就來	ciu5 loi2	3340
+等佢	den3 gi2	4379
+氣唔	ki5 m2	1004
+𠊎就	ngai2 ciu5	1004
+項去	hong5 ki5	995
+唔落	m2 log8	985
+倒人	dou3 ngin2	976
+就去	ciu5 ki5	976
+屋𠊎	vug7 ngai2	976
+𠊎手	ngai2 shiu3	967
+唔知	m2 di1	13962
+人就	ngin2 ciu5	948
+佢真	gi2 zhin1	948
+唔定	m2 ten5	2538
+理佢	li1 gi2	948
+分唔	fun1 m2	929
+死人	si2 ngin2	17493
+𠊎心	ngai2 sim1	901
+風唔	fung1 m2	892
+時唔	shii2 m2	882
+𠊎兩	ngai2 liong3	873
+儕唔	sa2 m2	864
+兩個	liong1 gei5	6511
+路好	lu5 hau5	845
+唔轉	m2 zhon3	2640
+理唔	li1 m2	826
+開來	koi1 loi2	826
+好多	hau5 dou1	12558
+佢上	gi2 shong1	798
+裏得	li3 de3	798
+唔認	m2 ngin5	788
+還好	han2 hau5	2877
+事情	sii5 cin2	13171
+下有	ha1 rhiu1	769
+得做	de3 zou5	769
+項個	hong5 gei5	769
+佢定	gi2 ten5	760
+唔通	m2 tung1	1140
+家人	ga1 ngin2	2191
+西好	si1 hau5	760
+認佢	ngin5 gi2	760
+講個	gong3 gei5	760
+項好	hong5 hau5	760
+頭下	teu2 ha1	751
+緊來	gin3 loi2	742
+心去	sim1 ki5	723
+書唔	shu1 m2	713
+佢交	gi2 gau1	704
+去打	ki5 da3	704
+事得	sii5 de3	695
+貨唔	fou5 m2	695
+來過	loi2 gou5	15516
+落來	log7 loi2	3246
+氣好	ki5 hau5	676
+唔對	m2 dui5	2027
+佢總	gi2 zung3	657
+知佢	di1 gi2	657
+問佢	mun5 gi2	1660
+完佢	van2 gi2	647
+佢十	gi2 shib8	638
+有靠	rhiu1 kau5	629
+身好	shin1 hau5	600
+項有	hong5 rhiu1	600
+𠊎到	ngai2 dou5	600
+三下	sam1 ha1	1378
+佢走	gi2 zeu2	591
+只人	zhii3 ngin2	591
+都來	dou1 loi2	591
+人都	ngin2 dou1	807
+來定	loi2 ten5	573
+唔同	m2 tung2	4102
+人講	ngin2 gong3	554
+頭靠	teu2 kau5	554
+𠊎看	ngai2 kon5	554
+佢硬	gi2 ngang5	544
+唔條	m2 teeu2	544
+在佢	cai5 gi2	544
+細人	sei5 ngin2	8548
+過來	gou5 loi2	23375
+得就	de3 ciu5	535
+𠊎定	ngai2 ten5	535
+看人	kon5 ngin2	526
+靠有	kau5 rhiu1	526
+做事	zou5 sii5	24130
+藥唔	rhog8 m2	516
+下莫	ha1 mog8	507
+佢想	gi2 siong3	507
+倒來	dou3 loi2	507
+多人	dou1 ngin2	5091
+𠊎分	ngai2 fun1	507
+來了	loi2 lei1	1197
+來分	loi2 fun1	497
+子就	zii3 ciu5	497
+屎唔	shii3 m2	488
+來看	loi2 kon5	2528
+久唔	giu3 m2	470
+去就	ki5 ciu5	470
+在唔	cai5 m2	470
+屋有	vug7 rhiu1	470
+讀書	teu8 shu1	10679
+隔佢	gag7 gi2	470
+入去	ngib8 ki5	13821
+唔自	m2 cii5	460
+日來	ngid7 loi2	460
+過去	gou5 ki5	27932
+事愛	sii5 oi5	451
+倒好	dou3 hau5	451
+唔見	m2 gien5	2051
+喊佢	hem5 gi2	5018
+子愛	zii3 oi5	451
+看去	kon5 ki5	451
+頭項	teu2 hong5	451
+唔清	m2 ciang1	441
+數唔	sii3 m2	441
+事莫	sii5 mog8	432
+就愛	ciu5 oi5	7633
+面好	mien5 hau5	432
+敢去	gam3 ki5	422
+裏事	li3 sii5	422
+𠊎全	ngai2 cion2	422
+下就	ha5 ciu5	413
+受唔	shiu5 m2	413
+西愛	si1 oi5	413
+轉去	zhon3 ki5	3919
+還來	han2 loi2	413
+還有	han2 rhiu1	6529
+得開	de3 koi1	404
+𠊎轉	ngai2 zhon3	404
+儕來	sa2 loi2	394
+神唔	shin2 m2	394
+行得	hang2 de3	2669
+好敢	hau5 gam3	375
+等人	den3 ngin2	2773
+衫去	sam1 ki5	375
+頭緊	teu2 gin3	375
+佢實	gi2 shid8	366
+唔贏	m2 rhang2	366
+好去	hou3 ki5	366
+緊得	gin3 de3	366
+佢讀	gi2 teu8	357
+個飯	gei5 pon5	357
+儕去	sa2 ki5	357
+唔順	m2 shun5	357
+家有	ga1 rhiu1	357
+腳頭	giog7 teu2	357
+衫好	sam1 hau5	357
+一家	rhid7 ga1	1541
+好硬	hau5 ngang5	3149
+好長	hau5 zhong3	1541
+得落	de3 log8	347
+得靠	de3 kau5	347
+淨來	ciang5 loi2	347
+人敢	ngin2 gam3	338
+個間	gei5 gien1	338
+去上	ki5 shong1	328
+盲得	mang2 de3	1095
+色唔	sed7 m2	328
+個話	gei5 fa5	319
+唔合	m2 hab8	2668
+怕唔	pa5 m2	319
+打三	da3 sam1	319
+有時	rhiu1 shii2	2568
+燈唔	den1 m2	309
+食落	shid8 log7	309
+𠊎總	ngai2 zung3	309
+好久	hau5 giu3	4914
+直來	chid8 loi2	301
+行三	hang2 sam1	1293
+道理	tou5 li1	8054
+家食	ga1 shid8	291
+識來	shid7 loi2	291
+路莫	lu5 mog8	291
+𠊎帶	ngai2 dai5	291
+𠊎知	ngai2 di1	291
+個字	gei5 cii5	420
+唔服	m2 fug8	2722
+帶來	dai5 loi2	2218
+帶去	dai5 ki5	1129
+拳頭	kien2 teu2	9963
+拿去	na1 ki5	13583
+人睡	ngin2 shoi5	272
+火去	fou3 ki5	272
+硬來	ngang5 loi2	272
+愛講	oi5 gong3	263
+裝唔	zong1 m2	263
+人帶	ngin2 dai5	253
+佢舞	gi2 mou3	253
+個口	gei5 keu3	253
+功夫	gung1 fu1	8182
+講出	gong3 chud7	1507
+兩家	liong1 ga1	2181
+收支	shiu1 gi1	541
+塌佢	lab7 gi2	235
+好淺	hau5 cien3	235
+子時	zii3 shii2	947
+脾氣	bi2 ki5	3060
+一塊	rhid7 kuai5	1039
+佢好唔	gi2 hau5 m2	225
+做起	zou5 ki3	293
+去廣	ki5 guong3	225
+後來	heu1 loi2	4882
+有肉	rhiu1 ngiug7	225
+爲佢	vui2 gi2	225
+行李	hang2 li3	4084
+衰人	sui1 ngin2	1097
+路項	lu5 hong5	225
+輕佢	kiang1 gi2	225
+食飯	shid8 pon5	23338
+駁唔	bog7 m2	225
+下山	ha1 san1	1014
+佢唔來	gi2 m2 loi2	1048
+唔準	m2 zhun3	4081
+手項	shiu3 hong5	216
+流唔	lau2 m2	216
+章唔	zhong1 m2	216
+覓去	med7 ki5	216
+買個	mai1 gei5	630
+𠊎先	ngai2 sien1	216
+出門	chud7 mun2	5814
+別人	pied8 ngin2	8820
+千銀	cien1 ngiun2	206
+唔夠	m2 geu5	13336
+好疾	hau5 cid8	206
+好食	hou3 shid8	206
+蕃薯	fan1 shu2	206
+身子	shin1 zii3	13093
+𠊎管	ngai2 guan3	206
+一擺	rhid7 bai3	2886
+佢擔	gi2 dam1	197
+個藥	gei5 rhog8	197
+去管	ki5 guan3	197
+去覓	ki5 med7	197
+壓佢	ab7 gi2	197
+好難	hau5 nan2	4512
+容易	rhung2 rhid8	7656
+眠牀	min2 cong2	4369
+脫來	tod7 loi2	197
+上山	shong1 san1	14336
+也愛	rha1 oi5	188
+唔足	m2 ziug7	2291
+梳頭	sii1 teu2	2414
+裏只	li3 zhii3	188
+間項	gien1 hong5	188
+𠊎聽	ngai2 ten1	188
+一條	rhid7 teeu2	1414
+三日	sam1 ngid7	3121
+主意	zhu3 rhii5	1393
+做身	zou5 shin1	178
+分三	fun1 sam1	178
+去攻	ki5 gung1	178
+叫人	giau5 ngin2	304
+尖唔	ziam1 m2	178
+山豬	san1 zhu1	4236
+愛用	oi5 rhung5	178
+愛看	oi5 kon5	178
+文章	vun2 zhong1	3740
+日子	ngid7 zii3	3642
+莫看	mog8 kon5	178
+路行	lu5 hang2	178
+事都	sii5 dou1	169
+伙食	fou3 shid8	2523
+勢好	shii5 hau5	169
+只間	zhii3 gien1	169
+壞人	fai5 ngin2	1924
+好深	hau5 chim1	169
+好遠	hau5 vien3	1864
+承認	shin2 ngin5	1767
+講話	gong3 fa5	6757
+豬肉	zhu1 ngiug7	25313
+露出	lu5 chud7	359
+頭十	teu2 shib8	169
+一張	rhid7 zhong1	3430
+人查	ngin2 ca2	159
+再來	zai5 loi2	14969
+去精	ki5 zin1	159
+去難	ki5 nan2	159
+尾個	mui1 gei5	159
+幾多	gi3 dou1	4889
+意思	rhii5 sii1	2420
+有本	rhiu1 bun3	159
+濺去	zien1 ki5	159
+生理	sang1 li1	2110
+衫褲	sam1 ku5	38309
+裏種	li3 zhung3	159
+講都	gong3 dou1	159
+辦事	pan5 sii5	2577
+靠大	kau5 tai5	159
+鳥人	deeu1 ngin2	171
+下全	ha1 cion2	150
+價錢	ga5 cien2	2803
+全下	cion2 ha1	728
+好安	hau5 on1	150
+捉倒	zog7 dou3	4236
+用刀	rhung5 dou1	1407
+疾去	cid8 ki5	150
+石頭	shag8 teu2	8351
+碰倒	pung5 dou3	1747
+自家	cid7 ga1	150
+豆腐	teu5 fu3	4786
+一份	rhid7 fun5	1382
+一盤	rhid7 pan2	248
+三十	sam1 shib8	2566
+公糧	gung1 liong2	756
+十分	shib8 fun1	36275
+好幼	hau5 rhiu5	726
+山項	san1 hong5	140
+排三	pai2 sam1	140
+收錢	shiu1 cien2	1099
+有燒	rhiu1 shau1	140
+梨子	li2 zii3	140
+牌子	pai2 zii3	1467
+老師	lou3 sii1	5532
+都愛	dou1 oi5	140
+關緊	guan1 gin3	1016
+𠊎討	ngai2 tou3	140
+一斤	rhid7 gin1	4010
+三年	sam1 neen2	2466
+三股	sam1 gu3	1014
+仙豆	sien1 teu5	132
+個月	gei5 ngied8	4736
+倒盲	dou3 mang2	132
+偷抄	teu1 cau1	132
+口氣	keu3 ki5	2709
+向𠊎	xiong5 ngai2	132
+向𠊎討	xiong5 ngai2 tou3	132
+好急	hau5 gib7	132
+好旺	hau5 vong5	132
+工廠	gung1 chong3	2415
+年三	neen2 sam1	132
+彼此	pi3 cii3	947
+愛顧	oi5 gu5	132
+成一	chin2 rhid7	132
+政策	zhin5 ced7	2585
+時就	shii2 ciu5	201
+時間	shii2 gien1	8619
+歌子	gou1 zii3	132
+炒得	cau3 de3	132
+策佢	ced7 gi2	132
+翻過	fan1 gou5	132
+衫項	sam1 hong5	132
+裏件	li3 kien5	132
+裏條	li3 teeu2	132
+西生	si1 sang1	132
+開會	koi1 fui5	4088
+食齋	shid8 zai1	2622
+麻煩	ma2 fan2	2898
+三段	sam1 ton5	726
+三餐	sam1 con1	140
+久見	giu3 gien5	561
+件事	kien5 sii5	18082
+信教	sin5 gau1	1570
+傳下	chon2 ha1	122
+只屋	zhii3 vug7	122
+只顧	zhii3 gu5	1895
+各人	gog7 ngin2	1506
+地方	ti2 fong1	11797
+坐緊	cou1 gin3	1075
+好寒	hau5 hon2	122
+好粗	hau5 cu1	1056
+好迫	hau5 bed7	122
+有病	rhiu1 piang5	1758
+桌項	zog7 hong5	122
+條歌	teeu2 gou1	122
+榨油	za5 rhiu2	969
+清楚	ciang1 cu3	122
+炸排	za5 pai2	122
+用火	rhung5 fou3	122
+督去	dug7 ki5	122
+竹篙	zhug7 gou1	3937
+第三	ti5 sam1	2036
+羊毛	rhong2 mou1	1684
+肚裏	du3 li3	122
+講價	gong3 ga5	2275
+載貨	zai3 fou5	947
+連𠊎	lien2 ngai2	122
+還盲	han2 mang2	122
+鄉長	xiong1 zhong3	122
+電話	teen5 fa5	4342
+食煙	shid8 rheen1	8507
+佢兩儕	gi2 liong3 sa2	113
+個東西	gei5 dung1 si1	113
+先行	sien1 hang2	5078
+到廣	dou5 guong3	113
+唔好去	m2 hou3 ki5	113
+問題	mun5 ti2	10852
+塊錢	kuai5 cien2	1042
+好冤	hau5 vien1	113
+好冷	hau5 len1	731
+好凶	hau5 xiung1	113
+好拗	hau5 au5	113
+字墨	cii5 med8	756
+就問	ciu5 mun5	229
+山頂	san1 den3	2750
+幅畫	fug7 fa5	118
+想事	siong3 sii5	728
+想辦	siong3 pan5	113
+愛拿	oi5 na1	113
+感冒	gam3 mou5	2576
+揹債	ba2 zai5	113
+救命	giu5 miang5	1399
+期限	ki2 heen1	947
+本書	bun3 shu1	528
+桃子	tou2 zii3	693
+條河	teeu2 hou2	113
+棉被	mien2 pi1	2813
+樹枒	shu5 va1	113
+漏風	leu5 fung1	518
+灌藥	guan5 rhog8	693
+班人	ban1 ngin2	302
+畫圖	fa5 tu2	969
+盞燈	zan3 den1	113
+簡單	gien3 dan1	3791
+胡椒	fu2 ziau1	517
+莫吵	mog8 cau2	113
+裏塊	li3 kuai5	113
+討錢	tou3 cien2	113
+講究	gong3 giu1	521
+賣貨	mai5 fou5	693
+起來好	ki3 loi2 hau5	113
+轉屋	zhon3 vug7	113
+辱人	rhug8 ngin2	113
+遇倒	ngi5 dou3	4662
+配一	pui5 rhid7	113
+門口	mun2 keu3	3617
+門親	mun2 cin1	113
+間門	gien1 mun2	4446
+一下去	rhid7 ha5 ki5	103
+一步	rhid7 pu5	1383
+一百	rhid7 bag7	9081
+三份	sam1 fun5	1056
+三塊	sam1 kuai5	1037
+三夜	sam1 rha5	104
+三層	sam1 cen2	1962
+三科	sam1 kou1	103
+久靠	giu3 kau5	103
+人畏	ngin2 vui5	103
+今年	gim1 neen2	15543
+今日	gim1 ngid7	14984
+佢好有	gi2 hau5 rhiu1	103
+佢屋下	gi2 vug7 ha1	103
+佢愛去	gi2 oi5 ki5	103
+來定手	loi2 ten5 shiu3	103
+便宜	pien5 ni2	12613
+個道	gei5 tou5	103
+借書	zia5 shu1	947
+借錢	zia5 cien2	2617
+做起來	zou5 ki3 loi2	1929
+僅僅	giun3 giun3	956
+全家	cion2 ga1	2170
+全村	cion2 cun1	128
+兩個人	liong1 gei5 ngin2	2687
+兩日	liong1 ngid7	14350
+力靠	lid8 kau5	103
+去廣州	ki5 guong3 zhiu1	5781
+唔好講	m2 hou3 gong3	103
+唔好食	m2 hou3 shid8	103
+坐車	cou1 cha1	2197
+多錢	dou1 cien2	2192
+女多	ngi3 dou1	103
+好膿	hau5 nung2	103
+寫字	sia3 cii5	2754
+尋倒	cim2 dou3	4447
+小學	siau3 hog8	2189
+山界	san1 gai5	103
+差了	ca1 lei1	366
+年級	neen2 kib7	645
+後排	heu1 pai2	947
+得佢去	de3 gi2 ki5	103
+忍緊	ngiun1 gin3	103
+惹倒	ngia1 dou3	103
+愛小	oi5 siau3	103
+戲看	xi3 kon5	103
+批貨	pei1 fou5	103
+撿柴	giam3 cai2	710
+有本事	rhiu1 bun3 sii5	2960
+朋友	pen2 rhiu1	7403
+木匠	mug7 ciong5	5404
+杉樹	cam5 shu5	2959
+村有	cun1 rhiu1	103
+杯茶	bui1 ca2	137
+桌面	zog7 mien5	1473
+棉襖	mien2 ou3	3617
+樹葉	shu5 rhab8	2837
+比𠊎	bi3 ngai2	103
+派人	pai3 ngin2	226
+炸石	za5 shag8	103
+牛欄	ngiu2 lan2	9455
+生活	sang1 fad8	5061
+留下	liu2 ha1	2146
+疊起	teeb8 ki3	693
+病有	piang5 rhiu1	103
+看戲	kon5 xi3	1453
+真真還	zhin1 zhin1 han2	103
+知就	di1 ciu5	103
+碗飯	van3 pon5	103
+祖公	zu3 gung1	760
+秧苗	rhong1 miau2	103
+穿過	chon1 gou5	1038
+細人子	sei5 ngin2 zii3	103
+縣城	xien5 shang2	362
+縣項	xien5 hong5	103
+聲啞	shang1 a3	103
+莫伸	mog8 chun1	103
+菜秧	coi5 rhong1	2513
+蔗子	zha5 zii3	103
+親戚	cin1 cid7	1533
+鉗子	kiam2 zii3	103
+陀出來	dou2 chud7 loi2	103
+限三	heen1 sam1	103
+靠贏	kau5 rhang2	103
+領衫	liang1 sam1	103
+齊人	cei2 ngin2	991
+一個人	rhid7 gei5 ngin2	2870
+一團	rhid7 ton2	162
+一斤豬	rhid7 gin1 zhu1	94
+一片	rhid7 peen3	983
+一生	rhid7 sen1	94
+一隻	rhid7 zhag7	951
+三個人	sam1 gei5 ngin2	411
+三名	sam1 miang2	605
+下覓	ha1 med7	94
+事實	sii5 shid8	2067
+佢做人	gi2 zou5 ngin2	94
+佢唔行	gi2 m2 hang2	94
+佢得𠊎	gi2 de3 ngai2	94
+佢真真	gi2 zhin1 zhin1	94
+佢自	gi2 cid7	94
+佢靠唔	gi2 kau5 m2	94
+佢靠有	gi2 kau5 rhiu1	94
+佢靠熟	gi2 kau5 shug8	94
+來一擺	loi2 rhid7 bai3	94
+係佢靠	hei5 gi2 kau5	94
+個人來	gei5 ngin2 loi2	94
+個極	gei5 kid8	94
+做差	zou5 ca1	94
+做生	zou5 sen1	94
+儕共	sa2 kiung5	94
+兄弟	xiung1 tei1	1676
+冷水	len1 leem3	94
+到底係	dou5 dei3 hei5	94
+割禾	god7 vou2	18200
+劃界	vag8 gai5	94
+十塊	shib8 kuai5	94
+十足	shib8 ziug7	1036
+去塌	ki5 lab7	94
+去精光	ki5 zin1 guong1	94
+取東	ci3 dung1	94
+只人好	zhii3 ngin2 hau5	94
+唔好亂	m2 hou3 lon5	94
+唔好賴	m2 hou3 lai5	94
+唔對頭	m2 dui5 teu2	94
+唔清楚	m2 ciang1 cu3	94
+唸咒	neem5 zhiu5	94
+喊人	heem5 ngin2	94
+埋死	mai2 si3	94
+填表	tien2 biau3	116
+壁項	biag7 hong5	94
+壞了	fai5 lei1	409
+多少	dou1 shau3	3399
+多少錢	dou1 shau3 cien2	479
+好亂	hou3 lon5	94
+好唔自	hau5 m2 cii5	94
+好多錢	hau5 dou1 cien2	2466
+好嫩	hau5 nun5	1353
+好殺	hau5 sad7	94
+好清	hau5 cin1	94
+好看	hou3 kon5	94
+好耐	hau5 nai5	1816
+好講	hou3 gong3	94
+好賴	hou3 lai5	94
+好賴人	hou3 lai5 ngin2	94
+好郎	hau5 long2	94
+好闊	hau5 kuad7	94
+妹子	moi5 zii3	4653
+子女	zii3 ngi3	4340
+子弱	zii3 ngiog8	94
+少錢	shau3 cien2	355
+就拿	ciu5 na1	550
+就走	ciu5 zeu2	237
+局愛	kiug8 oi5	94
+屋下好	vug7 ha1 hau5	94
+屋肚	vug7 du3	444
+屋肚裏	vug7 du3 li3	1851
+底係	dei3 hei5	94
+底係佢	dei3 hei5 gi2	94
+影倒	rhang3 dou3	94
+情總	cin2 zung3	94
+愛分	oi5 bun1	94
+愛去就	oi5 ki5 ciu5	94
+扇牆	sheen5 ciong2	94
+扇牆陀	sheen5 ciong2 dou2	94
+打幾	da3 gi3	94
+扔石	cou2 shag8	94
+扔石頭	cou2 shag8 teu2	94
+排隊	pai2 chui5	2599
+揩桌	kai1 zog7	94
+揩身	kai1 shin1	94
+撿倒	giam3 dou3	94
+敢落	gam3 log8	94
+斤豬	gin1 zhu1	94
+斤豬肉	gin1 zhu1 ngiug7	94
+時都	shii2 dou1	113
+晡夜	bu1 rha5	94
+暗晡	am5 bu1	1841
+有三個	rhiu1 sam1 gei5	431
+有人去	rhiu1 ngin2 ki5	94
+有力	rhiu1 lid8	1373
+有水	rhiu1 leem3	94
+村肚	cun1 du3	94
+東西好	dung1 si1 hau5	94
+東西擺	dung1 si1 bai3	94
+東西𠊎	dung1 si1 ngai2	94
+樹項	shu5 hong5	94
+殮目	liam5 mug7	94
+殺人	sad7 ngin2	1598
+水督	leem3 dug7	94
+水督去	leem3 dug7 ki5	94
+水管	leem3 guan3	94
+沒有	mud8 rhiu1	94
+牆壁	ciong2 biag7	2739
+牆壁項	ciong2 biag7 hong5	94
+牆陀	ciong2 dou2	94
+牆陀出	ciong2 dou2 chud7	94
+生普	sang1 pu1	94
+百銀	bag7 ngiun2	94
+直行	chid8 hang2	158
+真還	zhin1 han2	94
+睡殮	shoi5 liam5	94
+知係	di1 hei5	94
+知天	di1 teen1	94
+石坎	shag8 kam3	94
+硬愛	ngang5 oi5	94
+穩贏	vun3 rhang2	94
+肚屎唔	du3 shii3 m2	94
+肝下	gon1 ha1	94
+肝下好	gon1 ha1 hau5	94
+自在	cii5 cai5	3721
+自量	cii5 liong5	94
+莫亂	mog8 lon5	1726
+莫作	mog8 zog7	94
+莫狂	mog8 kuong2	94
+莫畏	mog8 vui5	94
+落地	log7 ti2	1736
+蓋印	goi5 rhin5	94
+血流	fied7 lau2	138
+裏件事	li3 kien5 sii5	94
+裏扇	li3 sheen5	94
+裏扇牆	li3 sheen5 ciong2	94
+裏陰	li3 rhim1	94
+裏領	li3 liang1	94
+裏領衫	li3 liang1 sam1	94
+西完	si1 van2	94
+西擺	si1 bai3	94
+西留	si1 liu2	94
+買東	mai1 dung1	94
+路算	lu5 son5	94
+路順	lu5 shun5	94
+身衫	shin1 sam1	94
+轉屋下	zhon3 vug7 ha1	2687
+還缺	han2 kied7	94
+酒席	ziu3 sid8	1710
+醜相	chiu3 sion5	992
+間項唔	gien1 hong5 m2	94
+陀出	dou2 chud7	94
+隻屋	zhag7 vug7	94
+靠慣	kau5 guan5	94
+靠輕	kau5 kiang1	94
+頑症	nguan2 zhin3	94
+頭斜	teu2 cia2	94
+餐食	con1 shid8	94
+齒等	chii3 den3	94
+𠊎兩儕	ngai2 liong3 sa2	94
+𠊎唔敢	ngai2 m2 gam3	94
+𠊎唔驚	ngai2 m2 giang1	94
+𠊎得佢	ngai2 de3 gi2	94
+𠊎特	ngai2 ted8	94
+一幅	rhid7 fug7	229
+一杯	rhid7 bui1	335
+丁好	den1 hau5	84
+人去廣	ngin2 ki5 guong3	84
+僅得	giun3 de3	84
+全村有	cion2 cun1 rhiu1	84
+兩儕唔	liong3 sa2 m2	84
+包東	bau1 dung1	84
+唔敢落	m2 gam3 log8	84
+廣州	guong3 zhiu1	1446
+東西愛	dung1 si1 oi5	84
+條路	teeu2 lu5	182
+歇三	xied7 sam1	84
+裏盞	li3 zan3	84
+講清	gong3 ciang1	84
+辦法	pan5 fab7	1948
+靠有本	kau5 rhiu1 bun3	84
+顧自	gu5 cid7	84
+𠊎討錢	ngai2 tou3 cien2	84
+人個東	ngin2 gei5 dung1	75
+去一身	ki5 rhid7 shin1	75
+意愛	rhii5 oi5	75
+抄文	cau1 vun2	75
+排骨	pai2 gud7	1946
+椒粉	ziau1 fun3	75
+水好	leem3 hau5	75
+裏個東	li3 gei5 dung1	75
+佢做事	gi2 zou5 sii5	66
+學功	hog8 gung1	66
+書唔識	shu1 m2 shid7	66
+讀書唔	teu8 shu1 m2	66

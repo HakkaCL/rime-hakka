@@ -299,3 +299,73 @@ def audit_gram_binary(
         "rear_alive": rear_alive,
         "rear_alive_pct": round(100.0 * rear_alive / max(1, len(rear_keys)), 2),
     }
+
+
+DEFAULT_KANGXI_TO_MODERN_TRAD: tuple[tuple[str, str], ...] = (
+    ("爲", "為"), ("裏", "裡"), ("峯", "峰"), ("羣", "群"), ("衆", "眾"),
+    ("温", "溫"), ("黄", "黃"), ("黒", "黑"), ("衞", "衛"), ("户", "戶"),
+    ("啓", "啟"), ("敎", "教"), ("税", "稅"), ("説", "說"), ("脱", "脫"),
+    ("閲", "閱"), ("綫", "線"), ("麪", "麵"), ("浄", "淨"), ("眞", "真"),
+    ("硏", "研"), ("産", "產"),
+)
+
+
+def mirror_gram_orthography(
+    src_gram: Path,
+    out_gram: Path,
+    tools_dir: Path,
+    *,
+    kangxi_pairs: Iterable[tuple[str, str]] = DEFAULT_KANGXI_TO_MODERN_TRAD,
+    kangxi_penalty_log: float = 0.5,
+) -> dict[str, int]:
+    """Idempotently mirror `個→个` and Kangxi→Modern-Traditional aliases inside a `.gram` binary."""
+    entries = read_gram_entries(src_gram)
+    orig_cnt = len(entries)
+    kx_map = dict(kangxi_pairs)
+    new_entries = dict(entries)
+    added_ge = 0
+    added_kx = 0
+
+    for key, log_v in entries.items():
+        if "個" in key:
+            alt = key.replace("個", "个")
+            if alt not in new_entries or log_v > new_entries[alt]:
+                if alt not in new_entries:
+                    added_ge += 1
+                new_entries[alt] = log_v
+        alt2 = "".join(kx_map.get(ch, ch) for ch in key)
+        if alt2 != key:
+            if alt2 not in new_entries or log_v > new_entries[alt2]:
+                if alt2 not in new_entries:
+                    added_kx += 1
+                new_entries[alt2] = log_v
+            # Idempotent cap: keep archaic Kangxi key at least `kangxi_penalty_log` below modern standard.
+            new_entries[key] = max(0.0, min(log_v, new_entries[alt2] - kangxi_penalty_log))
+
+    for key, log_v in list(new_entries.items()):
+        if "個" in key:
+            alt3 = key.replace("個", "个")
+            if alt3 not in new_entries or log_v > new_entries[alt3]:
+                if alt3 not in new_entries:
+                    added_ge += 1
+                new_entries[alt3] = log_v
+
+    tsv_path = out_gram.with_suffix(".mirror.tsv")
+    out_gram.parent.mkdir(parents=True, exist_ok=True)
+    with tsv_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for key in sorted(new_entries):
+            if any(ch.isspace() for ch in key):
+                continue
+            val = math.exp(min(18.0, new_entries[key]) + 5e-6)
+            fh.write(f"{key}\t{val:.10f}\n")
+    try:
+        build_gram_from_tsv(tsv_path, out_gram, tools_dir)
+    finally:
+        tsv_path.unlink(missing_ok=True)
+
+    return {
+        "orig_entries": orig_cnt,
+        "new_entries": len(new_entries),
+        "added_ge": added_ge,
+        "added_kx": added_kx,
+    }

@@ -168,3 +168,85 @@ def test_wenbai_and_variant_borrow_guards() -> None:
         assert build_borrowed_variant_entries(c_w, m_entries, repo_pairs, discount=0.15) == [], (
             f"{sid} still has unborrowed variants"
         )
+
+
+def test_v030_upgrade_and_gram_mirroring(tmp_path: Path) -> None:
+    from compiler.gram import build_gram_from_tsv, mirror_gram_orthography, read_gram_entries
+    from compiler.v030_upgrade import apply_v030_dialect_upgrade, is_clean_trad_word
+
+    # 1. Word-level Traditional filter retains polysemous Traditional words & blocks Simplified.
+    assert is_clean_trad_word("阿里山", 5)
+    assert is_clean_trad_word("公里", 5)
+    assert is_clean_trad_word("游泳", 5)
+    assert is_clean_trad_word("台灣", 5)
+    assert is_clean_trad_word("分布", 5)
+    assert not is_clean_trad_word("我们", 5)
+    assert not is_clean_trad_word("中国", 5)
+    assert not is_clean_trad_word("发展", 5)
+    assert not is_clean_trad_word("的時候", 5)
+    assert not is_clean_trad_word("沒有", 5)
+
+    # 2. Lossless `.gram` mirroring is strictly idempotent (`個->个` and Kangxi->Modern Trad).
+    src_tsv = tmp_path / "src.tsv"
+    src_tsv.write_text("一個\t20.0\n作爲\t15.0\n爲人\t10.0\n好$\t5.0\n", encoding="utf-8")
+    g_path = tmp_path / "toy.gram"
+    build_gram_from_tsv(src_tsv, g_path, REPO_ROOT / "tools")
+    s1 = mirror_gram_orthography(g_path, g_path, REPO_ROOT / "tools")
+    assert s1["added_ge"] >= 1 and s1["added_kx"] >= 1
+    e1 = read_gram_entries(g_path)
+    assert "一个" in e1 and "一個" in e1
+    assert abs(e1["一个"] - e1["一個"]) < 1e-3
+    assert "作為" in e1 and "作爲" in e1
+    assert e1["作為"] > e1["作爲"]
+    # Run twice -> exact idempotency!
+    mirror_gram_orthography(g_path, g_path, REPO_ROOT / "tools")
+    e2 = read_gram_entries(g_path)
+    assert e1 == e2
+
+    # 3. `apply_v030_dialect_upgrade` keeps L1 headwords untouched, adds `个`, rescales to 1e8, deterministic.
+    dialect = {"id": "hakka_huiyang", "slug": "huiyang", "tones": ["1", "2", "3", "5", "7", "8"]}
+    core = [
+        ("𠊎", "ngai2", 500000),
+        ("係", "he5", 300000),
+        ("唔", "m1", 300000),
+        ("佢", "gi2", 250000),
+        ("食", "sid8", 200000),
+        ("飯", "fan5", 200000),
+        ("人", "ngin2", 250000),
+        ("個", "go5", 60000),
+        ("為", "vui2", 1000),
+        ("爲", "vui2", 5000),
+        ("日", "ngid7", 50000),
+        ("頭", "teu2", 50000),
+        ("食飯", "sid8 fan5", 100000),
+        ("日頭", "ngid7 teu2", 80000),
+        ("唔係", "m1 he5", 90000),
+        ("攤屍", "tan1 si1", 1632),
+    ]
+    resources = {
+        "td_all": {"為": 50000, "人": 60000, "台灣": 40000},
+        "td_chars": {"為": 50000, "人": 60000, "灣": 20000},
+        "cp_uni": {"人": 700000},
+        "word_pool": [("台灣", 120.0), ("游泳", 80.0)],
+        "char_ppm": {"灣": 30.0},
+        "hakka_words": [("客家人", 50.0)],
+    }
+    tu_map = {"灣": ["van1"], "台": ["toi2"], "游": ["iu2"], "泳": ["iung3"]}
+    c1, w1, m1, f1, st1 = apply_v030_dialect_upgrade(
+        dialect, core, [], [],
+        resources=resources, tshetuinh_map=tu_map,
+        wenbai_rules=[], variant_pairs=[], top_k=10,
+    )
+    c2, w2, m2, f2, _ = apply_v030_dialect_upgrade(
+        dialect, core, [], [],
+        resources=resources, tshetuinh_map=tu_map,
+        wenbai_rules=[], variant_pairs=[], top_k=10,
+    )
+    assert (c1, w1, m1, f1) == (c2, w2, m2, f2)
+    assert set(c1) | set(w1) == {(w, c) for w, c, _ in core}  # zero L1 headword additions!
+    assert ("个", "ge5") in m1
+    assert ("灣", "van1") in m1
+    assert c1[("為", "vui2")] > c1[("爲", "vui2")]
+    assert 99_900_000 <= st1["total_weight"] <= 100_100_000
+    assert st1["floor_discounted"] == 1
+

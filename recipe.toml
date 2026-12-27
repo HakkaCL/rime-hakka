@@ -1,7 +1,7 @@
 [recipe]
 id = "hakka"
 name = "客家話拼音"
-description = "客家話 Rime 輸入方案 v0.2.8（預設標準惠陽腔；全繁體、H++ 1–8 調、四層模組化詞庫與客語語法模型、支援普通話反查）"
+description = "客家話 Rime 輸入方案 v0.3.0（預設標準惠陽腔；全繁體、H++ 1–8 調、四層模組化詞庫與客語語法模型、支援普通話反查）"
 dependencies = ["prelude", "luna-pinyin"]
 
 [install]
