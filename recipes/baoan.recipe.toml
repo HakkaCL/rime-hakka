@@ -1,7 +1,7 @@
 [recipe]
 id = "hakka-baoan"
 name = "客家話·深圳寶安腔"
-description = "客家話·深圳寶安腔 Rime 輸入方案 v0.3.0（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）"
+description = "客家話·深圳寶安腔 Rime 輸入方案 v0.3.1（全繁體、H++ 1–8 調、含現代詞增補與客語語法模型、支援普通話反查）"
 dependencies = ["prelude", "luna-pinyin"]
 
 [install]

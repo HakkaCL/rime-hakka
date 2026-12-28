@@ -369,3 +369,108 @@ def mirror_gram_orthography(
         "added_ge": added_ge,
         "added_kx": added_kx,
     }
+
+
+def enrich_and_clean_gram(
+    src_gram: Path,
+    out_gram: Path,
+    tools_dir: Path,
+    es_words: dict[str, int] | None = None,
+    *,
+    kangxi_pairs: Iterable[tuple[str, str]] = DEFAULT_KANGXI_TO_MODERN_TRAD,
+    bg_min_c: int = 100,
+    tg_min_c: int = 200,
+    bg_cap: int = 160_000,
+    tg_cap: int = 80_000,
+    scale_bg: float = 0.50,
+    scale_tg: float = 0.45,
+) -> dict[str, int]:
+    """Idempotently migrate Kangxi/`部份` keys to Modern Traditional, mirror `個→个`,
+    and enrich with clean open `essay.txt` word-internal bigrams/trigrams."""
+    entries = read_gram_entries(src_gram)
+    orig_cnt = len(entries)
+    kx_map = dict(kangxi_pairs)
+    kx_trans = str.maketrans(kx_map)
+    kx_old = set(kx_map)
+
+    new_e: dict[str, float] = {}
+    kx_migrated = 0
+    for k, v in entries.items():
+        if any(c in kx_old for c in k) or "部份" in k:
+            k_std = k.translate(kx_trans).replace("部份", "部分")
+            if k_std != k:
+                new_e[k_std] = max(new_e.get(k_std, -99.0), v)
+                kx_migrated += 1
+                continue
+        new_e[k] = max(new_e.get(k, -99.0), v)
+
+    added_ge = 0
+    for k, v in list(new_e.items()):
+        if "個" in k:
+            k2 = k.replace("個", "个")
+            if k2 not in new_e:
+                new_e[k2] = v
+                added_ge += 1
+
+    added_bg = 0
+    added_tg = 0
+    if es_words:
+        bg_c: Counter[str] = Counter()
+        tg_c: Counter[str] = Counter()
+        u_c: Counter[str] = Counter()
+        tot_tok = 0
+        for w, f in es_words.items():
+            if f < 10 or len(w) < 2 or len(w) > 5:
+                continue
+            tot_tok += f * len(w)
+            for ch in w:
+                u_c[ch] += f
+            for i in range(len(w) - 1):
+                bg_c[w[i : i + 2]] += f
+            if len(w) >= 3:
+                for i in range(len(w) - 2):
+                    tg_c[w[i : i + 3]] += f
+        if tot_tok > 0:
+            for bg, c in bg_c.most_common(bg_cap):
+                if c < bg_min_c or bg in new_e:
+                    continue
+                pmi = math.log(
+                    max(1e-12, (c / tot_tok) / ((u_c[bg[0]] / tot_tok) * (u_c[bg[1]] / tot_tok)))
+                )
+                if pmi >= 1.2:
+                    new_e[bg] = min(4.8, max(0.3, scale_bg * pmi))
+                    added_bg += 1
+            for tg, c in tg_c.most_common(tg_cap):
+                if c < tg_min_c or tg in new_e:
+                    continue
+                pmi = math.log(
+                    max(
+                        1e-12,
+                        (c / tot_tok) / ((max(1, bg_c[tg[:2]]) / tot_tok) * (u_c[tg[2]] / tot_tok)),
+                    )
+                )
+                if pmi >= 1.8:
+                    new_e[tg] = min(4.8, max(0.3, scale_tg * pmi))
+                    added_tg += 1
+
+    tsv_path = out_gram.with_suffix(".enrich.tsv")
+    out_gram.parent.mkdir(parents=True, exist_ok=True)
+    with tsv_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for key in sorted(new_e):
+            if any(ch.isspace() for ch in key):
+                continue
+            val = math.exp(min(18.0, new_e[key]) + 5e-6)
+            fh.write(f"{key}\t{val:.10f}\n")
+    try:
+        build_gram_from_tsv(tsv_path, out_gram, tools_dir)
+    finally:
+        tsv_path.unlink(missing_ok=True)
+
+    return {
+        "orig_entries": orig_cnt,
+        "new_entries": len(new_e),
+        "kx_migrated": kx_migrated,
+        "added_ge": added_ge,
+        "added_bg": added_bg,
+        "added_tg": added_tg,
+    }

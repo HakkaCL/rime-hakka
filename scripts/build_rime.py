@@ -34,7 +34,11 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 from compiler.frag import mine_training_phrases, split_core_and_frag  # noqa: E402
-from compiler.gram import build_backed_off_pmi_gram, mirror_gram_orthography  # noqa: E402
+from compiler.gram import (  # noqa: E402
+    build_backed_off_pmi_gram,
+    enrich_and_clean_gram,
+    mirror_gram_orthography,
+)
 from compiler.panlex import (  # noqa: E402
     PROD_PANLEX_CFG,
     apply_wenbai_to_common,
@@ -536,6 +540,34 @@ def run_build(
     return summary
 
 
+def _parse_dict_entries_text(text: str) -> list[tuple[str, str, int]]:
+    marker = "\n...\n"
+    idx = text.find(marker)
+    if idx < 0:
+        return []
+    body = text[idx + len(marker) :]
+    entries: list[tuple[str, str, int]] = []
+    for line in body.splitlines():
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) == 3:
+            entries.append((parts[0], parts[1], int(parts[2])))
+    return entries
+
+
+def _git_show_bytes(repo_dir: Path, ref: str, rel_path: str) -> bytes | None:
+    import subprocess
+
+    proc = subprocess.run(
+        ["git", "-C", str(repo_dir), "show", f"{ref}:{rel_path}"],
+        capture_output=True,
+    )
+    if proc.returncode != 0:
+        return None
+    return proc.stdout
+
+
 def run_v030(
     *,
     dialects: list[dict[str, Any]],
@@ -549,18 +581,22 @@ def run_v030(
     variant_borrow_path: Path,
     wenbai_path: Path,
     tools_dir: Path,
-    common_top_k: int = 100_000,
+    common_top_k: int = 180_000,
     max_len: int = 5,
     beta: float = 0.65,
-    sup_alpha: float = 1.2,
-    word_scale_power: float = 0.78,
-    core_word_floor: int = 20_000,
+    sup_alpha: float = 1.05,
+    word_scale_power: float = 1.22,
+    min_word_wt: int = 5,
+    core_word_floor: int = 35_000,
+    char_boost: float = 0.55,
     build_ext_dir: Path | None = None,
     ext_top_k: int = 240_000,
     mirror_grams: bool = True,
+    baseline_git_ref: str | None = None,
 ) -> dict[str, Any]:
-    """Run the v0.3.0 upgrade: P0 calibration + TshetUinh char completion + word-level
-    Traditional `_common v2` + idempotent `.gram` orthographic mirroring (plus optional `ext`)."""
+    """Run the v0.3.x upgrade: universal L1 tone-mismatch lift + Kangxi cleanup +
+    TshetUinh char completion + word-level Traditional `_common` + enriched `.gram`."""
+    import tempfile
     import zipfile
 
     pyhakka_mod = None
@@ -580,6 +616,7 @@ def run_v030(
     report: dict[str, Any] = {
         "mode": "v030",
         "version": version,
+        "baseline_git_ref": baseline_git_ref,
         "common_top_k": common_top_k,
         "max_len": max_len,
         "beta": beta,
@@ -600,9 +637,19 @@ def run_v030(
         frag_path = out_dir / f"{sid}_frag.dict.yaml"
         gram_path = out_dir / f"{sid}.gram"
 
-        _c_hdr, core_entries = _read_dict_parts(core_path)
-        _m_hdr, common_entries = _read_dict_parts(common_path)
-        frag_entries = _read_dict_parts(frag_path)[1] if frag_path.exists() else []
+        if baseline_git_ref:
+            c_bytes = _git_show_bytes(out_dir, baseline_git_ref, f"{sid}.dict.yaml")
+            m_bytes = _git_show_bytes(out_dir, baseline_git_ref, f"{sid}_common.dict.yaml")
+            f_bytes = _git_show_bytes(out_dir, baseline_git_ref, f"{sid}_frag.dict.yaml")
+            if c_bytes is None or m_bytes is None:
+                raise ValueError(f"Missing {sid} dicts at git ref {baseline_git_ref}")
+            core_entries = _parse_dict_entries_text(c_bytes.decode("utf-8"))
+            common_entries = _parse_dict_entries_text(m_bytes.decode("utf-8"))
+            frag_entries = _parse_dict_entries_text(f_bytes.decode("utf-8")) if f_bytes else []
+        else:
+            _c_hdr, core_entries = _read_dict_parts(core_path)
+            _m_hdr, common_entries = _read_dict_parts(common_path)
+            frag_entries = _read_dict_parts(frag_path)[1] if frag_path.exists() else []
         tu_map = tu_all.get(sid, {})
 
         c_s, w_s, m_s, f_s, stats = apply_v030_dialect_upgrade(
@@ -619,7 +666,9 @@ def run_v030(
             beta=beta,
             sup_alpha=sup_alpha,
             word_scale_power=word_scale_power,
+            min_word_wt=min_word_wt,
             core_word_floor=core_word_floor,
+            char_boost=char_boost,
             pyhakka_mod=pyhakka_mod,
         )
 
@@ -636,24 +685,43 @@ def run_v030(
                 name=f"{sid}_common",
                 version=version,
                 comment_line=(
-                    f"{d['name']}·現代常用詞與純繁體補字層 v2（H++ 1–8 調，含正統助詞 个、"
+                    f"{d['name']}·現代常用詞與純繁體補字層（H++ 1–8 調，含正統助詞 个、"
                     f"Hakka-TshetUinh 缺字補全、文白精校與 {common_top_k // 1000}k 詞級繁體擴編）"
                 ),
                 import_tables=(),
-                sections=[("現代常用詞與繁體補字增補（v0.3.0）", m_rows)],
+                sections=[(f"現代常用詞與繁體補字增補（v{version}）", m_rows)],
             ),
             encoding="utf-8",
             newline="\n",
         )
 
-        # Mirror `.gram` orthography idempotently (`個→个` + Kangxi→Modern Traditional).
+        # Clean Kangxi/`部份` keys, mirror `個→个`, and enrich `.gram` with open `essay.txt` co-occurrences.
         if mirror_grams and gram_path.exists():
-            gstats = mirror_gram_orthography(gram_path, gram_path, tools_dir)
+            if baseline_git_ref:
+                g_bytes = _git_show_bytes(out_dir, baseline_git_ref, f"{sid}.gram")
+                if g_bytes is not None:
+                    with tempfile.NamedTemporaryFile(suffix=".gram", delete=False) as tf:
+                        tf.write(g_bytes)
+                        src_g = Path(tf.name)
+                    try:
+                        gstats = enrich_and_clean_gram(
+                            src_g, gram_path, tools_dir, es_words=resources.get("es_words")
+                        )
+                    finally:
+                        src_g.unlink(missing_ok=True)
+                else:
+                    gstats = enrich_and_clean_gram(
+                        gram_path, gram_path, tools_dir, es_words=resources.get("es_words")
+                    )
+            else:
+                gstats = enrich_and_clean_gram(
+                    gram_path, gram_path, tools_dir, es_words=resources.get("es_words")
+                )
             stats["gram_mirror"] = gstats
 
         # Optional standalone `ext` 240k drop-in `_common.dict.yaml`.
         if build_ext_dir is not None:
-            ec_s, ew_s, em_s, ef_s, estats = apply_v030_dialect_upgrade(
+            _ec_s, _ew_s, em_s, _ef_s, estats = apply_v030_dialect_upgrade(
                 d,
                 core_entries,
                 common_entries,
@@ -667,7 +735,9 @@ def run_v030(
                 beta=beta,
                 sup_alpha=sup_alpha,
                 word_scale_power=word_scale_power,
+                min_word_wt=min_word_wt,
                 core_word_floor=core_word_floor,
+                char_boost=char_boost,
                 pyhakka_mod=pyhakka_mod,
             )
             em_rows = _sort_entries(em_s)
@@ -739,7 +809,8 @@ def main() -> None:
     ap.add_argument("--variant-borrow", type=Path, default=REPO_ROOT / "upstream/variant_borrow.tsv")
     ap.add_argument("--wenbai", type=Path, default=REPO_ROOT / "upstream/wenbai_literary.tsv")
     ap.add_argument("--tshetuinh-table", type=Path, default=REPO_ROOT / "dist/tshetuinh_toned.json")
-    ap.add_argument("--common-top-k", type=int, default=100_000)
+    ap.add_argument("--common-top-k", type=int, default=180_000)
+    ap.add_argument("--baseline-git-ref", type=str, default=None, help="Read clean baseline dicts/grams from git ref in --mode v030")
     ap.add_argument("--build-ext-dir", type=Path, default=None)
     ap.add_argument("--ext-top-k", type=int, default=240_000)
     ap.add_argument("--corpora-dir", type=Path, default=None, help="Optional directory of <slug>.txt corpora for --mode full")
@@ -788,6 +859,7 @@ def main() -> None:
             common_top_k=args.common_top_k,
             build_ext_dir=args.build_ext_dir,
             ext_top_k=args.ext_top_k,
+            baseline_git_ref=args.baseline_git_ref,
         )
     else:
         summary = run_build(

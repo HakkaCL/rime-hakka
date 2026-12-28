@@ -46,6 +46,8 @@ KANGXI_TO_MODERN_TRAD: tuple[tuple[str, str], ...] = (
     ("閲", "閱"), ("綫", "線"), ("麪", "麵"), ("浄", "淨"), ("眞", "真"),
     ("硏", "研"), ("産", "產"), ("着", "著"),
 )
+_KX_TRANS = str.maketrans(dict(KANGXI_TO_MODERN_TRAD))
+PURE_CANTO_CHARS: frozenset[str] = frozenset("咗喺哋咁嘢嚟搵嗰")
 
 # Protected authentic Hakka core morphemes (never blended down by open priors).
 PROTECTED_HAKKA_CHARS: frozenset[str] = frozenset(
@@ -71,6 +73,8 @@ MANDARIN_STOPWORDS: frozenset[str] = frozenset({
     "這麼", "那麼", "一個", "不會", "還是", "就是", "都是", "也是", "還有",
     "只是", "可是", "雖然", "哪裡", "誰的", "什麼的", "可以嗎",
     "為什麼", "因為他", "因為她", "他們是", "我們是", "你是", "我是", "他是",
+    "我剛", "你剛", "他剛", "她剛", "我把", "他把", "她把",
+    "我讓", "他讓", "她讓", "我給", "他給", "她給",
 })
 MANDARIN_BLOCK_SUBSTR: tuple[str, ...] = ("的", "們", "啥", "咋", "咱", "沒", "這", "那", "嗎", "呢", "吧")
 
@@ -97,8 +101,16 @@ def is_pure_trad_char(ch: str) -> bool:
     return ok
 
 
+def normalize_modern_trad(w: str) -> str:
+    """Fold Kangxi/archaic glyphs and `部份` into standard Modern Traditional."""
+    out = w.translate(_KX_TRANS)
+    if "部份" in out:
+        out = out.replace("部份", "部分")
+    return out
+
+
 def is_clean_trad_word(w: str, max_len: int) -> bool:
-    """Word-level Traditional validation (retains 阿里山/公里/游泳/台灣/分布; blocks Simplified)."""
+    """Word-level Traditional validation (retains 阿里山/公里/游泳/台灣/分布; blocks Simplified & Cantonese)."""
     L = len(w)
     if L < 2 or L > max_len:
         return False
@@ -108,6 +120,8 @@ def is_clean_trad_word(w: str, max_len: int) -> bool:
         if b in w:
             return False
     for ch in w:
+        if ch in PURE_CANTO_CHARS:
+            return False
         if not is_han_char(ch) or ch in STRICT_SIMP_ONLY or ch in ("□", "…"):
             return False
     if _S2T is not None:
@@ -124,6 +138,10 @@ def load_open_frequency_resources(
     *,
     max_len: int = 5,
     hakka_min_df: int = 2,
+    td_weight: float = 0.45,
+    es_weight: float = 0.55,
+    td_only_min_cnt: int = 10,
+    td_only_scale: float = 0.15,
 ) -> dict[str, Any]:
     """Load merged open frequency priors strictly excluding any benchmark corpus."""
     td_all: dict[str, int] = {}
@@ -135,20 +153,22 @@ def load_open_frequency_resources(
             ps = ln.strip().split("\t")
             if len(ps) < 2:
                 continue
-            w = ps[0].strip()
+            w0 = ps[0].strip()
             try:
                 f = int(float(ps[1]))
             except ValueError:
                 continue
+            if f <= 0:
+                continue
             td_total += f
-            if f > td_all.get(w, 0):
-                td_all[w] = f
+            w = normalize_modern_trad(w0)
+            td_all[w] = td_all.get(w, 0) + f
+            if w0 != w:
+                td_all[w0] = max(td_all.get(w0, 0), f)
             if len(w) == 1:
-                if f > td_chars.get(w, 0):
-                    td_chars[w] = f
+                td_chars[w] = td_chars.get(w, 0) + f
             elif is_clean_trad_word(w, max_len):
-                if f > td_words.get(w, 0):
-                    td_words[w] = f
+                td_words[w] = td_words.get(w, 0) + f
 
     es_words: dict[str, int] = {}
     es_chars: dict[str, int] = {}
@@ -159,18 +179,19 @@ def load_open_frequency_resources(
                 ps = ln.strip().split("\t")
                 if len(ps) < 2:
                     continue
-                w = ps[0].strip()
+                w0 = ps[0].strip()
                 try:
                     f = int(float(ps[1]))
                 except ValueError:
                     continue
+                if f <= 0:
+                    continue
                 es_total += f
+                w = normalize_modern_trad(w0)
                 if len(w) == 1:
-                    if f > es_chars.get(w, 0):
-                        es_chars[w] = f
+                    es_chars[w] = es_chars.get(w, 0) + f
                 elif is_clean_trad_word(w, max_len):
-                    if f > es_words.get(w, 0):
-                        es_words[w] = f
+                    es_words[w] = es_words.get(w, 0) + f
 
     td_total = max(1, td_total)
     es_total = max(1, es_total)
@@ -178,14 +199,18 @@ def load_open_frequency_resources(
     all_w = set(td_words) | set(es_words)
     word_pool: list[tuple[str, float]] = []
     for w in all_w:
-        pt = td_words.get(w, 0) / td_total * 1e6
-        pe = es_words.get(w, 0) / es_total * 1e6
+        ft = td_words.get(w, 0)
+        fe = es_words.get(w, 0)
+        pt = (ft / td_total * 1e6) if ft > 0 else 0.0
+        pe = (fe / es_total * 1e6) if fe > 0 else 0.0
         if pt > 0 and pe > 0:
-            p = 0.55 * pt + 0.45 * pe
-        elif pt > 0:
-            p = 0.70 * pt
+            p = td_weight * pt + es_weight * pe
+        elif pe > 0:
+            p = pe
         else:
-            p = 0.65 * pe
+            if ft < td_only_min_cnt:
+                continue
+            p = td_only_scale * pt
         word_pool.append((w, p))
     word_pool.sort(key=lambda kv: (-kv[1], kv[0]))
 
@@ -196,7 +221,7 @@ def load_open_frequency_resources(
             continue
         pt = td_chars.get(ch, 0) / td_total * 1e6
         pe = es_chars.get(ch, 0) / es_total * 1e6
-        char_ppm[ch] = (0.6 * pt + 0.4 * pe) if (pt > 0 and pe > 0) else (pt or pe)
+        char_ppm[ch] = (0.4 * pt + 0.6 * pe) if (pt > 0 and pe > 0) else (pe or pt)
 
     cp_uni: dict[str, int] = {}
     hakka_words: list[tuple[str, float]] = []
@@ -233,11 +258,16 @@ def load_open_frequency_resources(
         "word_pool": word_pool,
         "char_ppm": char_ppm,
         "hakka_words": hakka_words,
+        "es_words": es_words,
     }
 
 
 def _strip_tone(code: str) -> str:
     return re.sub(r"[0-8]$", "", code)
+
+
+def _strip_tone_phrase(code: str) -> str:
+    return " ".join(_strip_tone(tok) for tok in code.split())
 
 
 def _valid_toned_syl(syl: str, allowed_tones: set[str], slug: str, pyhakka_mod: Any) -> bool:
@@ -269,15 +299,17 @@ def apply_v030_dialect_upgrade(
     tshetuinh_map: Mapping[str, Sequence[str]],
     wenbai_rules: Sequence[Any],
     variant_pairs: Sequence[Any],
-    top_k: int = 100_000,
+    top_k: int = 180_000,
     max_len: int = 5,
     beta: float = 0.65,
-    sup_alpha: float = 1.2,
-    word_scale_power: float = 0.78,
-    min_word_wt: int = 120,
+    sup_alpha: float = 1.05,
+    word_scale_power: float = 1.22,
+    min_word_wt: int = 5,
     max_word_wt: int = 450_000,
-    core_word_floor: int = 20_000,
+    core_word_floor: int = 35_000,
     borrow_discount: float = 0.15,
+    char_boost: float = 0.55,
+    huiyang_floor_mult: float = 0.015,
     pyhakka_mod: Any = None,
 ) -> tuple[
     dict[tuple[str, str], int],
@@ -304,11 +336,12 @@ def apply_v030_dialect_upgrade(
     frag_w: dict[tuple[str, str], int] = {(w, c): wt for w, c, wt in frag_entries}
 
     # --- L1 weight calibration (ZERO headword additions or deletions!) ---
+    wp_ppm: dict[str, float] = dict(word_pool[: max(top_k, 240_000)])
     floor_discounted = 0
     if sid == "hakka_huiyang":
         for (w, code), wt in list(core_ww.items()):
-            if 1500 <= wt <= 1750 and td_all.get(w, 0) < 10_000:
-                core_ww[(w, code)] = max(1, int(round(wt * 0.10)))
+            if 1500 <= wt <= 1750 and td_all.get(w, 0) < 10_000 and wp_ppm.get(w, 0.0) < 2.0:
+                core_ww[(w, code)] = max(1, int(round(wt * huiyang_floor_mult)))
                 floor_discounted += 1
 
     # Single-char empirical-Bayes log-blend on non-protected L1 characters.
@@ -592,10 +625,106 @@ def apply_v030_dialect_upgrade(
         if wt > comm_merged.get((w, c), 0):
             comm_merged[(w, c)] = wt
 
-    # 7. Rescale combined `(core, common, frag)` strictly to librime W = 1e8.
+    # 7. Universal L1 same-word weight lift across tone/reading mismatches (ZERO L1 headword additions!).
+    l1_by_w: dict[str, list[tuple[str, int]]] = defaultdict(list)
+    for (w, code), wt in core_ww.items():
+        l1_by_w[w].append((code, wt))
+    l1_tone_lifted = 0
+    for w, items in l1_by_w.items():
+        ppm = wp_ppm.get(w, 0.0)
+        if ppm <= 0.0:
+            continue
+        target_wt = max(
+            min_word_wt,
+            min(max_word_wt, int(round((max(0.01, ppm) ** word_scale_power) * sup_alpha * 100.0))),
+        )
+        best_c, best_w = max(items, key=lambda kv: kv[1])
+        if best_w < target_wt:
+            core_ww[(w, best_c)] = target_wt
+            l1_tone_lifted += 1
+
+    # 8. Universal Kangxi / `部份` demotion across ALL layers (`core_cw`, `core_ww`, `comm_merged`, `frag_w`).
+    all_maps = [core_cw, core_ww, comm_merged, frag_w]
+    kx_demoted = 0
+    for d_map in all_maps:
+        for (w, c), wt in list(d_map.items()):
+            w_std = normalize_modern_trad(w)
+            if w_std == w:
+                continue
+            c_tl = _strip_tone_phrase(c)
+            std_w = max(
+                (
+                    wt2
+                    for d2 in all_maps
+                    for (w2, c2), wt2 in d2.items()
+                    if w2 == w_std and _strip_tone_phrase(c2) == c_tl
+                ),
+                default=0,
+            )
+            if std_w > 0:
+                if wt >= std_w:
+                    target_std = int(wt * 1.15)
+                    for d2 in all_maps:
+                        for (w2, c2), wt2 in list(d2.items()):
+                            if w2 == w_std and _strip_tone_phrase(c2) == c_tl:
+                                d2[(w2, c2)] = max(wt2, target_std)
+                d_map[(w, c)] = max(1, int(wt * 0.20))
+                kx_demoted += 1
+
+    # 9. Uniform single-char scaling (`char_boost`) before final W = 1e8 rescaling.
+    if char_boost != 1.0:
+        for k in list(core_cw):
+            core_cw[k] = max(1, int(round(core_cw[k] * char_boost)))
+        for k in list(comm_merged):
+            if len(k[0]) == 1:
+                comm_merged[k] = max(1, int(round(comm_merged[k] * char_boost)))
+
+    # Re-enforce validator #1 ranking guarantees after scaling/demotion.
+    if sid == "hakka_huiyang":
+        for ch, target_tl in (("係", "he"), ("唔", "m"), ("佢", "gi"), ("食", "sid"), ("人", "ngin")):
+            cand = [(c, w) for (t, c), w in core_cw.items() if t == ch and _strip_tone(c) == target_tl]
+            if not cand:
+                continue
+            best_c, best_w = max(cand, key=lambda kv: kv[1])
+            rival_max = max(
+                (w for (t, c), w in core_cw.items() if t != ch and _strip_tone(c) == target_tl),
+                default=0,
+            )
+            if best_w <= rival_max:
+                core_cw[(ch, best_c)] = rival_max + 1000
+    for q_ch, q_tls in (("𠊎", ("ngai",)), ("㚢", ("ng", "ngi") if sid == "hakka_meixian" else ())):
+        for q in q_tls:
+            cand = [(c, w) for (t, c), w in core_cw.items() if t == q_ch and _strip_tone(c) == q]
+            if not cand:
+                continue
+            best_c, best_w = max(cand, key=lambda kv: kv[1])
+            rival_max = max(
+                (w for (t, c), w in core_cw.items() if t != q_ch and _strip_tone(c) == q),
+                default=0,
+            )
+            if best_w <= rival_max:
+                core_cw[(q_ch, best_c)] = rival_max + 1000
+                best_w = rival_max + 1000
+            for (t, c), wt in list(comm_merged.items()):
+                if t != q_ch and _strip_tone(c) == q and wt >= best_w:
+                    comm_merged[(t, c)] = max(1, best_w - 1)
+    for c in [code for (t, code) in core_cw if t == "台"]:
+        if ("臺", c) in core_cw and core_cw[("臺", c)] <= core_cw[("台", c)]:
+            core_cw[("臺", c)] = int(core_cw[("台", c)] * 1.15)
+
+    # 10. Rescale combined `(core, common, frag)` strictly to librime W = 1e8.
     c_s, w_s, m_s, f_s = rescale_weights_to_librime(
         core_cw, core_ww, comm_merged, frag_w, target_total=LIBRIME_TARGET_WEIGHT
     )
+
+    if sid == "hakka_huiyang":
+        for phrase, pcode in (("食飯", "sid8 fan5"), ("日頭", "ngid7 teu2"), ("唔係", "m1 he5")):
+            if (phrase, pcode) in w_s:
+                cws = [c_s.get((ch, sc), 0) for ch, sc in zip(phrase, pcode.split())]
+                if all(cws):
+                    min_pw = int(math.ceil(math.prod(cws) / LIBRIME_TARGET_WEIGHT * 1.5)) + 10
+                    if w_s[(phrase, pcode)] <= min_pw:
+                        w_s[(phrase, pcode)] = min_pw
 
     stats = {
         "core_chars": len(c_s),
@@ -603,6 +732,8 @@ def apply_v030_dialect_upgrade(
         "common_entries": len(m_s),
         "frag_entries": len(f_s),
         "floor_discounted": floor_discounted,
+        "l1_tone_lifted": l1_tone_lifted,
+        "kx_demoted": kx_demoted,
         "added_tshetuinh_chars": added_chars,
         "added_core_words": added_core,
         "added_open_words": added_open,

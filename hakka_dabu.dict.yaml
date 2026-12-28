@@ -5,7 +5,7 @@
 
 ---
 name: hakka_dabu
-version: "0.3.0"
+version: "0.3.1"
 sort: by_weight
 use_preset_vocabulary: false
 import_tables:
@@ -18,5832 +18,5832 @@ columns:
 ...
 
 # 單字
-𠊎	ngai2	46927802
-佢	gi2	446227
-唔	m2	445242
-一	rhid7	343024
-得	de3	220339
-好	hau5	206013
-去	ki5	184180
-來	loi2	178012
-有	rhiu1	269381
-食	shid8	129417
-個	gei5	114354
-人	ngin2	98088
-莫	mog8	33070
-做	zou5	110701
-就	ciu5	120660
-裏	li3	49638
-愛	oi5	74869
-下	ha1	99768
-頭	teu2	74390
-子	zii3	77094
-事	sii5	96283
-大	tai5	162570
-錢	cien2	52548
-開	koi1	96258
-出	chud7	129543
-水	shui3	91819
-緊	gin3	60105
-腳	giog7	66129
-項	hong5	24005
-崖	ngai2	52512
-用	rhung5	90107
-路	lu5	56866
-屋	vug7	48796
-行	hang2	48223
-身	shin1	68220
-講	gong3	46993
-看	kon5	32613
-盲	mang2	20108
-靠	kau5	24520
-分	fun1	45370
-打	da3	70580
-米	mi3	30992
-豬	zhu1	40407
-心	sim1	79490
-還	han2	41214
-東	dung1	41123
-風	fung1	42030
-三	sam1	67858
-交	gau1	45373
-着	zhog7	14177
-死	si2	59643
-倒	dou3	46858
-係	hei5	34042
-全	cion2	53665
-落	log7	33450
-牛	ngiu2	34471
-雞	gei1	40729
-西	si1	45339
-了	lei1	54604
-家	ga1	94599
-上	shong1	63263
-兩	liong1	63779
-時	shii2	90244
-字	cii5	28058
-過	gou5	104518
-手	shiu2	77337
-真	zhin1	54046
-煙	rheen1	17430
-通	tung1	36664
-貨	fou5	26531
-皮	pi2	21269
-到	dou5	84837
-生	sang1	54089
-門	mun2	41197
-公	gung1	26458
-定	ten5	54944
-好	hou3	25182
-只	zhii3	51023
-包	bau1	30057
-轉	zhon3	24496
-目	mug7	34393
-拿	na1	31371
-樹	shu5	18125
-對	dui5	61159
-敢	gam3	13056
-知	di1	23079
-菜	coi5	26003
-屎	shii3	22332
-入	ngib8	59780
-日	ngid7	99323
-閉	bi5	9022
-起	ki3	44332
-等	den3	46590
-火	fou3	33713
-老	lou3	53083
-田	teen2	22954
-小	siau3	42263
-面	mien5	52835
-管	guan3	22268
-鳥	deeu1	9655
-藥	rhog8	17370
-書	shu1	26067
-完	van2	31283
-氣	ki5	39403
-信	sin5	31669
-擺	bai3	19457
-布	bu5	15341
-阿	a1	19119
-光	guong1	27710
-十	shib8	42134
-學	hog8	47953
-神	shin2	25814
-名	miang2	19673
-燒	shau1	23942
-件	kien5	30062
-柴	cai2	6790
-單	dan1	23134
-間	gien1	36730
-酒	ziu3	22773
-多	dou1	18452
-套	tou5	17185
-細	sei5	17870
-筆	bid7	16107
-味	mui5	20877
-情	cin2	37111
-順	shun5	13769
-車	cha1	35976
-碗	van3	12012
-走	zeu2	32238
-粉	fun3	15194
-山	san1	29932
-帶	dai5	21610
-當	dong1	16781
-精	zin1	15771
-索	sog7	16314
-病	piang5	23049
-亂	lon5	15913
-想	siong3	16143
-都	dou1	79588
-花	fa1	27678
-中	dung1	48493
-命	miang5	16002
-年	neen2	30688
-地	ti2	70083
-挖	va1	5704
-石	shag8	21002
-泥	nei2	14414
-種	zhung3	19781
-教	gau1	25404
-直	chid8	29221
-見	gien5	37779
-紙	zhii3	18683
-肉	ngiug7	24121
-聲	shang1	18135
-飯	pon5	28963
-熟	shug8	11757
-淨	ciang5	18061
-勢	shii5	15871
-睡	shoi5	14594
-腰	rhau1	8987
-少	shau3	23363
-衰	sui1	15835
-又	rhiu5	41337
-新	sin1	39302
-久	giu3	11557
-衫	sam1	24676
-方	fong1	41209
-後	heu1	64831
-工	gung1	39285
-天	teen1	40990
-服	fug8	17667
-硬	ngang5	14960
-覓	med7	4459
-點	deem3	46448
-力	lid8	38488
-草	cou3	13657
-禾	vou2	14053
-夜	rha5	21154
-底	dei3	22594
-電	teen5	34831
-毛	mou1	19893
-盡	cin5	15234
-儕	sa2	8511
-收	shiu1	33481
-局	kiug8	18090
-難	nan2	19360
-算	son5	26038
-閒	han2	10010
-塊	kuai5	14219
-結	gied7	25991
-使	sii3	15045
-坐	cou1	12605
-骨	gud7	12713
-村	cun1	11632
-四	si5	25604
-功	gung1	16981
-聽	ten1	12380
-壞	fai5	11299
-留	liu2	21226
-搭	dab7	18299
-意	rhii5	40384
-得	ded7	12062
-理	li1	36276
-長	zhong3	26692
-買	mai1	11957
-紅	fung2	21456
-麻	ma2	14219
-汝	hen2	11891
-發	fad7	46150
-會	fui5	34836
-嬤	ma2	11713
-牆	ciong2	11021
-份	fun5	13598
-成	chin2	37634
-配	pui5	12292
-燈	den1	12465
-別	pied8	21362
-五	ng3	22424
-款	kuan3	14067
-線	sien5	16056
-拉	la1	17481
-切	cied7	7932
-號	hou5	18271
-平	piang2	19691
-本	bun3	42481
-補	bu3	12493
-放	fong5	30522
-爾	ni1	11141
-口	keu3	27098
-翻	fan1	11472
-贏	rhang2	13007
-隔	gag7	12187
-割	god7	9332
-肚	du3	15975
-裝	zong1	18040
-房	fong2	12208
-毋	m2	10530
-督	dug7	6249
-識	shid7	21181
-前	cien2	49070
-比	bi3	35248
-慣	guan5	11922
-脫	tod7	6412
-量	liong2	12649
-解	gai3	25344
-爺	rha2	10211
-州	zhiu1	9725
-性	sen1	20556
-爲	vui2	4508
-掛	gua5	9703
-甲	gab7	9755
-在	cai5	46984
-鬥	deu5	12382
-寫	sia3	12397
-搞	gau3	17799
-團	ton2	15560
-總	zung3	18270
-願	ngien5	11325
-臭	chiu5	9755
-記	gi5	26493
-人	ngin3	9808
-斷	don5	12110
-茶	ca2	13941
-親	cin1	16088
-架	ga5	15418
-同	tung2	57076
-先	sien1	38009
-動	tung1	32686
-主	zhu3	39457
-馬	ma1	24924
-節	zied7	14502
-高	gou1	32430
-把	ba3	18267
-空	gung1	15659
-存	sun2	9289
-醫	rhii1	17332
-缺	kied7	7946
-惹	ngia1	5800
-爛	lan5	12206
-賭	du3	8046
-照	zhau5	15260
-鞋	hei2	10385
-取	ci3	15310
-襖	ou3	3967
-招	zhau1	10743
-重	chung1	17972
-鴨	ab7	9413
-差	ca1	10782
-陰	rhim1	8401
-話	fa5	47353
-拖	tou1	11042
-擔	dam1	8535
-層	cen2	13208
-尋	cim2	10162
-冷	len1	16892
-溫	vun1	3497
-廣	guong3	15413
-退	tui3	10757
-撿	giam3	6808
-牌	pai2	15298
-暗	am5	8625
-晾	lang2	2578
-背	ba2	19035
-排	pai2	18039
-針	zhim1	9319
-清	ciang1	18793
-眠	min2	4829
-張	zhong1	22198
-河	hou2	9899
-滿	man1	15284
-縣	xien5	4084
-數	sii3	15739
-乾	gon1	8997
-界	gai5	17852
-辦	pan5	11379
-攤	tan1	4771
-疊	teeb8	3716
-再	zai5	25129
-止	zhii3	11721
-文	vun2	19091
-罵	ma5	3890
-夫	fu1	11278
-深	chim1	12592
-驚	giang1	11066
-賣	mai5	8062
-準	zhun3	13008
-隻	zhag7	24908
-粗	cu1	6522
-番	fan1	19271
-斤	gin1	7444
-桌	zog7	9072
-幾	gi3	7931
-牀	cong2	8715
-向	xiong5	18802
-條	teeu2	26547
-喊	hem5	12514
-怕	pa5	12327
-狗	geu3	20389
-連	lien2	23061
-籠	lung2	4939
-熱	ngied8	17740
-犯	fam5	9343
-安	on1	20479
-下	ha5	9982
-戲	xi3	13870
-頭	teu3	7442
-穩	vun3	11507
-黃	vong2	19455
-讀	teu8	15170
-煮	zhu3	7429
-求	kiu2	17922
-半	ban5	20239
-塌	lab7	2373
-貌	mau5	4339
-欸	ei3	16766
-價	ga5	25169
-共	kiung5	17344
-接	ziab7	21534
-無	mou2	7217
-樣	rhong5	26714
-印	rhin5	10641
-白	pag8	22516
-考	kau3	13616
-輸	shu1	11402
-粥	zhug7	7325
-谷	gug7	10431
-堆	dui1	8391
-窗	cung1	5478
-叼	diau1	2582
-苗	miau2	6748
-牽	kien1	3805
-舊	kiu5	11882
-佔	zham5	6412
-穿	chon1	8247
-抄	cau1	4543
-受	shiu5	21571
-軟	ngion1	6478
-抬	toi2	2794
-鐵	teed7	14330
-推	tui1	19424
-擦	cad7	7611
-流	lau2	15003
-政	zhin5	24862
-養	rhong1	10275
-位	vui5	6776
-法	fab7	30206
-彈	tan2	6074
-影	rhang3	22191
-竹	zhug7	8185
-鑊	vog8	8631
-尾	mui1	16623
-認	ngin5	20670
-正	zhang1	6570
-洗	sei3	6570
-作	zog7	28327
-貪	tam1	5470
-禮	li1	10654
-蓋	goi5	5358
-標	biau1	11755
-今	gim1	6467
-糞	bun5	5483
-運	rhun5	16671
-女	ngi3	23123
-堂	tong2	12584
-部	pu5	22238
-和	fou2	24570
-相	sion5	11392
-撒	sa3	2653
-角	gog7	19991
-顧	gu5	8287
-育	rhug7	7112
-借	zia5	7473
-歌	gou1	12850
-盤	pan2	14222
-香	xiong1	32725
-古	gu3	12941
-步	pu5	13043
-月	ngied8	34519
-金	gim1	23718
-害	hoi5	8685
-剝	bog7	2907
-租	zii1	7994
-汗	hon5	6365
-期	ki2	27095
-道	tou5	25746
-片	peen3	13117
-抽	chiu1	9511
-妹	moi5	6044
-射	sha5	10239
-刀	dou1	10316
-討	tou3	9489
-禽	kim2	2265
-羣	kiun2	5237
-色	sed7	18121
-外	nguai5	28604
-守	shiu3	9891
-矮	ei3	6216
-飽	bau3	4437
-短	don3	11609
-摸	mia1	6324
-近	kiun1	12961
-邊	bien1	20951
-殺	sad7	11690
-被	pi1	19902
-閃	sham3	5401
-里	li1	20233
-鼓	gu3	6131
-利	li5	24183
-實	shid8	32611
-飛	fui1	13091
-扇	sheen5	5203
-英	rhin1	18393
-拆	cag7	5545
-摘	zag7	2908
-也	rha1	13321
-虧	kui1	3088
-幹	gon5	5449
-救	giu5	10318
-設	sheed7	10735
-輕	kiang1	7496
-客	kag7	18311
-油	rhiu2	13963
-箱	siong1	5699
-褲	ku5	14536
-送	sung5	12775
-關	guan1	21717
-幫	bong1	14513
-爪	zau3	4368
-青	ciang1	8340
-駁	bog7	5694
-苦	ku3	9262
-合	hab8	21798
-圍	vui2	12177
-念	neem5	7532
-肝	gon1	5156
-假	ga3	8784
-齒	chii3	4448
-鄉	xiong1	5687
-賴	lai5	8265
-弱	ngiog8	6919
-松	ciung2	5801
-賬	zhong5	3603
-板	ban3	9796
-場	chong2	35166
-店	deem5	12685
-戶	fu5	4160
-雄	xiung2	6261
-揩	kai1	2711
-球	kiu2	24672
-自	cii5	39790
-疾	cid8	3557
-經	gen1	5425
-胡	fu2	5730
-零	len2	7799
-溪	kei1	2063
-牙	nga2	15093
-疏	sou1	3362
-鏟	can3	2989
-鐘	zhung1	13428
-繳	giau3	2770
-物	vud8	17288
-伙	fou3	6350
-廠	chong3	5800
-樂	log8	7521
-耐	nai5	6904
-凳	den5	4386
-疑	ngi2	10159
-脣	shun2	4901
-停	ten2	10850
-爽	song3	4919
-給	gib7	6200
-遠	vien3	9916
-咬	ngau1	4503
-顯	xien3	9627
-魚	ngi2	10561
-拗	au3	3820
-銀	ngiun2	11604
-扔	cou2	1752
-薄	pog8	4933
-餐	con1	9136
-偷	teu1	6904
-虛	xi1	4777
-鎖	sou3	5574
-化	fa5	15502
-探	dam1	6243
-派	pai3	11686
-蚊	mun1	8375
-證	zhin5	13792
-破	pou5	9855
-足	ziug7	15960
-壁	biag7	6181
-班	ban1	16791
-百	bag7	16984
-邪	sia2	2887
-回	fui2	19416
-叢	cung2	1475
-薯	shu2	6665
-黏	nem2	2439
-頂	den3	11098
-林	lim2	10760
-彎	van1	2956
-孝	hau5	4415
-棚	pang2	3271
-土	tu3	8621
-迷	mi2	8527
-尖	ziam1	6164
-葉	rhab8	6847
-騙	pien5	4089
-搖	rhau2	3745
-灰	foi1	6613
-橋	kiau2	6027
-掘	kud8	2202
-扭	neu3	5626
-批	pei1	8801
-旁	pong2	4299
-叫	giau5	15703
-芽	nga2	2310
-扛	gong1	2216
-託	tog7	3219
-傢	ga1	3261
-偏	pien1	5170
-鈍	tun5	2044
-鱗	lin1	2059
-代	dai5	16178
-塗	tu2	2229
-楚	cu3	7238
-淘	tou2	3066
-添	teem1	5483
-領	liang1	9861
-才	cai2	8861
-傷	shong1	12768
-筋	giun1	4469
-衣	rhii1	10369
-拳	kien2	5682
-郎	long2	4281
-夠	geu5	14195
-哥	gou1	4674
-婆	pou2	4674
-盲	mang3	2010
-壽	shiu5	4314
-漏	leu5	3960
-六	liug7	14383
-拼	pin1	3191
-李	li3	10594
-羞	siu1	4344
-度	tu5	14366
-分	fun5	4562
-叔	shug7	4543
-趣	ci5	6091
-將	ziong1	17134
-懶	nan1	6110
-於	rhii2	23856
-南	nam2	10488
-選	sion3	16308
-粕	pog7	630
-熬	ngau2	1578
-能	nen2	23542
-鑿	cam5	2392
-鬼	gui3	13720
-圖	tu2	9373
-晝	zhiu5	7925
-支	gi1	16802
-散	san3	6030
-粄	ban3	2928
-膿	nung2	2920
-挪	nou2	2316
-捆	kun3	1400
-活	fad8	13009
-秤	chin5	4574
-權	kien2	11896
-適	shid7	6777
-帝	di5	5771
-捉	zog7	5551
-查	ca2	7572
-炮	pau5	5301
-瓜	gua1	8102
-積	zid7	7995
-宗	zung1	6462
-處	chu3	10926
-血	fied7	10259
-貴	gui5	9504
-急	gib7	7949
-歸	gui1	5433
-畏	vui5	3325
-住	chu5	19542
-刨	pau2	3830
-晴	ciang2	3955
-鉤	geu1	2233
-𨀣	ki1	461
-指	zhii3	21413
-搶	ciong3	6702
-望	mong5	17100
-事	shei5	6365
-案	on5	11954
-歇	xied7	2028
-站	cam5	8397
-限	heen1	9084
-及	kib8	22610
-撤	cheed8	3454
-珠	zhu1	8955
-肥	pui2	8711
-炒	cau3	9384
-軍	giun1	12195
-陪	pui2	4375
-坎	kam3	1828
-隊	chui5	10712
-曲	kiug7	5279
-篩	ci1	1831
-初	cii1	8948
-究	giu1	7453
-尊	zun1	4975
-脆	cei5	2425
-春	chun1	8578
-快	kuai5	14666
-撈	leu2	4718
-武	v3	8055
-移	rhii2	5931
-報	bou5	18705
-二	ngi5	17320
-脾	bi2	2577
-跌	deed7	12594
-劃	vag8	6833
-封	fung1	6838
-倚	rhii3	2192
-機	gi1	27207
-咒	zhiu5	1695
-透	teu5	8638
-軸	chug8	1791
-不	bud7	41748
-賊	ced8	5426
-低	dei1	12724
-姆	mei1	3801
-湯	tong1	6651
-耳	ngi3	8740
-嫩	nun5	2627
-息	sid7	11917
-縫	fung2	2181
-覺	gog7	8586
-問	mun5	3764
-敲	kau1	2386
-每	mui1	11300
-畫	fa5	6393
-遮	zha1	5795
-承	shin2	6955
-臊	sou1	2081
-臺	toi2	10976
-可	kou3	35864
-枯	ku1	1726
-賺	con5	6799
-笑	siau5	12718
-霸	ba5	4250
-秋	ciu1	5905
-串	chon5	5108
-額	ngiag7	6481
-另	len5	11026
-梅	mui2	4633
-股	gu3	14634
-餵	vui5	1641
-怪	guai5	7606
-欠	kiam5	3775
-甜	teem2	5172
-編	bien1	4978
-音	rhim1	9708
-業	ngiab8	17132
-鼻	pi5	8989
-引	rhin3	9947
-舞	mou3	7852
-鬧	nau3	5468
-胚	poi1	845
-蜂	pung1	3368
-傳	chon2	8352
-犁	lei2	4059
-跳	tiau2	7255
-審	shim3	5161
-特	ted8	15531
-糧	liong2	3570
-隨	sui2	8092
-獨	tug8	8173
-現	xien3	22901
-滴	did7	10657
-濫	lam3	1649
-研	ngien1	4245
-糊	fu2	2822
-請	ciang3	7973
-膠	gau1	6327
-除	chu2	11918
-吹	choi1	6170
-該	gai1	3501
-冤	vien1	2552
-凶	xiung1	1829
-搜	seu1	3109
-秧	rhong1	3345
-羊	rhong2	4324
-淺	cien3	2787
-騰	tin2	2104
-師	sii1	14267
-斜	cia2	1824
-死	si3	5964
-付	fu5	5481
-廳	ten1	6373
-羹	gang1	2825
-哈	ha1	4105
-赴	fu5	2250
-愧	kui3	1200
-攪	gau3	2447
-凍	dung5	4493
-燙	tong5	1827
-滾	gun3	4355
-蠻	man2	2364
-踭	zang1	2648
-國	gued7	35079
-賞	shong3	4058
-輩	bui5	3332
-炸	za5	5206
-語	ngi1	7167
-魯	lu1	2919
-普	pu1	8840
-沙	sa1	12632
-賽	soi3	13231
-吊	diau5	5088
-惡	og7	5199
-章	zhong1	5346
-落	log8	3350
-闊	kuad7	3645
-哨	sau5	1497
-揹	ba2	1248
-墟	xi1	3125
-描	miau2	1858
-辣	lad8	3735
-改	goi3	11890
-第	ti5	15083
-北	bed7	10887
-簡	gien3	6419
-龍	liung2	11777
-雷	lui2	7478
-棺	guan1	2505
-盒	hab8	2989
-裏	di1	1075
-塵	chin2	4005
-消	siau1	11157
-萬	van5	15319
-資	zii1	16393
-世	shei5	15035
-極	kid8	8383
-罩	zau5	3841
-腸	chong2	4395
-墨	med8	5196
-棉	mien2	3074
-舂	zhung1	1755
-斗	deu3	3471
-虎	fu3	4188
-鑽	zon5	5358
-季	gi5	9144
-麫	mien5	321
-讓	rhong5	6979
-刻	ked7	7832
-嫲	ma2	3181
-橫	vang2	6484
-策	ced7	5490
-表	biau3	19685
-遇	ngi5	5880
-八	beed7	11077
-槍	ciong1	4062
-原	ngien2	15115
-鋸	gi5	2425
-上	shong3	6309
-嘔	eu3	2675
-園	vien2	8303
-淹	rham1	883
-舀	rhau3	1743
-貼	deeb7	7164
-降	hong2	3929
-題	ti2	14476
-便	pien5	10806
-痠	son1	714
-兩	liong3	6369
-帕	pa5	3340
-搡	sung3	750
-果	gou3	9887
-坑	kang1	3437
-凜	lim3	843
-呼	fu1	5730
-丟	diu1	2879
-屙	ou1	4465
-胎	toi1	3007
-雪	sied7	6054
-換	van5	8676
-歪	vai1	1923
-僅	giun3	3940
-挾	giab8	1962
-豆	teu5	11404
-手	shiu3	7733
-罰	fad8	3752
-迫	bed7	4816
-染	ngiam5	5010
-嫌	xiam2	4030
-纏	cheen2	2158
-撇	pied7	7036
-抵	dei3	7753
-災	zai1	3611
-縮	sug7	4855
-刊	kan1	1975
-清	cin1	6464
-填	tien2	3183
-失	shid7	12056
-拑	kiam2	752
-答	dab7	2938
-蟲	chung1	6040
-軛	ag7	1515
-醒	siang2	5086
-頓	dun3	4632
-城	shang2	10544
-浮	feu2	2916
-辭	cii2	3278
-壓	ab7	7434
-奇	ki2	6687
-搬	ban1	3780
-襯	cen5	4200
-尼	ni2	7773
-拱	giung3	1773
-栽	zai1	1036
-爬	pa2	3075
-梨	li2	3150
-沒	mud8	10568
-掌	zhong3	6149
-祭	zi5	1910
-桶	tung3	3288
-殮	liam5	1919
-禍	fou5	2429
-從	ciung2	10996
-捨	sha3	2687
-產	san3	11152
-凹	au1	2034
-剪	zien3	4265
-炕	hang1	862
-緣	vien2	3252
-脈	mag7	7741
-拌	pan1	1314
-旱	hon1	1794
-耙	pa2	3424
-餅	biang3	4139
-值	chid8	9365
-煩	fan2	4620
-踏	tab8	3238
-強	kiong2	6265
-思	sii1	8104
-皺	ziu5	2631
-盆	pun2	3714
-罌	ang1	3528
-薦	zien5	2227
-齋	zai1	3612
-寒	hon2	3976
-毒	teu5	8681
-醜	chiu3	3673
-鬆	sung1	4583
-啱	ngam1	6162
-枉	vong3	1976
-甕	vung5	3215
-組	zu1	9245
-鉗	kiam2	1467
-七	cid7	8264
-擋	dong3	2449
-稈	gon3	4090
-扣	keu5	3794
-症	zhin3	4419
-某	meu1	3479
-要	rhau1	36237
-門	mun3	4125
-債	zai5	4287
-恆	hen2	6695
-痰	tam2	1541
-帳	zhong5	2787
-雨	rhu3	10539
-體	ti3	14395
-柄	biang5	1081
-膽	dam3	5285
-遲	chii2	5800
-潭	tam2	1210
-糶	teeu5	526
-繞	ngiau3	2021
-席	sid8	7943
-早	zou3	2684
-曬	sai5	4571
-刮	guad7	2510
-如	rhu2	22655
-宜	ni2	6717
-務	v5	10061
-嬌	giau1	2253
-腔	kiong1	1707
-唱	chong3	7923
-欄	lan2	3532
-而	rhii2	23007
-載	zai3	3342
-尿	neeu5	6402
-常	shong2	13957
-陀	dou2	1648
-糙	cou5	872
-蠟	lab8	1949
-千	cien1	9845
-密	med8	5525
-屍	shii1	4756
-竈	zou5	3694
-蓆	ciag8	1088
-丈	chong1	5358
-燻	xiun1	878
-嘍	leu1	1171
-母	mu1	10618
-穴	xied8	1594
-菇	gu1	2528
-觸	chug7	3772
-調	diau5	5479
-阻	zu3	4910
-露	lu5	6876
-吠	pui5	1124
-賤	cien5	2590
-拔	bad8	4208
-埋	mai2	11582
-或	fed8	12847
-晡	bu1	2544
-之	zii1	23411
-匠	ciong5	2232
-吵	cau2	2784
-塞	sai5	4143
-級	kib7	8574
-膏	gau1	2273
-嚇	hag7	4329
-盞	zan3	1650
-次	cii5	19624
-糟	zou1	3245
-慢	meen5	7324
-撥	bad7	2545
-追	zui1	8356
-尺	chag7	4861
-損	sun3	4114
-明	miang2	20367
-朋	pen2	9706
-賒	cha1	1464
-加	ga1	21399
-目	mug8	3448
-霧	v5	2603
-弟	tei1	7435
-即	zid7	14341
-妙	miau3	2031
-變	bien5	12591
-酸	son1	3579
-靚	liang5	7923
-冒	mou5	3423
-衝	cung1	5513
-冬	dung1	5449
-壩	ba5	1424
-拐	guai3	2216
-蓀	sun1	571
-𨄜	lau1	633
-篷	pung2	1168
-絕	cied8	7409
-撐	cang5	4748
-缸	gong1	3962
-蔗	zha5	2866
-上	shong5	4741
-突	tud8	7875
-爭	zang1	5166
-兄	xiung1	5030
-寮	liau2	1427
-感	gam3	14106
-湊	ceu5	2251
-須	si1	7333
-巧	kau3	2955
-溼	shib7	2391
-刷	sod7	3715
-幅	fug7	5044
-吞	tun1	2632
-星	sen1	13586
-樓	leu2	15129
-粹	cui5	2114
-升	shin1	13199
-演	rheen5	8757
-掄	lem2	600
-費	fui5	7256
-崗	gong1	2385
-暖	non1	3264
-頑	nguan2	1259
-庫	ku5	2307
-習	sib8	6038
-課	kou5	5583
-仇	shiu2	1904
-姓	siang5	3931
-藐	mau3	633
-捋	lod8	1800
-歲	sei5	9878
-涼	liong2	4438
-廟	miau5	1843
-忍	ngiun1	3587
-未	vui5	14998
-遊	rhiu2	8978
-陷	ham5	2393
-鼠	chu3	3875
-木	mug7	5859
-煞	sad7	2206
-言	ngien2	9768
-持	chii2	13143
-生	sen1	4331
-蒙	mung2	2530
-介	gai5	11123
-籌	chiu2	3036
-翹	xiau5	1888
-削	siog7	2110
-應	en5	12086
-旺	vong5	4371
-科	kou1	7888
-以	rhii2	37939
-保	bou3	12780
-撞	cong5	5156
-殼	kog7	2780
-返	fan3	6937
-薸	piau2	401
-任	rhim5	11760
-友	rhiu1	16064
-巴	ba1	14014
-鎮	zhin3	2391
-狂	kuong2	5466
-稅	shoi5	1021
-腥	siang1	1688
-麥	mag8	4494
-佬	lou3	2093
-餓	ngou5	2329
-各	gog7	6932
-伯	bag7	2065
-厚	heu5	2644
-着	chog8	836
-鏡	giang5	5296
-形	xin2	7341
-超	chau1	10147
-姑	gu1	2037
-擂	lui2	1727
-鵝	ngou2	1869
-依	rhii1	8185
-啞	a3	2792
-礙	ngoi5	2307
-枋	biong1	466
-逆	ngiag8	2861
-菸	rheen1	830
-醬	ziong5	1780
-塘	tong2	4799
-容	rhung2	8785
-府	fu3	10511
-狼	long2	2841
-匯	fui5	2497
-婚	fun1	6204
-屬	shug8	6318
-然	rheen2	19330
-萍	pin2	831
-匪	fui1	1651
-完	van3	3115
-罪	cui5	6223
-試	chii5	5854
-內	nui5	14020
-牯	gu3	5222
-左	zou3	7199
-暴	bau5	5938
-姨	rhii2	1943
-扒	pa2	1956
-立	lib8	11455
-鉛	kien1	1353
-植	chid8	1876
-眼	ngien3	13812
-捅	tung5	657
-煲	bou1	4957
-陳	chin2	7139
-姜	giong1	2737
-此	cii3	8375
-蕃	fan1	662
-踢	ted7	5535
-傘	san3	1525
-潮	chau2	3878
-亡	mong2	3855
-兼	giam1	3687
-男	nam2	13053
-雙	sung1	7122
-刪	san1	1431
-狀	cong5	4682
-磚	zhon1	2594
-負	fu5	6588
-壯	zong5	1984
-孫	sun1	3351
-氏	shii5	1762
-祖	zu3	4362
-胖	bang5	1082
-嫁	ga5	5197
-寶	bou3	6084
-掃	sou5	4436
-溜	liu3	2506
-衛	vui3	1135
-謂	vui5	4786
-鈴	liang1	1374
-砍	kam3	1083
-碎	sui5	2813
-禁	gim5	5744
-刑	xin2	3150
-午	ng3	4407
-折	zheed7	3585
-末	mad8	3026
-材	cai2	4519
-棍	gun5	3694
-澤	ced8	3097
-籮	lou2	2509
-行	hong2	1849
-間	gien3	3667
-堵	du1	1153
-愁	seu2	1893
-易	rhid8	4835
-杉	cam5	1598
-格	gag7	9290
-辱	rhug8	1941
-逢	fung2	2302
-鑼	lou2	2480
-剃	tei5	2854
-威	vui1	6549
-攢	zan5	563
-斬	zam3	2998
-爆	pau5	10394
-規	gui1	5144
-預	rhu5	8259
-倉	cong1	3535
-傅	fu5	2959
-匹	pid7	1564
-抹	mad7	2288
-提	ti2	7291
-藏	cong2	2121
-貓	miau5	5022
-攻	gung1	6335
-暑	chu3	1850
-腦	nou3	6816
-譜	pu3	1891
-乖	guai1	3428
-弄	lung3	2317
-網	miong3	10483
-腐	fu3	3740
-計	gi5	6720
-促	cug7	2096
-唸	neem5	1262
-幼	rhiu5	2804
-葡	pu2	1965
-戰	zheen5	11173
-杖	chong3	1174
-段	ton5	6310
-江	gong1	4382
-飼	cii5	871
-寡	gua3	2311
-櫥	chu2	2534
-茫	mong2	1074
-袖	ciu5	2071
-契	gied7	4395
-替	tei5	3145
-裁	cai2	4251
-賢	xien2	2359
-馴	shun2	717
-埔	bu1	2225
-抓	za1	1347
-捐	gien1	3395
-昏	fun1	1840
-催	cui1	1913
-儘	cin3	650
-巖	ngam2	1253
-抱	pou3	2585
-玻	bou1	2453
-瓦	nga3	3154
-符	fu2	2577
-術	sud8	6267
-醇	shun2	964
-魷	rhiu2	820
-奸	gien1	1707
-巷	hong5	2013
-握	vog7	2358
-柔	rhiu2	1709
-系	xi3	5628
-紀	gi3	5896
-絲	si1	6607
-臂	bi3	3586
-蟻	ngei5	3298
-遂	sui5	1491
-閘	cab8	2735
-駛	sii3	3860
-供	giung5	4746
-僱	gu5	1889
-掀	xien1	986
-焦	ziau1	2891
-耕	gang1	2344
-走	zeu3	3221
-鹽	rham2	2489
-備	pi5	7639
-嘗	shong2	2470
-枒	va1	259
-榨	za5	969
-炎	rham2	3438
-盈	rhin2	3039
-碑	bi1	1298
-聾	lung1	1042
-崩	ben1	1933
-市	shii5	14886
-梳	sii1	2565
-椒	ziau1	2443
-泉	can2	1919
-綿	mien2	1953
-袋	toi5	4744
-兇	xiung1	2011
-卜	bug7	1296
-婿	sei5	1730
-杯	bui1	3224
-猜	cai1	1910
-獅	sii1	2847
-癡	chii1	1172
-逞	chin3	752
-錄	liug8	5497
-委	rhei5	4252
-恩	en1	3633
-戴	dai5	4539
-找	zau3	3681
-滷	lou5	771
-當	dong5	1680
-丁	den1	3897
-巡	sun2	1760
-擁	rhung1	3105
-柏	bag7	2903
-柿	sii5	1064
-祠	cii2	777
-茅	mau2	1495
-黑	hed7	8648
-喝	hod7	2425
-粘	zham1	1664
-膩	nei5	1114
-陽	rhong2	4144
-儀	ngi2	2837
-屐	kiag8	998
-己	gi3	15256
-濺	zien1	506
-猛	mang1	1652
-裂	lied8	2477
-抆	vun2	430
-挺	ten3	1745
-炭	tan5	1801
-省	sang3	3578
-碓	doi5	3201
-剿	ziau3	645
-博	bog7	4444
-卯	mau1	476
-摺	zhab7	1653
-汶	vun2	983
-灌	guan5	1629
-牲	sang1	2122
-綆	gang5	224
-聯	lien2	9696
-銷	siau1	3699
-姊	zi3	3273
-根	giung1	7676
-璃	li2	2213
-詭	gui3	640
-途	tu2	4081
-嚴	ngiam2	4982
-據	ki3	7453
-桃	tou2	2296
-渺	miau3	712
-滲	sem5	1252
-濟	zi5	5567
-癢	rhong1	1225
-還	van2	1650
-鮮	sien1	5033
-齊	cei2	8042
-分	bun1	1605
-展	dien3	7498
-我	ngou1	26887
-楊	rhong2	3028
-泡	pau5	2659
-篇	pien1	2413
-逃	tou2	3085
-屁	pi5	2318
-庵	am1	947
-矩	gi3	1227
-膀	pong2	1423
-鹹	hem2	3492
-䀹	shab7	366
-告	gou5	1478
-簾	liam2	1121
-閹	rham1	1003
-困	kun5	3238
-坪	piang2	1380
-窯	rhau2	561
-緒	si5	2566
-險	xiam3	5692
-具	ki3	4899
-地	ti5	6991
-沾	zham1	1047
-萄	tou2	1547
-典	deen3	3485
-凸	tud8	1347
-勤	kiun2	2559
-旗	ki2	3914
-最	zui5	19474
-灑	sa3	1345
-良	liong2	4115
-恭	giung1	1581
-插	ciab7	3428
-潑	pad7	2094
-琴	kim2	2845
-種	zhung5	1990
-糕	gou1	2523
-耗	hou1	1449
-都	du1	7678
-坉	tun2	257
-帖	teeb7	1241
-絆	ban5	859
-貸	toi5	1897
-蹺	kiau1	911
-黨	dong3	5825
-齣	chud7	983
-丸	vien2	2491
-亮	liong5	2497
-伴	pan1	2573
-判	pan5	4953
-教	gau5	2549
-簫	siau1	868
-仔	zai3	1521
-墩	dun1	1687
-按	on5	4389
-繡	siu5	636
-仙	sien1	3972
-囊	nang2	2464
-座	cou5	4865
-斂	liam1	1619
-梁	liong2	3997
-燉	dun1	1048
-箭	zien5	2346
-伸	chun1	2117
-噴	pun5	3747
-幕	mog7	3445
-廂	siong1	1420
-糯	nou5	1418
-迎	ngiang2	3933
-霄	siau1	436
-汁	zhib7	3561
-蟬	xiam2	1148
-跡	ziag7	7396
-農	nung2	2961
-閂	con1	828
-已	i5	16612
-彼	pi3	1403
-拋	pau1	1858
-搽	ca2	1230
-紈	vien3	330
-談	tam2	3334
-諮	zii1	1116
-蹲	dun1	773
-銃	chung5	672
-劑	zi5	1484
-寸	cun5	1961
-盼	pan5	1148
-篙	gou1	1098
-粟	siug7	3354
-罷	pa5	2590
-訓	xiun5	5000
-輛	liong2	1712
-頁	rhab8	2591
-寵	chung3	1690
-沉	chim2	2849
-癬	sien3	573
-睏	kun5	299
-周	zhiu1	9341
-帽	mou5	3341
-扯	cha3	2851
-滑	vad8	3698
-玉	ngiug8	2431
-祿	lug7	1144
-押	ab7	2122
-糉	zung5	1117
-鉢	bad7	2606
-敗	pai5	4450
-朝	zhau1	1436
-棕	zung1	657
-祝	zhug7	3126
-翼	rhid8	2740
-視	shii5	8423
-鏈	lien5	1681
-瘦	seu5	2765
-竿	gon1	1090
-赤	chag7	2785
-斑	ban1	2105
-漲	zhong5	1681
-烤	kau3	911
-磨	mou2	2895
-饒	ngiau2	828
-純	shun2	3733
-輪	liun2	4488
-匡	kiong1	715
-嬸	bu1	2105
-屈	kiud7	3990
-岸	ngan5	2530
-陣	chin5	8602
-奪	tod8	2999
-後	heu5	6491
-束	sog7	2159
-涉	xiab8	3851
-所	sou3	15754
-披	pai1	1770
-瞎	heed7	935
-躍	ciog7	1833
-颳	guad7	335
-孔	kung3	2147
-窟	kud7	1357
-戚	cid7	1521
-紮	zad7	1067
-勞	lou2	4085
-腈	ziang1	1014
-但	dan3	22172
-穀	gug7	1160
-商	shong1	7820
-摟	lem2	1302
-曉	xiau3	1314
-相	siong1	2339
-趕	guan3	3490
-鈕	neu3	691
-閒	heen2	1028
-哭	kug7	1490
-喜	xi3	4860
-榜	bong3	2093
-橄	ga1	554
-海	hoi3	9648
-墓	mou5	1191
-碰	pung5	1620
-蒸	zhin1	2396
-矛	mau2	3306
-野	rha1	5582
-難	nan5	1944
-舌	sheed8	3245
-鍬	ciau1	270
-饕	tau1	244
-麼	ma3	1276
-式	shid7	7541
-餿	ceu1	708
-傲	ngau5	1200
-待	tai3	4393
-故	gu5	5850
-港	gong3	23661
-炊	choi1	552
-矇	mung2	678
-福	fug7	5022
-蝕	sheed8	3302
-財	cai2	4898
-仁	rhin2	4952
-敖	ngau2	708
-曚	mung2	249
-腹	bug7	2198
-蘸	ziam3	792
-檢	giam3	4574
-源	ngien2	4443
-監	gam1	3637
-響	xiong3	7206
-詐	za5	2253
-登	den1	6920
-累	lui1	3182
-舍	sha3	2278
-肩	gien1	1927
-曾	cen2	5606
-健	kien5	4482
-句	gi5	4138
-哪	nei5	1173
-私	sii1	5151
-致	zhii5	4825
-訣	gied7	538
-舉	gi3	6412
-概	koi3	2525
-民	min2	14714
-燜	mun1	1546
-鋒	fung1	3153
-韌	ngiun5	1625
-池	chii2	2291
-菲	fui1	2559
-悔	fui3	1742
-腫	zhung3	2442
-參	sam1	6683
-甘	gam1	2890
-其	ki2	19303
-痹	bi5	1046
-蘿	lou2	2773
-些	sia1	5022
-反	fan3	12641
-捷	kien5	1485
-空	kung1	1787
-兜	deu1	1070
-庚	gang1	637
-滂	pong1	335
-貝	bui5	2030
-長	chong2	2360
-員	rheen2	13238
-街	gai1	10396
-量	liong5	1291
-前	cien3	4919
-匙	shii2	1600
-奈	nai5	3976
-拘	gi1	2254
-往	vong1	5355
-票	piau5	7236
-秀	siu5	2068
-首	shiu3	8353
-太	tai5	9454
-娘	ngiong2	4232
-寬	kuan1	1743
-綱	gong1	978
-背	boi5	2247
-華	fa2	5672
-比	bi5	3416
-笠	li3	2473
-𤶗	ngoi2	299
-喊	heem5	1596
-烏	v1	5764
-親	cin5	1619
-越	rheed7	5445
-相	siong5	1738
-美	mui1	13318
-跍	gu2	689
-躁	zau5	878
-遭	zou1	2695
-動	tung5	3272
-因	rhin1	14146
-惜	sid7	4666
-料	leeu5	5526
-叉	ca1	1903
-孽	ngied7	590
-晨	shin2	4911
-划	fa2	610
-痀	gu2	501
-脹	zhong5	1464
-話	va5	5003
-在	coi1	4382
-痛	tung5	4846
-至	zhii5	12029
-重	chung2	1825
-質	zhid7	6212
-共	kung5	2165
-般	ban1	901
-船	shon2	3941
-投	dau2	8311
-蛇	sha2	5566
-嘴	zui3	3898
-整	zhin3	6826
-由	rhiu2	10981
-異	rhii5	3423
-痢	li2	2286
-士	sii5	10248
-數	sii5	1619
-更	gang1	5065
-發	bud7	3419
-退	tui5	1074
-司	sii1	9162
-覓	mi5	283
-爸	ba1	845
-元	ngien2	9086
-品	pin3	6760
-婦	fu5	3996
-王	vong2	6741
-側	zed7	2661
-攤	tan2	473
-水	leem3	1248
-撮	cod7	2255
-肯	hen3	4053
-非	fui1	7449
-歡	fan1	3961
-波	bou1	9332
-達	tad8	5822
-廣	gong3	1403
-樵	ciau2	943
-進	zin5	8143
-嶺	liang1	2399
-讀	tug8	1626
-中	zhung1	2381
-兵	bin1	3292
-卡	ka2	4899
-姐	zia3	6457
-頸	giang3	4026
-示	shii5	8566
-糖	tong2	3287
-擊	gid7	5794
-激	gid7	3754
-與	rhii2	9019
-則	zed7	5189
-專	zhon1	5973
-汀	din2	851
-集	sib8	7239
-戲	xi5	1379
-是	shii5	17504
-玩	nguan2	6412
-練	leen5	4535
-台	toi2	9545
-呢	nei1	732
-啜	cod8	2811
-官	guan1	6274
-浸	zim5	2700
-院	vien5	5766
-令	liang5	7045
-吉	gid7	2464
-夾	giab8	2215
-拍	pog7	7002
-素	su5	4313
-繫	gie1	1305
-興	xin1	3965
-九	giu3	5645
-兒	rhii2	5937
-差	cai1	850
-晚	van3	7368
-況	kong3	4841
-論	lun2	7145
-防	fong2	5496
-企	ki1	704
-候	heu5	4555
-制	zhii5	6939
-康	kong1	3604
-德	ded7	5342
-約	rhog7	7799
-井	ziang3	2153
-律	liud8	4241
-抗	kong3	3907
-撩	liau1	1626
-放	biong5	1902
-析	sag7	2420
-決	gied7	6060
-窮	kiung2	3150
-執	zhib7	4563
-基	gi1	7089
-彩	cai3	4069
-斯	sii1	6379
-旅	li3	4083
-社	sha1	5576
-程	chin2	5792
-重	chung5	1360
-何	hou2	6357
-始	chii3	6673
-嫂	sou3	4124
-歷	led8	3719
-炙	zhag7	2296
-碼	ma1	4512
-錯	cou5	5678
-雜	cab8	3466
-休	xiu1	3164
-像	siong5	4444
-卵	lon3	1934
-急	gid7	1240
-核	fud8	2263
-亞	a3	5334
-仲	chung5	7847
-勾	gieu1	1604
-善	sheen5	3909
-拜	bai5	3275
-正	zhang5	657
-治	chii5	5635
-的	did7	42593
-羅	lou2	4245
-舅	kiu1	657
-舒	su1	2317
-釘	den1	2365
-乳	nen5	1893
-修	siu1	4274
-增	zen1	4504
-媽	ma1	3825
-成	shang2	2091
-獲	fed8	4320
-筒	tung1	2798
-終	zhung1	5929
-織	zhid7	2678
-建	gien3	6434
-惱	nau1	2012
-澀	seb7	1260
-確	kog7	4398
-勺	shog8	1464
-圾	sab7	3037
-室	shid7	3723
-態	tai3	4217
-洋	rhong2	3018
-減	giam3	4669
-獎	ziong3	3289
-瞞	man2	1182
-義	ngi5	4635
-背	poi5	1394
-訴	su5	3640
-評	pin2	4489
-雲	rhun2	3791
-亦	rhid8	6059
-卷	gien3	1946
-哺	bu2	2184
-圓	vien2	2579
-必	bid7	5008
-拂	fid8	781
-斤	giun1	580
-浪	long2	3304
-簽	ciam1	3083
-統	tung3	4453
-較	gau3	5409
-近	kiun5	1345
-並	bin5	3349
-仰	ngiong3	610
-俗	siug8	1524
-嘀	did8	505
-器	ki5	3683
-型	xin2	4848
-導	tou1	4612
-希	xi1	5733
-復	fug8	4041
-慶	kin5	2267
-斷	ton1	754
-校	gau3	3290
-湖	fu2	2586
-略	liog8	2547
-聖	shin5	3269
-藍	lam2	4474
-責	zid7	3695
-賓	bin1	2644
-靜	cin5	2921
-京	gin1	4275
-喉	heu2	1899
-夢	mung5	2884
-奮	bin3	1507
-忽	fud7	2377
-潛	siam2	2246
-率	lud8	2763
-環	kuan2	4932
-績	zid7	2898
-蓮	leen2	1855
-說	shod7	761
-那	na2	5240
-醉	zui5	1542
-雀	ziog7	1959
-類	lui5	4381
-黎	lei2	6700
-伏	fug8	2884
-佛	fud8	1659
-區	ki1	4694
-喇	lab8	591
-奶	nai1	3318
-媒	moi2	3655
-性	siang5	1197
-恐	kiung3	3065
-擲	deb8	945
-朗	long3	3984
-板	been3	1056
-煠	sab8	661
-燥	zau1	1535
-申	shin1	4598
-碌	lug7	2261
-磕	kab8	762
-粒	liab8	2630
-納	nab8	2539
-造	cou5	3271
-鄭	chang5	2849
-鋪	pu1	2856
-中	zhung5	1780
-克	kied7	3383
-免	mien1	3732
-勻	rhun2	956
-唧	zid8	831
-憫	men2	490
-成	shin2	1881
-揀	gien3	2964
-敵	tid8	2323
-景	gin3	3833
-暫	ciam5	2914
-歐	eu1	4533
-注	zhu5	3912
-畢	bid7	2758
-跑	pau1	3909
-逐	dag7	2289
-里	li3	2011
-震	zhin3	2626
-估	gu3	4355
-例	li5	5268
-倫	lun2	2607
-協	xiab8	3186
-右	rhiu5	3934
-咯	gog8	573
-境	gin3	3711
-奴	nu2	2585
-居	gi1	4112
-恨	hen5	1329
-滅	mied8	1801
-潤	rhun5	1800
-濃	ngiung2	1481
-稱	chin1	2694
-維	vui2	4233
-置	zhii5	3626
-胃	vui3	1498
-臨	lim2	2832
-誤	ngu5	2454
-軟	ngiong1	533
-錫	siag7	1736
-驗	nem5	3788
-且	cia3	3840
-傍	bong3	1226
-劇	kiag7	4481
-劫	giab7	1734
-富	fu5	3418
-察	cad7	3649
-微	mi2	2568
-忙	mong2	2135
-憑	pin2	1929
-挖	vied7	205
-揮	fui1	2099
-擎	kia2	991
-效	hau3	3974
-敏	men1	2091
-汽	ki5	1989
-眾	zhung5	4598
-竇	deu5	1314
-童	tung2	2800
-聞	vun2	4066
-荷	hou2	2206
-蘭	lan2	3907
-蹬	dem3	943
-遽	giag7	456
-鍊	leen5	642
-顏	ngien2	1751
-冰	ben1	2305
-努	nu1	1863
-勒	leb8	1184
-勝	shin5	2590
-圳	zhun5	1623
-堅	gien1	3470
-幸	hen5	2407
-廢	fui5	3157
-懵	mung3	950
-戒	gai5	1875
-技	gi1	4067
-挨	ei1	657
-播	bou1	3762
-攝	ngiab7	3373
-淋	lim2	1845
-淡	tam1	2563
-澳	ou5	3798
-甚	shim3	4814
-益	rhid7	3037
-盟	men2	2248
-眉	mi2	1593
-綁	bong3	1929
-若	na1	3357
-購	gieu1	1656
-迪	tid8	2558
-述	sud8	2281
-速	sug7	4014
-銅	tung2	1943
-需	si1	4782
-列	lied8	3540
-副	fu5	2367
-助	cu5	4791
-勸	kien5	1450
-呱	gua1	913
-咄	dod7	252
-央	ong1	2131
-孩	hai2	1945
-庭	tin2	3168
-志	zhii5	2966
-怒	nu5	1469
-扮	ban5	3459
-敬	gin5	1709
-昂	ngong2	1288
-智	zhii5	3693
-欣	xim1	2043
-洲	ziu1	4427
-游	rhiu2	2100
-療	liau2	2404
-皇	fong2	3331
-竟	gin5	3407
-縱	ziung1	923
-芋	v5	1614
-謝	sia5	3689
-象	siong5	3361
-蹤	ziung1	1471
-鄰	lin2	1402
-飲	rhim3	4198
-乙	rheed7	1114
-偶	ngieu3	1493
-卿	kin1	928
-否	feu3	4405
-哦	ou1	535
-圈	kien1	2165
-娶	ci3	1627
-宿	siug7	1655
-幣	bi5	3164
-恤	sid7	732
-悉	sid7	1719
-拉	lai1	823
-施	shii1	3416
-族	cug8	2618
-測	ced7	2930
-漿	ziong1	964
-猴	heu2	1319
-獵	liab8	960
-珍	zhin1	2391
-痕	fin2	1343
-砧	zhem1	926
-糠	kong1	895
-臥	ngou5	554
-蠕	nug8	346
-訪	fong3	3260
-詞	cii2	2187
-誇	kua1	1145
-豐	fung1	1998
-踩	cai2	1662
-這	lia3	535
-釣	deeu5	1343
-陸	liug7	3999
-際	zi5	4138
-霜	song1	2476
-館	guan3	2580
-騎	ki2	2065
-丹	dan1	1664
-亢	kong3	367
-仆	pug8	1560
-佈	bu5	2957
-剩	shin5	1400
-史	sii3	3399
-吂	mang2	526
-吸	kib7	3747
-呆	ngoi2	1158
-唉	ai1	1159
-唐	tong2	1788
-嗶	bib8	445
-噎	ed8	345
-噢	ou3	609
-域	ved8	1716
-壺	fu2	1226
-奧	ou5	3182
-妻	ci1	1927
-娛	ngu5	1606
-廚	chu2	1770
-忘	mong2	1796
-憐	leen2	936
-扁	bien3	974
-拗	au5	383
-曼	man5	2594
-永	rhun3	3002
-泰	tai5	2613
-流	liu2	1152
-涿	dug7	897
-渣	za1	1923
-漂	piau1	1264
-漚	eu5	761
-煎	zien1	1187
-琢	dag8	382
-疤	ba1	1028
-盛	shin5	2073
-碧	ped8	1482
-窿	lung1	1018
-綠	liug8	2381
-藝	ngi5	2810
-蝶	rhag8	1062
-螺	lou2	1701
-諾	nog7	1686
-辛	sin1	2523
-鍾	zhung1	3475
-他	ta1	15647
-傾	cin3	2774
-億	rhii5	3236
-優	rhiu2	3043
-凌	lin2	2002
-創	cong3	3119
-劈	piag7	1509
-卒	zud7	839
-含	ham2	2099
-嘟	du5	843
-固	gu5	1994
-均	giun1	2944
-垃	la3	2874
-崎	gia5	646
-巾	gin1	1825
-怨	rheen5	1610
-患	fam5	1796
-懷	foi2	2901
-挑	tiau1	2251
-援	rheen3	2389
-操	cau1	2459
-昨	ca2	516
-柚	rhiu5	811
-派	pai5	1173
-混	fun3	1886
-漫	man5	2231
-漸	ciam5	1357
-爵	ziog7	893
-疫	rhid8	3046
-祈	ki2	1278
-筍	sun3	1218
-範	fam5	1861
-絡	log7	2196
-署	chu5	3245
-董	dung3	1878
-蘋	pin2	1704
-蝦	ha1	2242
-趾	zhii3	1654
-避	pid7	2738
-郭	guog7	1530
-酥	su1	750
-鋼	gong5	2024
-革	gied7	2150
-顛	deen1	812
-餘	rhii2	2808
-黏	neem2	251
-互	fu5	2799
-傑	kied8	1785
-冠	guan1	2343
-凡	fam2	1252
-勃	pud8	532
-咕	gu2	794
-咳	ked7	868
-喪	song1	1268
-宣	sien1	3840
-寧	nen2	2056
-恰	kab7	793
-惠	fui5	2273
-慘	cam3	2244
-採	cai3	2290
-搋	chei1	191
-搓	cai1	861
-擠	zid7	956
-暈	xin2	1233
-朘	zoi1	585
-柱	chu1	1629
-椅	rhii3	1414
-櫃	kui5	1778
-濛	mung2	538
-熄	sid7	897
-父	fu5	3285
-版	ban3	3964
-瓷	cii2	764
-癲	den1	1600
-砸	zab7	433
-聊	liau2	1193
-胸	xiung1	1831
-荒	fong1	1410
-蠅	rhin2	1276
-製	zhii5	2950
-複	fug8	1583
-襪	mad7	1410
-許	xi3	3014
-詩	shii1	1522
-貢	gung5	2239
-賠	poi2	1913
-酷	kug8	736
-鐲	cog8	206
-飄	piau1	816
-乒	pin1	955
-乓	pong5	916
-仍	rhin2	3090
-偽	ngui3	1172
-凝	kien2	1073
-剛	gong1	2437
-劉	liu2	2413
-危	vui2	2701
-啄	dug7	1172
-喀	kag8	578
-嗎	ma1	2938
-噩	ngog8	369
-墜	chui5	1005
-妝	zong1	1700
-孤	gu1	1442
-宏	fen2	921
-寄	gi5	1579
-尚	shong5	1886
-徹	cheed8	1013
-惑	fed8	931
-慮	li5	2710
-懂	dung3	1318
-拙	zod7	478
-振	zhin3	1423
-捕	pu3	2714
-揉	ngiou1	284
-搏	bog7	1471
-摒	bin3	797
-擇	ced8	2955
-攮	nong2	158
-札	zab7	378
-械	hai2	966
-棟	dung5	967
-構	gieu1	771
-槓	gong5	1324
-檔	dong3	1787
-泳	rhun3	1555
-渴	kod7	1281
-渾	vun2	889
-漢	hon5	2604
-潔	gied7	1561
-營	rhang2	3309
-玲	lin2	1011
-畜	xiug7	642
-癩	lad7	870
-磅	bong2	1207
-秉	bin3	377
-秩	zhid7	618
-窩	vou1	1607
-筷	kuai5	2093
-篾	mied8	414
-粵	rheed8	838
-紹	shau5	2010
-肅	siug7	526
-莊	zong1	1647
-莖	gin1	614
-蒜	son5	1583
-蔬	su1	455
-藤	ten2	1027
-誠	shin2	2055
-賜	su5	464
-逼	bid7	1949
-遏	od7	342
-閩	men2	280
-骸	hai2	346
-髻	gi5	883
-鬚	si1	1132
-鵲	siag7	604
-伽	kia1	490
-併	bin5	825
-僕	pug7	477
-刁	diau1	1066
-勇	rhung3	2517
-匿	nid8	621
-叩	kieu5	273
-君	giun1	1781
-吟	ngim2	426
-吾	ng2	488
-咦	i2	406
-咸	ham2	1724
-唷	iou1	316
-嘉	ga1	2613
-坡	pou1	1607
-垢	gieu3	375
-壇	tan2	1741
-夏	ha5	2175
-妄	mong5	697
-嫖	piau2	597
-孟	men5	707
-寂	sid7	664
-寇	kieu5	337
-屑	seb7	351
-岳	ngog8	580
-廈	ha5	1650
-彬	bin1	559
-徑	gang5	1409
-徒	tu2	2068
-徵	zhin1	1390
-悟	ngu5	725
-憎	zen5	855
-托	tog7	1550
-扶	fu2	1329
-捏	ned7	733
-捲	gien3	1001
-掠	liag8	490
-控	kung3	4355
-旋	cion5	1479
-晤	ngu5	399
-晾	liong5	146
-曆	lid8	1326
-朽	xiu3	265
-枝	gi1	1477
-梯	toi1	1592
-欺	ki1	1324
-殘	can2	1952
-泛	fam5	900
-洩	siab8	559
-浹	giab7	339
-涵	ham2	916
-淪	lun2	760
-渠	ki2	4591
-溺	nid8	431
-漬	zid7	522
-濱	bin1	661
-猾	vad8	154
-瘡	cong1	1128
-窖	gau5	434
-耿	guen3	332
-聰	cung1	1438
-脅	xiab7	1355
-膝	cid7	1669
-舐	shei1	355
-茄	ga1	2499
-葬	zong5	1148
-藕	ngeu1	755
-融	rhung2	2016
-衆	zhung5	453
-覆	fug8	1915
-診	zhin1	1838
-誦	siung5	344
-諧	hai2	545
-豪	hou2	2702
-貧	pin2	1073
-販	fan5	1246
-跛	bai2	909
-蹄	tei2	793
-違	vui2	1948
-遺	vui2	1972
-邦	bang1	1457
-銘	men2	856
-鋤	cii2	740
-階	gai1	1815
-雕	diau1	853
-頌	siung5	614
-鳳	fung5	1136
-鹿	lug8	707
-齡	lin2	1410
-丫	a1	965
-乎	fu2	3572
-乘	shin2	1752
-亨	hen1	847
-伊	rhii2	2299
-佳	ga1	2477
-俠	xiab8	919
-偉	vui3	2232
-偕	hai2	264
-儲	chu2	2406
-劍	giam5	1659
-吐	tu5	1114
-哽	gang3	599
-嘎	ga1	453
-噹	dong2	811
-埕	chang2	111
-壬	ngim2	182
-夕	sid7	887
-夙	siug7	144
-孵	pu5	649
-屆	gai5	1751
-峽	kiab8	470
-帛	ped8	457
-幟	zhid7	278
-廁	ced7	1696
-延	rheen3	1857
-弘	fen2	391
-忦	gad7	82
-悅	rheed8	113
-悴	zud7	188
-慈	cii2	896
-慕	mu5	967
-慷	kong1	259
-懈	hai5	292
-截	zied7	1975
-挽	van3	969
-捺	nag8	134
-掣	cheed7	1245
-揚	rhong2	1931
-揢	kag8	251
-揭	gied7	1578
-斧	bu3	1041
-旦	dan3	1438
-晏	rheen5	721
-杏	hen5	540
-枕	zhim3	1273
-柑	gam1	525
-柯	kou1	1043
-棄	ki5	2717
-棋	ki2	1870
-檳	bin1	413
-氫	kin1	219
-汪	vong1	761
-沿	rheen2	1098
-洛	log8	1696
-淚	lui5	1448
-濕	shib7	2121
-烈	lad7	1968
-煤	mui2	1002
-煽	shen5	593
-熾	zhid7	282
-狄	tid8	443
-狐	fu2	1080
-碘	dien3	142
-稟	bin3	440
-穌	su1	497
-竊	ciab7	753
-箏	zen1	219
-簿	pu1	991
-絨	rhung2	643
-繁	fan2	1234
-翁	vung1	1238
-翠	cui5	1174
-航	hong2	2279
-芍	shog8	231
-芒	mong2	871
-苟	gieu3	319
-菩	pu2	519
-蒂	di5	810
-蕉	ziau1	1115
-蕾	lui2	815
-蟆	ma2	381
-訊	sin5	3187
-訟	siung5	514
-誕	dan5	1959
-贊	zan5	1179
-軋	ngad8	158
-輝	fui1	1702
-輯	sib8	1577
-辮	bien5	681
-週	zhiu1	898
-銜	ham2	456
-錘	chui2	590
-閣	gog7	1338
-閱	rheed8	127
-附	fu5	2347
-顫	zhun1	488
-鬢	bin5	173
-鳴	min2	1226
-鴉	a1	1023
-鴿	gab7	621
-㓾	chii2	469
-䗁	kia2	82
-享	xiong3	2574
-仃	dang2	82
-侄	chid8	454
-俄	ngou2	1741
-倍	pui5	3042
-充	chung1	2401
-兆	shau5	1116
-兔	tu5	1097
-准	zhun3	1376
-刺	ciag7	2287
-勉	mien1	916
-厲	li5	1011
-后	heu5	1192
-呵	hou5	966
-哇	va5	650
-唯	vui2	2038
-奉	fung5	1090
-妾	ciab7	202
-媳	sid7	344
-宮	giung1	1965
-屏	pin2	876
-崙	lun2	241
-嵩	siung1	82
-帆	fam2	671
-干	gon1	1996
-序	si5	1701
-廊	long2	791
-廖	liau5	664
-弇	giem2	82
-弓	giung1	1317
-性	sin5	950
-恁	an2	104
-恃	shii5	455
-悽	ci1	326
-慧	fui5	1555
-憔	ciau2	182
-憶	rhii5	1643
-戌	sud7	96
-攬	lam3	1607
-昔	sid7	490
-映	rhang3	2238
-晶	zin1	1296
-暮	mu5	387
-曰	rheed7	343
-杓	shog8	82
-枮	zem1	82
-枸	gieu3	82
-栗	lid8	460
-棒	bong5	885
-棘	gid7	270
-榮	rhung2	2043
-榻	ta5	168
-模	mou2	1766
-橘	gid7	464
-檐	rham2	733
-毫	hou2	2141
-洪	fung2	1124
-燕	rheen5	1501
-犬	kien3	1171
-瑟	sid7	375
-瓶	piang2	917
-畝	mu1	293
-皿	men1	113
-眯	mi1	532
-睜	zang1	424
-瞠	tang2	82
-瞭	liau2	444
-砌	ci5	977
-篤	dug7	1113
-籬	li2	700
-糜	mi2	327
-緩	fan3	1498
-縛	fog8	344
-耘	rhun2	433
-耶	rha1	1216
-聘	pin3	962
-肺	fui5	1975
-腿	tui3	1189
-臏	bin1	82
-臣	shin2	1441
-艻	led7	82
-芥	gai5	487
-蓉	rhung2	566
-蟹	hei3	1301
-要	rhau5	6230
-訂	den1	1422
-誼	ni2	554
-趨	ci1	902
-跋	bag7	952
-跺	diou2	82
-蹴	chou5	82
-遴	lin2	206
-郵	rhiu2	1807
-銳	rhui5	100
-頻	pin2	1434
-飛	bui1	1055
-魂	fun2	1357
-鱔	sheen1	622
-鱗	lin2	202
-𠢠	led7	470
-予	rhii2	1636
-伍	ng3	1315
-俊	zun5	1387
-俐	li5	781
-僥	xiau3	255
-函	ham2	407
-券	kien3	944
-劣	liod7	1071
-勁	gin5	1970
-吳	ng2	1655
-啡	bi1	1231
-坦	tan3	1645
-娟	gien1	507
-尬	gai5	957
-尷	gam1	685
-岩	ngam2	1968
-巔	deen1	145
-幻	fan5	1472
-征	zhin1	709
-怖	bu5	1524
-怠	tai3	265
-恥	chii3	1048
-愈	rhii5	1944
-憾	ham5	669
-戈	kou1	751
-抖	deu3	725
-掙	zang1	697
-掩	am1	1032
-撼	ham5	764
-擤	sen5	783
-斥	chid7	1132
-柳	liu1	909
-梘	gien3	497
-槳	ziong3	274
-毀	fui3	1291
-沖	cung1	2219
-烹	pen1	391
-熨	rhun5	313
-燎	liau2	368
-燦	can5	1240
-瑞	sui5	1684
-瓠	pu2	227
-瘋	fung1	1457
-瘟	vun1	624
-瘤	liu2	837
-皆	gai1	1151
-祕	bi5	452
-穆	mug8	564
-窣	sud8	81
-窸	sid7	81
-端	don1	1623
-紋	vun2	1345
-絮	si5	660
-繩	shin2	830
-聚	zi5	1802
-胞	bau1	1883
-舟	zhiu1	664
-艾	ngei5	1965
-芳	fong1	892
-莢	giab7	197
-蓄	xiug7	980
-蕩	tong5	854
-薑	giong1	932
-薪	sin1	2055
-蚌	pong1	369
-誓	shii5	940
-逾	rhii2	1725
-遍	bien5	1282
-醃	am1	1590
-醋	cii5	652
-錦	gim3	1379
-隱	vun3	1732
-靴	xiau1	792
-靶	ba3	809
-飢	gi1	550
-飾	shid7	1564
-駕	ga5	1567
-龐	pong2	725
-云	rhun2	371
-侍	sii5	774
-偵	zhin1	594
-允	rhun3	664
-叮	den1	807
-嗯	m3	435
-嗽	cug8	1181
-噪	zau1	594
-址	zhii3	1540
-墊	teen5	824
-壁	bid7	544
-妃	fui1	533
-妒	du5	441
-妨	fong2	1139
-宇	rhii3	1503
-宴	rheen5	814
-寺	cii5	711
-尤	rhiu2	1665
-巫	mu2	595
-廓	kog7	333
-弦	xien2	589
-彌	mi1	726
-彤	tung2	596
-徽	fui1	507
-忠	zhung1	1416
-恢	fui1	809
-恬	diam1	217
-悲	bi1	1268
-愚	rhii2	656
-慌	fong1	926
-懸	xien2	826
-拾	shib8	846
-捧	pung2	1409
-摸	mou1	477
-散	san5	614
-晉	zin5	1081
-暢	cong3	909
-朱	zhu1	1666
-桐	tung2	530
-桑	song1	643
-梗	gen3	1484
-榫	sun3	292
-槌	chui2	454
-欲	rhug8	1210
-正	zhin5	451
-殖	chid8	843
-毆	eu2	644
-津	zin1	1115
-溝	geu1	2037
-烙	log8	291
-燭	zhug7	911
-瑪	ma1	797
-碟	teeb8	1560
-秒	miau3	1833
-穹	kiung2	109
-糾	giu3	876
-紗	sa1	804
-紛	fun1	1143
-紫	zii3	1266
-緝	sib8	546
-纜	lam5	606
-腎	shin5	811
-膊	bog7	1000
-膚	fu1	1474
-臼	kiu1	444
-菱	lin2	275
-蒲	pu2	978
-蔑	mied8	200
-蔣	ziong3	824
-蕊	lui1	304
-蛤	ha2	295
-蛾	ngou2	430
-蠶	cam2	413
-袱	fug8	439
-裙	kiun2	1486
-褪	tui5	358
-詠	rhun3	738
-誣	mu2	272
-謎	mi2	496
-謹	giun3	672
-豹	bau5	788
-貞	zhin1	564
-貿	miau3	1446
-賄	fui5	447
-迴	fui2	949
-遼	liau2	339
-酌	zhog7	416
-酣	ham1	107
-錐	zui1	159
-鍵	kien5	1171
-閏	rhun5	107
-雅	nga3	1650
-靡	mi3	285
-鯉	li1	709
-鴻	fung2	899
-龜	gui1	1126
-乞	kied7	852
-仞	rhun5	80
-侯	heu2	736
-僚	liau2	398
-僵	giong1	432
-僻	pid7	370
-儒	rhii2	471
-償	shong3	1314
-卑	bi1	1172
-厭	rham5	1114
-叨	dou2	1171
-召	shau5	1566
-叭	ba1	506
-吝	lin5	161
-售	shiu5	2914
-喚	fan5	792
-嘖	zid8	218
-嘲	chau2	668
-囚	ciu2	835
-垂	sui2	657
-堡	bou3	1327
-塔	tab7	1491
-奏	zhau5	1297
-奠	teen5	606
-姦	gien1	1265
-姪	chid8	311
-嫽	liau5	920
-嬰	ou2	889
-宵	siau1	969
-寓	rhii5	662
-岡	gong1	682
-峯	fung1	661
-島	dou3	2554
-巨	ki3	2139
-廉	liam2	1217
-廷	tin2	1383
-弊	bi5	915
-弔	diau5	379
-彙	fui5	354
-彥	rheen5	552
-彭	pang2	1140
-役	rhid8	1136
-徐	ci2	1171
-御	rhii5	655
-忌	ki5	1215
-惟	vui2	1472
-慰	vui3	1045
-憂	rhiu2	1335
-憤	fun5	934
-懇	kien3	330
-抑	rhid7	1102
-拯	zhin3	541
-摻	cam1	228
-擱	gog7	381
-敦	dun1	1514
-旨	zhii3	770
-昌	cong1	893
-朦	mung2	152
-杈	ca1	407
-杜	tu5	1746
-枚	mui2	602
-桂	gui5	709
-梭	sou1	533
-梵	fam2	261
-森	sem1	1440
-棲	ci1	404
-榔	long2	180
-榴	liu2	451
-橙	den1	897
-檬	mung2	414
-氛	fun1	1211
-沈	shim3	1050
-沫	mad8	684
-沽	gu3	1474
-洽	gab7	481
-浴	rhug8	890
-液	rhei2	1110
-淵	rheen1	614
-渡	tu5	1489
-湧	rhung3	786
-溢	rhid7	589
-漆	cid7	883
-牢	lou2	605
-牧	mug8	680
-狸	li2	497
-狹	hab8	780
-瓢	piau1	137
-甥	sen1	435
-疹	zhin3	464
-砂	sa1	874
-硯	rheen5	172
-碾	zan5	480
-磁	cii2	889
-磺	vong2	146
-礫	lid8	110
-禎	zhin1	275
-稀	xi1	712
-稿	gou3	1311
-笨	bun5	943
-粗	cii1	359
-絞	gau3	602
-綻	can5	360
-繃	bang2	265
-羽	rhii3	962
-翡	fui3	288
-聆	lin2	619
-脂	zhii1	918
-脯	pu2	644
-膨	pang1	340
-艇	tin2	952
-艱	gien1	654
-芝	zii1	1402
-苛	kou1	325
-茂	miau3	676
-范	fam5	611
-葵	kui2	943
-蒼	cong1	537
-蓬	pang2	749
-蔡	cai5	1322
-蔥	cung1	1635
-虔	kien2	218
-蚓	rhun3	80
-蛀	zhu5	384
-蛛	du1	442
-螞	ma1	311
-袁	rheen2	887
-裡	di1	2248
-註	zhu5	1247
-詢	sun2	1552
-誌	zhii5	1117
-諺	rheen5	118
-謀	meu2	1415
-貫	guan5	969
-贖	shug8	418
-軒	xien1	1246
-輒	ziab8	193
-輔	pu3	838
-輻	fug7	519
-輾	ngien1	389
-轎	kiau5	941
-遣	kien3	626
-邀	rhau1	1390
-陂	bi1	735
-陵	lin2	311
-隕	rhun3	194
-障	zhong5	1832
-隧	sui5	992
-鴛	rheen1	234
-鶴	hog8	640
-鷂	rhau5	1217
-鼎	den3	737
-䉂	lui3	79
-丘	kiu1	765
-佐	zou3	1195
-佑	rhiu5	715
-余	rhii2	810
-倡	cong5	617
-倦	kien3	404
-僑	kiau2	584
-僧	sen1	440
-儉	kiam5	802
-冥	min2	482
-剋	kied7	361
-剡	lin1	95
-剷	can3	435
-勘	kam1	317
-勵	li5	1379
-勿	vud8	954
-卦	gua5	662
-吭	hong2	608
-呈	chin2	916
-哲	zheed7	845
-唪	fung3	108
-啟	ki3	1680
-啼	tei2	275
-啾	ciu5	204
-喬	kiau2	691
-喻	rhii5	728
-嗣	cii2	230
-嘰	gi5	308
-嘻	xi1	535
-嚨	lung2	549
-埠	pu5	325
-堪	kam1	719
-堯	ngiau2	667
-墁	man5	79
-墳	fun2	950
-墾	kien3	118
-奐	fan5	99
-奔	bun1	652
-妍	ngien2	603
-妓	gi1	721
-姻	rhim1	710
-媚	mi2	274
-宅	ced8	743
-寐	mi5	341
-寢	cin3	409
-屯	tun2	1348
-峨	ngou2	81
-峻	zun5	444
-崇	cung2	852
-帥	soi5	1088
-幽	rhiu1	790
-床	cong2	237
-庰	fu5	392
-悠	rhiu1	662
-慎	shim3	833
-慚	cam2	210
-慨	koi3	613
-慾	rhug8	796
-憲	xien3	896
-拒	ki3	1999
-拓	tog7	744
-捩	lid7	154
-擬	ngi2	1119
-敷	fu1	455
-昆	kun1	760
-昭	zhau1	1016
-晦	fui5	295
-杭	hong2	414
-棗	zou3	387
-榕	rhung2	335
-槽	cou2	615
-樁	zong1	295
-氈	zham1	445
-沕	mi5	84
-泄	sied8	310
-浦	pu3	1048
-淑	shug7	650
-淒	ci1	285
-淫	rhim2	1164
-淬	ci5	173
-湛	zam5	308
-滋	zii1	1086
-漁	ng2	740
-灘	tan1	973
-炫	xien5	373
-焙	poi5	187
-焚	fun2	526
-煥	fan5	293
-熰	eu5	79
-爹	da1	2129
-狡	gau3	319
-猄	giang1	125
-猶	rhiu2	1048
-猿	rheen2	280
-玄	xien2	635
-痣	zhii5	380
-盾	tun3	1252
-眨	shab7	369
-睦	mug8	181
-睫	ci5	259
-砰	bang3	225
-硼	pin2	79
-碩	shag8	700
-祥	siong2	1040
-禿	tud8	632
-秦	cin2	578
-稚	zhii5	746
-筵	rheen2	144
-紐	neu3	2151
-紳	shin1	354
-綑	kun3	261
-胛	gab7	96
-艙	cong1	456
-芬	fun1	1067
-茸	rhung2	406
-荊	giang1	349
-莉	li5	1239
-菌	kiun2	1112
-葛	god7	870
-葫	fu2	412
-蕨	gied7	115
-蕭	siau1	883
-薛	sied7	469
-藺	lin5	79
-虐	ngiog7	945
-虹	fung2	752
-蛙	va1	844
-蜒	rheen2	79
-蜘	di1	356
-蝨	sed7	1715
-螢	rhin2	581
-裔	rhid8	741
-裕	rhu5	754
-裹	gou3	612
-褂	gua5	382
-褡	dab7	1286
-褥	rhug8	221
-訌	fung2	233
-誡	gai5	300
-誨	fui5	120
-諷	fung1	681
-諸	zhu1	835
-貶	bien3	626
-賀	hou5	1233
-賑	zhin3	159
-賦	fu5	574
-赦	sha5	363
-趁	chin3	1393
-趙	chau5	1019
-距	ki3	1809
-踐	cien5	604
-軌	gui3	1236
-辰	chin2	1619
-逮	tai5	324
-遞	ti5	1370
-遵	zun1	590
-郁	rhug7	1091
-郊	gau1	673
-鄧	ten5	1308
-酪	log7	214
-酵	gau5	519
-采	cai3	776
-鈞	giun1	459
-鏍	lui1	79
-闖	cong5	585
-雌	cii2	330
-頃	kien3	326
-餃	giau3	614
-駐	zhu5	1028
-駭	hoi5	247
-駱	log8	391
-駿	zun5	577
-魁	kui2	432
-魄	pag7	508
-麵	mien5	495
-鼕	tung2	127
-㜷	mei1	78
-丞	shin2	236
-亥	hoi5	168
-仝	tung2	89
-仿	fong3	638
-伺	sii5	389
-佇	di5	78
-佣	rhung5	590
-侈	chii2	314
-俯	fu3	369
-俱	ki3	726
-俸	fung5	215
-兌	dui5	187
-冊	cag7	1119
-匆	cung1	454
-匾	bien3	106
-卉	fui5	128
-卸	sia5	659
-吻	vun3	723
-咐	fu5	268
-咖	ga1	339
-哀	oi1	785
-嗑	gab8	252
-嘆	tan5	982
-塑	sog7	454
-壹	rhid7	584
-夷	rhii2	402
-妖	rhau1	812
-妥	tou1	1040
-姿	zii1	952
-娃	va1	757
-婢	bi1	211
-孕	rhin3	970
-孺	rhii2	164
-宋	sung5	779
-宙	ciu5	686
-寅	rhii2	237
-尉	vui3	192
-尹	rhii3	506
-履	li1	654
-岔	ca5	334
-崔	cui1	485
-嶄	zam3	149
-川	chon1	1398
-巢	sau2	573
-庸	rhung2	616
-弛	chii2	197
-徙	sai3	442
-循	sun2	824
-忿	fun3	251
-愉	rhii2	550
-戊	v5	95
-扷	ou1	78
-批	pi1	767
-拭	shid7	418
-揆	kui2	165
-揣	ton2	315
-揪	kiu3	426
-摖	ci5	78
-摧	cui1	437
-撫	fu3	563
-攀	pan2	700
-斃	bi5	514
-斟	zhim1	595
-既	gi5	507
-旬	sun2	435
-旭	kiug7	493
-昧	mui5	447
-曹	cou2	878
-桔	gied7	358
-楣	mi2	202
-楷	koi3	340
-榆	rhii2	113
-歉	kiam5	1331
-殿	teen5	550
-泊	pog7	1148
-浙	zheed7	322
-浩	hau1	1208
-淳	shun2	278
-溶	rhung2	587
-滄	cong1	378
-潘	pan1	1124
-潰	kui5	595
-澄	den1	855
-澎	pang2	240
-澗	gien1	223
-濤	tou2	747
-烽	fung1	247
-焰	rham5	302
-熊	xiung2	1956
-熔	rhung2	308
-牴	di3	259
-牸	lung5	1266
-琉	liu2	201
-瓏	lung2	378
-甫	pu3	451
-疵	cii1	215
-盔	kui1	550
-盜	tou5	903
-盧	lu2	1453
-盪	tong1	613
-眷	gien3	292
-瞥	pied7	123
-瞬	shun5	538
-矣	rhii3	372
-硫	liu2	234
-禹	rhii2	135
-稍	sau1	1121
-稠	chu2	216
-穎	rhin2	811
-穗	sui5	106
-窺	kui1	310
-竣	zun5	175
-笆	ba1	99
-笛	ted8	449
-築	zhug7	1286
-粢	ci2	78
-絃	xien2	146
-絢	xien5	171
-綜	zung1	1633
-綢	chiu2	315
-緯	vui3	378
-縴	kien1	78
-繆	miau3	268
-羌	giong1	78
-肇	shau5	499
-胰	rhii2	164
-胳	gied7	94
-膜	mog8	728
-舜	shun5	297
-芙	pu2	411
-芭	ba1	361
-茉	mad8	213
-莽	mang1	233
-菁	ciang1	332
-菊	kiug7	549
-萃	cui5	249
-萋	ci1	78
-蓊	vung1	78
-蔭	lim5	550
-蔽	bi5	378
-蚤	zau3	278
-蜈	ng3	191
-蜜	med8	1003
-蜢	mang3	438
-蠔	cad8	558
-裳	shong2	204
-詳	siong2	1224
-諒	liong5	840
-諱	fui5	302
-謙	kiam1	896
-謠	rhau2	533
-豁	vog7	569
-豫	rhii5	364
-貯	du3	120
-躲	dou3	463
-輋	cia2	156
-辜	gu1	631
-迭	deed7	152
-逸	rhid8	698
-遙	rhau2	780
-邑	rhid8	114
-邵	shau5	328
-鈔	chau1	494
-鐮	liam2	643
-閻	rham2	616
-陶	tou2	981
-隆	liung2	1483
-雁	ngien5	525
-雉	chii1	237
-雹	pog8	420
-霍	vog7	721
-靖	cin5	386
-鞠	kiug7	305
-韶	shau2	180
-颱	toi2	480
-飴	rhii2	78
-馮	pin2	1309
-駝	dou2	1297
-鮑	bau1	451
-黴	mui2	302
-𤌍	kog7	78
-𤙓	tung1	422
-乏	fad8	944
-亭	ten2	718
-仕	sii5	494
-伐	fad8	695
-伶	lang2	776
-佩	pui5	1196
-侵	cim1	1922
-俑	rhung3	175
-俘	fu2	242
-倏	shug7	78
-偎	va3	85
-冶	rha1	250
-凋	diau1	203
-凰	fong2	411
-匣	hab8	293
-占	zham5	665
-吃	kei5	2013
-吏	li5	209
-吩	fun1	207
-吱	zii1	296
-呂	li1	878
-咇	bid7	183
-囪	cung1	804
-坤	kun1	623
-堤	ti2	543
-塾	shug8	78
-夭	rhau1	256
-姚	rhau2	569
-嫦	shong2	176
-孜	zii1	189
-孰	shug8	120
-宰	zai3	490
-寨	zai5	506
-屠	tu2	766
-崁	kam5	78
-嵌	kam1	228
-嶸	rhung2	78
-弧	fu2	258
-惰	tou5	422
-慫	sung3	191
-拚	biang5	349
-授	shiu5	1420
-掟	ten5	514
-掬	kiug7	78
-揩	ngi2	206
-撓	nau2	328
-攏	lung2	938
-敝	bi5	135
-昱	rhug8	103
-晁	shau5	78
-晃	gong2	364
-暇	ha2	210
-朧	lung2	139
-杆	gon1	792
-枇	pi2	277
-株	zhu1	371
-框	kiong1	644
-梓	zii3	620
-梧	ng2	92
-棠	tong2	348
-椰	rha1	542
-榭	cia5	78
-檀	tan2	156
-欽	kim1	400
-毅	ngi5	782
-毯	tan3	298
-氧	rhong1	649
-汙	v1	78
-沃	vog7	301
-泌	bi5	340
-洞	tung3	1350
-洶	xiung1	232
-涓	gien1	125
-溉	koi3	105
-滔	tou5	349
-澱	teen5	219
-炯	guan3	126
-煌	fong2	376
-熙	xi1	223
-牡	miau3	162
-犀	si1	476
-狽	bi5	206
-獄	ngiug8	1539
-瑕	ha2	254
-瑣	sou3	258
-瑤	rhau2	484
-瑩	rhin2	456
-甸	teen5	600
-疲	pi2	769
-痺	bi5	283
-癤	zied7	201
-盎	ang1	230
-盯	den1	252
-眩	xien5	123
-矺	zag7	418
-祀	sii5	175
-祉	zhii3	140
-祐	rhiu5	250
-稻	tou5	380
-稽	xi1	339
-笙	sen1	136
-箍	gu1	626
-緞	ton5	134
-緬	mien3	611
-縈	rhang1	364
-縊	rhid7	78
-繭	gien3	129
-肆	si5	388
-肖	siau5	557
-肢	gi1	595
-膛	tong2	197
-茲	zii1	573
-蓑	sou1	647
-蚣	gung1	121
-蛻	tui5	101
-蝲	la2	223
-螳	tong2	176
-衷	zhung1	501
-袍	pau2	664
-裸	la3	904
-褒	bou1	135
-詮	cion2	214
-諉	vui1	78
-諫	gien5	177
-豎	shu3	452
-豚	tun2	521
-貂	diau1	190
-貳	ngi5	109
-踴	rhung3	200
-辨	pien5	554
-迦	ga1	253
-逵	kui2	78
-遒	ciu1	78
-遷	cien1	793
-邱	kiu1	592
-鄒	zeu1	387
-鄙	pi3	366
-酉	rhiu1	102
-銓	cion2	165
-錮	gu5	263
-閨	gui1	270
-限	heen5	899
-陛	bi5	116
-陡	deu3	166
-雍	rhung1	257
-霖	lim2	586
-鞏	gung3	337
-韭	giu3	289
-餌	ngi3	198
-饑	gi1	225
-鵑	gien1	126
-㫰	lung5	77
-䞤	kiu2	77
-丑	chiu3	424
-丙	biang3	435
-佰	bag7	81
-俺	en1	77
-倪	nga2	303
-偌	ngam1	77
-傀	gui3	133
-僆	lon5	230
-兮	xi1	132
-冀	gi5	293
-刎	vun3	77
-募	mog7	435
-匈	xiung1	283
-匱	kuai2	77
-呻	cen1	549
-囥	kung5	269
-坎	kam5	182
-培	pui2	1120
-堚	gun2	77
-寞	mog7	425
-屢	li1	445
-崠	dung3	77
-嶇	ki1	209
-巳	sii5	172
-彪	biau1	276
-忡	chung1	105
-悶	mun5	1516
-拈	neem2	967
-拴	son1	77
-擒	kim2	393
-杷	pa2	289
-槐	fai2	137
-橡	siong5	404
-檜	kuai5	77
-歹	dai3	325
-殃	rhong1	341
-殊	shu2	912
-沼	zau3	199
-淆	hau2	483
-淮	fai2	225
-渦	vou1	248
-煉	lien5	668
-熹	xi1	165
-燂	tam2	162
-玷	deem3	77
-瑚	fu2	213
-痊	cion2	170
-瘧	ngiog7	77
-癸	gui5	77
-皓	hau1	404
-眺	tiau5	174
-瞋	chin1	77
-砲	pau5	251
-硝	siau1	152
-禪	sham2	514
-究	giu5	743
-窄	zag7	973
-箇	gei5	191
-簷	rham2	251
-粱	liong2	280
-罕	han3	739
-羨	sien5	483
-翰	hon5	435
-耽	dam1	254
-腮	soi1	223
-舵	tou5	214
-芹	kiun2	299
-苔	toi2	303
-茱	zhu1	170
-蒿	hou1	80
-蚻	cad8	170
-蛟	gau1	128
-螽	zhung1	77
-蟒	mang1	154
-衙	nga2	183
-褓	bou3	77
-褶	zhab7	187
-詹	zham1	349
-賂	lu5	218
-跪	kui3	835
-踞	gi5	187
-踡	ten2	77
-躬	giung1	356
-轄	hod7	373
-逍	siau1	216
-遁	tun3	199
-錨	mau2	96
-鍍	tu5	215
-闐	teen2	77
-陋	leu5	422
-霓	ngi2	106
-靦	teen3	88
-鞍	on1	571
-頒	ban1	794
-颾	sau2	77
-飆	biau1	400
-餞	zien5	204
-駙	fu5	77
-鶇	dung1	77
-佗	tou1	115
-侮	fu5	597
-冉	ngiam1	435
-卓	zog7	1140
-叛	pan5	656
-咽	rheen1	380
-哉	zai1	303
-唇	shun1	602
-喃	ngiam2	180
-喋	teeb8	144
-喧	sien1	225
-噸	dun3	485
-庶	shu5	206
-恕	shu5	321
-悍	hon5	297
-括	guad7	534
-搇	kim5	111
-搗	dou2	382
-敘	si5	77
-暨	gi5	273
-朔	sog7	216
-杞	gi3	155
-棧	can3	806
-椏	a1	213
-楓	fung1	419
-楠	nam2	371
-橢	tou3	77
-汴	pien5	77
-湘	siong1	359
-灸	giu3	178
-炬	gi3	158
-焊	hon5	159
-玖	giu3	197
-琵	pi2	164
-琶	pa2	223
-瘍	rhong2	105
-矯	giau3	414
-礤	zai5	77
-窘	kiun3	133
-筏	fad8	84
-紂	chiu5	127
-綽	chog7	394
-締	ti5	321
-縐	ziu5	187
-缽	bad7	277
-胱	gong1	142
-腕	van3	449
-荐	zien5	77
-著	zhu5	1557
-蝙	pien1	308
-蝠	fug7	280
-襄	siong1	182
-豈	ki3	359
-輓	van3	103
-遐	gai2	103
-郡	kiun2	432
-銲	hon5	77
-阮	ngion1	313
-餚	hau2	122
-鴦	rhong1	206
-齦	ngien2	82
-𢰊	sung3	394
-㖹	pun2	76
-倩	cien5	395
-僮	zong5	163
-凱	kai3	1167
-塚	zung3	187
-奢	cha1	565
-庇	bi3	510
-彰	zhong1	354
-悵	zhong5	108
-憧	chung1	432
-懊	au5	118
-抵	di3	1002
-拷	kau3	133
-撰	chon5	746
-晌	xiong3	132
-柒	cid7	920
-柵	cag8	230
-樟	zhong1	168
-沛	pai5	396
-涔	chim2	76
-濁	chug8	351
-烘	fung1	411
-璋	zhong1	176
-箋	zien1	76
-糝	sam3	421
-紡	fong3	294
-縷	leu2	235
-肪	fong2	571
-薔	ciong2	87
-蟑	zhong1	159
-諄	dun1	76
-邁	mai5	509
-陌	med8	548
-陝	sham3	179
-仟	cien1	75
-倔	kud7	177
-勛	xiun1	278
-堆	doi1	444
-嫉	cid7	185
-扔	vang5	126
-殷	rhin1	338
-潦	lau2	177
-疼	dung1	332
-筐	kiong1	211
-筑	chug7	75
-綸	guan1	236
-腆	teem1	202
-酬	shiu2	901
-阡	cien1	75
-零	leen2	543
-佃	teen2	136
-忪	sung1	93
-標	piau1	648
-疏	sii1	224
-舞	mu3	778
-存	cun2	344
-支	zhii1	1317
-珊	san1	710
-現	xien5	2248
-研	ngien2	419
-調	teeu5	737
-愧	kui5	119
-扔	voi1	114
-推	toi1	957
-蠢	chun3	812
-解	gei3	837
-普	pu3	864
-魚	ng2	661
-仔	zii3	319
-另	nang5	963
-扭	ngiu3	369
-斗	deu5	345
-呼	fu2	576
-探	tam5	375
-醒	siang3	522
-蟲	chung2	599
-代	toi5	954
-弟	ti5	858
-扣	kieu5	389
-曲	kiud7	366
-隊	tui3	742
-撈	lou1	323
-症	zhin5	437
-脆	cioi5	164
-衝	chung1	627
-貼	teeb7	622
-載	zoi5	344
-鑿	cog8	146
-丈	chong5	541
-唱	chong5	786
-寒	hong2	375
-自	cid7	1919
-趕	gon3	697
-雨	rhu5	1020
-望	vong5	1024
-幅	gag7	532
-鬆	ciung2	402
-齊	ci2	1217
-嘍	leu5	106
-搜	shiu1	209
-明	min2	1851
-毒	tug8	702
-賽	coi5	887
-跳	teeu2	459
-吊	deeu5	328
-埋	mei2	983
-易	rhii5	567
-席	ciag8	611
-狂	kong2	534
-衝	chung5	475
-世	shii5	914
-拱	gung3	121
-朝	chau2	197
-唸	teen5	132
-塞	sed7	308
-旱	hong1	120
-溜	liu5	252
-碰	pong1	235
-緣	rheen2	216
-腥	ciang5	151
-襯	chin5	272
-降	gong5	236
-仇	shu2	151
-吠	poi5	78
-編	pien1	246
-藐	miau3	50
-阻	zii3	339
-擁	rhung3	314
-滑	vied8	406
-爭	zen1	351
-斂	liam5	161
-煲	pu2	387
-絲	sii1	571
-丸	rheen2	228
-屈	kiud8	404
-弄	nung5	180
-根	giun1	664
-磨	mou5	287
-貓	ngiau5	387
-輪	lun2	451
-鹹	heem2	308
-參	sem1	794
-囊	nong2	215
-待	tai5	463
-省	sen3	287
-踢	tid7	380
-野	rha3	571
-錄	liud8	428
-預	rhii5	594
-叉	cab7	243
-墓	mu5	112
-捷	ciab8	168
-更	gen1	709
-癡	chei1	85
-監	gam5	361
-祠	tung2	57
-笠	lib7	301
-舍	sha5	232
-悔	fui5	176
-斑	been1	167
-涉	shab8	314
-滷	lu1	52
-燜	mun3	152
-累	lui5	298
-菲	bui1	256
-躁	cau5	101
-參	cam1	623
-嘴	zhoi5	456
-契	kei5	257
-像	chong3	625
-契	sied7	233
-娘	oi1	391
-更	gen3	544
-痢	li5	243
-論	lun5	938
-息	sed7	265
-投	teu2	785
-純	chun2	223
-肯	ken3	418
-助	cii5	663
-參	cem1	454
-興	xin3	413
-謝	cia5	511
-吸	bog8	469
-執	zhid7	438
-嫂	sou5	402
-擇	tog8	391
-浪	long5	351
-筒	tung2	285
-適	did7	103
-鋪	pu5	318
-刺	ciug7	274
-劈	pid7	165
-勁	kiang5	241
-危	ngui2	306
-叨	tou2	149
-吃	kied8	275
-宿	siu5	174
-建	gien5	568
-扶	pu2	154
-拈	ngiam1	135
-捏	need7	85
-梗	guang3	185
-沖	chung1	271
-溝	gieu1	254
-漂	piau3	135
-狹	heeb8	99
-癲	deen1	178
-窿	lung2	109
-肺	pui5	237
-艾	ngie5	240
-茄	kiau2	289
-蓄	xiud7	120
-蝦	ha2	244
-裙	kun2	186
-覆	pug7	221
-蹬	den1	94
-駝	tou2	173
-亭	tin2	82
-侮	v3	71
-僮	tung2	20
-凱	koi3	142
-劣	lod7	109
-咳	kied7	80
-咽	rheen5	45
-墳	pun2	103
-忪	zhung1	12
-恬	teem2	23
-掙	zang5	71
-攬	lam5	160
-椏	va1	25
-楓	bung1	50
-殷	rheen1	42
-洞	tung5	153
-熊	rhung2	217
-牸	cii5	140
-疼	tung1	42
-笛	tid8	50
-筐	kong1	27
-篾	meed8	39
-紡	piong3	36
-綸	lun2	30
-肪	biong1	70
-脅	xiab8	130
-著	zhog7	29643
-蓬	pung2	80
-蔑	meed8	21
-蝠	pid8	34
-辰	shin2	176
-遐	cai2	12
-陶	rhau2	109
-隆	lung2	165
-雁	rheen5	58
-馮	pung2	145
-黴	mi2	34
-齦	ngiun2	9
-佃	teen5	14
-刺	cii5	182
-唇	shun2	57
-妥	tou5	92
-庇	bi5	49
-攏	lung3	85
-棧	can5	77
-烘	fung2	40
-著	chog8	1748
-蓬	pung5	63
-跪	kui5	77
-辰	shun2	140
-刻	kad7	68
-沾	deb7	13
-合	gab7	37
-孤	gou1	27
-尿	ngiau5	23
-往	gong1	49
-得	deed7	9
-敲	kug7	6
-的	dag8	616
-盲	mou1	4
-紅	gung1	17
-罵	tu1	4
-衰	coi1	11
-谷	lug8	14
-谷	rhug8	14
-醒	ciang3	16
-雜	zab8	49
-點	ngam3	32
+𠊎	ngai2	20670655
+佢	gi2	196553
+唔	m2	196119
+一	rhid7	151095
+得	de3	97054
+好	hau5	90744
+去	ki5	81127
+來	loi2	78410
+有	rhiu1	118656
+食	shid8	57006
+個	gei5	50370
+人	ngin2	43206
+莫	mog8	14567
+做	zou5	48761
+就	ciu5	53148
+裏	li3	45760
+愛	oi5	32978
+下	ha1	43946
+頭	teu2	32767
+子	zii3	33958
+事	sii5	42411
+大	tai5	71609
+錢	cien2	23146
+開	koi1	42400
+出	chud7	57061
+水	shui3	40444
+緊	gin3	26475
+腳	giog7	29128
+項	hong5	10573
+崖	ngai2	23131
+用	rhung5	39690
+路	lu5	25048
+屋	vug7	21493
+行	hang2	21241
+身	shin1	30049
+講	gong3	20699
+看	kon5	14365
+盲	mang2	8857
+靠	kau5	10800
+分	fun1	19984
+打	da3	31089
+米	mi3	13651
+豬	zhu1	17798
+心	sim1	35014
+還	han2	18154
+東	dung1	18113
+風	fung1	18513
+三	sam1	29890
+交	gau1	19986
+着	zhog7	2319
+死	si2	26272
+倒	dou3	20640
+係	hei5	14994
+全	cion2	23638
+落	log7	14734
+牛	ngiu2	15184
+雞	gei1	17940
+西	si1	19971
+了	lei1	24052
+家	ga1	41669
+上	shong1	27866
+兩	liong1	28093
+時	shii2	39751
+字	cii5	12359
+過	gou5	46038
+手	shiu2	34065
+真	zhin1	23806
+煙	rheen1	7677
+通	tung1	16150
+貨	fou5	11687
+皮	pi2	9369
+到	dou5	37369
+生	sang1	23825
+門	mun2	18146
+公	gung1	11654
+定	ten5	24202
+好	hou3	11092
+只	zhii3	22475
+包	bau1	13239
+轉	zhon3	10790
+目	mug7	15149
+拿	na1	13818
+樹	shu5	7983
+對	dui5	26939
+敢	gam3	5751
+知	di1	10166
+菜	coi5	11454
+屎	shii3	9837
+入	ngib8	26332
+日	ngid7	43750
+閉	bi5	3974
+起	ki3	19527
+等	den3	20522
+火	fou3	14849
+老	lou3	23382
+田	teen2	10111
+小	siau3	18616
+面	mien5	23273
+管	guan3	9809
+鳥	deeu1	4253
+藥	rhog8	7651
+書	shu1	11482
+完	van2	13779
+氣	ki5	17356
+信	sin5	13950
+擺	bai3	8570
+布	bu5	6758
+阿	a1	8421
+光	guong1	12206
+十	shib8	18559
+學	hog8	21122
+神	shin2	11371
+名	miang2	8665
+燒	shau1	10546
+件	kien5	13241
+柴	cai2	2991
+單	dan1	10190
+間	gien1	16179
+酒	ziu3	10031
+多	dou1	8128
+套	tou5	7569
+細	sei5	7871
+筆	bid7	7095
+味	mui5	9196
+情	cin2	16347
+順	shun5	6065
+車	cha1	15847
+碗	van3	5291
+走	zeu2	14200
+粉	fun3	6693
+山	san1	13184
+帶	dai5	9519
+當	dong1	7392
+精	zin1	6947
+索	sog7	7186
+病	piang5	10152
+亂	lon5	7009
+想	siong3	7111
+都	dou1	35057
+花	fa1	12191
+中	dung1	21360
+命	miang5	7049
+年	neen2	13517
+地	ti2	30870
+挖	va1	2512
+石	shag8	9251
+泥	nei2	6349
+種	zhung3	8713
+教	gau1	11190
+直	chid8	12872
+見	gien5	16641
+紙	zhii3	8229
+肉	ngiug7	10625
+聲	shang1	7988
+飯	pon5	12758
+熟	shug8	5179
+淨	ciang5	7956
+勢	shii5	6991
+睡	shoi5	6429
+腰	rhau1	3959
+少	shau3	10291
+衰	sui1	6975
+又	rhiu5	18208
+新	sin1	17312
+久	giu3	5090
+衫	sam1	10869
+方	fong1	18152
+後	heu1	28557
+工	gung1	17304
+天	teen1	18056
+服	fug8	7782
+硬	ngang5	6589
+覓	med7	1964
+點	deem3	20459
+力	lid8	16953
+草	cou3	6016
+禾	vou2	6190
+夜	rha5	9318
+底	dei3	9952
+電	teen5	15342
+毛	mou1	8762
+盡	cin5	6710
+儕	sa2	3749
+收	shiu1	14748
+局	kiug8	7969
+難	nan2	8528
+算	son5	11469
+閒	han2	4409
+塊	kuai5	6263
+結	gied7	11449
+使	sii3	6627
+坐	cou1	5552
+骨	gud7	5600
+村	cun1	5124
+四	si5	11278
+功	gung1	7480
+聽	ten1	5453
+壞	fai5	4977
+留	liu2	9350
+搭	dab7	8060
+意	rhii5	17788
+得	ded7	5313
+理	li1	15979
+長	zhong3	11757
+買	mai1	5267
+紅	fung2	9451
+麻	ma2	6263
+汝	hen2	5238
+發	fad7	20328
+會	fui5	15344
+嬤	ma2	5159
+牆	ciong2	4855
+份	fun5	5990
+成	chin2	16577
+配	pui5	5414
+燈	den1	5491
+別	pied8	9410
+五	ng3	9877
+款	kuan3	6197
+線	sien5	7229
+拉	la1	7700
+切	cied7	3494
+號	hou5	8048
+平	piang2	8674
+本	bun3	18712
+補	bu3	5503
+放	fong5	13444
+爾	ni1	4907
+口	keu3	11936
+翻	fan1	5053
+贏	rhang2	5729
+隔	gag7	5369
+割	god7	4111
+肚	du3	7036
+裝	zong1	7946
+房	fong2	5378
+毋	m2	4638
+督	dug7	2753
+識	shid7	9330
+前	cien2	21614
+比	bi3	15526
+慣	guan5	5251
+脫	tod7	3093
+量	liong2	5571
+解	gai3	11164
+爺	rha2	4498
+州	zhiu1	4284
+性	sen1	9054
+爲	vui2	869
+掛	gua5	4274
+甲	gab7	4297
+在	cai5	20695
+鬥	deu5	5454
+寫	sia3	5461
+搞	gau3	7840
+團	ton2	6854
+總	zung3	8048
+願	ngien5	4988
+臭	chiu5	4297
+記	gi5	11670
+人	ngin3	4320
+斷	don5	5334
+茶	ca2	6141
+親	cin1	7086
+架	ga5	6792
+同	tung2	25141
+先	sien1	16742
+動	tung1	14397
+主	zhu3	17380
+馬	ma1	10978
+節	zied7	6388
+高	gou1	14285
+把	ba3	8046
+空	gung1	6897
+存	sun2	4092
+醫	rhii1	7634
+缺	kied7	3500
+惹	ngia1	2555
+爛	lan5	5377
+賭	du3	3544
+照	zhau5	6722
+鞋	hei2	4574
+取	ci3	6744
+襖	ou3	1747
+招	zhau1	4732
+重	chung1	7917
+鴨	ab7	4146
+差	ca1	4749
+陰	rhim1	3700
+話	fa5	20858
+拖	tou1	4864
+擔	dam1	3759
+層	cen2	5818
+尋	cim2	4476
+冷	len1	7441
+溫	vun1	2361
+廣	guong3	6789
+退	tui3	4738
+撿	giam3	2999
+牌	pai2	6738
+暗	am5	3799
+晾	lang2	1136
+背	ba2	8385
+排	pai2	7945
+針	zhim1	4105
+清	ciang1	8278
+眠	min2	2127
+張	zhong1	9778
+河	hou2	4361
+滿	man1	6732
+縣	xien5	1799
+數	sii3	6932
+乾	gon1	3963
+界	gai5	7863
+辦	pan5	5012
+攤	tan1	2102
+疊	teeb8	1637
+再	zai5	11069
+止	zhii3	5163
+文	vun2	8410
+罵	ma5	1713
+夫	fu1	4968
+深	chim1	5546
+驚	giang1	4874
+賣	mai5	3551
+準	zhun3	5730
+隻	zhag7	10971
+粗	cu1	2873
+番	fan1	8488
+斤	gin1	3279
+桌	zog7	3996
+幾	gi3	3494
+牀	cong2	3839
+向	xiong5	8282
+條	teeu2	11693
+喊	hem5	5512
+怕	pa5	5430
+狗	geu3	8981
+連	lien2	10158
+籠	lung2	2175
+熱	ngied8	7814
+犯	fam5	4115
+安	on1	9021
+下	ha5	4397
+戲	xi3	6109
+頭	teu3	3278
+穩	vun3	5069
+黃	vong2	8569
+讀	teu8	6682
+煮	zhu3	3273
+求	kiu2	7894
+半	ban5	8915
+塌	lab7	1045
+貌	mau5	1911
+欸	ei3	7385
+價	ga5	11086
+共	kiung5	7640
+接	ziab7	9485
+無	mou2	3179
+樣	rhong5	11767
+印	rhin5	4687
+白	pag8	9918
+考	kau3	5997
+輸	shu1	5022
+粥	zhug7	3226
+谷	gug7	4595
+堆	dui1	3696
+窗	cung1	2413
+叼	diau1	1138
+苗	miau2	2973
+牽	kien1	1676
+舊	kiu5	5234
+佔	zham5	2825
+穿	chon1	3632
+抄	cau1	2001
+受	shiu5	9502
+軟	ngion1	2853
+抬	toi2	1231
+鐵	teed7	6312
+推	tui1	8556
+擦	cad7	3352
+流	lau2	6609
+政	zhin5	10951
+養	rhong1	4526
+位	vui5	2985
+法	fab7	13305
+彈	tan2	2676
+影	rhang3	9775
+竹	zhug7	3606
+鑊	vog8	3802
+尾	mui1	7322
+認	ngin5	9104
+正	zhang1	2894
+洗	sei3	2894
+作	zog7	12477
+貪	tam1	2409
+禮	li1	4693
+蓋	goi5	2360
+標	biau1	5178
+今	gim1	2848
+糞	bun5	2415
+運	rhun5	7343
+女	ngi3	10185
+堂	tong2	5543
+部	pu5	9795
+和	fou2	10822
+相	sion5	5018
+撒	sa3	1169
+角	gog7	8806
+顧	gu5	3650
+育	rhug7	3132
+借	zia5	3292
+歌	gou1	5660
+盤	pan2	6264
+香	xiong1	14415
+古	gu3	5700
+步	pu5	5745
+月	ngied8	15205
+金	gim1	10447
+害	hoi5	3825
+剝	bog7	1281
+租	zii1	3521
+汗	hon5	2803
+期	ki2	11935
+道	tou5	11341
+片	peen3	5778
+抽	chiu1	4189
+妹	moi5	2662
+射	sha5	4510
+刀	dou1	4544
+討	tou3	4180
+禽	kim2	997
+羣	kiun2	433
+色	sed7	7982
+外	nguai5	12599
+守	shiu3	4357
+矮	ei3	2738
+飽	bau3	1955
+短	don3	5114
+摸	mia1	2786
+近	kiun1	5709
+邊	bien1	9228
+殺	sad7	5149
+被	pi1	8766
+閃	sham3	2379
+里	li1	8912
+鼓	gu3	2701
+利	li5	10652
+實	shid8	14364
+飛	fui1	5766
+扇	sheen5	2292
+英	rhin1	8101
+拆	cag7	2443
+摘	zag7	1281
+也	rha1	5868
+虧	kui1	1360
+幹	gon5	2400
+救	giu5	4545
+設	sheed7	4729
+輕	kiang1	3301
+客	kag7	8065
+油	rhiu2	6150
+箱	siong1	2510
+褲	ku5	6403
+送	sung5	5627
+關	guan1	9566
+幫	bong1	6393
+爪	zau3	1924
+青	ciang1	3673
+駁	bog7	2508
+苦	ku3	4080
+合	hab8	9601
+圍	vui2	5363
+念	neem5	3318
+肝	gon1	2271
+假	ga3	3869
+齒	chii3	1959
+鄉	xiong1	2505
+賴	lai5	3641
+弱	ngiog8	3048
+松	ciung2	2555
+賬	zhong5	1587
+板	ban3	4315
+場	chong2	15490
+店	deem5	5587
+戶	fu5	3415
+雄	xiung2	2758
+揩	kai1	1194
+球	kiu2	10867
+自	cii5	17527
+疾	cid8	1567
+經	gen1	2389
+胡	fu2	2524
+零	len2	3435
+溪	kei1	909
+牙	nga2	6648
+疏	sou1	1481
+鏟	can3	1317
+鐘	zhung1	5915
+繳	giau3	1220
+物	vud8	7615
+伙	fou3	2797
+廠	chong3	2555
+樂	log8	3313
+耐	nai5	3041
+凳	den5	1932
+疑	ngi2	4475
+脣	shun2	2159
+停	ten2	4779
+爽	song3	2167
+給	gib7	2731
+遠	vien3	4368
+咬	ngau1	1983
+顯	xien3	4241
+魚	ngi2	4652
+拗	au3	1682
+銀	ngiun2	5111
+扔	cou2	772
+薄	pog8	2173
+餐	con1	4024
+偷	teu1	3041
+虛	xi1	2104
+鎖	sou3	2455
+化	fa5	6829
+探	dam1	2750
+派	pai3	5147
+蚊	mun1	3689
+證	zhin5	6075
+破	pou5	4341
+足	ziug7	7030
+壁	biag7	2722
+班	ban1	7396
+百	bag7	7481
+邪	sia2	1271
+回	fui2	8552
+叢	cung2	650
+薯	shu2	2936
+黏	nem2	1074
+頂	den3	4888
+林	lim2	4740
+彎	van1	1302
+孝	hau5	1944
+棚	pang2	1441
+土	tu3	3797
+迷	mi2	3756
+尖	ziam1	2715
+葉	rhab8	3016
+騙	pien5	1802
+搖	rhau2	1649
+灰	foi1	2913
+橋	kiau2	2655
+掘	kud8	970
+扭	neu3	2479
+批	pei1	3877
+旁	pong2	1894
+叫	giau5	6917
+芽	nga2	1018
+扛	gong1	976
+託	tog7	1418
+傢	ga1	1436
+偏	pien1	2277
+鈍	tun5	901
+鱗	lin1	907
+代	dai5	7126
+塗	tu2	982
+楚	cu3	3188
+淘	tou2	1350
+添	teem1	2415
+領	liang1	4343
+才	cai2	3903
+傷	shong1	5624
+筋	giun1	1968
+衣	rhii1	4567
+拳	kien2	2502
+郎	long2	1886
+夠	geu5	6252
+哥	gou1	2059
+婆	pou2	2059
+盲	mang3	885
+壽	shiu5	1900
+漏	leu5	1744
+六	liug7	6335
+拼	pin1	1406
+李	li3	4667
+羞	siu1	1914
+度	tu5	6328
+分	fun5	2009
+叔	shug7	2001
+趣	ci5	2683
+將	ziong1	7547
+懶	nan1	2691
+於	rhii2	10508
+南	nam2	4620
+選	sion3	7183
+粕	pog7	278
+熬	ngau2	695
+能	nen2	10370
+鑿	cam5	1054
+鬼	gui3	6044
+圖	tu2	4129
+晝	zhiu5	3491
+支	gi1	7401
+散	san3	2656
+粄	ban3	1290
+膿	nung2	1286
+挪	nou2	1020
+捆	kun3	617
+活	fad8	5730
+秤	chin5	2015
+權	kien2	5240
+適	shid7	2985
+帝	di5	2542
+捉	zog7	2445
+查	ca2	3335
+炮	pau5	2335
+瓜	gua1	3569
+積	zid7	3521
+宗	zung1	2846
+處	chu3	4813
+血	fied7	4519
+貴	gui5	4186
+急	gib7	3502
+歸	gui1	2393
+畏	vui5	1465
+住	chu5	8608
+刨	pau2	1687
+晴	ciang2	1742
+鉤	geu1	984
+𨀣	ki1	203
+指	zhii3	9432
+搶	ciong3	2952
+望	mong5	7532
+事	shei5	2803
+案	on5	5266
+歇	xied7	893
+站	cam5	3699
+限	heen1	4001
+及	kib8	9959
+撤	cheed8	1521
+珠	zhu1	3945
+肥	pui2	3837
+炒	cau3	4134
+軍	giun1	5372
+陪	pui2	1927
+坎	kam3	805
+隊	chui5	4718
+曲	kiug7	2325
+篩	ci1	807
+初	cii1	3942
+究	giu1	3283
+尊	zun1	2191
+脆	cei5	1068
+春	chun1	3778
+快	kuai5	6460
+撈	leu2	2078
+武	v3	3548
+移	rhii2	2612
+報	bou5	8239
+二	ngi5	7629
+脾	bi2	1135
+跌	deed7	5547
+劃	vag8	3010
+封	fung1	3012
+倚	rhii3	965
+機	gi1	11984
+咒	zhiu5	746
+透	teu5	3805
+軸	chug8	789
+不	bud7	18389
+賊	ced8	2390
+低	dei1	5605
+姆	mei1	1674
+湯	tong1	2930
+耳	ngi3	3850
+嫩	nun5	1157
+息	sid7	5249
+縫	fung2	961
+覺	gog7	3782
+問	mun5	1658
+敲	kau1	1051
+每	mui1	4977
+畫	fa5	2816
+遮	zha1	2553
+承	shin2	3064
+臊	sou1	917
+臺	toi2	4835
+可	kou3	15797
+枯	ku1	760
+賺	con5	2995
+笑	siau5	5602
+霸	ba5	1872
+秋	ciu1	2601
+串	chon5	2250
+額	ngiag7	2855
+另	len5	4857
+梅	mui2	2041
+股	gu3	6446
+餵	vui5	723
+怪	guai5	3351
+欠	kiam5	1663
+甜	teem2	2278
+編	bien1	2193
+音	rhim1	4276
+業	ngiab8	7546
+鼻	pi5	3959
+引	rhin3	4381
+舞	mou3	3459
+鬧	nau3	2409
+胚	poi1	372
+蜂	pung1	1483
+傳	chon2	3679
+犁	lei2	1788
+跳	tiau2	3196
+審	shim3	2273
+特	ted8	6841
+糧	liong2	1572
+隨	sui2	3565
+獨	tug8	3600
+現	xien3	10087
+滴	did7	4694
+濫	lam3	726
+研	ngien1	1870
+糊	fu2	1243
+請	ciang3	3512
+膠	gau1	2787
+除	chu2	5249
+吹	choi1	2718
+該	gai1	1542
+冤	vien1	1124
+凶	xiung1	806
+搜	seu1	1370
+秧	rhong1	1474
+羊	rhong2	1904
+淺	cien3	1228
+騰	tin2	927
+師	sii1	6284
+斜	cia2	803
+死	si3	2627
+付	fu5	2414
+廳	ten1	2807
+羹	gang1	1245
+哈	ha1	1808
+赴	fu5	991
+愧	kui3	529
+攪	gau3	1078
+凍	dung5	1979
+燙	tong5	805
+滾	gun3	1919
+蠻	man2	1041
+踭	zang1	1167
+國	gued7	15451
+賞	shong3	1788
+輩	bui5	1468
+炸	za5	2293
+語	ngi1	3157
+魯	lu1	1286
+普	pu1	3894
+沙	sa1	5564
+賽	soi3	5828
+吊	diau5	2241
+惡	og7	2290
+章	zhong1	2355
+落	log8	1476
+闊	kuad7	1606
+哨	sau5	659
+揹	ba2	550
+墟	xi1	1376
+描	miau2	818
+辣	lad8	1645
+改	goi3	5237
+第	ti5	6644
+北	bed7	4795
+簡	gien3	2827
+龍	liung2	5188
+雷	lui2	3294
+棺	guan1	1103
+盒	hab8	1317
+裏	di1	198
+塵	chin2	1764
+消	siau1	4914
+萬	van5	6748
+資	zii1	7221
+世	shei5	6623
+極	kid8	3692
+罩	zau5	1692
+腸	chong2	1936
+墨	med8	2288
+棉	mien2	1354
+舂	zhung1	773
+斗	deu3	1529
+虎	fu3	1845
+鑽	zon5	2360
+季	gi5	4028
+麫	mien5	141
+讓	rhong5	3074
+刻	ked7	3449
+嫲	ma2	1401
+橫	vang2	2856
+策	ced7	2418
+表	biau3	8671
+遇	ngi5	2590
+八	beed7	4879
+槍	ciong1	1789
+原	ngien2	6658
+鋸	gi5	1068
+上	shong3	2779
+嘔	eu3	1178
+園	vien2	3657
+淹	rham1	389
+舀	rhau3	768
+貼	deeb7	3156
+降	hong2	1731
+題	ti2	6376
+便	pien5	4759
+痠	son1	315
+兩	liong3	2805
+帕	pa5	1471
+搡	sung3	330
+果	gou3	4355
+坑	kang1	1514
+凜	lim3	371
+呼	fu1	2524
+丟	diu1	1268
+屙	ou1	1967
+胎	toi1	1325
+雪	sied7	2667
+換	van5	3821
+歪	vai1	847
+僅	giun3	1736
+挾	giab8	864
+豆	teu5	5023
+手	shiu3	3406
+罰	fad8	1653
+迫	bed7	2121
+染	ngiam5	2206
+嫌	xiam2	1775
+纏	cheen2	951
+撇	pied7	3099
+抵	dei3	3415
+災	zai1	1591
+縮	sug7	2138
+刊	kan1	870
+清	cin1	2847
+填	tien2	1402
+失	shid7	5310
+拑	kiam2	331
+答	dab7	1294
+蟲	chung1	2660
+軛	ag7	667
+醒	siang2	2240
+頓	dun3	2040
+城	shang2	4644
+浮	feu2	1284
+辭	cii2	1444
+壓	ab7	3274
+奇	ki2	2945
+搬	ban1	1665
+襯	cen5	1850
+尼	ni2	3424
+拱	giung3	781
+栽	zai1	457
+爬	pa2	1354
+梨	li2	1387
+沒	mud8	4655
+掌	zhong3	2709
+祭	zi5	841
+桶	tung3	1448
+殮	liam5	845
+禍	fou5	1070
+從	ciung2	4844
+捨	sha3	1183
+產	san3	4912
+凹	au1	896
+剪	zien3	1879
+炕	hang1	380
+緣	vien2	1432
+脈	mag7	3410
+拌	pan1	579
+旱	hon1	791
+耙	pa2	1508
+餅	biang3	1823
+值	chid8	4125
+煩	fan2	2035
+踏	tab8	1426
+強	kiong2	2760
+思	sii1	3570
+皺	ziu5	1159
+盆	pun2	1636
+罌	ang1	1554
+薦	zien5	981
+齋	zai1	1591
+寒	hon2	1751
+毒	teu5	3824
+醜	chiu3	1618
+鬆	sung1	2019
+啱	ngam1	2714
+枉	vong3	871
+甕	vung5	1416
+組	zu1	4072
+鉗	kiam2	646
+七	cid7	3641
+擋	dong3	1079
+稈	gon3	1802
+扣	keu5	1671
+症	zhin3	1946
+某	meu1	1532
+要	rhau1	15962
+門	mun3	1817
+債	zai5	1888
+恆	hen2	2949
+痰	tam2	679
+帳	zhong5	1227
+雨	rhu3	4642
+體	ti3	6341
+柄	biang5	476
+膽	dam3	2328
+遲	chii2	2555
+潭	tam2	533
+糶	teeu5	232
+繞	ngiau3	890
+席	sid8	3499
+早	zou3	1182
+曬	sai5	2013
+刮	guad7	1106
+如	rhu2	9979
+宜	ni2	2958
+務	v5	4432
+嬌	giau1	992
+腔	kiong1	752
+唱	chong3	3490
+欄	lan2	1556
+而	rhii2	10134
+載	zai3	1472
+尿	neeu5	2820
+常	shong2	6147
+陀	dou2	726
+糙	cou5	384
+蠟	lab8	858
+千	cien1	4336
+密	med8	2434
+屍	shii1	2095
+竈	zou5	1627
+蓆	ciag8	479
+丈	chong1	2360
+燻	xiun1	387
+嘍	leu1	516
+母	mu1	4677
+穴	xied8	702
+菇	gu1	1114
+觸	chug7	1662
+調	diau5	2413
+阻	zu3	2162
+露	lu5	3029
+吠	pui5	495
+賤	cien5	1141
+拔	bad8	1854
+埋	mai2	5101
+或	fed8	5659
+晡	bu1	1120
+之	zii1	10312
+匠	ciong5	983
+吵	cau2	1226
+塞	sai5	1825
+級	kib7	3777
+膏	gau1	1001
+嚇	hag7	1907
+盞	zan3	727
+次	cii5	8644
+糟	zou1	1430
+慢	meen5	3226
+撥	bad7	1121
+追	zui1	3681
+尺	chag7	2141
+損	sun3	1812
+明	miang2	8971
+朋	pen2	4275
+賒	cha1	645
+加	ga1	9426
+目	mug8	1519
+霧	v5	1146
+弟	tei1	3275
+即	zid7	6317
+妙	miau3	894
+變	bien5	5546
+酸	son1	1577
+靚	liang5	3490
+冒	mou5	1508
+衝	cung1	2428
+冬	dung1	2400
+壩	ba5	627
+拐	guai3	976
+蓀	sun1	251
+𨄜	lau1	279
+篷	pung2	514
+絕	cied8	3263
+撐	cang5	2091
+缸	gong1	1745
+蔗	zha5	1262
+上	shong5	2088
+突	tud8	3469
+爭	zang1	2276
+兄	xiung1	2216
+寮	liau2	629
+感	gam3	6213
+湊	ceu5	991
+須	si1	3230
+巧	kau3	1301
+溼	shib7	1053
+刷	sod7	1636
+幅	fug7	2222
+吞	tun1	1159
+星	sen1	5984
+樓	leu2	6664
+粹	cui5	931
+升	shin1	5814
+演	rheen5	3857
+掄	lem2	264
+費	fui5	3196
+崗	gong1	1050
+暖	non1	1438
+頑	nguan2	554
+庫	ku5	1016
+習	sib8	2660
+課	kou5	2459
+仇	shiu2	839
+姓	siang5	1732
+藐	mau3	279
+捋	lod8	793
+歲	sei5	4351
+涼	liong2	1955
+廟	miau5	812
+忍	ngiun1	1580
+未	vui5	6606
+遊	rhiu2	3954
+陷	ham5	1054
+鼠	chu3	1707
+木	mug7	2581
+煞	sad7	971
+言	ngien2	4303
+持	chii2	5789
+生	sen1	1907
+蒙	mung2	1114
+介	gai5	4899
+籌	chiu2	1337
+翹	xiau5	832
+削	siog7	929
+應	en5	5323
+旺	vong5	1925
+科	kou1	3474
+以	rhii2	16711
+保	bou3	5629
+撞	cong5	2271
+殼	kog7	1225
+返	fan3	3056
+薸	piau2	176
+任	rhim5	5180
+友	rhiu1	7076
+巴	ba1	6173
+鎮	zhin3	1053
+狂	kuong2	2408
+稅	shoi5	834
+腥	siang1	743
+麥	mag8	1980
+佬	lou3	922
+餓	ngou5	1026
+各	gog7	3054
+伯	bag7	910
+厚	heu5	1165
+着	chog8	137
+鏡	giang5	2333
+形	xin2	3234
+超	chau1	4470
+姑	gu1	897
+擂	lui2	761
+鵝	ngou2	823
+依	rhii1	3605
+啞	a3	1230
+礙	ngoi5	1016
+枋	biong1	205
+逆	ngiag8	1260
+菸	rheen1	365
+醬	ziong5	784
+塘	tong2	2114
+容	rhung2	3870
+府	fu3	4630
+狼	long2	1252
+匯	fui5	1100
+婚	fun1	2733
+屬	shug8	2783
+然	rheen2	8514
+萍	pin2	366
+匪	fui1	727
+完	van3	1372
+罪	cui5	2741
+試	chii5	2579
+內	nui5	6175
+牯	gu3	2300
+左	zou3	3171
+暴	bau5	2615
+姨	rhii2	856
+扒	pa2	861
+立	lib8	5046
+鉛	kien1	596
+植	chid8	827
+眼	ngien3	6084
+捅	tung5	289
+煲	bou1	2184
+陳	chin2	3145
+姜	giong1	1206
+此	cii3	3689
+蕃	fan1	291
+踢	ted7	2438
+傘	san3	672
+潮	chau2	1708
+亡	mong2	1698
+兼	giam1	1624
+男	nam2	5750
+雙	sung1	3137
+刪	san1	630
+狀	cong5	2062
+磚	zhon1	1143
+負	fu5	2902
+壯	zong5	874
+孫	sun1	1476
+氏	shii5	776
+祖	zu3	1921
+胖	bang5	477
+嫁	ga5	2289
+寶	bou3	2680
+掃	sou5	1954
+溜	liu3	1104
+衛	vui3	1259
+謂	vui5	2108
+鈴	liang1	605
+砍	kam3	477
+碎	sui5	1239
+禁	gim5	2530
+刑	xin2	1387
+午	ng3	1941
+折	zheed7	1579
+末	mad8	1333
+材	cai2	1991
+棍	gun5	1627
+澤	ced8	1364
+籮	lou2	1105
+行	hong2	814
+間	gien3	1616
+堵	du1	508
+愁	seu2	834
+易	rhid8	2130
+杉	cam5	704
+格	gag7	4092
+辱	rhug8	855
+逢	fung2	1014
+鑼	lou2	1092
+剃	tei5	1257
+威	vui1	2885
+攢	zan5	248
+斬	zam3	1321
+爆	pau5	4579
+規	gui1	2266
+預	rhu5	3638
+倉	cong1	1557
+傅	fu5	1303
+匹	pid7	689
+抹	mad7	1008
+提	ti2	3211
+藏	cong2	934
+貓	miau5	2212
+攻	gung1	2791
+暑	chu3	815
+腦	nou3	3003
+譜	pu3	833
+乖	guai1	1510
+弄	lung3	1021
+網	miong3	4618
+腐	fu3	1647
+計	gi5	2960
+促	cug7	923
+唸	neem5	556
+幼	rhiu5	1235
+葡	pu2	866
+戰	zheen5	4921
+杖	chong3	517
+段	ton5	2780
+江	gong1	1930
+飼	cii5	384
+寡	gua3	1018
+櫥	chu2	1116
+茫	mong2	473
+袖	ciu5	912
+契	gied7	1936
+替	tei5	1385
+裁	cai2	1872
+賢	xien2	1039
+馴	shun2	316
+埔	bu1	980
+抓	za1	593
+捐	gien1	1495
+昏	fun1	810
+催	cui1	843
+儘	cin3	286
+巖	ngam2	552
+抱	pou3	1139
+玻	bou1	1080
+瓦	nga3	1389
+符	fu2	1135
+術	sud8	2760
+醇	shun2	425
+魷	rhiu2	361
+奸	gien1	752
+巷	hong5	887
+握	vog7	1038
+柔	rhiu2	753
+系	xi3	2479
+紀	gi3	2597
+絲	si1	2910
+臂	bi3	1580
+蟻	ngei5	1453
+遂	sui5	657
+閘	cab8	1205
+駛	sii3	1700
+供	giung5	2091
+僱	gu5	832
+掀	xien1	434
+焦	ziau1	1273
+耕	gang1	1033
+走	zeu3	1419
+鹽	rham2	1096
+備	pi5	3365
+嘗	shong2	1088
+枒	va1	115
+榨	za5	427
+炎	rham2	1515
+盈	rhin2	1339
+碑	bi1	572
+聾	lung1	459
+崩	ben1	851
+市	shii5	6557
+梳	sii1	1130
+椒	ziau1	1076
+泉	can2	845
+綿	mien2	860
+袋	toi5	2090
+兇	xiung1	886
+卜	bug7	571
+婿	sei5	762
+杯	bui1	1420
+猜	cai1	841
+獅	sii1	1254
+癡	chii1	516
+逞	chin3	331
+錄	liug8	2421
+委	rhei5	1873
+恩	en1	1600
+戴	dai5	2000
+找	zau3	1622
+滷	lou5	340
+當	dong5	740
+丁	den1	1716
+巡	sun2	775
+擁	rhung1	1368
+柏	bag7	1279
+柿	sii5	469
+祠	cii2	342
+茅	mau2	658
+黑	hed7	3809
+喝	hod7	1068
+粘	zham1	733
+膩	nei5	491
+陽	rhong2	1825
+儀	ngi2	1250
+屐	kiag8	439
+己	gi3	6720
+濺	zien1	223
+猛	mang1	728
+裂	lied8	1091
+抆	vun2	190
+挺	ten3	768
+炭	tan5	794
+省	sang3	1576
+碓	doi5	1410
+剿	ziau3	284
+博	bog7	1958
+卯	mau1	210
+摺	zhab7	728
+汶	vun2	433
+灌	guan5	718
+牲	sang1	935
+綆	gang5	99
+聯	lien2	4271
+銷	siau1	1629
+姊	zi3	1442
+根	giung1	3381
+璃	li2	975
+詭	gui3	282
+途	tu2	1797
+嚴	ngiam2	2195
+據	ki3	3283
+桃	tou2	1011
+渺	miau3	314
+滲	sem5	551
+濟	zi5	2452
+癢	rhong1	540
+還	van2	727
+鮮	sien1	2217
+齊	cei2	3542
+分	bun1	707
+展	dien3	3303
+我	ngou1	11843
+楊	rhong2	1334
+泡	pau5	1171
+篇	pien1	1063
+逃	tou2	1359
+屁	pi5	1021
+庵	am1	417
+矩	gi3	540
+膀	pong2	627
+鹹	hem2	1538
+䀹	shab7	161
+告	gou5	651
+簾	liam2	494
+閹	rham1	442
+困	kun5	1427
+坪	piang2	608
+窯	rhau2	247
+緒	si5	1130
+險	xiam3	2507
+具	ki3	2158
+地	ti5	3080
+沾	zham1	461
+萄	tou2	682
+典	deen3	1535
+凸	tud8	593
+勤	kiun2	1127
+旗	ki2	1724
+最	zui5	8578
+灑	sa3	592
+良	liong2	1813
+恭	giung1	696
+插	ciab7	1510
+潑	pad7	922
+琴	kim2	1253
+種	zhung5	877
+糕	gou1	1111
+耗	hou1	639
+都	du1	3382
+坉	tun2	113
+帖	teeb7	547
+絆	ban5	379
+貸	toi5	836
+蹺	kiau1	401
+黨	dong3	2566
+齣	chud7	433
+丸	vien2	1097
+亮	liong5	1100
+伴	pan1	1133
+判	pan5	2182
+教	gau5	1122
+簫	siau1	383
+仔	zai3	670
+墩	dun1	743
+按	on5	1933
+繡	siu5	280
+仙	sien1	1750
+囊	nang2	1085
+座	cou5	2143
+斂	liam1	713
+梁	liong2	1760
+燉	dun1	462
+箭	zien5	1033
+伸	chun1	932
+噴	pun5	1650
+幕	mog7	1517
+廂	siong1	625
+糯	nou5	625
+迎	ngiang2	1732
+霄	siau1	192
+汁	zhib7	1568
+蟬	xiam2	506
+跡	ziag7	3258
+農	nung2	1304
+閂	con1	365
+已	i5	7318
+彼	pi3	618
+拋	pau1	818
+搽	ca2	542
+紈	vien3	145
+談	tam2	1469
+諮	zii1	492
+蹲	dun1	341
+銃	chung5	296
+劑	zi5	654
+寸	cun5	864
+盼	pan5	506
+篙	gou1	484
+粟	siug7	1477
+罷	pa5	1141
+訓	xiun5	2202
+輛	liong2	754
+頁	rhab8	1141
+寵	chung3	744
+沉	chim2	1255
+癬	sien3	252
+睏	kun5	132
+周	zhiu1	4115
+帽	mou5	1472
+扯	cha3	1256
+滑	vad8	1629
+玉	ngiug8	1071
+祿	lug7	504
+押	ab7	934
+糉	zung5	492
+鉢	bad7	1148
+敗	pai5	1960
+朝	zhau1	632
+棕	zung1	289
+祝	zhug7	1377
+翼	rhid8	1207
+視	shii5	3710
+鏈	lien5	740
+瘦	seu5	1218
+竿	gon1	480
+赤	chag7	1227
+斑	ban1	927
+漲	zhong5	740
+烤	kau3	401
+磨	mou2	1275
+饒	ngiau2	365
+純	shun2	1644
+輪	liun2	1977
+匡	kiong1	315
+嬸	bu1	927
+屈	kiud7	1757
+岸	ngan5	1114
+陣	chin5	3789
+奪	tod8	1321
+後	heu5	2859
+束	sog7	951
+涉	xiab8	1696
+所	sou3	6939
+披	pai1	779
+瞎	heed7	411
+躍	ciog7	807
+颳	guad7	147
+孔	kung3	946
+窟	kud7	598
+戚	cid7	670
+紮	zad7	470
+勞	lou2	1799
+腈	ziang1	446
+但	dan3	9766
+穀	gug7	511
+商	shong1	3444
+摟	lem2	574
+曉	xiau3	579
+相	siong1	1030
+趕	guan3	1537
+鈕	neu3	305
+閒	heen2	453
+哭	kug7	656
+喜	xi3	2141
+榜	bong3	922
+橄	ga1	244
+海	hoi3	4250
+墓	mou5	524
+碰	pung5	714
+蒸	zhin1	1056
+矛	mau2	1456
+野	rha1	2459
+難	nan5	856
+舌	sheed8	1429
+鍬	ciau1	119
+饕	tau1	107
+麼	ma3	562
+式	shid7	3321
+餿	ceu1	312
+傲	ngau5	529
+待	tai3	1935
+故	gu5	2577
+港	gong3	10422
+炊	choi1	243
+矇	mung2	299
+福	fug7	2212
+蝕	sheed8	1454
+財	cai2	2158
+仁	rhin2	2181
+敖	ngau2	312
+曚	mung2	110
+腹	bug7	968
+蘸	ziam3	349
+檢	giam3	2015
+源	ngien2	1957
+監	gam1	1602
+響	xiong3	3174
+詐	za5	993
+登	den1	3048
+累	lui1	1402
+舍	sha3	1003
+肩	gien1	849
+曾	cen2	2469
+健	kien5	1974
+句	gi5	1822
+哪	nei5	517
+私	sii1	2269
+致	zhii5	2125
+訣	gied7	237
+舉	gi3	2824
+概	koi3	1112
+民	min2	6481
+燜	mun1	681
+鋒	fung1	1389
+韌	ngiun5	716
+池	chii2	1009
+菲	fui1	1127
+悔	fui3	767
+腫	zhung3	1076
+參	sam1	2944
+甘	gam1	1273
+其	ki2	8503
+痹	bi5	461
+蘿	lou2	1222
+些	sia1	2212
+反	fan3	5568
+捷	kien5	654
+空	kung1	787
+兜	deu1	471
+庚	gang1	280
+滂	pong1	148
+貝	bui5	894
+長	chong2	1040
+員	rheen2	5831
+街	gai1	4579
+量	liong5	569
+前	cien3	2167
+匙	shii2	705
+奈	nai5	1751
+拘	gi1	993
+往	vong1	2359
+票	piau5	3187
+秀	siu5	911
+首	shiu3	3680
+太	tai5	4164
+娘	ngiong2	1864
+寬	kuan1	768
+綱	gong1	431
+背	boi5	990
+華	fa2	2498
+比	bi5	1505
+笠	li3	1089
+𤶗	ngoi2	132
+喊	heem5	703
+烏	v1	2539
+親	cin5	713
+越	rheed7	2398
+相	siong5	765
+美	mui1	5866
+跍	gu2	304
+躁	zau5	387
+遭	zou1	1187
+動	tung5	1441
+因	rhin1	6231
+惜	sid7	2055
+料	leeu5	2434
+叉	ca1	838
+孽	ngied7	260
+晨	shin2	2163
+划	fa2	269
+痀	gu2	220
+脹	zhong5	645
+話	va5	2203
+在	coi1	1930
+痛	tung5	2134
+至	zhii5	5299
+重	chung2	804
+質	zhid7	2736
+共	kung5	954
+般	ban1	397
+船	shon2	1736
+投	dau2	3661
+蛇	sha2	2452
+嘴	zui3	1717
+整	zhin3	3007
+由	rhiu2	4837
+異	rhii5	1508
+痢	li2	1007
+士	sii5	4514
+數	sii5	713
+更	gang1	2231
+發	bud7	1506
+退	tui5	473
+司	sii1	4036
+覓	mi5	125
+爸	ba1	372
+元	ngien2	4002
+品	pin3	2978
+婦	fu5	1760
+王	vong2	2969
+側	zed7	1172
+攤	tan2	208
+水	leem3	550
+撮	cod7	993
+肯	hen3	1785
+非	fui1	3281
+歡	fan1	1745
+波	bou1	4110
+達	tad8	2565
+廣	gong3	618
+樵	ciau2	416
+進	zin5	3587
+嶺	liang1	1057
+讀	tug8	716
+中	zhung1	1049
+兵	bin1	1450
+卡	ka2	2158
+姐	zia3	2844
+頸	giang3	1774
+示	shii5	3773
+糖	tong2	1448
+擊	gid7	2552
+激	gid7	1654
+與	rhii2	3972
+則	zed7	2286
+專	zhon1	2631
+汀	din2	375
+集	sib8	3189
+戲	xi5	607
+是	shii5	7710
+玩	nguan2	2825
+練	leen5	1998
+台	toi2	4205
+呢	nei1	322
+啜	cod8	1238
+官	guan1	2763
+浸	zim5	1189
+院	vien5	2540
+令	liang5	3103
+吉	gid7	1085
+夾	giab8	976
+拍	pog7	3084
+素	su5	1900
+繫	gie1	575
+興	xin1	1747
+九	giu3	2487
+兒	rhii2	2615
+差	cai1	374
+晚	van3	3245
+況	kong3	2132
+論	lun2	3147
+防	fong2	2421
+企	ki1	310
+候	heu5	2006
+制	zhii5	3057
+康	kong1	1587
+德	ded7	2353
+約	rhog7	3435
+井	ziang3	948
+律	liud8	1868
+抗	kong3	1721
+撩	liau1	717
+放	biong5	838
+析	sag7	1066
+決	gied7	2669
+窮	kiung2	1387
+執	zhib7	2010
+基	gi1	3123
+彩	cai3	1792
+斯	sii1	2810
+旅	li3	1798
+社	sha1	2456
+程	chin2	2551
+重	chung5	599
+何	hou2	2800
+始	chii3	2939
+嫂	sou3	1816
+歷	led8	1638
+炙	zhag7	1011
+碼	ma1	1987
+錯	cou5	2501
+雜	cab8	1526
+休	xiu1	1394
+像	siong5	1958
+卵	lon3	852
+急	gid7	546
+核	fud8	997
+亞	a3	2349
+仲	chung5	3457
+勾	gieu1	706
+善	sheen5	1721
+拜	bai5	1442
+正	zhang5	289
+治	chii5	2482
+的	did7	18762
+羅	lou2	1870
+舅	kiu1	289
+舒	su1	1021
+釘	den1	1042
+乳	nen5	834
+修	siu1	1883
+增	zen1	1984
+媽	ma1	1685
+成	shang2	921
+獲	fed8	1903
+筒	tung1	1232
+終	zhung1	2612
+織	zhid7	1180
+建	gien3	2834
+惱	nau1	886
+澀	seb7	555
+確	kog7	1937
+勺	shog8	645
+圾	sab7	1338
+室	shid7	1640
+態	tai3	1857
+洋	rhong2	1329
+減	giam3	2056
+獎	ziong3	1449
+瞞	man2	520
+義	ngi5	2042
+背	poi5	614
+訴	su5	1603
+評	pin2	1977
+雲	rhun2	1670
+亦	rhid8	2669
+卷	gien3	857
+哺	bu2	962
+圓	vien2	1136
+必	bid7	2206
+拂	fid8	344
+斤	giun1	255
+浪	long2	1455
+簽	ciam1	1358
+統	tung3	1961
+較	gau3	2383
+近	kiun5	592
+並	bin5	1475
+仰	ngiong3	269
+俗	siug8	671
+嘀	did8	222
+器	ki5	1622
+型	xin2	2135
+導	tou1	2031
+希	xi1	2525
+復	fug8	1780
+慶	kin5	998
+斷	ton1	332
+校	gau3	1449
+湖	fu2	1139
+略	liog8	1122
+聖	shin5	1440
+藍	lam2	1971
+責	zid7	1627
+賓	bin1	1165
+靜	cin5	1287
+京	gin1	1883
+喉	heu2	837
+夢	mung5	1270
+奮	bin3	664
+忽	fud7	1047
+潛	siam2	989
+率	lud8	1217
+環	kuan2	2172
+績	zid7	1277
+蓮	leen2	817
+說	shod7	590
+那	na2	2308
+醉	zui5	679
+雀	ziog7	863
+類	lui5	1930
+黎	lei2	2951
+伏	fug8	1270
+佛	fud8	731
+區	ki1	2068
+喇	lab8	260
+奶	nai1	1461
+媒	moi2	1610
+性	siang5	527
+恐	kiung3	1350
+擲	deb8	417
+朗	long3	1755
+板	been3	465
+煠	sab8	291
+燥	zau1	676
+申	shin1	2025
+碌	lug7	996
+磕	kab8	335
+粒	liab8	1158
+納	nab8	1118
+造	cou5	1441
+鄭	chang5	1255
+鋪	pu1	1258
+中	zhung5	784
+克	kied7	1490
+免	mien1	1644
+勻	rhun2	421
+唧	zid8	366
+憫	men2	216
+成	shin2	829
+揀	gien3	1305
+敵	tid8	1024
+景	gin3	1689
+暫	ciam5	1284
+歐	eu1	1997
+注	zhu5	1723
+畢	bid7	1215
+跑	pau1	1722
+逐	dag7	1008
+里	li3	886
+震	zhin3	1156
+估	gu3	1918
+例	li5	2320
+倫	lun2	1148
+協	xiab8	1403
+右	rhiu5	1733
+咯	gog8	252
+境	gin3	1635
+奴	nu2	1139
+居	gi1	1811
+恨	hen5	586
+滅	mied8	793
+潤	rhun5	793
+濃	ngiung2	652
+稱	chin1	1187
+維	vui2	1865
+置	zhii5	1597
+胃	vui3	660
+臨	lim2	1247
+誤	ngu5	1081
+軟	ngiong1	235
+錫	siag7	765
+驗	nem5	1669
+且	cia3	1691
+傍	bong3	540
+劇	kiag7	1974
+劫	giab7	764
+富	fu5	1506
+察	cad7	1607
+微	mi2	1131
+忙	mong2	941
+憑	pin2	850
+挖	vied7	90
+揮	fui1	924
+擎	kia2	436
+效	hau3	1751
+敏	men1	921
+汽	ki5	876
+眾	zhung5	2025
+竇	deu5	579
+童	tung2	1233
+聞	vun2	1791
+荷	hou2	971
+蘭	lan2	1721
+蹬	dem3	416
+遽	giag7	201
+鍊	leen5	283
+顏	ngien2	771
+冰	ben1	1016
+努	nu1	821
+勒	leb8	521
+勝	shin5	1141
+圳	zhun5	715
+堅	gien1	1528
+幸	hen5	1060
+廢	fui5	1391
+懵	mung3	419
+戒	gai5	826
+技	gi1	1791
+挨	ei1	289
+播	bou1	1657
+攝	ngiab7	1486
+淋	lim2	813
+淡	tam1	1129
+澳	ou5	1673
+甚	shim3	2120
+益	rhid7	1337
+盟	men2	990
+眉	mi2	702
+綁	bong3	850
+若	na1	1479
+購	gieu1	729
+迪	tid8	1127
+述	sud8	1005
+速	sug7	1768
+銅	tung2	856
+需	si1	2106
+列	lied8	1559
+副	fu5	1043
+助	cu5	2110
+勸	kien5	639
+呱	gua1	402
+咄	dod7	111
+央	ong1	939
+孩	hai2	857
+庭	tin2	1396
+志	zhii5	1306
+怒	nu5	647
+扮	ban5	1524
+敬	gin5	753
+昂	ngong2	567
+智	zhii5	1627
+欣	xim1	899
+洲	ziu1	1950
+游	rhiu2	925
+療	liau2	1059
+皇	fong2	1468
+竟	gin5	1500
+縱	ziung1	406
+芋	v5	711
+謝	sia5	1625
+象	siong5	1481
+蹤	ziung1	648
+鄰	lin2	618
+飲	rhim3	1849
+乙	rheed7	491
+偶	ngieu3	658
+卿	kin1	409
+否	feu3	1940
+哦	ou1	236
+圈	kien1	954
+娶	ci3	717
+宿	siug7	729
+幣	bi5	1394
+恤	sid7	322
+悉	sid7	757
+拉	lai1	363
+施	shii1	1505
+族	cug8	1153
+測	ced7	1291
+漿	ziong1	425
+猴	heu2	581
+獵	liab8	423
+珍	zhin1	1053
+痕	fin2	591
+砧	zhem1	408
+糠	kong1	394
+臥	ngou5	244
+蠕	nug8	153
+訪	fong3	1436
+詞	cii2	963
+誇	kua1	505
+豐	fung1	880
+踩	cai2	732
+這	lia3	236
+釣	deeu5	591
+陸	liug7	1761
+際	zi5	1822
+霜	song1	1091
+館	guan3	1137
+騎	ki2	910
+丹	dan1	733
+亢	kong3	162
+仆	pug8	687
+佈	bu5	1303
+剩	shin5	617
+史	sii3	1497
+吂	mang2	232
+吸	kib7	1650
+呆	ngoi2	510
+唉	ai1	511
+唐	tong2	787
+嗶	bib8	196
+噎	ed8	152
+噢	ou3	269
+域	ved8	756
+壺	fu2	540
+奧	ou5	1402
+妻	ci1	849
+娛	ngu5	707
+廚	chu2	779
+忘	mong2	791
+憐	leen2	412
+扁	bien3	429
+拗	au5	169
+曼	man5	1142
+永	rhun3	1323
+泰	tai5	1151
+流	liu2	507
+涿	dug7	395
+渣	za1	847
+漂	piau1	556
+漚	eu5	335
+煎	zien1	523
+琢	dag8	168
+疤	ba1	453
+盛	shin5	913
+碧	ped8	653
+窿	lung1	448
+綠	liug8	1049
+藝	ngi5	1238
+蝶	rhag8	468
+螺	lou2	749
+諾	nog7	742
+辛	sin1	1111
+鍾	zhung1	1531
+他	ta1	6892
+傾	cin3	1222
+億	rhii5	1425
+優	rhiu2	1340
+凌	lin2	882
+創	cong3	1374
+劈	piag7	665
+卒	zud7	369
+含	ham2	925
+嘟	du5	371
+固	gu5	878
+均	giun1	1297
+垃	la3	1266
+崎	gia5	285
+巾	gin1	804
+怨	rheen5	709
+患	fam5	791
+懷	foi2	1278
+挑	tiau1	991
+援	rheen3	1052
+操	cau1	1083
+昨	ca2	228
+柚	rhiu5	357
+派	pai5	517
+混	fun3	831
+漫	man5	983
+漸	ciam5	598
+爵	ziog7	394
+疫	rhid8	1342
+祈	ki2	563
+筍	sun3	537
+範	fam5	820
+絡	log7	967
+署	chu5	1430
+董	dung3	827
+蘋	pin2	751
+蝦	ha1	988
+趾	zhii3	729
+避	pid7	1206
+郭	guog7	674
+酥	su1	330
+鋼	gong5	891
+革	gied7	947
+顛	deen1	358
+餘	rhii2	1236
+黏	neem2	110
+互	fu5	1233
+傑	kied8	786
+冠	guan1	1032
+凡	fam2	551
+勃	pud8	234
+咕	gu2	350
+咳	ked7	383
+喪	song1	558
+宣	sien1	1692
+寧	nen2	906
+恰	kab7	349
+惠	fui5	1001
+慘	cam3	988
+採	cai3	1008
+搋	chei1	84
+搓	cai1	379
+擠	zid7	421
+暈	xin2	543
+朘	zoi1	257
+柱	chu1	718
+椅	rhii3	623
+櫃	kui5	783
+濛	mung2	237
+熄	sid7	395
+父	fu5	1447
+版	ban3	1746
+瓷	cii2	336
+癲	den1	705
+砸	zab7	191
+聊	liau2	526
+胸	xiung1	807
+荒	fong1	621
+蠅	rhin2	562
+製	zhii5	1299
+複	fug8	697
+襪	mad7	621
+許	xi3	1328
+詩	shii1	670
+貢	gung5	986
+賠	poi2	843
+酷	kug8	324
+鐲	cog8	91
+飄	piau1	359
+乒	pin1	421
+乓	pong5	403
+仍	rhin2	1361
+偽	ngui3	516
+凝	kien2	472
+剛	gong1	1073
+劉	liu2	1063
+危	vui2	1189
+啄	dug7	516
+喀	kag8	255
+嗎	ma1	1294
+噩	ngog8	163
+墜	chui5	443
+妝	zong1	749
+孤	gu1	635
+宏	fen2	406
+寄	gi5	695
+尚	shong5	831
+徹	cheed8	446
+惑	fed8	410
+慮	li5	1194
+懂	dung3	581
+拙	zod7	211
+振	zhin3	627
+捕	pu3	1195
+揉	ngiou1	125
+搏	bog7	648
+摒	bin3	351
+擇	ced8	1301
+攮	nong2	70
+札	zab7	167
+械	hai2	426
+棟	dung5	426
+構	gieu1	340
+槓	gong5	583
+檔	dong3	787
+泳	rhun3	685
+渴	kod7	565
+渾	vun2	392
+漢	hon5	1147
+潔	gied7	688
+營	rhang2	1457
+玲	lin2	445
+畜	xiug7	283
+癩	lad7	383
+磅	bong2	532
+秉	bin3	166
+秩	zhid7	272
+窩	vou1	708
+筷	kuai5	922
+篾	mied8	182
+粵	rheed8	369
+紹	shau5	885
+肅	siug7	232
+莊	zong1	726
+莖	gin1	271
+蒜	son5	697
+蔬	su1	200
+藤	ten2	453
+誠	shin2	905
+賜	su5	204
+逼	bid7	858
+遏	od7	151
+閩	men2	123
+骸	hai2	153
+髻	gi5	389
+鬚	si1	499
+鵲	siag7	266
+伽	kia1	216
+併	bin5	363
+僕	pug7	210
+刁	diau1	470
+勇	rhung3	1109
+匿	nid8	274
+叩	kieu5	121
+君	giun1	784
+吟	ngim2	188
+吾	ng2	215
+咦	i2	179
+咸	ham2	760
+唷	iou1	139
+嘉	ga1	1151
+坡	pou1	707
+垢	gieu3	165
+壇	tan2	767
+夏	ha5	958
+妄	mong5	307
+嫖	piau2	263
+孟	men5	312
+寂	sid7	293
+寇	kieu5	148
+屑	seb7	155
+岳	ngog8	255
+廈	ha5	727
+彬	bin1	246
+徑	gang5	621
+徒	tu2	911
+徵	zhin1	612
+悟	ngu5	319
+憎	zen5	377
+托	tog7	683
+扶	fu2	586
+捏	ned7	323
+捲	gien3	441
+掠	liag8	216
+控	kung3	1918
+旋	cion5	651
+晤	ngu5	175
+晾	liong5	64
+曆	lid8	584
+朽	xiu3	117
+枝	gi1	651
+梯	toi1	701
+欺	ki1	583
+殘	can2	860
+泛	fam5	397
+洩	siab8	246
+浹	giab7	149
+涵	ham2	403
+淪	lun2	335
+渠	ki2	2022
+溺	nid8	190
+漬	zid7	230
+濱	bin1	291
+猾	vad8	68
+瘡	cong1	497
+窖	gau5	191
+耿	guen3	146
+聰	cung1	633
+脅	xiab7	597
+膝	cid7	735
+舐	shei1	157
+茄	ga1	1101
+葬	zong5	506
+藕	ngeu1	332
+融	rhung2	888
+衆	zhung5	87
+覆	fug8	844
+診	zhin1	809
+誦	siung5	152
+諧	hai2	240
+豪	hou2	1190
+貧	pin2	472
+販	fan5	549
+跛	bai2	400
+蹄	tei2	349
+違	vui2	858
+遺	vui2	869
+邦	bang1	642
+銘	men2	377
+鋤	cii2	326
+階	gai1	799
+雕	diau1	376
+頌	siung5	271
+鳳	fung5	500
+鹿	lug8	311
+齡	lin2	621
+丫	a1	425
+乎	fu2	1573
+乘	shin2	772
+亨	hen1	373
+伊	rhii2	1012
+佳	ga1	1091
+俠	xiab8	405
+偉	vui3	983
+偕	hai2	116
+儲	chu2	1060
+劍	giam5	731
+吐	tu5	491
+哽	gang3	264
+嘎	ga1	200
+噹	dong2	357
+埕	chang2	49
+壬	ngim2	80
+夕	sid7	391
+夙	siug7	63
+孵	pu5	286
+屆	gai5	771
+峽	kiab8	207
+帛	ped8	202
+幟	zhid7	123
+廁	ced7	747
+延	rheen3	818
+弘	fen2	172
+忦	gad7	36
+悅	rheed8	50
+悴	zud7	83
+慈	cii2	395
+慕	mu5	426
+慷	kong1	115
+懈	hai5	129
+截	zied7	870
+挽	van3	427
+捺	nag8	59
+掣	cheed7	548
+揚	rhong2	851
+揢	kag8	110
+揭	gied7	695
+斧	bu3	459
+旦	dan3	633
+晏	rheen5	317
+杏	hen5	238
+枕	zhim3	561
+柑	gam1	232
+柯	kou1	460
+棄	ki5	1197
+棋	ki2	824
+檳	bin1	182
+氫	kin1	96
+汪	vong1	335
+沿	rheen2	483
+洛	log8	747
+淚	lui5	637
+濕	shib7	934
+烈	lad7	867
+煤	mui2	441
+煽	shen5	261
+熾	zhid7	124
+狄	tid8	195
+狐	fu2	476
+碘	dien3	63
+稟	bin3	194
+穌	su1	219
+竊	ciab7	331
+箏	zen1	96
+簿	pu1	436
+絨	rhung2	283
+繁	fan2	543
+翁	vung1	545
+翠	cui5	517
+航	hong2	1004
+芍	shog8	102
+芒	mong2	384
+苟	gieu3	140
+菩	pu2	229
+蒂	di5	357
+蕉	ziau1	491
+蕾	lui2	359
+蟆	ma2	168
+訊	sin5	1404
+訟	siung5	227
+誕	dan5	863
+贊	zan5	519
+軋	ngad8	70
+輝	fui1	750
+輯	sib8	695
+辮	bien5	300
+週	zhiu1	395
+銜	ham2	201
+錘	chui2	260
+閣	gog7	589
+閱	rheed8	168
+附	fu5	1034
+顫	zhun1	215
+鬢	bin5	77
+鳴	min2	540
+鴉	a1	451
+鴿	gab7	274
+㓾	chii2	207
+䗁	kia2	36
+享	xiong3	1134
+仃	dang2	36
+侄	chid8	200
+俄	ngou2	767
+倍	pui5	1340
+充	chung1	1058
+兆	shau5	492
+兔	tu5	483
+准	zhun3	606
+刺	ciag7	1007
+勉	mien1	403
+厲	li5	445
+后	heu5	525
+呵	hou5	425
+哇	va5	286
+唯	vui2	898
+奉	fung5	480
+妾	ciab7	89
+媳	sid7	152
+宮	giung1	866
+屏	pin2	386
+崙	lun2	106
+嵩	siung1	36
+帆	fam2	295
+干	gon1	879
+序	si5	749
+廊	long2	349
+廖	liau5	293
+弇	giem2	36
+弓	giung1	580
+性	sin5	419
+恁	an2	46
+恃	shii5	200
+悽	ci1	143
+慧	fui5	685
+憔	ciau2	80
+憶	rhii5	724
+戌	sud7	42
+攬	lam3	708
+昔	sid7	216
+映	rhang3	986
+晶	zin1	571
+暮	mu5	170
+曰	rheed7	151
+杓	shog8	36
+枮	zem1	36
+枸	gieu3	36
+栗	lid8	203
+棒	bong5	390
+棘	gid7	119
+榮	rhung2	900
+榻	ta5	74
+模	mou2	778
+橘	gid7	204
+檐	rham2	323
+毫	hou2	943
+洪	fung2	495
+燕	rheen5	661
+犬	kien3	516
+瑟	sid7	165
+瓶	piang2	404
+畝	mu1	129
+皿	men1	50
+眯	mi1	234
+睜	zang1	187
+瞠	tang2	36
+瞭	liau2	196
+砌	ci5	430
+篤	dug7	490
+籬	li2	309
+糜	mi2	144
+緩	fan3	660
+縛	fog8	152
+耘	rhun2	191
+耶	rha1	536
+聘	pin3	424
+肺	fui5	870
+腿	tui3	523
+臏	bin1	36
+臣	shin2	635
+艻	led7	36
+芥	gai5	215
+蓉	rhung2	249
+蟹	hei3	573
+要	rhau5	2744
+訂	den1	626
+誼	ni2	244
+趨	ci1	397
+跋	bag7	419
+跺	diou2	36
+蹴	chou5	36
+遴	lin2	91
+郵	rhiu2	796
+銳	rhui5	44
+頻	pin2	631
+飛	bui1	465
+魂	fun2	597
+鱔	sheen1	274
+鱗	lin2	89
+𠢠	led7	207
+予	rhii2	721
+伍	ng3	579
+俊	zun5	611
+俐	li5	344
+僥	xiau3	112
+函	ham2	179
+券	kien3	416
+劣	liod7	472
+勁	gin5	868
+吳	ng2	729
+啡	bi1	542
+坦	tan3	725
+娟	gien1	223
+尬	gai5	422
+尷	gam1	302
+岩	ngam2	867
+巔	deen1	64
+幻	fan5	648
+征	zhin1	313
+怖	bu5	671
+怠	tai3	117
+恥	chii3	462
+愈	rhii5	856
+憾	ham5	295
+戈	kou1	331
+抖	deu3	319
+掙	zang1	307
+掩	am1	455
+撼	ham5	336
+擤	sen5	345
+斥	chid7	499
+柳	liu1	400
+梘	gien3	219
+槳	ziong3	121
+毀	fui3	569
+沖	cung1	978
+烹	pen1	172
+熨	rhun5	138
+燎	liau2	162
+燦	can5	546
+瑞	sui5	742
+瓠	pu2	100
+瘋	fung1	642
+瘟	vun1	275
+瘤	liu2	369
+皆	gai1	507
+祕	bi5	199
+穆	mug8	248
+窣	sud8	35
+窸	sid7	35
+端	don1	715
+紋	vun2	592
+絮	si5	291
+繩	shin2	365
+聚	zi5	794
+胞	bau1	830
+舟	zhiu1	292
+艾	ngei5	866
+芳	fong1	393
+莢	giab7	87
+蓄	xiug7	431
+蕩	tong5	376
+薑	giong1	410
+薪	sin1	905
+蚌	pong1	163
+誓	shii5	414
+逾	rhii2	760
+遍	bien5	565
+醃	am1	700
+醋	cii5	287
+錦	gim3	608
+隱	vun3	763
+靴	xiau1	349
+靶	ba3	356
+飢	gi1	242
+飾	shid7	689
+駕	ga5	690
+龐	pong2	319
+云	rhun2	164
+侍	sii5	341
+偵	zhin1	261
+允	rhun3	292
+叮	den1	356
+嗯	m3	192
+嗽	cug8	520
+噪	zau1	261
+址	zhii3	679
+墊	teen5	363
+壁	bid7	240
+妃	fui1	235
+妒	du5	194
+妨	fong2	502
+宇	rhii3	662
+宴	rheen5	358
+寺	cii5	313
+尤	rhiu2	734
+巫	mu2	262
+廓	kog7	146
+弦	xien2	259
+彌	mi1	320
+彤	tung2	262
+徽	fui1	223
+忠	zhung1	624
+恢	fui1	356
+恬	diam1	96
+悲	bi1	558
+愚	rhii2	289
+慌	fong1	408
+懸	xien2	364
+拾	shib8	372
+捧	pung2	620
+摸	mou1	210
+散	san5	271
+晉	zin5	476
+暢	cong3	400
+朱	zhu1	734
+桐	tung2	233
+桑	song1	283
+梗	gen3	654
+榫	sun3	129
+槌	chui2	200
+欲	rhug8	533
+正	zhin5	199
+殖	chid8	371
+毆	eu2	284
+津	zin1	491
+溝	geu1	897
+烙	log8	128
+燭	zhug7	401
+瑪	ma1	351
+碟	teeb8	687
+秒	miau3	807
+穹	kiung2	48
+糾	giu3	386
+紗	sa1	354
+紛	fun1	504
+紫	zii3	557
+緝	sib8	241
+纜	lam5	267
+腎	shin5	357
+膊	bog7	440
+膚	fu1	650
+臼	kiu1	196
+菱	lin2	121
+蒲	pu2	431
+蔑	mied8	88
+蔣	ziong3	363
+蕊	lui1	134
+蛤	ha2	130
+蛾	ngou2	189
+蠶	cam2	182
+袱	fug8	194
+裙	kiun2	655
+褪	tui5	158
+詠	rhun3	325
+誣	mu2	120
+謎	mi2	218
+謹	giun3	296
+豹	bau5	347
+貞	zhin1	248
+貿	miau3	637
+賄	fui5	197
+迴	fui2	418
+遼	liau2	149
+酌	zhog7	183
+酣	ham1	47
+錐	zui1	70
+鍵	kien5	516
+閏	rhun5	47
+雅	nga3	727
+靡	mi3	126
+鯉	li1	313
+鴻	fung2	396
+龜	gui1	496
+乞	kied7	375
+仞	rhun5	35
+侯	heu2	324
+僚	liau2	175
+僵	giong1	191
+僻	pid7	163
+儒	rhii2	208
+償	shong3	579
+卑	bi1	516
+厭	rham5	491
+叨	dou2	516
+召	shau5	690
+叭	ba1	223
+吝	lin5	71
+售	shiu5	1284
+喚	fan5	349
+嘖	zid8	96
+嘲	chau2	294
+囚	ciu2	367
+垂	sui2	289
+堡	bou3	584
+塔	tab7	657
+奏	zhau5	572
+奠	teen5	267
+姦	gien1	557
+姪	chid8	137
+嫽	liau5	405
+嬰	ou2	392
+宵	siau1	427
+寓	rhii5	291
+岡	gong1	301
+峯	fung1	34
+島	dou3	1125
+巨	ki3	943
+廉	liam2	536
+廷	tin2	609
+弊	bi5	403
+弔	diau5	167
+彙	fui5	156
+彥	rheen5	243
+彭	pang2	502
+役	rhid8	500
+徐	ci2	516
+御	rhii5	288
+忌	ki5	535
+惟	vui2	649
+慰	vui3	460
+憂	rhiu2	588
+憤	fun5	411
+懇	kien3	145
+抑	rhid7	485
+拯	zhin3	238
+摻	cam1	100
+擱	gog7	168
+敦	dun1	667
+旨	zhii3	339
+昌	cong1	394
+朦	mung2	67
+杈	ca1	179
+杜	tu5	769
+枚	mui2	266
+桂	gui5	312
+梭	sou1	235
+梵	fam2	115
+森	sem1	634
+棲	ci1	178
+榔	long2	80
+榴	liu2	199
+橙	den1	395
+檬	mung2	182
+氛	fun1	534
+沈	shim3	463
+沫	mad8	302
+沽	gu3	649
+洽	gab7	212
+浴	rhug8	392
+液	rhei2	489
+淵	rheen1	271
+渡	tu5	656
+湧	rhung3	346
+溢	rhid7	259
+漆	cid7	389
+牢	lou2	267
+牧	mug8	299
+狸	li2	219
+狹	hab8	344
+瓢	piau1	60
+甥	sen1	192
+疹	zhin3	204
+砂	sa1	385
+硯	rheen5	76
+碾	zan5	211
+磁	cii2	392
+磺	vong2	64
+礫	lid8	49
+禎	zhin1	121
+稀	xi1	314
+稿	gou3	578
+笨	bun5	416
+粗	cii1	158
+絞	gau3	266
+綻	can5	159
+繃	bang2	117
+羽	rhii3	424
+翡	fui3	127
+聆	lin2	273
+脂	zhii1	404
+脯	pu2	284
+膨	pang1	150
+艇	tin2	419
+艱	gien1	288
+芝	zii1	617
+苛	kou1	143
+茂	miau3	297
+范	fam5	269
+葵	kui2	416
+蒼	cong1	237
+蓬	pang2	330
+蔡	cai5	582
+蔥	cung1	720
+虔	kien2	96
+蚓	rhun3	35
+蛀	zhu5	169
+蛛	du1	195
+螞	ma1	137
+袁	rheen2	391
+裡	di1	2073
+註	zhu5	549
+詢	sun2	684
+誌	zhii5	492
+諺	rheen5	52
+謀	meu2	623
+貫	guan5	427
+贖	shug8	184
+軒	xien1	549
+輒	ziab8	85
+輔	pu3	369
+輻	fug7	229
+輾	ngien1	171
+轎	kiau5	415
+遣	kien3	276
+邀	rhau1	612
+陂	bi1	324
+陵	lin2	137
+隕	rhun3	85
+障	zhong5	807
+隧	sui5	437
+鴛	rheen1	103
+鶴	hog8	282
+鷂	rhau5	536
+鼎	den3	325
+䉂	lui3	35
+丘	kiu1	337
+佐	zou3	527
+佑	rhiu5	315
+余	rhii2	357
+倡	cong5	272
+倦	kien3	178
+僑	kiau2	257
+僧	sen1	194
+儉	kiam5	353
+冥	min2	212
+剋	kied7	159
+剡	lin1	42
+剷	can3	192
+勘	kam1	140
+勵	li5	608
+勿	vud8	420
+卦	gua5	291
+吭	hong2	268
+呈	chin2	403
+哲	zheed7	372
+唪	fung3	48
+啟	ki3	740
+啼	tei2	121
+啾	ciu5	90
+喬	kiau2	305
+喻	rhii5	321
+嗣	cii2	101
+嘰	gi5	135
+嘻	xi1	236
+嚨	lung2	242
+埠	pu5	143
+堪	kam1	317
+堯	ngiau2	294
+墁	man5	35
+墳	fun2	419
+墾	kien3	52
+奐	fan5	44
+奔	bun1	287
+妍	ngien2	266
+妓	gi1	318
+姻	rhim1	313
+媚	mi2	121
+宅	ced8	327
+寐	mi5	150
+寢	cin3	180
+屯	tun2	594
+峨	ngou2	35
+峻	zun5	196
+崇	cung2	376
+帥	soi5	479
+幽	rhiu1	348
+床	cong2	104
+庰	fu5	172
+悠	rhiu1	291
+慎	shim3	367
+慚	cam2	93
+慨	koi3	270
+慾	rhug8	351
+憲	xien3	395
+拒	ki3	880
+拓	tog7	328
+捩	lid7	68
+擬	ngi2	493
+敷	fu1	200
+昆	kun1	335
+昭	zhau1	447
+晦	fui5	130
+杭	hong2	182
+棗	zou3	171
+榕	rhung2	147
+槽	cou2	271
+樁	zong1	130
+氈	zham1	196
+沕	mi5	37
+泄	sied8	137
+浦	pu3	462
+淑	shug7	286
+淒	ci1	126
+淫	rhim2	512
+淬	ci5	76
+湛	zam5	136
+滋	zii1	478
+漁	ng2	326
+灘	tan1	428
+炫	xien5	164
+焙	poi5	83
+焚	fun2	232
+煥	fan5	129
+熰	eu5	35
+爹	da1	937
+狡	gau3	140
+猄	giang1	55
+猶	rhiu2	462
+猿	rheen2	123
+玄	xien2	280
+痣	zhii5	167
+盾	tun3	551
+眨	shab7	163
+睦	mug8	80
+睫	ci5	114
+砰	bang3	99
+硼	pin2	35
+碩	shag8	308
+祥	siong2	458
+禿	tud8	278
+秦	cin2	254
+稚	zhii5	328
+筵	rheen2	63
+紐	neu3	948
+紳	shin1	156
+綑	kun3	115
+胛	gab7	42
+艙	cong1	201
+芬	fun1	470
+茸	rhung2	179
+荊	giang1	154
+莉	li5	546
+菌	kiun2	490
+葛	god7	383
+葫	fu2	181
+蕨	gied7	51
+蕭	siau1	389
+薛	sied7	207
+藺	lin5	35
+虐	ngiog7	416
+虹	fung2	331
+蛙	va1	372
+蜒	rheen2	35
+蜘	di1	157
+蝨	sed7	756
+螢	rhin2	256
+裔	rhid8	326
+裕	rhu5	332
+裹	gou3	270
+褂	gua5	168
+褡	dab7	567
+褥	rhug8	98
+訌	fung2	103
+誡	gai5	132
+誨	fui5	53
+諷	fung1	300
+諸	zhu1	368
+貶	bien3	276
+賀	hou5	543
+賑	zhin3	70
+賦	fu5	253
+赦	sha5	160
+趁	chin3	614
+趙	chau5	449
+距	ki3	797
+踐	cien5	266
+軌	gui3	545
+辰	chin2	713
+逮	tai5	143
+遞	ti5	604
+遵	zun1	260
+郁	rhug7	480
+郊	gau1	296
+鄧	ten5	576
+酪	log7	94
+酵	gau5	229
+采	cai3	342
+鈞	giun1	202
+鏍	lui1	35
+闖	cong5	258
+雌	cii2	145
+頃	kien3	143
+餃	giau3	271
+駐	zhu5	453
+駭	hoi5	109
+駱	log8	172
+駿	zun5	254
+魁	kui2	191
+魄	pag7	224
+麵	mien5	248
+鼕	tung2	56
+㜷	mei1	34
+丞	shin2	104
+亥	hoi5	74
+仝	tung2	40
+仿	fong3	281
+伺	sii5	171
+佇	di5	34
+佣	rhung5	260
+侈	chii2	138
+俯	fu3	163
+俱	ki3	320
+俸	fung5	94
+兌	dui5	83
+冊	cag7	493
+匆	cung1	200
+匾	bien3	47
+卉	fui5	56
+卸	sia5	290
+吻	vun3	319
+咐	fu5	118
+咖	ga1	149
+哀	oi1	346
+嗑	gab8	111
+嘆	tan5	433
+塑	sog7	200
+壹	rhid7	257
+夷	rhii2	177
+妖	rhau1	358
+妥	tou1	458
+姿	zii1	420
+娃	va1	333
+婢	bi1	93
+孕	rhin3	427
+孺	rhii2	72
+宋	sung5	343
+宙	ciu5	302
+寅	rhii2	104
+尉	vui3	85
+尹	rhii3	222
+履	li1	288
+岔	ca5	147
+崔	cui1	214
+嶄	zam3	65
+川	chon1	616
+巢	sau2	252
+庸	rhung2	271
+弛	chii2	87
+徙	sai3	195
+循	sun2	363
+忿	fun3	110
+愉	rhii2	242
+戊	v5	42
+扷	ou1	34
+批	pi1	338
+拭	shid7	184
+揆	kui2	72
+揣	ton2	139
+揪	kiu3	188
+摖	ci5	34
+摧	cui1	193
+撫	fu3	248
+攀	pan2	309
+斃	bi5	227
+斟	zhim1	262
+既	gi5	223
+旬	sun2	192
+旭	kiug7	217
+昧	mui5	197
+曹	cou2	387
+桔	gied7	158
+楣	mi2	89
+楷	koi3	150
+榆	rhii2	50
+歉	kiam5	586
+殿	teen5	243
+泊	pog7	506
+浙	zheed7	142
+浩	hau1	532
+淳	shun2	123
+溶	rhung2	258
+滄	cong1	166
+潘	pan1	495
+潰	kui5	262
+澄	den1	377
+澎	pang2	106
+澗	gien1	98
+濤	tou2	329
+烽	fung1	109
+焰	rham5	133
+熊	xiung2	861
+熔	rhung2	135
+牴	di3	114
+牸	lung5	558
+琉	liu2	89
+瓏	lung2	166
+甫	pu3	199
+疵	cii1	94
+盔	kui1	243
+盜	tou5	398
+盧	lu2	640
+盪	tong1	270
+眷	gien3	129
+瞥	pied7	54
+瞬	shun5	237
+矣	rhii3	164
+硫	liu2	103
+禹	rhii2	60
+稍	sau1	494
+稠	chu2	95
+穎	rhin2	357
+穗	sui5	47
+窺	kui1	137
+竣	zun5	77
+笆	ba1	44
+笛	ted8	198
+築	zhug7	567
+粢	ci2	34
+絃	xien2	64
+絢	xien5	76
+綜	zung1	720
+綢	chiu2	139
+緯	vui3	167
+縴	kien1	34
+繆	miau3	118
+羌	giong1	34
+肇	shau5	220
+胰	rhii2	72
+胳	gied7	41
+膜	mog8	321
+舜	shun5	131
+芙	pu2	181
+芭	ba1	159
+茉	mad8	94
+莽	mang1	103
+菁	ciang1	146
+菊	kiug7	242
+萃	cui5	110
+萋	ci1	34
+蓊	vung1	34
+蔭	lim5	242
+蔽	bi5	167
+蚤	zau3	123
+蜈	ng3	84
+蜜	med8	442
+蜢	mang3	193
+蠔	cad8	246
+裳	shong2	90
+詳	siong2	539
+諒	liong5	370
+諱	fui5	133
+謙	kiam1	395
+謠	rhau2	235
+豁	vog7	250
+豫	rhii5	161
+貯	du3	53
+躲	dou3	204
+輋	cia2	69
+辜	gu1	278
+迭	deed7	67
+逸	rhid8	308
+遙	rhau2	344
+邑	rhid8	50
+邵	shau5	144
+鈔	chau1	217
+鐮	liam2	283
+閻	rham2	272
+陶	tou2	432
+隆	liung2	653
+雁	ngien5	232
+雉	chii1	104
+雹	pog8	185
+霍	vog7	318
+靖	cin5	170
+鞠	kiug7	134
+韶	shau2	79
+颱	toi2	211
+飴	rhii2	34
+馮	pin2	576
+駝	dou2	571
+鮑	bau1	199
+黴	mui2	133
+𤌍	kog7	34
+𤙓	tung1	186
+乏	fad8	416
+亭	ten2	316
+仕	sii5	218
+伐	fad8	306
+伶	lang2	342
+佩	pui5	527
+侵	cim1	846
+俑	rhung3	77
+俘	fu2	107
+倏	shug7	34
+偎	va3	37
+冶	rha1	110
+凋	diau1	90
+凰	fong2	181
+匣	hab8	129
+占	zham5	293
+吃	kei5	887
+吏	li5	92
+吩	fun1	91
+吱	zii1	130
+呂	li1	387
+咇	bid7	81
+囪	cung1	354
+坤	kun1	275
+堤	ti2	239
+塾	shug8	34
+夭	rhau1	113
+姚	rhau2	250
+嫦	shong2	78
+孜	zii1	83
+孰	shug8	53
+宰	zai3	216
+寨	zai5	222
+屠	tu2	337
+崁	kam5	34
+嵌	kam1	101
+嶸	rhung2	34
+弧	fu2	114
+惰	tou5	186
+慫	sung3	84
+拚	biang5	154
+授	shiu5	625
+掟	ten5	227
+掬	kiug7	34
+揩	ngi2	91
+撓	nau2	144
+攏	lung2	414
+敝	bi5	60
+昱	rhug8	46
+晁	shau5	34
+晃	gong2	161
+暇	ha2	93
+朧	lung2	61
+杆	gon1	349
+枇	pi2	122
+株	zhu1	164
+框	kiong1	283
+梓	zii3	273
+梧	ng2	41
+棠	tong2	153
+椰	rha1	239
+榭	cia5	34
+檀	tan2	68
+欽	kim1	176
+毅	ngi5	345
+毯	tan3	131
+氧	rhong1	286
+汙	v1	34
+沃	vog7	132
+泌	bi5	149
+洞	tung3	594
+洶	xiung1	102
+涓	gien1	55
+溉	koi3	46
+滔	tou5	154
+澱	teen5	96
+炯	guan3	55
+煌	fong2	166
+熙	xi1	98
+牡	miau3	71
+犀	si1	210
+狽	bi5	91
+獄	ngiug8	678
+瑕	ha2	112
+瑣	sou3	114
+瑤	rhau2	213
+瑩	rhin2	201
+甸	teen5	264
+疲	pi2	339
+痺	bi5	125
+癤	zied7	89
+盎	ang1	101
+盯	den1	111
+眩	xien5	54
+矺	zag7	184
+祀	sii5	77
+祉	zhii3	62
+祐	rhiu5	110
+稻	tou5	167
+稽	xi1	149
+笙	sen1	60
+箍	gu1	276
+緞	ton5	59
+緬	mien3	269
+縈	rhang1	161
+縊	rhid7	34
+繭	gien3	57
+肆	si5	171
+肖	siau5	245
+肢	gi1	262
+膛	tong2	87
+茲	zii1	252
+蓑	sou1	285
+蚣	gung1	53
+蛻	tui5	44
+蝲	la2	98
+螳	tong2	78
+衷	zhung1	220
+袍	pau2	293
+裸	la3	398
+褒	bou1	59
+詮	cion2	94
+諉	vui1	34
+諫	gien5	78
+豎	shu3	199
+豚	tun2	230
+貂	diau1	84
+貳	ngi5	48
+踴	rhung3	88
+辨	pien5	244
+迦	ga1	111
+逵	kui2	34
+遒	ciu1	34
+遷	cien1	349
+邱	kiu1	260
+鄒	zeu1	171
+鄙	pi3	161
+酉	rhiu1	45
+銓	cion2	73
+錮	gu5	116
+閨	gui1	119
+限	heen5	396
+陛	bi5	51
+陡	deu3	73
+雍	rhung1	113
+霖	lim2	258
+鞏	gung3	148
+韭	giu3	127
+餌	ngi3	87
+饑	gi1	99
+鵑	gien1	55
+㫰	lung5	34
+䞤	kiu2	34
+丑	chiu3	187
+丙	biang3	192
+佰	bag7	35
+俺	en1	34
+倪	nga2	133
+偌	ngam1	34
+傀	gui3	59
+僆	lon5	101
+兮	xi1	58
+冀	gi5	129
+刎	vun3	34
+募	mog7	192
+匈	xiung1	125
+匱	kuai2	34
+呻	cen1	242
+囥	kung5	119
+坎	kam5	80
+培	pui2	494
+堚	gun2	34
+寞	mog7	187
+屢	li1	196
+崠	dung3	34
+嶇	ki1	92
+巳	sii5	76
+彪	biau1	122
+忡	chung1	46
+悶	mun5	668
+拈	neem2	426
+拴	son1	34
+擒	kim2	173
+杷	pa2	127
+槐	fai2	60
+橡	siong5	178
+檜	kuai5	34
+歹	dai3	143
+殃	rhong1	150
+殊	shu2	402
+沼	zau3	88
+淆	hau2	213
+淮	fai2	99
+渦	vou1	109
+煉	lien5	294
+熹	xi1	73
+燂	tam2	71
+玷	deem3	34
+瑚	fu2	94
+痊	cion2	75
+瘧	ngiog7	34
+癸	gui5	34
+皓	hau1	178
+眺	tiau5	77
+瞋	chin1	34
+砲	pau5	110
+硝	siau1	67
+禪	sham2	227
+究	giu5	327
+窄	zag7	428
+箇	gei5	84
+簷	rham2	110
+粱	liong2	123
+罕	han3	325
+羨	sien5	213
+翰	hon5	192
+耽	dam1	112
+腮	soi1	98
+舵	tou5	94
+芹	kiun2	132
+苔	toi2	133
+茱	zhu1	74
+蒿	hou1	35
+蚻	cad8	75
+蛟	gau1	57
+螽	zhung1	34
+蟒	mang1	68
+衙	nga2	81
+褓	bou3	34
+褶	zhab7	83
+詹	zham1	154
+賂	lu5	96
+跪	kui3	368
+踞	gi5	82
+踡	ten2	34
+躬	giung1	157
+轄	hod7	164
+逍	siau1	95
+遁	tun3	88
+錨	mau2	42
+鍍	tu5	95
+闐	teen2	34
+陋	leu5	186
+霓	ngi2	47
+靦	teen3	39
+鞍	on1	252
+頒	ban1	350
+颾	sau2	34
+飆	biau1	176
+餞	zien5	90
+駙	fu5	34
+鶇	dung1	34
+佗	tou1	51
+侮	fu5	263
+冉	ngiam1	192
+卓	zog7	502
+叛	pan5	289
+咽	rheen1	168
+哉	zai1	133
+唇	shun1	265
+喃	ngiam2	79
+喋	teeb8	63
+喧	sien1	99
+噸	dun3	214
+庶	shu5	91
+恕	shu5	141
+悍	hon5	131
+括	guad7	235
+搇	kim5	49
+搗	dou2	168
+敘	si5	34
+暨	gi5	120
+朔	sog7	95
+杞	gi3	68
+棧	can3	355
+椏	a1	94
+楓	fung1	184
+楠	nam2	163
+橢	tou3	34
+汴	pien5	34
+湘	siong1	158
+灸	giu3	79
+炬	gi3	69
+焊	hon5	70
+玖	giu3	87
+琵	pi2	72
+琶	pa2	98
+瘍	rhong2	46
+矯	giau3	182
+礤	zai5	34
+窘	kiun3	59
+筏	fad8	37
+紂	chiu5	56
+綽	chog7	174
+締	ti5	141
+縐	ziu5	82
+缽	bad7	122
+胱	gong1	62
+腕	van3	198
+荐	zien5	34
+著	zhu5	1242
+蝙	pien1	135
+蝠	fug7	123
+襄	siong1	80
+豈	ki3	158
+輓	van3	46
+遐	gai2	46
+郡	kiun2	191
+銲	hon5	34
+阮	ngion1	138
+餚	hau2	54
+鴦	rhong1	91
+齦	ngien2	36
+𢰊	sung3	174
+㖹	pun2	33
+倩	cien5	174
+僮	zong5	71
+凱	kai3	514
+塚	zung3	83
+奢	cha1	249
+庇	bi3	224
+彰	zhong1	156
+悵	zhong5	48
+憧	chung1	190
+懊	au5	52
+抵	di3	441
+拷	kau3	59
+撰	chon5	328
+晌	xiong3	58
+柒	cid7	405
+柵	cag8	101
+樟	zhong1	74
+沛	pai5	174
+涔	chim2	33
+濁	chug8	155
+烘	fung1	181
+璋	zhong1	78
+箋	zien1	33
+糝	sam3	185
+紡	fong3	130
+縷	leu2	103
+肪	fong2	251
+薔	ciong2	39
+蟑	zhong1	70
+諄	dun1	33
+邁	mai5	224
+陌	med8	241
+陝	sham3	79
+仟	cien1	33
+倔	kud7	78
+勛	xiun1	123
+堆	doi1	196
+嫉	cid7	82
+扔	vang5	55
+殷	rhin1	149
+潦	lau2	78
+疼	dung1	146
+筐	kiong1	93
+筑	chug7	33
+綸	guan1	104
+腆	teem1	89
+酬	shiu2	397
+阡	cien1	33
+零	leen2	239
+佃	teen2	60
+忪	sung1	41
+標	piau1	285
+疏	sii1	99
+舞	mu3	343
+存	cun2	152
+支	zhii1	580
+珊	san1	313
+現	xien5	990
+研	ngien2	184
+調	teeu5	325
+愧	kui5	52
+扔	voi1	50
+推	toi1	422
+蠢	chun3	358
+解	gei3	368
+普	pu3	381
+魚	ng2	291
+仔	zii3	140
+另	nang5	424
+扭	ngiu3	163
+斗	deu5	152
+呼	fu2	254
+探	tam5	165
+醒	siang3	230
+蟲	chung2	264
+代	toi5	420
+弟	ti5	378
+扣	kieu5	171
+曲	kiud7	161
+隊	tui3	327
+撈	lou1	142
+症	zhin5	193
+脆	cioi5	72
+衝	chung1	276
+貼	teeb7	274
+載	zoi5	152
+鑿	cog8	64
+丈	chong5	238
+唱	chong5	346
+寒	hong2	165
+自	cid7	845
+趕	gon3	307
+雨	rhu5	449
+望	vong5	451
+幅	gag7	234
+鬆	ciung2	177
+齊	ci2	536
+嘍	leu5	47
+搜	shiu1	92
+明	min2	815
+毒	tug8	309
+賽	coi5	391
+跳	teeu2	202
+吊	deeu5	144
+埋	mei2	433
+易	rhii5	250
+席	ciag8	269
+狂	kong2	235
+衝	chung5	209
+世	shii5	402
+拱	gung3	53
+朝	chau2	87
+唸	teen5	58
+塞	sed7	135
+旱	hong1	53
+溜	liu5	111
+碰	pong1	103
+緣	rheen2	95
+腥	ciang5	66
+襯	chin5	120
+降	gong5	104
+仇	shu2	66
+吠	poi5	34
+編	pien1	108
+藐	miau3	22
+阻	zii3	149
+擁	rhung3	138
+滑	vied8	179
+爭	zen1	155
+斂	liam5	71
+煲	pu2	170
+絲	sii1	251
+丸	rheen2	101
+屈	kiud8	178
+弄	nung5	80
+根	giun1	292
+磨	mou5	127
+貓	ngiau5	171
+輪	lun2	199
+鹹	heem2	135
+參	sem1	350
+囊	nong2	94
+待	tai5	204
+省	sen3	126
+踢	tid7	168
+野	rha3	252
+錄	liud8	189
+預	rhii5	261
+叉	cab7	107
+墓	mu5	49
+捷	ciab8	74
+更	gen1	312
+癡	chei1	37
+監	gam5	159
+祠	tung2	25
+笠	lib7	132
+舍	sha5	102
+悔	fui5	78
+斑	been1	73
+涉	shab8	138
+滷	lu1	23
+燜	mun3	67
+累	lui5	131
+菲	bui1	112
+躁	cau5	45
+參	cam1	274
+嘴	zhoi5	201
+契	kei5	113
+像	chong3	275
+契	sied7	103
+娘	oi1	172
+更	gen3	239
+痢	li5	107
+論	lun5	414
+息	sed7	117
+投	teu2	346
+純	chun2	98
+肯	ken3	184
+助	cii5	292
+參	cem1	200
+興	xin3	182
+謝	cia5	225
+吸	bog8	207
+執	zhid7	193
+嫂	sou5	177
+擇	tog8	172
+浪	long5	155
+筒	tung2	126
+適	did7	45
+鋪	pu5	140
+刺	ciug7	121
+劈	pid7	72
+勁	kiang5	106
+危	ngui2	135
+叨	tou2	66
+吃	kied8	121
+宿	siu5	77
+建	gien5	250
+扶	pu2	68
+拈	ngiam1	59
+捏	need7	37
+梗	guang3	82
+沖	chung1	120
+溝	gieu1	112
+漂	piau3	60
+狹	heeb8	44
+癲	deen1	79
+窿	lung2	48
+肺	pui5	104
+艾	ngie5	106
+茄	kiau2	127
+蓄	xiud7	53
+蝦	ha2	107
+裙	kun2	82
+覆	pug7	97
+蹬	den1	42
+駝	tou2	76
+亭	tin2	36
+侮	v3	31
+僮	tung2	9
+凱	koi3	63
+劣	lod7	48
+咳	kied7	35
+咽	rheen5	20
+墳	pun2	46
+忪	zhung1	5
+恬	teem2	10
+掙	zang5	31
+攬	lam5	70
+椏	va1	11
+楓	bung1	22
+殷	rheen1	19
+洞	tung5	67
+熊	rhung2	96
+牸	cii5	62
+疼	tung1	18
+笛	tid8	22
+筐	kong1	12
+篾	meed8	17
+紡	piong3	16
+綸	lun2	13
+肪	biong1	31
+脅	xiab8	57
+著	zhog7	24247
+蓬	pung2	35
+蔑	meed8	9
+蝠	pid8	15
+辰	shin2	78
+遐	cai2	5
+陶	rhau2	48
+隆	lung2	72
+雁	rheen5	26
+馮	pung2	64
+黴	mi2	15
+齦	ngiun2	4
+佃	teen5	6
+刺	cii5	80
+唇	shun2	25
+妥	tou5	41
+庇	bi5	22
+攏	lung3	37
+棧	can5	34
+烘	fung2	18
+著	chog8	1430
+蓬	pung5	28
+跪	kui5	34
+辰	shun2	62
+刻	kad7	30
+沾	deb7	6
+合	gab7	16
+孤	gou1	12
+尿	ngiau5	10
+往	gong1	22
+得	deed7	4
+敲	kug7	3
+的	dag8	271
+盲	mou1	2
+紅	gung1	8
+罵	tu1	2
+衰	coi1	5
+谷	lug8	6
+谷	rhug8	6
+醒	ciang3	7
+雜	zab8	21
+點	ngam3	14
 
 # 本土田野詞彙
-唔好	m2 hou3	31357
-屋下	vug7 ka1	18799
-唔識	m2 shid7	18612
-屋下	vug7 ha1	16293
-一下	rhid7 ha5	10146
-真真	zhin1 zhin1	8635
-實在	shid8 cai5	8269
-定手	ten5 shiu3	7001
-心肝下	sim1 gon1 ha1	6927
-目珠	mug7 zhu1	20747
-骨頭	gud7 teu2	6195
-唔使	m2 sii3	13902
-手路	shiu3 lu5	5603
-兩儕	liong3 sa2	5378
-肚屎	du3 shii3	5378
-洗身	sei3 shin1	12655
-轉身	zhon3 shin1	4599
-氣死	ki5 si3	4533
-手頭	shiu3 teu2	4317
-聽倒	ten1 dou3	4148
-唔係	m2 hei5	18669
-落水	log8 shui3	3867
-熱頭	ngied8 teu2	7820
-唔光	m2 guong1	3773
-淨淨	ciang5 ciang5	3735
-唔止	m2 zhii3	3548
-靠熟	kau5 shug8	3482
-小心	siau3 sim1	5402
-來勢	loi2 shii5	3200
-到底	dou5 dei3	3173
-合適	hab8 shid7	3129
-死死	si2 si3	3097
-唔前	m2 cien2	3078
-有通	rhiu1 tung1	3060
-阿叔	a1 shug7	8712
-本事	bun3 sii5	3022
-背後	boi5 heu1	2994
-鑊頭	vog8 teu2	11278
-總係	zung3 hei5	3364
-雞公	gei1 gung1	4511
-滿意	man1 rhii5	2966
-安樂	on1 log8	2947
-帶頭	dai5 teu2	2947
-順手	shun5 shiu3	2947
-正來	zhang5 loi2	2938
-車站	cha1 cam5	2938
-面帕	mien5 pa5	4152
-唔通氣	m2 tung1 ki5	3289
-接適	ziab7 shid7	2919
-盤腳	pan2 giog7	2919
-總愛	zung3 oi5	2919
-賴人	lai5 ngin2	2919
-面目	mien5 mug7	2919
-落心	log8 sim1	2891
-靠唔聲	kau5 m2 shang1	2882
-打露	da3 lu5	2844
-幾下	gi3 ha5	2806
-有食	rhiu1 shid8	2797
-精光	zin1 guong1	2797
-唔和	m2 fou2	2703
-磚頭	zhon1 teu2	2581
-食相	shid8 siong5	2562
-撿秋	giam3 ciu1	2525
-盲知	mang3 di1	2506
-另趣	len5 ci5	2497
-人家	ngin2 ga1	18967
-花頭	fa1 teu2	2412
-脈個	mag7 gei5	11657
-天時	teen1 shii2	4169
-通通	tung1 tung1	2328
-唔值	m2 chid8	2318
-有蓋	rhiu1 goi5	2318
-兩頭	liong3 teu2	2290
-失手	shid7 shiu3	2280
-一路	rhid7 lu5	11281
-搭人	dab7 ngin2	7630
-唔着	m2 chog8	2243
-死佬	si3 lou3	2243
-總共	zung3 kung5	2243
-老鼠	lou3 chu3	4214
-風頭	fung1 teu2	2234
-上下	shong1 ha1	2224
-分開	bun1 koi1	2215
-兩公婆	liong3 gung1 pou2	2206
-數目	sii5 mug8	2206
-牆頭	ciong2 teu2	2206
-路數	lu5 sii5	2206
-人丁	ngin2 den1	2196
-唔驚	m2 giang1	2196
-賊古	ced8 gu3	2702
-靠死	kau5 si3	2196
-全識	cion2 shid7	2187
-溫柔	vun1 rhiu2	2187
-老虎	lou3 fu3	3154
-落尾	log8 mui1	2187
-見人	gien5 ngin2	3343
-阿姆	a1 mei1	12655
-不得	bud7 ded7	2159
-後日	heu1 ngid7	4164
-時常	shii2 shong2	2159
-燒水	shau1 shui3	7134
-行時	hang2 shii2	2159
-通風	tung1 fung1	2159
-唔煞	m2 sad7	2149
-身項	shin1 hong5	2149
-順風	shun5 fung1	2149
-風水	fung1 shui3	2412
-食用	shid8 rhung5	2149
-入手	ngib8 shiu3	2140
-包圍	bau1 vui2	2140
-定做	ten5 zou5	2140
-心事	sim1 sii5	2140
-盡在	cin5 cai5	2282
-盲好	mang2 hou3	2140
-做生理	zou5 sen1 li1	2130
-唔自在	m2 cii5 cai5	2806
-心神	sim1 shin2	2130
-拖箱	tou1 siong1	2130
-面色	mien5 sed7	2175
-出路	chud7 lu5	2121
-定着	ten5 chog8	2121
-平平	piang2 piang2	2121
-斷頭	don5 teu2	2121
-總認	zung3 ngin5	2121
-分攤	fun1 tan1	2112
-尾後	mui1 heu1	2112
-局死	kiug8 si3	2112
-打尾	da3 mui1	2258
-疑心	ngi2 sim1	2112
-盲請	mang2 ciang3	2112
-盲識	mang2 shid7	2112
-落腳	log8 giog7	2112
-陰倒	rhim1 dou3	2112
-難講	nan2 gong3	2112
-一頭	rhid7 teu2	2103
-慣行	guan5 hang2	2103
-打幫	da3 bong1	2103
-撇開	pied7 koi1	2103
-敢食	gam3 shid8	2103
-算平	son5 piang2	2103
-靠衰	kau5 sui1	2103
-頭閒	teu2 heen2	2103
-鬆動	sung1 tung5	2103
-交甲	gau1 gab7	2093
-包抄	bau1 cau1	2093
-定喊	ten5 heem5	2093
-思隔	sii1 gag7	2093
-打點	da3 deem3	2093
-接頭	ziab7 teu2	2093
-文墨	vun2 med8	2093
-暗晡夜	am5 bu1 rha5	2093
-渺茫	miau3 mong2	2093
-看破	kon5 pou5	2093
-研菜	ngien1 coi5	2093
-裝頭	zong1 teu2	2093
-過駁	gou5 bog7	2093
-郎當	long2 dong1	2093
-難爲	nan2 vui2	2093
-入頭	ngib8 teu2	2084
-咬音	ngau1 rhim1	2084
-唔硬	m2 ngang5	2084
-唔自量	m2 cii5 liong5	2084
-局局	kiug8 kiug8	2084
-局硬	kiug8 ngang5	2084
-打發	da3 fad7	2084
-擺設	bai3 sheed7	2084
-敲拗	kau1 au3	2084
-盡喊	cin5 heem5	2084
-落得	log8 ded7	2084
-蠟黃	lab8 vong2	2084
-飛射	bui1 sha5	2084
-做身家	zou5 shin1 ga1	2074
-唔條直	m2 teeu2 chid8	2074
-唔清閒	m2 cin1 heen2	2074
-打背	da3 boi5	2074
-撿倒來	giam3 dou3 loi2	2074
-有靠光	rhiu1 kau5 guong1	2074
-有靠得	rhiu1 kau5 ded7	2074
-有靠軟	rhiu1 kau5 ngion1	2074
-枋板	biong1 been3	2074
-空空	kung1 kung1	2074
-等人畏	den3 ngin2 vui5	2074
-莫畏事	mog8 vui5 sii5	2074
-靠惡	kau5 og7	2074
-唔定着	m2 ten5 chog8	2065
-看輕	kon5 kiang1	2065
-來路	loi2 lu5	2055
-傢伙	ga1 fou3	6343
-一直	rhid7 chid8	5594
-番薯	fan1 shu2	14606
-一身	rhid7 shin1	5408
-認真	ngin5 zhin1	2394
-心性	sim1 siang5	1746
-放樂	biong5 log8	1736
-糧食	liong2 shid8	1955
-一手	rhid7 shiu3	1633
-記得	gi5 ded7	1633
-人手	ngin2 shiu3	1624
-唔怕	m2 pa5	5027
-唔畏	m2 vui5	1596
-算數	son5 sii5	1567
-惹禍	ngia1 fou5	1548
-阿婆	a1 pou2	12655
-出身	chud7 shin1	1539
-唔願	m2 ngien5	3491
-睡目	shoi5 mug7	12655
-做得	zou5 ded7	1521
-隨意	sui2 rhii5	1521
-到期	dou5 ki2	1511
-勢風	shii5 fung1	1511
-字頭	cii5 teu2	1511
-現場	xien5 chong2	1511
-肩頭	gien1 teu2	3107
-飽滿	bau3 man1	1511
-工人	gung1 ngin3	1492
-派頭	pai3 teu2	1492
-盲前	mang2 cien2	1492
-落臺	log8 toi2	1492
-風神	fung1 shin2	1492
-招收	zhau1 shiu1	1483
-硬氣	ngang5 ki5	1936
-鬥多	deu5 dou1	1483
-掛命	gua5 miang5	1474
-盲得時	mang2 ded7 shii2	1474
-頭燒	teu2 shau1	1474
-好得	hou3 ded7	1464
-算直	son5 chid8	1464
-落手	log8 shiu3	1464
-隔隔	gag7 gag7	1464
-面前	mien5 cien2	2404
-當地	dong1 ti5	1455
-隨時	sui2 shii2	1949
-死氣	si3 ki5	1445
-神氣	shin2 ki5	1797
-值得	chid8 ded7	1436
-總識	zung3 shid7	1427
-一概	rhid7 koi3	1417
-打理	da3 li1	2925
-牙齒	nga2 chii3	4220
-頭好	teu2 hou3	1408
-驚怕	giang1 pa5	3285
-出手	chud7 shiu3	1398
-商量	shong1 liong2	2673
-有心	rhiu1 sim1	3374
-時時	shii2 shii2	1407
-馬上	ma1 shong5	1389
-人客	ngin2 kag7	5473
-唔配	m2 pui5	1379
-大埔	tai5 bu1	1379
-手臂	shiu3 bi3	1379
-總莫	zung3 mog8	1379
-針對	zhim1 dui5	2595
-公道	gung1 tou5	1371
-唔啱	m2 ngam1	2175
-好在	hou3 cai5	1371
-抬舉	toi2 gi3	1371
-交情	gau1 cin2	1361
-到手	dou5 shiu3	1361
-小氣	siau3 ki5	1457
-排名	pai2 miang2	1855
-一線	rhid7 sien5	1352
-冤枉	vien1 vong3	3406
-到家	dou5 ga1	1352
-咒訣	zhiu5 gied7	1352
-影相	rhang3 siong5	1352
-捨得	sha3 de3	3242
-早時	zou3 shii2	1352
-當餐	dong1 con1	1352
-登時	den1 shii2	1352
-老氣	lou3 ki5	1352
-開頭	koi1 teu2	2494
-勢頭	shii5 teu2	1342
-天理	teen1 li1	1342
-家教	ga1 gau5	1342
-底下	dei3 ha1	5609
-招呼	zhau1 fu1	1342
-故意	gu5 rhii5	1944
-新屋	sin1 vug7	1342
-滾水	gun3 shui3	1659
-特事	ted8 sii5	1914
-犯法	fam5 fab7	2404
-相識	siong1 shid7	1342
-笠麻	li3 ma2	1342
-肉氣	ngiug7 ki5	1342
-腳臂	giog7 bi3	4282
-蝕本	sheed8 bun3	5556
-開化	koi1 fa5	1342
-開通	koi1 tung1	1342
-食晝	shid8 zhiu5	3038
-食朝	shid8 zhau1	2900
-一再	rhid7 zai5	1333
-唔熟	m2 shug8	1333
-唔燒	m2 shau1	1333
-好死	hou3 si2	1333
-威風	vui1 fung1	1333
-對頭	dui5 teu2	1333
-屍首	shii1 shiu3	1333
-悔失	fui5 shid7	1333
-普菇	pu3 gu1	1333
-河脣	hou2 shun2	2826
-燒火	shau1 fou3	1545
-盲使	mang2 sii3	1333
-透水	teu5 shui3	1333
-頭過	teu2 gou5	1333
-交鋒	gau1 fung1	1323
-包裝	bau1 zong1	1323
-地泥	ti2 nei2	1323
-坐監	cou1 gam1	2601
-塵灰	chin2 foi1	4935
-慣手	guan5 shiu3	1323
-樣式	rhong5 shid7	1323
-源頭	ngien2 teu2	1323
-犯人	fam5 ngin2	2985
-當面	dong1 mien5	1709
-相打	siong1 da3	1323
-短命	don3 miang5	1323
-腳份	giog7 fun5	1323
-遲早	chii2 zou3	1323
-頭路	teu2 lu5	1323
-作搞	zog7 gau3	1314
-偏偏	pien1 pien1	1314
-出頭	chud7 teu2	1314
-半路	ban5 lu5	1314
-唔乖	m2 guai1	2032
-小人	siau3 ngin2	1314
-心腸	sim1 chong2	1314
-懶屍	nan1 shii1	2377
-熟食	shug8 shid8	1314
-盡使	cin5 sii3	1314
-糯米	nou5 mi3	2303
-茶葉	ca2 rhab8	1623
-貴人	gui5 ngin2	1314
-趕早	gon3 zou3	1314
-長時	chong2 shii2	1314
-頭擺	teu2 bai3	2503
-驚人	giang1 ngin2	1314
-交叉	gau1 ca1	1305
-人馬	ngin2 ma1	1305
-光顧	guong1 gu5	1305
-入門	ngib8 mun2	1536
-名聲	miang2 shang1	1305
-問心	mun5 sim1	1305
-天公	teen1 gung1	1305
-安名	on1 miang2	8299
-定性	ten5 sen1	1305
-將就	ziong1 ciu5	2804
-年成	neen2 shin2	1305
-打價	da3 ga5	1305
-拖累	tou1 lui5	1305
-搞衰	gau3 sui1	1305
-有生	rhiu1 sang1	1305
-照理	zhau5 li1	1305
-盡屍	cin5 shii1	1305
-直直	chid8 chid8	1305
-號頭	hou5 teu2	1305
-覓衰	med7 sui1	1305
-該死	gai1 si3	1305
-轉彎	zhon3 van1	1305
-過崗	gou5 gong1	1305
-開交	koi1 gau1	1305
-阿爺	a1 rha2	1305
-靠親	kau5 cin1	1305
-頭慣	teu2 guan5	1305
-麻痹	ma2 bi5	1305
-黏時	neem2 shii2	1305
-一生人	rhid7 sen1 ngin2	1295
-下背	ha1 boi5	1295
-入耳	ngib8 ngi3	1295
-冤家	vien1 ga1	1295
-包工	bau1 gung1	1295
-單單	dan1 dan1	1295
-失禮	shid7 li1	1295
-完完	van2 van3	1295
-尾名	mui1 miang2	1295
-屋舍	vug7 sha5	1295
-巧妙	kau3 miau3	1295
-巴結	ba1 gied7	1295
-念頭	neem5 teu2	1295
-惹人	ngia1 ngin2	1295
-拖欠	tou1 kiam5	1295
-接駁	ziab7 bog7	1295
-擔綱	dam1 gong1	1295
-斤把	gin1 ba3	1295
-日內	ngid7 nui5	1295
-有算	rhiu1 son5	1295
-本份	bun3 fun5	1295
-檢點	giam3 deem3	1393
-清清	cin1 cin1	1295
-清知	cin1 di1	1295
-清閒	cin1 heen2	1295
-照直	zhau5 chid8	1295
-牙關	nga2 guan1	1295
-現下	xien5 ha5	1295
-瓜分	gua1 fun1	1295
-盡情	cin5 cin2	1295
-看相	kon5 siong5	1295
-穩當	vun3 dong5	1295
-等知	den3 di1	1295
-結雞	gied7 gei1	1295
-聽信	ten1 sin5	1295
-菲薄	fui1 pog8	1504
-褲頭帶	ku5 teu3 dai5	1295
-調皮	teeu5 pi2	1295
-豆枯	teu5 ku1	1295
-財喜	cai2 xi3	1295
-贏人	rhang2 ngin2	1295
-轉手	zhon3 shiu3	1295
-退婚	tui5 fun1	1295
-透夜	teu5 rha5	1295
-過秤	gou5 chin5	1295
-過路	gou5 lu5	1295
-過隔	gou5 gag7	1295
-酒甕	ziu3 vung5	1359
-酸心	son1 sim1	1295
-靠光	kau5 guong1	1295
-鞋踭	hei2 zang1	1295
-頭出	teu2 chud7	1295
-顯味	xien3 mui5	1295
-顯身	xien3 shin1	1295
-一熟	rhid7 shug8	1286
-中常	zhung1 shong2	1286
-些須	sia1 si1	1286
-作硬	zog7 ngang5	1286
-作衰	zog7 sui1	1286
-共下	kung5 ha5	1286
-共家	kung5 ga1	1286
-冷落	len1 log8	1286
-出息	chud7 sid7	1286
-出水	chud7 shui3	1286
-分文	fun1 vun2	1286
-半下	ban5 ha5	1286
-原樣	ngien2 rhong5	1286
-古等	gu3 den3	1286
-合意	hab8 rhii5	1286
-周致	zhiu1 zhii5	1286
-味遂	mui5 sui5	1286
-唔自然	m2 cii5 rheen2	1936
-嘔氣	eu3 ki5	1286
-在得	cai5 ded7	1286
-定度	ten5 tu5	1286
-對答	dui5 dab7	1286
-局事	kiug8 sii5	1286
-屙糟	ou1 zou1	1286
-差池	ca1 chii2	1286
-廣用	guong3 rhung5	1286
-惹事	ngia1 sii5	1286
-才情	cai2 cin2	1286
-打溼	da3 shib7	1286
-打疊	da3 teeb8	1286
-打竈頭	da3 zou5 teu2	1286
-打脈	da3 mag7	2492
-抵命	di3 miang5	1286
-抽筋	chiu1 giun1	1286
-捷耳	kien5 ngi3	1286
-排尾	pai2 mui1	1286
-插手	ciab7 shiu3	1286
-損傷	sun3 shong1	1286
-搭信	dab7 sin5	1286
-文筆	vun2 bid7	1286
-春光	chun1 guong1	1286
-本心	bun3 sim1	1286
-滿月	man1 ngied8	1915
-漏夜	leu5 rha5	1286
-灰塵	foi1 chin2	1878
-熟事	shug8 sii5	1286
-牌風	pai2 fung1	1286
-物件	vud8 kien5	1286
-牽連	kien1 lien2	1286
-瓜腫	gua1 zhung3	1286
-白淨	pag8 ciang5	1286
-着急	chog8 gid7	1286
-着火	chog8 fou3	1286
-短缺	don3 kied7	1286
-種草	zhung3 cou3	1286
-空手	kung1 shiu3	1286
-精工	zin1 gung1	1286
-總體	zung3 ti3	1286
-肉頭	ngiug7 teu2	1286
-脫秧	tod7 rhong1	1286
-落秧	log8 rhong1	1286
-落肥	log8 pui2	1286
-落鑊	log8 vog8	1286
-貪心	tam1 sim1	1286
-走樣	zeu3 rhong5	1286
-退燒	tui5 shau1	1286
-過庚	gou5 gang1	1286
-長日	chong2 ngid7	1286
-開面	koi1 mien5	1286
-除外	chu2 nguai5	1286
-除開	chu2 koi1	1286
-靠燒	kau5 shau1	1286
-順帶	shun5 dai5	1286
-順路	shun5 lu5	1286
-額門	ngiag7 mun2	1532
-餐餐	con1 con1	1286
-一滾	rhid7 gun3	1276
-久久	giu3 giu3	1276
-交接	gau1 ziab7	1276
-交涉	gau1 xiab8	1276
-作算	zog7 son5	1276
-偏心	pien1 sim1	1276
-做聲	zou5 shang1	1276
-入水	ngib8 shui3	1276
-入目	ngib8 mug7	1276
-出榜	chud7 bong3	1276
-分醒	fun1 siang3	1276
-刊刊	kan1 kan1	1276
-唔利市	m2 li5 shii5	1276
-唔行前	m2 hang2 cien2	1276
-唔見覺	m2 gien5 gog7	1276
-坎下	kam5 ha1	1276
-定調	ten5 teeu5	1276
-定駁	ten5 bog7	1276
-局定	kiug8 ten5	1276
-巴貝	ba1 bui5	1276
-幾多下	gi3 dou1 ha5	1276
-成用	chin2 rhung5	1276
-打陣	da3 chin5	1276
-抽蓀	chiu1 sun1	1276
-掛死	gua5 si3	1276
-搞爽	gau3 song3	1276
-擺攤	bai3 tan2	1276
-斤外	gin1 nguai5	1276
-新新	sin1 sin1	1276
-有屋下	rhiu1 vug7 ha1	1276
-歪心事	vai1 sim1 sii5	1276
-沾光	zham1 guong1	1276
-滿堂	man1 tong2	1276
-滿屋	man1 vug7	1276
-熟熟	shug8 shug8	1276
-獨子	tug8 zii3	1276
-瓜脹	gua1 zhong5	1276
-甲本	gab7 bun3	2053
-盡人事	cin5 ngin2 sii5	1276
-目珠仁	mug7 zhu1 rhin2	1276
-盲愛	mang2 oi5	1276
-看衰	kon5 sui1	1276
-禮六	li1 liug7	1276
-穩心	vun3 sim1	1276
-穩拿	vun3 na1	1276
-答待	dab7 tai5	1276
-算晴	son5 ciang2	1276
-算燒	son5 shau1	1276
-算肥	son5 pui2	1276
-籌勞	chiu2 lou2	1276
-緊領	gin3 liang1	1276
-總得	zung3 ded7	1276
-總知	zung3 di1	1276
-耐着	nai5 zhog7	1276
-舌麻	sheed8 ma2	1276
-莫愁	mog8 seu2	1276
-莫拘禮	mog8 gi1 li1	1276
-莫疾	mog8 cid8	1276
-落性	log8 siang5	1276
-落板	log8 ban3	1276
-落蓆	log8 ciag8	1276
-藐視	miau3 shii5	1276
-藥單	rhog8 dan1	1276
-見覺	gien5 gog7	1276
-覓食	med7 shid8	1276
-講水	gong3 shui3	1276
-貪頭	tam1 teu2	1276
-贏門	rhang2 mun2	1276
-轉腳	zhon3 giog7	1276
-辦得	pan5 deed7	1276
-退色	tui5 sed7	1276
-難當	nan2 dong1	1276
-靠精	kau5 zin1	1276
-面盤	mien5 pan2	1276
-順口	shun5 keu3	1276
-頭疾	teu2 cid8	1276
-頭隔	teu2 gag7	1276
-食祿	shid8 lug7	1276
-飯蒸	pon5 zhin1	1276
-飯餐	pon5 con1	1276
-鳥公	deeu1 gung1	1276
-黏手	neem2 shiu3	1276
-一肚屎	rhid7 du3 shii3	1267
-一衝氣	rhid7 chung5 ki5	1267
-一身家	rhid7 shin1 ga1	1267
-丟滑	diu1 vied8	1267
-交割	gau1 god7	1267
-信色	sin5 sed7	1267
-先儕	sien1 sa2	1267
-入泥	ngib8 nei2	1267
-共路	kung5 lu5	1267
-冤孽	vien1 ngied7	1267
-出糞缸	chud7 bun5 gong1	1267
-出脫	chud7 tod7	1267
-刊緊	kan1 gin3	1267
-哪得	nei5 ded7	1267
-唔作肉	m2 zog7 ngiug7	1267
-唔分醒	m2 fun1 siang2	1267
-唔定度	m2 ten5 tu5	1267
-唔爽脫	m2 song3 tod7	1267
-唔畏事	m2 vui5 sii5	1267
-唔知天	m2 di1 teen1	1267
-唔老郎	m2 lou3 long2	1267
-唔落心	m2 log8 sim1	1267
-唔見功	m2 gien5 gung1	1267
-壞傢伙	fai5 ga1 fou3	1267
-大埔縣	tai5 bu1 xien3	1267
-寡寡	gua3 gua3	1267
-心術	sim1 sud8	1267
-打地腳	da3 ti5 giog7	1267
-拗蠻	au5 man2	1267
-擔肝己	dam1 gon1 gi3	1267
-教典	gau5 deen3	1267
-敢得	gam3 ded7	1267
-日腳	ngid7 giog7	1937
-春門	chun1 mun2	1267
-曲直	kiud7 chid8	1267
-有心事	rhiu1 sim1 sii5	1267
-有靠輕	rhiu1 kau5 kiang1	1267
-極力頭	kid8 lid8 teu2	1267
-樓棚	leu2 pang2	1267
-歸口	gui1 keu3	1267
-沾邊	zham1 bien1	1267
-滿肚屎	man1 du3 shii3	1267
-煞督	sad7 dug7	1267
-特特	ted8 ted8	1267
-獨吞	tug8 tun1	1267
-獨屋	tug8 vug7	1267
-目水	mug7 shui3	1267
-盲膿	mang2 nung2	1267
-直別	chid8 pied8	1267
-真經	zhin1 gen1	1267
-矇曚	mung2 mung2	1267
-硬硬	ngang5 ngang5	1267
-穩打穩	vun3 da3 vun3	1267
-空屋	kung1 vug7	1267
-突山	tud8 san1	1267
-算將就	son5 ziong1 ciu5	1267
-算有	son5 rhiu1	1267
-算見功	son5 gien5 gung1	1267
-結冤	gied7 vien1	1267
-翼甲	rhid8 gab7	1267
-腹項	bug7 hong5	1267
-莫急	mog8 gid7	1267
-角打角	gog7 da3 gog7	1267
-詐特事	za5 ted8 sii5	1267
-走味	zeu3 mui5	1267
-跌水	deed7 shui3	1267
-轉風頭	zhon3 fung1 teu2	1267
-送晝	sung5 zhiu5	1267
-開外	koi1 nguai5	1267
-限得	heen1 ded7	1267
-險險	xiam3 xiam3	1267
-雪涼	sied7 liong2	1267
-靠情禮	kau5 cin2 li1	1267
-靠硬	kau5 ngang5	1267
-靠閒	kau5 heen2	1267
-風色	fung1 sed7	1267
-駁腳女	bog7 giog7 ngi3	1267
-黏背	neem2 boi5	1267
-拿硬	na1 ngang5	1258
-有惹	rhiu1 ngia1	1258
-行通	hang2 tung1	1258
-限事	heen5 sii5	1248
-拿穩	na1 vun3	1229
-落味	log8 mui5	1210
-見功	gien5 gung1	1322
-通氣	tung1 ki5	1183
-分佢	bun1 gi2	1136
-開工	koi1 gung1	1126
-人情	ngin2 cin2	3719
-認頭	ngin5 teu2	1089
-划算	fa2 son5	1079
-行禮	hang2 li1	1296
-賺食	con5 shid8	1060
-莫惹	mog8 ngia1	976
-頭死	teu2 si3	967
-相信	siong1 sin5	948
-起火	ki3 fou3	1676
-本身	bun3 shin1	5023
-老婆	lou3 pou2	7985
-開心	koi1 sim1	2786
-食力	shid8 lid8	816
-出數	chud7 sii5	788
-往擺	vong1 bai3	4076
-老公	lou3 gung1	9208
-今下	gim1 ha5	760
-識事	shid7 sii5	751
-盡死	cin5 si3	732
-生疏	sang1 sii1	713
-收命	shiu1 miang5	704
-歡喜	fan1 xi3	3264
-落氣	log8 ki5	695
-舊年	kiu5 neen2	6459
-人工	ngin2 gung1	1499
-人影	ngin2 rhang3	676
-藐視	mau3 shii5	676
-記認	gi5 ngin5	676
-唔實力	m2 shid8 lid8	666
-外背	nguai5 boi5	657
-阿公	a1 gung1	12655
-一早	rhid7 zou3	1321
-啱啱	ngam1 ngam1	1432
-後生	heu5 sang1	647
-頭先	teu2 sien1	6777
-多謝	dou1 sia5	1476
-落句	log8 gi5	629
-夜晡頭	rha5 bu1 teu2	4001
-定數	ten5 sii5	619
-花會	fa1 fui5	619
-下晝	ha1 zhiu5	5552
-媽媽	ma3 ma1	610
-馬路	ma1 lu5	5389
-學堂	hog8 tong2	15135
-食神	shid8 shin2	591
-到場	dou5 chong2	1164
-叔公	shug7 gung1	6055
-爸爸	ba3 ba1	582
-膝頭	cid7 teu2	8988
-身家	shin1 ga1	589
-錢銀	cien2 ngiun2	582
-威脅	vui1 xiab8	573
-靚仔	liang5 zai3	914
-響雷	xiong3 lui2	573
-老妹	lou3 moi5	12655
-耳公	ngi3 gung1	8216
-出世	chud7 shei5	4061
-老實	lou3 shid8	1379
-仔細	zii3 sei5	544
-勢力	shii5 lid8	1124
-定神	ten5 shin2	544
-心肝	sim1 gon1	2305
-鼻公	pi5 gung1	10246
-主人	zhu3 ngin2	919
-人事	ngin2 sii5	535
-力氣	lid8 ki5	535
-對唔住	dui5 m2 chu5	1263
-月光	ngied8 guong1	12655
-果然	gou3 rheen2	1104
-烏蠅	v1 rhin2	4853
-熟手	shug8 shiu3	535
-當晝	dong1 zhiu5	1586
-聽話	ten1 fa5	1177
-褲腳	ku5 giog7	2680
-青菜	ciang1 coi5	4028
-前年	cien2 neen2	1431
-半夜	ban5 rha5	855
-打落	da3 log8	526
-新手	sin1 shiu3	526
-滿身	man1 shin1	1877
-知得	di1 ded7	526
-蝦公	ha1 gung1	10708
-蟻公	ngei5 gung1	5827
-銀紙	ngiun2 zhii3	4012
-開張	koi1 zhong1	5870
-頭那毛	teu2 na2 mou1	727
-上當	shong1 dong5	516
-兩子爺	liong3 zii3 rha2	516
-唔賣	m2 mai5	516
-安心	on1 sim1	752
-客氣	kag7 ki5	697
-對比	dui5 bi3	2277
-幼秀	rhiu5 siu5	516
-廳下	ten1 ha1	3620
-後背	heu5 boi5	516
-手指公	shiu3 zhii3 gung1	516
-月尾	ngied8 mui1	974
-有無	rhiu1 mou2	516
-本錢	bun3 cien2	1883
-枕頭	zhim3 teu2	1899
-竈下	zou5 ha1	7520
-紅包	fung2 bau1	916
-蛇哥	sha2 gou1	10286
-蜂糖	pung1 tong2	1720
-親家	cin1 ga1	907
-鎖匙	sou3 shii2	2122
-阿伯	a1 bag7	3271
-鬧熱	nau3 ngied8	5021
-一世人	rhid7 shii5 ngin2	507
-上背	shong1 boi5	507
-上背	shong5 boi5	507
-信用	sin5 rhung5	633
-側角	zed7 gog7	631
-包粟	bau1 siug7	5747
-唔做得	m2 zou5 ded7	507
-唔聲	m2 shang1	3069
-噴香	pun5 xiong1	5901
-屙尿	ou1 neeu5	1495
-差使	cai1 sii3	507
-情願	cin2 ngien5	4864
-打赤腳	da3 chag7 giog7	1119
-打靶	da3 ba3	1506
-放鬆	biong5 sung1	507
-斧頭	bu3 teu2	929
-牽頭	kien1 teu2	1228
-番梘	fan1 gien3	1582
-碗公	van3 gung1	5173
-總算	zung3 son5	507
-老屋	lou3 vug7	740
-膏藥	gau1 rhog8	1428
-落力	log8 lid8	507
-褲頭	ku5 teu2	1635
-講笑	gong3 siau5	1077
-講衰	gong3 sui1	507
-變相	bien5 siong5	507
-貓公	miau5 gung1	1867
-貓公	ngiau5 gung1	507
-逃走	tou2 zeu3	507
-過夜	gou5 rha5	507
-過水	gou5 shui3	3507
-過身	gou5 shin1	1857
-錄音	liud8 rhim1	507
-阿姐	a1 zia3	757
-面盆	mien5 pun2	6454
-點心	deem3 sim1	593
-佢兜人	gi2 deu1 ngin2	497
-光頭	guong1 teu2	975
-入味	ngib8 mui5	518
-兩子娘	liong3 zii3 oi1	497
-到目	dou5 mug7	497
-勺嫲	shog8 ma2	6175
-圍身裙	vui2 shin1 kun2	497
-大麻	tai5 ma2	497
-天光日	ten1 guong1 ngid7	497
-客家話	kag7 ga1 fa5	12655
-尋死	cim2 si3	497
-對開	dui5 koi1	497
-廚師	chu2 sii1	692
-打赤膊	da3 chag7 bog7	1817
-排場	pai2 chong2	497
-接手	ziab7 shiu2	533
-搞水	gau3 shui3	566
-擔保	dam1 bou3	757
-榫頭	sun3 teu2	627
-正月	zhang1 ngied8	3833
-涼爽	liong2 song3	976
-滿子	man1 zii3	822
-狗牯	geu3 gu3	4968
-狗蝨	geu3 sed7	3504
-田脣	teen2 shun2	497
-當場	dong1 chong2	617
-發癲	bud7 deen1	497
-發風	bud7 fung1	497
-盡命	cin5 miang5	497
-竈頭	zou5 teu2	4427
-縮水	sug7 shui3	497
-耐性	nai5 sin5	497
-舅公	kiu1 gung1	957
-茅寮	mau2 leeu2	497
-被單	pi1 dan1	1818
-豬蹄	zhu1 tei2	1451
-車票	cha1 piau5	497
-里下	li3 ha5	497
-鉢頭	bad7 teu2	4021
-長命	chong2 miang5	497
-長年	chong2 neen2	497
-響炭	xiong3 tan5	497
-頭名	teu2 miang2	1655
-題目	ti2 mug8	497
-飯糝	pon5 sam3	1315
-馬腳	ma1 giog7	497
-鷂婆	rhau5 pou2	4925
-黃鱔	vong2 sheen1	1794
-點火	deem3 fou3	497
-一工人	rhid7 gung1 ngin2	488
-下手	ha1 shiu3	488
-下身	ha1 shin1	488
-供雞	giung1 gei1	488
-做手腳	zou5 shiu3 giog7	488
-入息	ngib8 sid7	488
-分身家	bun1 shin1 ga1	488
-力水	lid8 shui3	488
-包庇	bau1 bi5	488
-包袱	bau1 fug8	488
-化妝	fa5 zong1	488
-原裝	ngien2 zong1	488
-叔伯兄弟	shug7 bag7 xiung1 ti5	488
-口音	keu3 rhim1	488
-名額	miang2 ngiag7	590
-命水	miang5 shui3	1327
-圍牆	vui2 ciong2	803
-報仇	bou5 shiu2	488
-夜工	rha5 gung1	488
-大食	tai5 shid8	488
-完工	van2 gung1	488
-客棧	kag7 can3	4600
-家官	ga1 guan1	5280
-徒弟	tu2 ti5	488
-戲棚	xi5 pang2	488
-打單	da3 dan1	488
-打暗摸	da3 am5 mou1	488
-打祭墓	da3 zi5 mou5	488
-打空手	da3 gung1 shiu3	488
-投人	teu2 ngin2	488
-推銷	tui1 siau1	488
-改裝	goi3 zong1	488
-放生	biong5 sang1	488
-敢做	gam3 zou5	488
-時興	shii2 xin1	488
-有行	rhiu1 hang2	488
-服侍	fug8 sii5	488
-東家	dung1 ga1	488
-橫屋	vang2 vug7	780
-欄杆	lan2 gon1	488
-款式	kuan3 shid7	637
-死睡	si3 shoi5	488
-氣味	ki5 mui5	1798
-氣脈	ki5 mag7	818
-求人	kiu2 ngin2	488
-求情	kiu2 cin2	488
-油漆	rhiu2 cid7	488
-清疑	cin1 ngi2	488
-潑婦	pad7 fu5	488
-火炭	fou3 tan5	488
-火磚	fou3 zhon1	1186
-煙筒	rheen1 tung1	1362
-牙黃	nga2 vong2	5587
-牛牸	ngiu2 cii5	488
-猜測	cai1 ced7	647
-獨食	tug8 shid8	488
-甕菜	vung5 coi5	488
-田缺	teen2 kied7	843
-番客	fan1 kag7	1552
-盡打	cin5 da3	488
-目汁	mug7 zhib7	1088
-盲熟	mang2 shug8	488
-相熟	siong1 shug8	488
-相隔	siong1 gag7	488
-着嚇	chog8 hag7	488
-礙人	ngoi5 ngin2	488
-結舌	gied7 sheed8	1294
-老腳	lou3 giog7	488
-老蟹	lou3 hei3	1586
-耐心	nai5 sim1	654
-腦屎	nou3 shii3	1055
-腳盤	giog7 pan2	1393
-花心	fa1 sim1	488
-莫驚	mog8 giang1	488
-菜腳	coi5 giog7	488
-蛀蟲	zhu5 chung2	488
-親房	cin1 fong2	818
-親手	cin1 shiu3	488
-起鑊	ki3 vog8	488
-過房	gou5 fong2	488
-過火	gou5 fou3	488
-酸醋	son1 cii5	488
-里擺	li3 bai3	488
-野生	rha1 sang1	488
-開火	koi1 fou3	488
-開胃	koi1 vui3	488
-閒錢	heen2 cien2	488
-雪白	sied7 pag8	1005
-頭家	teu2 ga1	488
-頭牲	teu2 sang1	5588
-風車	fung1 cha1	1051
-馬步	ma1 pu5	488
-駝背	dou2 boi5	488
-鳥竇	deeu1 deu5	488
-鴨公	ab7 gung1	1077
-麻石	ma2 shag8	488
-黃糖	vong2 tong2	488
-𠊎兜人	ngai2 deu1 ngin2	488
-㓾雞	chii2 gei1	692
-一下得	rhid7 ha5 ded7	478
-上片	shong5 peen3	478
-不勝	bud7 shin5	478
-中人	zhung1 ngin2	478
-交手	gau1 shiu3	478
-交椅	gau1 rhii3	478
-交界	gau1 gai5	478
-作價	zog7 ga5	478
-作渴	zog7 kod7	756
-侄嫂	chid8 sou3	478
-倒閉	dou3 bi5	478
-借光	zia5 guong1	478
-做人客	zou5 ngin2 kag7	478
-做月日	zou5 ngied8 ngid7	478
-做頭	zou5 teu2	478
-做麼個	zou5 mag7 gei5	478
-入神	ngib8 shin2	478
-內線	nui5 sien5	478
-冷清	len1 cin1	478
-出人工	chud7 ngin2 gung1	478
-出六	chud7 liug7	478
-出月	chud7 ngied8	1748
-刀板豆	dou1 been3 teu5	478
-利市	li5 shii5	478
-前腳	cien2 giog7	478
-勢利	shii5 li5	478
-化名	fa5 miang2	478
-半晝	ban5 zhiu5	774
-印色	rhin5 sed7	478
-原味	ngien2 mui5	478
-去嫽	ki5 liau5	478
-叔姆	shug7 mei1	478
-名望	miang2 vong5	478
-吩咐	fun1 fu5	478
-命根	miang5 giung1	478
-命歪	miang5 vai1	478
-哪儕	nei5 sa2	551
-哪時	nei5 shii2	478
-唔得法	m2 ded7 fab7	478
-唔打粗	m2 da3 cii1	478
-唔爽	m2 song3	478
-喪事	song1 sii5	478
-團魚	ton2 ngi2	478
-在乎	cai5 fu2	478
-報生	bou5 sang1	478
-墨盤	med8 pan2	2932
-大公	tai5 gung1	478
-大姐	tai5 zia3	478
-大項下	tai5 hong5 ha5	478
-好命	hou3 miang5	478
-妥當	tou1 dong5	478
-姊丈	zi3 chong1	533
-娘娘	ngiong2 ngiong2	478
-孤老	gu1 lou3	478
-孫嫂	sun1 sou3	478
-定堂	ten5 tong2	478
-定疊	ten5 teeb8	478
-家當	ga1 dong5	478
-密封	med8 fung1	478
-寒毛	hon2 mou1	1033
-寬心	kuan1 sim1	478
-封口	fung1 keu3	478
-對質	dui5 zhid7	713
-局限	kiug8 heen5	478
-屋背頭	vug7 boi5 teu2	478
-屙屁	ou1 pi5	478
-帶路	dai5 lu5	478
-底底下	dei3 dei3 ha1	501
-度日	tu5 ngid7	478
-後生哥	heu5 sang1 gou1	478
-怪人	guai5 ngin2	478
-惡霸	og7 ba5	478
-手指尾	shiu3 zhii3 mui1	478
-打團	da3 ton2	478
-打獵	da3 liab8	478
-打米	da3 mi3	478
-打粗	da3 cii1	478
-打賭	da3 du3	478
-打蹬	da3 den1	478
-拗躁	au5 zau5	478
-拘禮	gi1 li1	478
-拜堂	bai5 tong2	756
-拳頭古	kien2 teu2 gu3	478
-揩擔	kai1 dam1	478
-搞新娘	gau3 sin1 ngiong2	478
-搞火	gau3 fou3	478
-搭頭	dab7 teu2	1818
-收尾	shiu1 mui1	478
-改行	goi3 hong2	478
-散裝	san3 zong1	478
-敬重	gin5 chung5	478
-新腳	sin1 giog7	478
-旁人	pong2 ngin2	478
-暗晡頭	am5 bu1 teu3	478
-暗殺	am5 sad7	478
-暗號	am5 hou5	478
-曲尺	kiud7 chag7	478
-有字墨	rhiu1 cii5 med8	478
-有興頭	rhiu1 xin3 teu2	478
-朝辰頭	zhau1 shun2 teu2	478
-東片	dung1 peen3	478
-松爽	sung1 song3	478
-查問	ca2 mun5	478
-槍決	ciong1 gied7	478
-樓腳	leu2 giog7	478
-樹尾	shu5 mui1	478
-欺侮	ki1 fu5	478
-欺生	ki1 sang1	478
-歇腳	xied7 giog7	478
-歸攏	gui1 lung3	478
-死做	si3 zou5	478
-氣色	ki5 sed7	691
-沙公	sa1 gung1	2442
-沙壩	sa1 ba5	478
-浴堂	rhug8 tong2	478
-涼亭	liong2 ten2	478
-涿水	dug7 shui3	2375
-添丁	teem1 den1	478
-清湯	cin1 tong1	478
-清爽	cin1 song3	478
-湯匙	tong1 shii2	478
-漲價	zhong5 ga5	478
-灌腸	guan5 chong2	478
-照牆	zhau5 ciong2	478
-照輪	zhau5 liun2	478
-燒鑊	shau1 vog8	478
-爛屋	lan5 vug7	478
-牆腳	ciong2 giog7	478
-猴哥	heu2 gou1	3217
-甘心	gam1 sim1	478
-甘願	gam1 ngien5	478
-用人	rhung5 ngin2	478
-番背	fan1 boi5	478
-畫押	fa5 ab7	975
-痰火	tam2 fou3	478
-白事	pag8 sii5	478
-白蟻	pag8 ngei5	501
-白行	pag8 hang2	478
-白食	pag8 shid8	478
-盡駁	cin5 bog7	478
-相近	siong1 kiun1	478
-着水	chog8 shui3	478
-着涼	chog8 liong2	478
-着算	chog8 son5	478
-着驚	chog8 giang1	478
-破相	pou5 siong5	478
-硬心	ngang5 sim1	478
-神明	shin2 min2	478
-神色	shin2 sed7	478
-空心	kung1 sim1	478
-空心肚	kung1 sim1 du3	478
-米麥	mi3 mag8	478
-粗蠻	cii1 man2	478
-糞缸	bun5 gong1	2954
-糠頭	kong1 teu2	1748
-紙煤	zhii3 mui2	478
-紙鷂	zhii3 rhau5	1765
-結屎	gied7 shii3	478
-絕種	cied8 zhung3	478
-綠豆	liug8 teu5	501
-總額	zung3 ngiag7	478
-翻渣	fan1 za1	478
-老式	lou3 shid7	478
-老早	lou3 zou3	478
-老練	lou3 leen5	478
-耐牽	nai5 kien1	478
-聽教	ten1 gau1	478
-肉色	ngiug7 sed7	484
-肚褡	du3 dab7	478
-肩胛	gien1 gab7	478
-胸脯	xiung1 pu2	551
-脫手	tod7 shiu3	478
-脫爪	tod7 zau3	478
-脫神	tod7 shin2	533
-脫色	tod7 sed7	478
-舅姆	kiu1 mei1	478
-舅婆	kiu1 pou2	973
-舊屋	kiu5 vug7	478
-舞弊	v3 bi5	478
-花舌	fa1 sheed8	478
-花轎	fa1 kiau5	3051
-花銷	fa1 siau1	478
-茶壺	ca2 fu2	478
-茶杯	ca2 bui1	478
-草鞋	cou3 hei2	478
-莫嫌	mog8 xiam2	478
-莫聲	mog8 shang1	478
-落殮	log8 liam5	478
-落肉	log8 ngiug7	478
-落葬	log8 zong5	478
-薄餅	pog8 biang3	478
-藥丸	rhog8 vien2	478
-號筒	hou5 tung2	478
-虧空	kui1 kung1	478
-蝦米	ha1 mi3	478
-蠻皮	man2 pi2	478
-街路	gai1 lu5	478
-表兄弟	biau3 xiung1 ti5	478
-被骨	pi1 gud7	478
-裏背	di1 boi5	478
-裝扮	zong1 ban5	478
-襖婆	ou3 pou2	2442
-見笑	gien5 siau5	478
-親熱	cin1 ngied8	478
-親眼	cin1 ngien3	478
-角落頭	gog7 log7 teu2	3082
-討食	tou3 shid8	478
-設法	sheed7 fab7	478
-認生	ngin5 sang1	478
-谷麥	gug7 mag8	478
-豬牸	zhu1 lung5	2932
-賺行	con5 hang2	478
-赤膊	chag7 bog7	478
-超支	chau1 zhii1	478
-超標	chau1 piau1	478
-超額	chau1 ngiag7	478
-趕燒	gon3 shau1	478
-跌價	deed7 ga5	478
-路頭	lu5 teu2	1748
-輕身	kiang1 shin1	478
-輕骨頭	kiang1 gud7 teu2	485
-轉色	zhon3 sed7	478
-轉角	zhon3 gog7	478
-轉面	zhon3 mien5	478
-追加	zhui1 ga1	478
-逃學	tou2 hog8	736
-連累	lien2 lui5	478
-過渡	gou5 tu5	478
-過燒	gou5 shau1	478
-過老	gou5 lou3	478
-過荒	gou5 fong1	478
-過門	gou5 mun2	478
-過願	gou5 ngien5	478
-金針	gim1 zhim1	797
-鎖頭	sou3 teu2	1079
-門路	mun2 lu5	478
-開路	koi1 lu5	478
-隨身	sui2 shin1	478
-雁鵝	ngien5 ngou2	1002
-雉雞	chii1 gei1	485
-雜貨	cab8 fou5	478
-零頭	len2 teu2	2377
-雷公	lui2 gung1	8260
-電火	teen5 fou3	947
-青竹蛇	ciang1 zhug7 sha2	478
-面熟	mien5 shug8	478
-順心	shun5 sim1	478
-須姑	si1 gu1	478
-頭硬	teu2 ngang5	478
-飯飲	pon5 rhim3	6131
-魄力	pag7 lid8	478
-麻利	ma2 li5	478
-麻布	ma2 bu5	478
-麻木	ma2 mug7	478
-麻索	ma2 sog7	478
-麻衫	ma2 sam1	478
-黃猄	vong2 giang1	478
-黃蚻	vong2 cad8	518
-黃酒	vong2 ziu3	478
-一刻得	rhid7 ked7 ded7	470
-一色	rhid7 sed7	470
-丈量	chong5 liong2	470
-三河	sam1 hou2	470
-三河壩	sam1 hou2 ba5	470
-上先	shong5 sien1	470
-下作	ha5 zog7	470
-下擺	ha5 bai3	470
-下橫	ha1 vang2	470
-下片	ha1 peen3	470
-下賤	ha5 cien5	470
-不倒	bud7 dou3	470
-不夢	bud7 mung5	470
-不大水	bud7 tai5 shui3	470
-不尿積	bud7 neeu5 zid7	470
-不性	bud7 siang5	470
-不抽筋	bud7 chiu1 giun1	470
-不死	bud7 si3	470
-不泰高	bud7 tai5 gou1	470
-不火	bud7 fou3	470
-不狂	bud7 kong2	470
-不疤	bud7 ba1	470
-不痰火	bud7 tam2 fou3	470
-不瘟	bud7 vun1	470
-不癲	bud7 den1	470
-不盡認	bud7 cin5 ngin5	470
-不睡賴	bud7 shoi5 lai5	470
-不積	bud7 zid7	470
-不耳肚	bud7 ngi3 du3	470
-不肉興	bud7 ngiug7 xin3	470
-不脹	bud7 zhong5	470
-不腳	bud7 giog7	470
-不膿	bud7 nung2	470
-不蝨麻	bud7 sed7 ma2	470
-不蟲	bud7 chung2	470
-不遲	bud7 chii2	470
-不青驚	bud7 ciang1 giang1	470
-不風	bud7 fung1	470
-不驚風	bud7 giang1 fung1	470
-不魯	bud7 lu1	470
-不魯賴	bud7 lu1 lai5	470
-丙藥	biang3 rhog8	470
-丟酸	diu1 son1	470
-丫助	a1 cii5	470
-中央心	dung1 gong1 sim1	470
-主事	zhu3 sii5	470
-主家	zhu3 ga1	470
-主見	zhu3 gien5	470
-乞食客	ked7 shid8 kag7	470
-交關	gau1 guan1	470
-人味	ngin2 mui5	470
-人煙	ngin2 rheen1	470
-今裏	gim1 li3	470
-今遐	gim1 gai2	470
-仙家	sien1 ga1	470
-佛古	fud8 gu3	470
-作事	zog7 sii5	470
-作勢	zog7 shii5	470
-作晝	zog7 zhiu5	470
-作松	zog7 sung1	470
-作水	zog7 shui3	470
-作溝	zog7 geu1	470
-作用神	zog7 rhung5 shin2	470
-作肉	zog7 ngiug7	470
-作速	zog7 sug7	470
-侄哥	chid8 gou1	470
-侯北	heu2 bed7	470
-侯南	heu2 nam2	470
-係哦	hei5 ou1	470
-信皮	sin5 pi2	470
-俺兜人	en1 deu1 ngin2	470
-倒賬	dou3 zhong5	470
-借問	zia5 mun5	470
-借重	zia5 chung5	470
-做中人	zou5 zhung1 ngin2	470
-做傢伙	zou5 ga1 fou3	470
-做絕骨	zou5 cied8 gud7	470
-做花	zou5 fa1	470
-傳代	chon2 toi5	470
-傳種	chon2 zhung3	470
-傷食	shong1 shid8	470
-僵屍	giong1 shii1	470
-兇險	xiung1 xiam3	470
-光旺	guong1 vong5	470
-光行	guong1 hong2	470
-入藥	ngib8 rhog8	470
-入被	ngib8 pi1	470
-入賬	ngib8 zhong5	470
-入迷	ngib8 mi2	470
-入隔	ngib8 gag7	470
-內相	nui5 siong5	470
-全信	cion2 sin5	470
-全好	cion2 hou3	470
-全閒	cion2 heen2	470
-共頭	kung5 teu2	470
-冷目	len1 mug7	470
-凶死	xiung1 si3	470
-凹下	au1 ha1	470
-凹項	au1 hong5	470
-刀口藥	dou1 keu3 rhog8	470
-刀柄	dou1 biang5	470
-刀麻	dou1 ma2	470
-分路	bun1 lu5	470
-初峯	cii1 fung1	470
-別儕	pied8 sa2	470
-別摖	pied8 ci5	470
-到角	dou5 gog7	470
-到轉來	dou5 zhon3 loi2	470
-刻事	ked7 sii5	470
-刻板	ked7 ban3	470
-前頭下晝	cien2 teu2 ha1 zhiu5	470
-前頭日	cien2 teu2 ngid7	470
-前頭晡夜	cien2 teu2 bu1 rha5	470
-前頭朝脣	cien2 teu2 zhau1 shun2	470
-前頭熱晝	cien3 teu2 ngied8 zhiu5	470
-剛常	gong1 shong2	470
-剪發	zien3 fad7	470
-劣腳貨	lod7 giog7 fou5	470
-勇頸	rhung3 giang3	470
-動彈	tung1 tan5	470
-包伙食	bau1 fou3 shid8	470
-包攬	bau1 lam5	470
-包贏	bau1 rhang2	470
-包輸	bau1 shu1	470
-化膿	fa5 nung2	470
-化裝	fa5 zong1	470
-半東腰	ban5 dung1 rhau1	470
-原封	ngien2 fung1	470
-合身	hab8 shin1	470
-吞吞吐吐	tun1 tun1 tu5 tu5	470
-哪久時	nei5 giu3 shii2	470
-哪往得	nei5 vong1 ded7	470
-哪擺	nei5 bai3	470
-哪田得	nei5 teen2 ded7	470
-唔上教	m2 shong1 gau1	470
-唔大數	m2 tai5 sii5	470
-唔定擔	m2 ten5 dam1	470
-唔定頭	m2 ten5 teu2	470
-唔思隔	m2 sii1 gag7	470
-唔燒暖	m2 shau1 non1	470
-唔落力	m2 log8 lid8	470
-唔近性	m2 kiun5 sin5	470
-唔隔	m2 gag7	470
-啞佬	a3 lou3	470
-喊做麼人	hen5 zou5 ma3 ngin2	470
-單隻哥	dan1 zhag7 gou1	470
-嘆氣	tan5 ki5	470
-嘆錢	tan5 cien2	470
-嘆食	tan5 shid8	470
-圍樓	vui2 leu2	470
-團近	ton2 kiun5	470
-地腳	ti5 giog7	470
-執事	zhid7 sii5	470
-執性	zhib7 sin5	470
-執死理	zhib7 si3 li1	470
-堚邊	gun2 pen3	470
-夭壽	rhau1 shiu5	470
-失接	shid7 ziab7	470
-失聲	shid7 shang1	470
-如勢	rhu2 shii5	470
-妹郎	moi5 long2	470
-姜麻	giong1 ma2	470
-威武	vui1 v3	470
-嬸娘	bu1 ngiong2	470
-嬸娘哥	bu1 ngiong2 gou1	470
-孤相	gu1 siong5	470
-孤身	gu1 shin1	470
-孫哥	sun1 gou1	470
-孫郎	sun1 long2	470
-孽星	ngied7 sen1	470
-安份	on1 fun5	470
-安生	on1 sen1	470
-安身	on1 shin1	470
-安頓	on1 dun3	470
-完墳	van2 pun2	470
-完神	van2 shin2	470
-定尋	ten5 cim2	470
-定扛	ten5 gong1	470
-定擔	ten5 dam1	470
-定燒火	ten5 shau1 fou3	470
-定腳	ten5 giog7	470
-定衆	ten5 zhung5	470
-定行	ten5 hang2	470
-定覓食	ten5 med7 shid8	470
-定頭	ten5 teu2	470
-定食	ten5 shid8	470
-客家語	kag7 ga1 ngi1	470
-客語	kag7 ngi1	470
-家婆	ga1 pou2	470
-寒天時	hon2 teen1 shii2	470
-寒心	hon2 sim1	470
-寬限	kuan1 heen5	470
-寶斗	bou3 deu3	470
-封皮	fung1 pi2	470
-尋味	cim2 mui5	470
-對人死	dui5 ngin2 si3	470
-對親	dui5 cin1	470
-對調	dui5 teeu5	470
-對路	dui5 lu5	470
-尖頭	ziam1 teu2	470
-尾項	mui1 hong5	470
-屈才	kiud7 cai2	470
-屋下儕	vug7 ha1 sa2	470
-屋腳下	vug7 giog7 ha1	470
-屙斗	ou1 deu3	470
-左片	zou3 peen3	470
-巴掌古	ba1 zhong3 gu3	470
-帶先	dai5 sien1	470
-平局	piang2 kiug8	470
-底細	dei3 sei5	470
-店下	deem5 ha1	470
-庚骨	gang1 gud7	470
-度人	tu5 ngin2	470
-影跡	rhang3 ziag7	470
-後娘	heu5 oi1	470
-後晡夜	heu1 bu1 rha5	470
-後朝脣	heu1 zhau1 shun2	470
-怨務	vien5 v5	470
-怪事	guai5 sii5	470
-恁暗	an2 am5	470
-恁遽	an2 giag7	470
-情禮	cin2 li1	470
-想入神	siong3 ngib8 shin2	470
-慣暗	guan5 am5	470
-慣食	guan5 shid8	470
-懶去	nan1 ki5	470
-懶行	nan1 hang2	470
-我兜人	ngai2 deu1 ngin2	470
-戲文	xi5 vun2	470
-手指丫	shiu3 zhii3 a1	470
-手掙	shiu3 zang1	470
-打傷風	da3 shong1 fung1	470
-打屁	da3 pi5	470
-打平過	da3 piang2 gou5	470
-打慣	da3 guan5	470
-打擔	da3 dam1	470
-打獅	da3 sii1	470
-打當晝	da3 dong1 zhiu5	470
-打腳偏	da3 giog7 pien1	470
-打草鞋	da3 cou3 hei2	470
-打蓆	da3 ciag8	470
-打貨	da3 fou5	470
-打走	da3 zeu2	470
-打響聲	da3 xiong3 shang1	470
-扮相	ban5 sion5	470
-扷搋	ou1 chei1	470
-批駁	pei1 bog7	470
-抆田	vun2 teen2	470
-把尿	ba3 neeu5	470
-把屍	ba3 shii1	470
-折壽	zheed7 shiu5	470
-抵賴	di3 lai5	470
-抽稅	chiu1 shoi5	470
-拉客	la1 kag7	470
-拖光	tou1 guong1	470
-拖沙肉	tou1 sa1 ngiug7	470
-拗性	au5 sin5	470
-拗暴	au5 bau5	470
-招人	zhau1 ngin2	470
-招客	zhau1 kag7	470
-拿準	na1 zhun3	470
-捷才	ciab8 cai2	470
-捷針	kien5 zhim1	470
-排尿	pai2 neeu5	470
-排水	pai2 shui3	470
-推辭	tui1 cii2	470
-提化	ti2 fa5	470
-損神	sun3 shin2	470
-搗牴	dou2 di3	470
-摸摸風	mou1 mou1 fung1	470
-撇子	pied7 zii3	470
-擔頭	dam1 teu2	470
-擺門面	bai3 mun3 mien5	470
-攮攮搋搋	nong2 nong2 chei1 chei1	470
-改嫁	goi3 ga5	470
-放命	biong5 miang5	470
-放樹	biong5 shu5	470
-放米	biong5 mi3	470
-放蜂	biong5 pung1	470
-敗家子	pai5 ga1 zii3	470
-敗身家	pai5 shin1 ga1	470
-散腳	san3 giog7	470
-敲詐	kau1 za5	470
-數尾	sii5 mui1	470
-斑皮	been1 pi2	470
-斟嘴	ziam1 zui3	470
-斤打半	gin1 da3 ban5	470
-斷做	don5 zou5	470
-斷棺	don5 guan1	470
-旁片	pong2 peen3	470
-日時頭	ngid7 shii2 teu2	470
-昨晡夜	cag8 bu1 rha5	470
-時氣	shii2 ki5	470
-晝時頭	zhiu5 shii2 teu2	470
-暗哨	am5 sau5	470
-有人味	rhiu1 ngin2 mui5	470
-有得做	rhiu1 ded7 zou5	470
-有得苦	rhiu1 ded7 ku3	470
-有得食	rhiu1 ded7 shid8	470
-有搞頭	rhiu1 gau3 teu2	470
-有撿	rhiu1 giam3	470
-有望頭	rhiu1 mong5 teu2	470
-有看頭	rhiu1 kon5 teu2	470
-有行頭	rhiu1 hang2 teu2	470
-有路數	rhiu1 lu5 sii5	470
-有身項	rhiu1 shin1 hong5	470
-有靠爭	rhiu1 kau5 zang1	470
-有靠疾	rhiu1 kau5 cid8	470
-有靠省	rhiu1 kau5 sang3	470
-有靠近	rhiu1 kau5 kiun1	470
-有食頭	rhiu1 shid8 teu2	470
-有駁	rhiu1 bog7	470
-服氣	fug8 ki5	470
-朝晨早	zhau1 shun2 zou3	470
-朝朝	zhau1 zhau1	470
-朝辰早	zhau1 shun2 zou3	470
-本行	bun3 hong2	470
-杓麻	shog8 ma2	470
-松香	ciung2 xiong1	470
-板帕	ban3 pa5	470
-枮頭	zem1 teu2	470
-查家門	ca2 ga1 mun2	470
-格格好	gag7 gag7 hou3	470
-案桌	on5 zog7	470
-桐身	tung2 shin2	470
-梓叔	zii3 shug3	470
-條直	teeu2 chid8	470
-棕衣	zung1 rhii1	470
-椏杈	a1 ca1	470
-楓朗	bung1 long5	470
-極極笑	kid8 kid8 siau5	470
-極遽	gid8 giag7	470
-樹山	shu5 san1	470
-樹頭	shu5 teu2	470
-橫桌	vang2 zog7	470
-橫路	vang2 lu5	470
-檐唇頭	rham2 shun1 teu2	470
-檐池	rham2 chii2	470
-次裏	cii5 li3	470
-次遐	cii5 cai2	470
-歇當晝	xied7 dong1 zhiu5	470
-歇神	xied7 shin2	470
-歪味	vai1 mui5	470
-歪腳	vai1 giog7	470
-歸總	gui1 zung3	470
-死食	si3 shid8	470
-毋係哦	m2 hei5 ou1	470
-毋愛	m2 ai5	470
-毋愛	m2 oi5	470
-氣大	ki5 tai5	470
-氣頭項	ki5 teu2 hong5	470
-求饒	kiu2 ngiau2	470
-汗斑	hon5 been1	470
-汗衫	hon5 sam1	470
-汗酸	hon5 son1	470
-汝兜人	hen2 deu1 ngin2	470
-沒水	mud8 shui3	470
-沕水	mi5 shui3	470
-沙目	sa1 mug7	470
-沙頭	sa1 teu2	470
-河心	hou2 sim1	470
-油紙	rhiu2 zhii3	470
-泥屍	nei2 shii1	470
-泥板	nei2 ban3	470
-浴帕	rhug8 pa5	470
-浴盆	rhug8 pun2	470
-淨收	ciang5 shiu1	470
-淨賺	ciang5 con5	470
-淺白	cien3 pag8	470
-添財	teem1 cai2	470
-添飯	teem1 pon5	470
-清早	cin1 zou3	470
-清秀	cin1 siu5	470
-清點	cin1 deem3	470
-湖寮	fu2 liau5	470
-滴細	did8 sei5	470
-滿公	man1 gung1	470
-滿叔	man1 shug7	470
-滿婆	man1 pou2	470
-滿舅	man1 kiu1	470
-滿門	man1 mun2	470
-滿額	man1 ngiag7	470
-漏嘴風	leu5 zhoi5 fung1	470
-漏瘦	leu5 seu5	470
-澀屎	seb7 shii3	470
-火燂煤	fou3 tam2 mui2	470
-火老堆	fou3 lou3 dui1	470
-煞尾	sad7 mui1	470
-煞手	sad7 shiu3	470
-照分	zhau5 bun1	470
-照斂	zhau5 liam1	470
-熱晝	ngied8 zhiu5	470
-燒窯	shau1 rhau2	470
-燙斗	tong5 deu3	470
-爛災	lan5 zai1	470
-爬灰	pa2 foi1	470
-爽脫	song3 tod7	470
-牙床	nga2 cong2	470
-牙齦肉	nga2 ngien2 ngiug7	470
-牛古	ngiu2 gu3	470
-牛𤙓	ngiu2 tung1	470
-狂吠	kong2 pui5	470
-猜拳	cai1 kien2	470
-現捉	xien5 zog7	470
-現錢	xien5 cien2	470
-瓜生	gua1 sang1	470
-瓜青	gua1 ciang1	470
-瓦胚	nga3 poi1	470
-生手	sang1 shiu3	470
-生趣	sen1 ci5	470
-畏事	vui5 sii5	470
-畫眉	fa5 mi2	470
-當熱	dong1 ngied8	470
-疑團	ngi2 ton2	470
-疤跡	ba1 ziag7	470
-病勢	piang5 shii5	470
-癡漢精	chii1 hon5 zin1	470
-癩痢頭	lad7 li2 teu2	470
-癲鬼	deen1 gui3	470
-白歇	pag8 xied7	470
-百侯	bag7 heu2	470
-百侯拼音	bag7 heu2 pin1 rhim1	470
-百侯聲	bag7 heu2 shang1	470
-百侯鎮	bag7 heu2 zhin3	470
-的尖	did7 ziam1	470
-的的轉	did7 did7 zhon3	470
-盡交帶	cin5 gau1 dai5	470
-盡功夫	cin5 gung1 fu1	470
-盡問	cin5 mun5	470
-盡尋	cin5 cim2	470
-盡屙	cin5 ou1	470
-盡心	cin5 sim1	470
-盡忍	cin5 ngiun1	470
-盡想	cin5 siong3	470
-盡洗	cin5 sei3	470
-盡罵	cin5 ma5	470
-盡贏	cin5 rhang2	470
-盡輸	cin5 shu1	470
-盡辦	cin5 pan5	470
-盡鬥	cin5 deu5	470
-盤剝	pan2 bog7	470
-盤纏	pan2 cheen2	470
-盤駁	pan2 bog7	470
-目屎	mug7 shii3	470
-目神	mug7 shin2	470
-盲定着	mang2 ten5 chog8	470
-盲知天	mang2 di1 teen1	470
-直爽	chid8 song3	470
-相共	siong1 kiung5	470
-相咬	siong1 ngau1	470
-相惹	siong1 ngia1	470
-相搞	siong1 gau3	470
-相爭	siong1 zang1	470
-相生	siong1 sen1	470
-相罵	siong1 ma5	470
-相鬥	siong1 deu5	470
-看牛	kon5 ngiu2	470
-看醒	kon5 siang3	470
-眼下	ngien3 ha5	470
-眼時	ngien3 shii2	470
-着划	chog8 fa2	470
-着力	chog8 lid8	470
-着標	chog8 biau1	470
-着病	chog8 piang5	470
-知矣	di1 lie5	470
-短工	don3 gung1	470
-矮古	ei3 gu3	470
-石壁	shag8 biag7	470
-石頭古	shag8 teu2 gu3	470
-砧板	zhem1 ban3	470
-破身	pou5 shin1	470
-硬手	ngang5 shiu3	470
-磨石	mou5 shag8	470
-神造	shin2 cou5	470
-禾咇	vou2 bid7	470
-禾埕	vou2 chang2	470
-禾頭	vou2 teu2	470
-秧地	rhong1 ti5	470
-積壓	zid7 ab7	470
-空名	kung1 miang2	470
-空殼	kung1 kog7	470
-空腹	kung1 bug7	470
-空話	kung1 fa5	470
-窣聲	sud8 zhang1	470
-筍粄	sun3 ban3	470
-答肉	dab7 ngiug7	470
-箇邊	gei5 pen3	470
-算乖	son5 guai1	470
-算仔細	son5 zii3 sei5	470
-算健	son5 kien5	470
-算大	son5 tai5	470
-算安樂	son5 on1 log8	470
-算有心	son5 rhiu1 sim1	470
-算條直	son5 teeu2 chid8	470
-算清閒	son5 cin1 heen2	470
-算直別	son5 chid8 pied8	470
-算省	son5 sang3	470
-算硬	son5 ngang5	470
-算精	son5 zin1	470
-算精神	son5 zin1 shin2	470
-算純謹	son5 shun2 giun3	470
-算賢	son5 xien2	470
-算近	son5 kiun1	470
-算高	son5 gou1	470
-簷蛇	rham2 sha2	470
-簽詩	ciam1 shii1	470
-粉乾	fun3 gon1	470
-粗工	cii1 gung1	470
-粗悍	cii1 hon5	470
-粢巴	ci2 ba1	470
-精裝	zin1 zong1	470
-糧荒	liong2 fong1	470
-純謹	shun2 giun3	470
-索條	sog7 teeu2	470
-索頭	sog7 teu2	470
-結凍	gied7 dung5	470
-絕代	cied8 toi5	470
-絕骨	cied8 gud7	470
-經問	gen1 mun5	470
-經講	gen1 gong3	470
-總紐	zung3 neu3	470
-總頭	zung3 teu2	470
-缺腳	kied7 giog7	470
-羅拖	lou2 tou1	470
-羊嬤	rhong2 ma2	470
-羊家	rhong2 ga1	470
-羊牯	rhong2 gu3	470
-羞歪	siu1 vai1	470
-翼尖	rhid8 ziam1	470
-老道	lou3 tou5	470
-老郎	lou3 long2	470
-老鴉	lou3 a1	470
-耐命	nai5 miang5	470
-耐唔何	nai5 m2 hou2	470
-耐寒	nai5 hong2	470
-耐得何	nai5 de3 hou2	470
-耐旱	nai5 hong1	470
-耐看	nai5 kon5	470
-耐飽	nai5 bau3	470
-聽爆	ten5 bau5	470
-聾哥	lung1 gou1	470
-聾耳	lung1 ngi3	470
-肥屍兜	pui2 shii1 deu1	470
-肪油	biong1 rhiu2	470
-背跡	boi5 ziag7	470
-胸姑前	xiung1 gu1 cien2	470
-胸隔	xiung1 gag7	470
-脫夢	tod7 mung5	470
-脫水	tod7 shui3	470
-脫腕	tod7 van3	470
-脫調	tod7 teeu5	470
-脫身	tod7 shin1	470
-脫隔	tod7 gag7	470
-腆忘	teem1 piong5	470
-腳目珠	giog7 mug7 zhu1	470
-腹祿項	bug7 lug7 hong5	470
-膽水	dam3 shui3	470
-色目	sed7 mug8	470
-艻頭	led7 teu2	470
-花燭	fa1 zhug7	470
-花蕾	fa1 lui2	470
-若忦煞	ngiong5 gad7 sad7	470
-若般	ngiong5 ban1	470
-若講	ngiong5 gong3	470
-茶盤	ca2 pan2	470
-草菇壩	cou3 gu1 ba5	470
-菜色	coi5 sed7	470
-菲紅	bui1 fung2	470
-落名	log8 miang2	470
-落崗	log8 gong1	470
-落斷	log8 don5	470
-落月死	log8 ngied8 si3	470
-落榫	log8 sun3	470
-落火	log8 fou3	470
-落祠	log8 tung2	470
-落色	log8 sed7	470
-落隔	log8 gag7	470
-著緊衫	zhog7 gin3 sam1	470
-蒲芍菜	pu2 shog8 coi5	470
-蓄水	xiud7 shui3	470
-蔑囊	meed8 nong2	470
-蔑青	meed8 ciang1	470
-虐削	ngiog7 siog7	470
-虔神	kien2 shin2	470
-號嘴	vou3 zhoi5	470
-虧待	kui1 tai5	470
-虧心	kui1 sim1	470
-蜂蟲	pung1 chung2	470
-蝨麻	sed7 ma2	470
-蝲䗁	la2 kia2	470
-蟲屍	chung1 shii1	470
-行房	hang2 fong2	470
-行踏	hang2 tab8	470
-衣膜	rhii1 mog8	470
-裏邊	li3 pen3	470
-覓熟	med7 shug8	470
-覓燒	med7 shau1	470
-討債	tou3 zai5	470
-記才	gi5 cai2	470
-記號	gi5 hou5	470
-該疾	gai1 cid8	470
-該絕	gai1 cied8	470
-該食	gai1 shid8	470
-認床	ngin5 cong2	470
-認賬	ngin5 zhong5	470
-誤事	ngu5 sii5	470
-誤人	ngu5 ngin2	470
-請神	ciang3 shin2	470
-謙瘦	kiam1 seu5	470
-講定着	gong3 ten5 chog8	470
-識食	shid7 shid8	470
-豬哥	zhu1 gou1	470
-豬麻	zhu1 ma2	470
-財主	cai2 zhu3	470
-買氣受	mai1 ki5 shiu5	470
-買疾	mai1 cid8	470
-賞頭	shong3 teu2	470
-賭氣	du3 ki5	470
-賴賬	lai5 zhong5	470
-賺疾	con5 cid8	470
-赤目	chag7 mug7	470
-赤肉	chag7 ngiug7	470
-赤腳	chag7 giog7	470
-赤豆	chag7 teu5	470
-赤貧	chag7 pin2	470
-走生	zeu3 sang1	470
-走色	zeu3 sed7	470
-超生	chau1 sen1	470
-超齡	chau1 lin2	470
-趕淨	gon3 ciang5	470
-趕路	gon3 lu5	470
-跌苦	deed7 ku3	470
-路條	lu5 teeu2	470
-路碑	lu5 bi1	470
-踏串空	tab8 chon5 kung1	470
-踡背	ten2 boi5	470
-踢尖古	ted7 ziam1 gu3	470
-蹺哥	kiau1 gou1	470
-身背項	shin1 boi5 hong5	470
-車錢	cha1 cien2	470
-軟教	ngion1 gau5	470
-軟門	ngion1 mun2	470
-較好	kau5 hou3	470
-較著	kau5 chog8	470
-轉塘	zhon3 tong2	470
-轉寒	zhon3 hon2	470
-轉暖	zhon3 non1	470
-轉水	zhon3 shui3	470
-轉火	zhon3 fou3	470
-近性	kiun5 sin5	470
-退火	tui5 fou3	470
-退路	tui5 lu5	470
-送命	sung5 miang5	470
-送死	sung5 si3	470
-送羹	sung5 gang1	470
-逃債	tou2 zai5	470
-逃命	tou2 miang5	470
-逃難	tou2 nan5	470
-逆耳	ngiag8 ngi3	470
-通融	tung1 rhung2	470
-通𢰊	tung1 sung3	470
-連鯉	lien2 li1	470
-進火	zin5 fou3	470
-進貨	zin5 fou5	470
-過得心	gou5 ded7 sim1	470
-過得日	gou5 ded7 ngid7	470
-過得隔	gou5 ded7 gag7	470
-過心	gou5 sim1	470
-過神	gou5 shin2	470
-過脫	gou5 tod7	470
-過道	gou5 tou5	470
-遐個	gai2 gei5	470
-邊角	bien1 gog7	470
-邊項	bien1 hong5	470
-酒桌	ziu3 zog7	470
-酒醉	ziu3 zui5	470
-酒頭	ziu3 teu2	470
-酸棗	son1 zou3	470
-里得	li3 ded7	470
-里田得	li3 teen2 ded7	470
-重艾	chung5 ngei5	470
-野老公	rha1 lou3 gung1	470
-錄相	liud8 siong5	470
-門斷	mun2 don5	470
-門楣	mun2 mi2	470
-門楣頭	mun2 mi2 teu2	470
-開打	koi1 da3	470
-開春	koi1 chun1	470
-開柴	koi1 cai2	470
-開膊	koi1 bog7	470
-開鐮	koi1 liam2	470
-開闊	koi1 kuad7	470
-閹牯	rham1 gu3	470
-闊氣	kuad7 ki5	470
-闊綽	kuad7 chog7	470
-阻隔	zii3 gag7	470
-阿奶	a1 nei3	470
-阿奶	a1 nen5	470
-阿爹	a1 da1	470
-阿舍	a1 sha5	470
-陂頭	bi1 teu2	470
-陰文	rhim1 vun2	470
-隔屋	gag7 vug7	470
-隔崗	gag7 gong1	470
-隔手	gag7 shiu3	470
-雄雞	xiung2 gei1	470
-雙溪	sung1 kei1	470
-雜食	cab8 shid8	470
-雞僆	gei1 lon5	470
-雞谷	gei1 gug7	470
-雞麻	gei1 ma2	470
-難惹	nan2 ngia1	470
-難覓	nan2 med7	470
-靠分醒	kau5 fun1 siang3	470
-靠各趣	kau5 gog7 ci5	470
-靠寒	kau5 hon2	470
-靠得	kau5 ded7	470
-靠懶屍	kau5 nan1 shii1	470
-靠清閒	kau5 cin1 heen2	470
-靠疾	kau5 cid8	470
-靠落火	kau5 log8 fou3	470
-靠識	kau5 shid7	470
-靠軟	kau5 ngiong1	470
-面生	mien5 sang1	470
-響聲	xiong3 shang1	470
-頂真	den3 zhin1	470
-順溜	shun5 liu3	470
-頓頭	dun3 teu2	470
-頭作惡	teu2 zog7 og7	470
-頭健	teu2 kien5	470
-頭分醒	teu2 fun1 siang3	470
-頭勞心	teu2 lou2 sim1	470
-頭大	teu2 tai5	470
-頭寒	teu2 hon2	470
-頭思幅	teu2 sii1 gag7	470
-頭懶屍	teu2 nan1 shii1	470
-頭時興	teu2 shii2 xin1	470
-頭松爽	teu2 sung1 song3	470
-頭江	teu2 gong1	470
-頭淨	teu2 ciang5	470
-頭澀屎	teu2 seb7 shii3	470
-頭熟	teu2 shug8	470
-頭爽	teu2 song3	470
-頭爽脫	teu2 song3 tod7	470
-頭畏事	teu2 vui5 sii5	470
-頭盡在	teu2 cin5 cai5	470
-頭省	teu2 sang3	470
-頭着	teu2 chog8	470
-頭着划	teu2 chog8 fa2	470
-頭短	teu2 don3	470
-頭矮	teu2 ei3	470
-頭神氣	teu2 shin2 ki5	470
-頭粗蠻	teu2 cii1 man2	470
-頭精神	teu2 zin1 shin2	470
-頭細	teu2 sei5	470
-頭老	teu2 lou3	470
-頭肥	teu2 pui2	470
-頭興	teu2 xin3	470
-頭虐削	teu2 ngiog7 siog7	470
-頭衰	teu2 sui1	470
-頭親	teu2 cin1	470
-頭財喜	teu2 cai2 xi3	470
-頭財神	teu2 cai2 shin2	470
-頭賺	teu2 con5	470
-頭跌苦	teu2 deed7 ku3	470
-頭軟教	teu2 ngion1 gau5	470
-頭那刑	teu2 na2 xin2	470
-頭長	teu2 chong2	470
-頭險	teu2 xiam3	470
-頭靜	teu2 cin5	470
-頭響	teu2 xiong3	470
-頭風神	teu2 fung1 shin2	470
-頸根	giang3 giung1	470
-額角頭	ngiag7 gog7 teu2	470
-風時水	fung1 shii2 shui3	470
-風疾	fung1 cid8	470
-颾颾	sau2 sau2	470
-飛驚鼠	bui1 giang1 chu3	470
-食大債	shid8 tai5 zai5	470
-食錢	shid8 cien2	470
-飯匙	pon5 shii2	470
-飯炊	pon5 choi1	470
-飽脹	bau3 zhong5	470
-養承	rhong1 shin2	470
-馬齊蔥	ma1 ci2 cung1	470
-駁命	bog7 miang5	470
-駁腳娘	bog7 giog7 oi1	470
-駁腳爺	bog7 giog7 rha2	470
-高姓	gou1 siang5	470
-高燒	gou1 shau1	470
-高礤	gou1 zai5	470
-高粗	gou1 cii1	470
-魯賴	lu1 lai5	470
-魯鈍	lu1 tun5	470
-鴉鵲	a1 siag7	470
-鴨腳樹	ab7 giog7 shu5	470
-鵝頭間	ngou2 teu2 gien1	470
-麥板	mag8 ban3	470
-麫灰	mien5 foi1	470
-麫線	mien5 sien5	470
-麻袋	ma2 toi5	470
-黃蠔	vong2 cad8	470
-齋果	zai1 gou3	470
-龍神	liung2 shin2	470
-𨄜人	lau1 ngin2	470
-𨄜田	lau1 teen2	470
-食夜	shid8 rha5	2025
-轉頭	zhon3 teu2	1659
-知己	di1 gi3	441
-頭多	teu2 dou1	441
-頭高	teu2 gou1	441
-麼個	mag7 gei5	432
-䉂公	lui3 gung1	422
-出神	chud7 shin2	422
-失神	shid7 shin2	422
-打路	da3 lu5	422
-毋係	m2 hei5	12655
-風聲	fung1 shang1	422
-世風	shii5 fung1	413
-初頭	cii1 teu2	413
-吂曾	mang2 cien2	413
-唪神	fung3 shin2	413
-招手	zhau1 shiu3	413
-排頭	pai2 teu3	413
-掛名	gua5 miang2	413
-盡量	cin5 liong5	413
-落袋	log8 toi5	413
-遂意	sui5 rhii5	413
-吂得時	mang2 ded7 shii2	404
-打滷	da3 lu1	404
-格格	gag7 gag7	404
-算值	son5 chid8	404
-頭少	teu2 shau3	404
-鬥倒	deu5 dou3	404
-另摖	len5 ci5	394
-吂知	mang2 di1	12655
-掟手	ten5 shiu3	394
-撿遒	giam3 ciu1	394
-識相	shid7 siong5	394
-有搞	rhiu1 gau3	385
-花費	fa1 fui5	787
-識理	shid7 li1	385
-豬牯	zhu1 gu3	5201
-定事	ten5 sii5	375
-主顧	zhu3 gu5	366
-失事	shid7 sii5	366
-出氣	chud7 ki5	357
-開基	koi1 gi1	357
-放落心	biong5 log8 sim1	347
-氣命	ki5 miang5	347
-私情	sii1 cin2	328
-買主	mai1 zhu3	328
-事頭	sii5 teu2	319
-里個	li3 gei5	319
-交代	gau1 dai5	997
-毋知	m2 di1	12655
-籬頭	li2 teu2	309
-粉紅	fun3 fung2	574
-搞人	gau3 ngin2	291
-對症	dui5 zhin3	282
-過手	gou5 shiu3	282
-麼人	ma3 ngin2	12655
-時行	shii2 hang2	272
-馬子	ma1 zii3	272
-店頭	deem5 teu2	263
-爺娘	rha2 oi1	263
-生錢	sang1 cien2	263
-著衫	zhog7 sam1	263
-頭平	teu2 piang2	263
-懶看	nan1 kon5	253
-樹孫	shu5 sun1	253
-牛麻	ngiu2 ma2	253
-狗麻	geu3 ma2	253
-番鴨	fan1 ab7	253
-盤貨	pan2 fou5	253
-鳥麻	deeu1 ma2	253
-推諉	tui1 vui1	244
-有划頭	rhiu1 fa2 teu2	244
-腳睜	giog7 zang1	244
-嘗產	shong2 san3	235
-眠床	min2 cong2	225
-起工	ki3 gung1	216
+唔好	m2 hou3	26422
+屋下	vug7 ka1	15056
+唔識	m2 shid7	14906
+屋下	vug7 ha1	17736
+一下	rhid7 ha5	59795
+真真	zhin1 zhin1	6915
+實在	shid8 cai5	10230
+定手	ten5 shiu3	5607
+心肝下	sim1 gon1 ha1	5547
+目珠	mug7 zhu1	16616
+骨頭	gud7 teu2	4961
+唔使	m2 sii3	17736
+手路	shiu3 lu5	4487
+兩儕	liong3 sa2	4307
+肚屎	du3 shii3	4307
+洗身	sei3 shin1	17736
+轉身	zhon3 shin1	3683
+氣死	ki5 si3	3630
+手頭	shiu3 teu2	3458
+聽倒	ten1 dou3	3322
+唔係	m2 hei5	48827
+落水	log8 shui3	3097
+熱頭	ngied8 teu2	6262
+唔光	m2 guong1	3022
+淨淨	ciang5 ciang5	2991
+唔止	m2 zhii3	2841
+靠熟	kau5 shug8	2789
+小心	siau3 sim1	6996
+來勢	loi2 shii5	2563
+到底	dou5 dei3	12377
+合適	hab8 shid7	2506
+死死	si2 si3	2481
+唔前	m2 cien2	2465
+有通	rhiu1 tung1	2451
+阿叔	a1 shug7	6977
+本事	bun3 sii5	2420
+背後	boi5 heu1	9612
+鑊頭	vog8 teu2	9032
+總係	zung3 hei5	2694
+雞公	gei1 gung1	3613
+滿意	man1 rhii5	2926
+安樂	on1 log8	2360
+帶頭	dai5 teu2	2360
+順手	shun5 shiu3	2360
+正來	zhang5 loi2	2353
+車站	cha1 cam5	2353
+面帕	mien5 pa5	3325
+唔通氣	m2 tung1 ki5	2634
+接適	ziab7 shid7	2338
+盤腳	pan2 giog7	2338
+總愛	zung3 oi5	2338
+賴人	lai5 ngin2	2338
+面目	mien5 mug7	2338
+落心	log8 sim1	2315
+靠唔聲	kau5 m2 shang1	2308
+打露	da3 lu5	2277
+幾下	gi3 ha5	2247
+有食	rhiu1 shid8	2240
+精光	zin1 guong1	2240
+唔和	m2 fou2	2165
+磚頭	zhon1 teu2	2067
+食相	shid8 siong5	2052
+撿秋	giam3 ciu1	2022
+盲知	mang3 di1	2007
+另趣	len5 ci5	2000
+人家	ngin2 ga1	15913
+花頭	fa1 teu2	1932
+脈個	mag7 gei5	9336
+天時	teen1 shii2	3339
+通通	tung1 tung1	1864
+唔值	m2 chid8	1857
+有蓋	rhiu1 goi5	1857
+兩頭	liong3 teu2	1834
+失手	shid7 shiu3	1826
+一路	rhid7 lu5	9035
+搭人	dab7 ngin2	6111
+唔着	m2 chog8	1796
+死佬	si3 lou3	1796
+總共	zung3 kung5	5673
+老鼠	lou3 chu3	3374
+風頭	fung1 teu2	1789
+上下	shong1 ha1	4059
+分開	bun1 koi1	2915
+兩公婆	liong3 gung1 pou2	1767
+數目	sii5 mug8	1767
+牆頭	ciong2 teu2	1767
+路數	lu5 sii5	1767
+人丁	ngin2 den1	1759
+唔驚	m2 giang1	1759
+賊古	ced8 gu3	2164
+靠死	kau5 si3	1759
+全識	cion2 shid7	1751
+溫柔	vun1 rhiu2	2044
+老虎	lou3 fu3	2526
+落尾	log8 mui1	1751
+見人	gien5 ngin2	2677
+阿姆	a1 mei1	17736
+不得	bud7 ded7	3881
+後日	heu1 ngid7	3334
+時常	shii2 shong2	1729
+燒水	shau1 shui3	5713
+行時	hang2 shii2	1729
+通風	tung1 fung1	1729
+唔煞	m2 sad7	1721
+身項	shin1 hong5	1721
+順風	shun5 fung1	1721
+風水	fung1 shui3	1932
+食用	shid8 rhung5	1721
+入手	ngib8 shiu3	3751
+包圍	bau1 vui2	1714
+定做	ten5 zou5	1714
+心事	sim1 sii5	1714
+盡在	cin5 cai5	1828
+盲好	mang2 hou3	1714
+做生理	zou5 sen1 li1	1706
+唔自在	m2 cii5 cai5	2247
+心神	sim1 shin2	1706
+拖箱	tou1 siong1	1706
+面色	mien5 sed7	1742
+出路	chud7 lu5	1699
+定着	ten5 chog8	1699
+平平	piang2 piang2	1699
+斷頭	don5 teu2	1699
+總認	zung3 ngin5	1699
+分攤	fun1 tan1	1691
+尾後	mui1 heu1	1691
+局死	kiug8 si3	1691
+打尾	da3 mui1	1809
+疑心	ngi2 sim1	1691
+盲請	mang2 ciang3	1691
+盲識	mang2 shid7	1691
+落腳	log8 giog7	1691
+陰倒	rhim1 dou3	1691
+難講	nan2 gong3	1691
+一頭	rhid7 teu2	1684
+慣行	guan5 hang2	1684
+打幫	da3 bong1	1684
+撇開	pied7 koi1	1684
+敢食	gam3 shid8	1684
+算平	son5 piang2	1684
+靠衰	kau5 sui1	1684
+頭閒	teu2 heen2	1684
+鬆動	sung1 tung5	1684
+交甲	gau1 gab7	1676
+包抄	bau1 cau1	1676
+定喊	ten5 heem5	1676
+思隔	sii1 gag7	1676
+打點	da3 deem3	1676
+接頭	ziab7 teu2	1676
+文墨	vun2 med8	1676
+暗晡夜	am5 bu1 rha5	1676
+渺茫	miau3 mong2	1676
+看破	kon5 pou5	1676
+研菜	ngien1 coi5	1676
+裝頭	zong1 teu2	1676
+過駁	gou5 bog7	1676
+郎當	long2 dong1	1676
+難爲	nan2 vui2	335
+入頭	ngib8 teu2	1669
+咬音	ngau1 rhim1	1669
+唔硬	m2 ngang5	1669
+唔自量	m2 cii5 liong5	1669
+局局	kiug8 kiug8	1669
+局硬	kiug8 ngang5	1669
+打發	da3 fad7	1669
+擺設	bai3 sheed7	1669
+敲拗	kau1 au3	1669
+盡喊	cin5 heem5	1669
+落得	log8 ded7	1669
+蠟黃	lab8 vong2	1669
+飛射	bui1 sha5	1669
+做身家	zou5 shin1 ga1	1661
+唔條直	m2 teeu2 chid8	1661
+唔清閒	m2 cin1 heen2	1661
+打背	da3 boi5	1661
+撿倒來	giam3 dou3 loi2	1661
+有靠光	rhiu1 kau5 guong1	1661
+有靠得	rhiu1 kau5 ded7	1661
+有靠軟	rhiu1 kau5 ngion1	1661
+枋板	biong1 been3	1661
+空空	kung1 kung1	1661
+等人畏	den3 ngin2 vui5	1661
+莫畏事	mog8 vui5 sii5	1661
+靠惡	kau5 og7	1661
+唔定着	m2 ten5 chog8	1654
+看輕	kon5 kiang1	1654
+來路	loi2 lu5	1646
+傢伙	ga1 fou3	5080
+一直	rhid7 chid8	45123
+番薯	fan1 shu2	11697
+一身	rhid7 shin1	4331
+認真	ngin5 zhin1	11304
+心性	sim1 siang5	1398
+放樂	biong5 log8	1391
+糧食	liong2 shid8	1566
+一手	rhid7 shiu3	3426
+記得	gi5 ded7	14811
+人手	ngin2 shiu3	1805
+唔怕	m2 pa5	4026
+唔畏	m2 vui5	1278
+算數	son5 sii5	1255
+惹禍	ngia1 fou5	1240
+阿婆	a1 pou2	17736
+出身	chud7 shin1	3744
+唔願	m2 ngien5	2796
+睡目	shoi5 mug7	17736
+做得	zou5 ded7	1579
+隨意	sui2 rhii5	2791
+到期	dou5 ki2	1444
+勢風	shii5 fung1	1210
+字頭	cii5 teu2	1210
+現場	xien5 chong2	13615
+肩頭	gien1 teu2	2489
+飽滿	bau3 man1	1210
+工人	gung1 ngin3	4697
+派頭	pai3 teu2	1195
+盲前	mang2 cien2	1195
+落臺	log8 toi2	1195
+風神	fung1 shin2	1195
+招收	zhau1 shiu1	1188
+硬氣	ngang5 ki5	1550
+鬥多	deu5 dou1	1188
+掛命	gua5 miang5	1180
+盲得時	mang2 ded7 shii2	1180
+頭燒	teu2 shau1	1180
+好得	hou3 ded7	1173
+算直	son5 chid8	1173
+落手	log8 shiu3	1173
+隔隔	gag7 gag7	1173
+面前	mien5 cien2	7677
+當地	dong1 ti5	9311
+隨時	sui2 shii2	7782
+死氣	si3 ki5	1157
+神氣	shin2 ki5	1439
+值得	chid8 ded7	8740
+總識	zung3 shid7	1143
+一概	rhid7 koi3	1135
+打理	da3 li1	2342
+牙齒	nga2 chii3	3380
+頭好	teu2 hou3	1128
+驚怕	giang1 pa5	2631
+出手	chud7 shiu3	3256
+商量	shong1 liong2	2141
+有心	rhiu1 sim1	2703
+時時	shii2 shii2	1127
+馬上	ma1 shong5	5669
+人客	ngin2 kag7	4383
+唔配	m2 pui5	1105
+大埔	tai5 bu1	1834
+手臂	shiu3 bi3	1796
+總莫	zung3 mog8	1105
+針對	zhim1 dui5	14829
+公道	gung1 tou5	1098
+唔啱	m2 ngam1	1742
+好在	hou3 cai5	2184
+抬舉	toi2 gi3	1098
+交情	gau1 cin2	1090
+到手	dou5 shiu3	1482
+小氣	siau3 ki5	1167
+排名	pai2 miang2	8724
+一線	rhid7 sien5	2488
+冤枉	vien1 vong3	2728
+到家	dou5 ga1	1082
+咒訣	zhiu5 gied7	1082
+影相	rhang3 siong5	1082
+捨得	sha3 de3	2596
+早時	zou3 shii2	1082
+當餐	dong1 con1	1082
+登時	den1 shii2	1082
+老氣	lou3 ki5	1082
+開頭	koi1 teu2	3818
+勢頭	shii5 teu2	1075
+天理	teen1 li1	1075
+家教	ga1 gau5	1075
+底下	dei3 ha1	4492
+招呼	zhau1 fu1	1075
+故意	gu5 rhii5	2806
+新屋	sin1 vug7	1075
+滾水	gun3 shui3	1329
+特事	ted8 sii5	1533
+犯法	fam5 fab7	1926
+相識	siong1 shid7	1075
+笠麻	li3 ma2	1075
+肉氣	ngiug7 ki5	1075
+腳臂	giog7 bi3	3429
+蝕本	sheed8 bun3	4449
+開化	koi1 fa5	1075
+開通	koi1 tung1	1109
+食晝	shid8 zhiu5	2433
+食朝	shid8 zhau1	2322
+一再	rhid7 zai5	1067
+唔熟	m2 shug8	1067
+唔燒	m2 shau1	1067
+好死	hou3 si2	1067
+威風	vui1 fung1	1067
+對頭	dui5 teu2	1067
+屍首	shii1 shiu3	1067
+悔失	fui5 shid7	1067
+普菇	pu3 gu1	1067
+河脣	hou2 shun2	2263
+燒火	shau1 fou3	1237
+盲使	mang2 sii3	1067
+透水	teu5 shui3	1067
+頭過	teu2 gou5	1067
+交鋒	gau1 fung1	1060
+包裝	bau1 zong1	3611
+地泥	ti2 nei2	1060
+坐監	cou1 gam1	2083
+塵灰	chin2 foi1	3952
+慣手	guan5 shiu3	1060
+樣式	rhong5 shid7	1060
+源頭	ngien2 teu2	1060
+犯人	fam5 ngin2	2391
+當面	dong1 mien5	1369
+相打	siong1 da3	1060
+短命	don3 miang5	1060
+腳份	giog7 fun5	1060
+遲早	chii2 zou3	1060
+頭路	teu2 lu5	1060
+作搞	zog7 gau3	1053
+偏偏	pien1 pien1	1746
+出頭	chud7 teu2	1053
+半路	ban5 lu5	1053
+唔乖	m2 guai1	1628
+小人	siau3 ngin2	1053
+心腸	sim1 chong2	1053
+懶屍	nan1 shii1	1904
+熟食	shug8 shid8	1053
+盡使	cin5 sii3	1053
+糯米	nou5 mi3	1845
+茶葉	ca2 rhab8	1300
+貴人	gui5 ngin2	1053
+趕早	gon3 zou3	1053
+長時	chong2 shii2	1053
+頭擺	teu2 bai3	2005
+驚人	giang1 ngin2	1085
+交叉	gau1 ca1	1045
+人馬	ngin2 ma1	1045
+光顧	guong1 gu5	1045
+入門	ngib8 mun2	7150
+名聲	miang2 shang1	1045
+問心	mun5 sim1	1045
+天公	teen1 gung1	1045
+安名	on1 miang2	6647
+定性	ten5 sen1	1045
+將就	ziong1 ciu5	2246
+年成	neen2 shin2	1045
+打價	da3 ga5	1045
+拖累	tou1 lui5	1045
+搞衰	gau3 sui1	1045
+有生	rhiu1 sang1	1045
+照理	zhau5 li1	1045
+盡屍	cin5 shii1	1045
+直直	chid8 chid8	1045
+號頭	hou5 teu2	1045
+覓衰	med7 sui1	1045
+該死	gai1 si3	1045
+轉彎	zhon3 van1	1045
+過崗	gou5 gong1	1045
+開交	koi1 gau1	1045
+阿爺	a1 rha2	1045
+靠親	kau5 cin1	1045
+頭慣	teu2 guan5	1045
+麻痹	ma2 bi5	1045
+黏時	neem2 shii2	1045
+一生人	rhid7 sen1 ngin2	1037
+下背	ha1 boi5	1037
+入耳	ngib8 ngi3	1037
+冤家	vien1 ga1	1037
+包工	bau1 gung1	1037
+單單	dan1 dan1	1037
+失禮	shid7 li1	1037
+完完	van2 van3	1037
+尾名	mui1 miang2	1037
+屋舍	vug7 sha5	1037
+巧妙	kau3 miau3	1037
+巴結	ba1 gied7	1037
+念頭	neem5 teu2	1136
+惹人	ngia1 ngin2	1037
+拖欠	tou1 kiam5	1037
+接駁	ziab7 bog7	1037
+擔綱	dam1 gong1	1037
+斤把	gin1 ba3	1037
+日內	ngid7 nui5	1037
+有算	rhiu1 son5	1037
+本份	bun3 fun5	1037
+檢點	giam3 deem3	1116
+清清	cin1 cin1	1037
+清知	cin1 di1	1037
+清閒	cin1 heen2	1037
+照直	zhau5 chid8	1037
+牙關	nga2 guan1	1037
+現下	xien5 ha5	1037
+瓜分	gua1 fun1	1037
+盡情	cin5 cin2	1037
+看相	kon5 siong5	1037
+穩當	vun3 dong5	1037
+等知	den3 di1	1037
+結雞	gied7 gei1	1037
+聽信	ten1 sin5	1037
+菲薄	fui1 pog8	1205
+褲頭帶	ku5 teu3 dai5	1037
+調皮	teeu5 pi2	1037
+豆枯	teu5 ku1	1037
+財喜	cai2 xi3	1037
+贏人	rhang2 ngin2	1037
+轉手	zhon3 shiu3	1037
+退婚	tui5 fun1	1037
+透夜	teu5 rha5	1037
+過秤	gou5 chin5	1037
+過路	gou5 lu5	1037
+過隔	gou5 gag7	1037
+酒甕	ziu3 vung5	1089
+酸心	son1 sim1	1037
+靠光	kau5 guong1	1037
+鞋踭	hei2 zang1	1037
+頭出	teu2 chud7	1037
+顯味	xien3 mui5	1037
+顯身	xien3 shin1	1037
+一熟	rhid7 shug8	1030
+中常	zhung1 shong2	1030
+些須	sia1 si1	1030
+作硬	zog7 ngang5	1030
+作衰	zog7 sui1	1030
+共下	kung5 ha5	1030
+共家	kung5 ga1	1030
+冷落	len1 log8	1030
+出息	chud7 sid7	1030
+出水	chud7 shui3	1030
+分文	fun1 vun2	1030
+半下	ban5 ha5	1030
+原樣	ngien2 rhong5	1030
+古等	gu3 den3	1030
+合意	hab8 rhii5	1030
+周致	zhiu1 zhii5	1030
+味遂	mui5 sui5	1030
+唔自然	m2 cii5 rheen2	1550
+嘔氣	eu3 ki5	1030
+在得	cai5 ded7	1030
+定度	ten5 tu5	1030
+對答	dui5 dab7	1030
+局事	kiug8 sii5	1030
+屙糟	ou1 zou1	1030
+差池	ca1 chii2	1030
+廣用	guong3 rhung5	1030
+惹事	ngia1 sii5	1030
+才情	cai2 cin2	1030
+打溼	da3 shib7	1030
+打疊	da3 teeb8	1030
+打竈頭	da3 zou5 teu2	1030
+打脈	da3 mag7	1996
+抵命	di3 miang5	1030
+抽筋	chiu1 giun1	1030
+捷耳	kien5 ngi3	1030
+排尾	pai2 mui1	1030
+插手	ciab7 shiu3	1030
+損傷	sun3 shong1	1681
+搭信	dab7 sin5	1030
+文筆	vun2 bid7	1030
+春光	chun1 guong1	1030
+本心	bun3 sim1	1030
+滿月	man1 ngied8	1534
+漏夜	leu5 rha5	1030
+灰塵	foi1 chin2	1504
+熟事	shug8 sii5	1030
+牌風	pai2 fung1	1030
+物件	vud8 kien5	1030
+牽連	kien1 lien2	1030
+瓜腫	gua1 zhung3	1030
+白淨	pag8 ciang5	1030
+着急	chog8 gid7	1030
+着火	chog8 fou3	1030
+短缺	don3 kied7	1030
+種草	zhung3 cou3	1030
+空手	kung1 shiu3	1030
+精工	zin1 gung1	1030
+總體	zung3 ti3	2007
+肉頭	ngiug7 teu2	1030
+脫秧	tod7 rhong1	1030
+落秧	log8 rhong1	1030
+落肥	log8 pui2	1030
+落鑊	log8 vog8	1030
+貪心	tam1 sim1	1030
+走樣	zeu3 rhong5	1030
+退燒	tui5 shau1	1030
+過庚	gou5 gang1	1030
+長日	chong2 ngid7	1030
+開面	koi1 mien5	1030
+除外	chu2 nguai5	1118
+除開	chu2 koi1	1030
+靠燒	kau5 shau1	1030
+順帶	shun5 dai5	1030
+順路	shun5 lu5	1030
+額門	ngiag7 mun2	1227
+餐餐	con1 con1	1030
+一滾	rhid7 gun3	1022
+久久	giu3 giu3	1022
+交接	gau1 ziab7	1022
+交涉	gau1 xiab8	1022
+作算	zog7 son5	1022
+偏心	pien1 sim1	1022
+做聲	zou5 shang1	1022
+入水	ngib8 shui3	1022
+入目	ngib8 mug7	1022
+出榜	chud7 bong3	1022
+分醒	fun1 siang3	1022
+刊刊	kan1 kan1	1022
+唔利市	m2 li5 shii5	1022
+唔行前	m2 hang2 cien2	1022
+唔見覺	m2 gien5 gog7	1022
+坎下	kam5 ha1	1022
+定調	ten5 teeu5	1022
+定駁	ten5 bog7	1022
+局定	kiug8 ten5	1022
+巴貝	ba1 bui5	1022
+幾多下	gi3 dou1 ha5	1022
+成用	chin2 rhung5	1022
+打陣	da3 chin5	1022
+抽蓀	chiu1 sun1	1022
+掛死	gua5 si3	1022
+搞爽	gau3 song3	1022
+擺攤	bai3 tan2	1022
+斤外	gin1 nguai5	1022
+新新	sin1 sin1	1022
+有屋下	rhiu1 vug7 ha1	1022
+歪心事	vai1 sim1 sii5	1022
+沾光	zham1 guong1	1022
+滿堂	man1 tong2	1022
+滿屋	man1 vug7	1022
+熟熟	shug8 shug8	1022
+獨子	tug8 zii3	1022
+瓜脹	gua1 zhong5	1022
+甲本	gab7 bun3	1644
+盡人事	cin5 ngin2 sii5	1022
+目珠仁	mug7 zhu1 rhin2	1022
+盲愛	mang2 oi5	1022
+看衰	kon5 sui1	1022
+禮六	li1 liug7	1022
+穩心	vun3 sim1	1022
+穩拿	vun3 na1	1022
+答待	dab7 tai5	1022
+算晴	son5 ciang2	1022
+算燒	son5 shau1	1022
+算肥	son5 pui2	1022
+籌勞	chiu2 lou2	1022
+緊領	gin3 liang1	1022
+總得	zung3 ded7	1022
+總知	zung3 di1	1022
+耐着	nai5 zhog7	1022
+舌麻	sheed8 ma2	1022
+莫愁	mog8 seu2	1022
+莫拘禮	mog8 gi1 li1	1022
+莫疾	mog8 cid8	1022
+落性	log8 siang5	1022
+落板	log8 ban3	1022
+落蓆	log8 ciag8	1022
+藐視	miau3 shii5	1022
+藥單	rhog8 dan1	1022
+見覺	gien5 gog7	1022
+覓食	med7 shid8	1022
+講水	gong3 shui3	1022
+貪頭	tam1 teu2	1022
+贏門	rhang2 mun2	1022
+轉腳	zhon3 giog7	1022
+辦得	pan5 deed7	1022
+退色	tui5 sed7	1022
+難當	nan2 dong1	1022
+靠精	kau5 zin1	1022
+面盤	mien5 pan2	1022
+順口	shun5 keu3	1022
+頭疾	teu2 cid8	1022
+頭隔	teu2 gag7	1022
+食祿	shid8 lug7	1022
+飯蒸	pon5 zhin1	1022
+飯餐	pon5 con1	1022
+鳥公	deeu1 gung1	1022
+黏手	neem2 shiu3	1022
+一肚屎	rhid7 du3 shii3	1015
+一衝氣	rhid7 chung5 ki5	1015
+一身家	rhid7 shin1 ga1	1015
+丟滑	diu1 vied8	1015
+交割	gau1 god7	1015
+信色	sin5 sed7	1015
+先儕	sien1 sa2	1015
+入泥	ngib8 nei2	1015
+共路	kung5 lu5	1015
+冤孽	vien1 ngied7	1015
+出糞缸	chud7 bun5 gong1	1015
+出脫	chud7 tod7	1015
+刊緊	kan1 gin3	1015
+哪得	nei5 ded7	1015
+唔作肉	m2 zog7 ngiug7	1015
+唔分醒	m2 fun1 siang2	1015
+唔定度	m2 ten5 tu5	1015
+唔爽脫	m2 song3 tod7	1015
+唔畏事	m2 vui5 sii5	1015
+唔知天	m2 di1 teen1	1015
+唔老郎	m2 lou3 long2	1015
+唔落心	m2 log8 sim1	1015
+唔見功	m2 gien5 gung1	1015
+壞傢伙	fai5 ga1 fou3	1015
+大埔縣	tai5 bu1 xien3	1015
+寡寡	gua3 gua3	1015
+心術	sim1 sud8	1015
+打地腳	da3 ti5 giog7	1015
+拗蠻	au5 man2	1015
+擔肝己	dam1 gon1 gi3	1015
+教典	gau5 deen3	1015
+敢得	gam3 ded7	1015
+日腳	ngid7 giog7	1551
+春門	chun1 mun2	1015
+曲直	kiud7 chid8	1015
+有心事	rhiu1 sim1 sii5	1015
+有靠輕	rhiu1 kau5 kiang1	1015
+極力頭	kid8 lid8 teu2	1015
+樓棚	leu2 pang2	1015
+歸口	gui1 keu3	1015
+沾邊	zham1 bien1	1015
+滿肚屎	man1 du3 shii3	1015
+煞督	sad7 dug7	1015
+特特	ted8 ted8	1015
+獨吞	tug8 tun1	1015
+獨屋	tug8 vug7	1015
+目水	mug7 shui3	1015
+盲膿	mang2 nung2	1015
+直別	chid8 pied8	1015
+真經	zhin1 gen1	1015
+矇曚	mung2 mung2	1015
+硬硬	ngang5 ngang5	1015
+穩打穩	vun3 da3 vun3	1015
+空屋	kung1 vug7	1015
+突山	tud8 san1	1015
+算將就	son5 ziong1 ciu5	1015
+算有	son5 rhiu1	1015
+算見功	son5 gien5 gung1	1015
+結冤	gied7 vien1	1015
+翼甲	rhid8 gab7	1015
+腹項	bug7 hong5	1015
+莫急	mog8 gid7	1015
+角打角	gog7 da3 gog7	1015
+詐特事	za5 ted8 sii5	1015
+走味	zeu3 mui5	1015
+跌水	deed7 shui3	1015
+轉風頭	zhon3 fung1 teu2	1015
+送晝	sung5 zhiu5	1015
+開外	koi1 nguai5	1015
+限得	heen1 ded7	1015
+險險	xiam3 xiam3	1015
+雪涼	sied7 liong2	1015
+靠情禮	kau5 cin2 li1	1015
+靠硬	kau5 ngang5	1015
+靠閒	kau5 heen2	1015
+風色	fung1 sed7	1015
+駁腳女	bog7 giog7 ngi3	1015
+黏背	neem2 boi5	1015
+拿硬	na1 ngang5	1007
+有惹	rhiu1 ngia1	1007
+行通	hang2 tung1	1007
+限事	heen5 sii5	1000
+拿穩	na1 vun3	985
+落味	log8 mui5	969
+見功	gien5 gung1	1059
+通氣	tung1 ki5	947
+分佢	bun1 gi2	910
+開工	koi1 gung1	1434
+人情	ngin2 cin2	2978
+認頭	ngin5 teu2	872
+划算	fa2 son5	1183
+行禮	hang2 li1	1038
+賺食	con5 shid8	849
+莫惹	mog8 ngia1	782
+頭死	teu2 si3	774
+相信	siong1 sin5	26528
+起火	ki3 fou3	1342
+本身	bun3 shin1	38805
+老婆	lou3 pou2	12031
+開心	koi1 sim1	12936
+食力	shid8 lid8	654
+出數	chud7 sii5	631
+往擺	vong1 bai3	3264
+老公	lou3 gung1	7375
+今下	gim1 ha5	609
+識事	shid7 sii5	602
+盡死	cin5 si3	586
+生疏	sang1 sii1	571
+收命	shiu1 miang5	564
+歡喜	fan1 xi3	2614
+落氣	log8 ki5	556
+舊年	kiu5 neen2	5173
+人工	ngin2 gung1	5106
+人影	ngin2 rhang3	541
+藐視	mau3 shii5	541
+記認	gi5 ngin5	541
+唔實力	m2 shid8 lid8	534
+外背	nguai5 boi5	526
+阿公	a1 gung1	17736
+一早	rhid7 zou3	3772
+啱啱	ngam1 ngam1	1147
+後生	heu5 sang1	1744
+頭先	teu2 sien1	5428
+多謝	dou1 sia5	4407
+落句	log8 gi5	504
+夜晡頭	rha5 bu1 teu2	3204
+定數	ten5 sii5	496
+花會	fa1 fui5	496
+下晝	ha1 zhiu5	4447
+媽媽	ma3 ma1	10411
+馬路	ma1 lu5	4316
+學堂	hog8 tong2	12122
+食神	shid8 shin2	473
+到場	dou5 chong2	3090
+叔公	shug7 gung1	4849
+爸爸	ba3 ba1	6306
+膝頭	cid7 teu2	7198
+身家	shin1 ga1	1092
+錢銀	cien2 ngiun2	466
+威脅	vui1 xiab8	5230
+靚仔	liang5 zai3	2100
+響雷	xiong3 lui2	459
+老妹	lou3 moi5	17736
+耳公	ngi3 gung1	6580
+出世	chud7 shei5	3252
+老實	lou3 shid8	1227
+仔細	zii3 sei5	1727
+勢力	shii5 lid8	3613
+定神	ten5 shin2	436
+心肝	sim1 gon1	1846
+鼻公	pi5 gung1	8206
+主人	zhu3 ngin2	2578
+人事	ngin2 sii5	1094
+力氣	lid8 ki5	719
+對唔住	dui5 m2 chu5	1011
+月光	ngied8 guong1	17736
+果然	gou3 rheen2	3529
+烏蠅	v1 rhin2	3887
+熟手	shug8 shiu3	428
+當晝	dong1 zhiu5	1270
+聽話	ten1 fa5	943
+褲腳	ku5 giog7	2146
+青菜	ciang1 coi5	3226
+前年	cien2 neen2	1146
+半夜	ban5 rha5	1297
+打落	da3 log8	421
+新手	sin1 shiu3	6410
+滿身	man1 shin1	1504
+知得	di1 ded7	421
+蝦公	ha1 gung1	8576
+蟻公	ngei5 gung1	4667
+銀紙	ngiun2 zhii3	3213
+開張	koi1 zhong1	4701
+頭那毛	teu2 na2 mou1	582
+上當	shong1 dong5	414
+兩子爺	liong3 zii3 rha2	414
+唔賣	m2 mai5	414
+安心	on1 sim1	1876
+客氣	kag7 ki5	1050
+對比	dui5 bi3	12923
+幼秀	rhiu5 siu5	414
+廳下	ten1 ha1	2899
+後背	heu5 boi5	414
+手指公	shiu3 zhii3 gung1	414
+月尾	ngied8 mui1	818
+有無	rhiu1 mou2	986
+本錢	bun3 cien2	1508
+枕頭	zhim3 teu2	1521
+竈下	zou5 ha1	6023
+紅包	fung2 bau1	734
+蛇哥	sha2 gou1	8238
+蜂糖	pung1 tong2	1377
+親家	cin1 ga1	727
+鎖匙	sou3 shii2	1699
+阿伯	a1 bag7	2620
+鬧熱	nau3 ngied8	4021
+一世人	rhid7 shii5 ngin2	406
+上背	shong1 boi5	406
+上背	shong5 boi5	406
+信用	sin5 rhung5	1541
+側角	zed7 gog7	506
+包粟	bau1 siug7	4602
+唔做得	m2 zou5 ded7	406
+唔聲	m2 shang1	2458
+噴香	pun5 xiong1	4726
+屙尿	ou1 neeu5	1197
+差使	cai1 sii3	406
+情願	cin2 ngien5	3895
+打赤腳	da3 chag7 giog7	896
+打靶	da3 ba3	1206
+放鬆	biong5 sung1	3306
+斧頭	bu3 teu2	744
+牽頭	kien1 teu2	984
+番梘	fan1 gien3	1267
+碗公	van3 gung1	4143
+總算	zung3 son5	742
+老屋	lou3 vug7	593
+膏藥	gau1 rhog8	1144
+落力	log8 lid8	406
+褲頭	ku5 teu2	1309
+講笑	gong3 siau5	862
+講衰	gong3 sui1	406
+變相	bien5 siong5	1281
+貓公	miau5 gung1	1495
+貓公	ngiau5 gung1	406
+逃走	tou2 zeu3	625
+過夜	gou5 rha5	590
+過水	gou5 shui3	2809
+過身	gou5 shin1	1487
+錄音	liud8 rhim1	2557
+阿姐	a1 zia3	612
+面盆	mien5 pun2	5169
+點心	deem3 sim1	622
+佢兜人	gi2 deu1 ngin2	398
+光頭	guong1 teu2	781
+入味	ngib8 mui5	415
+兩子娘	liong3 zii3 oi1	398
+到目	dou5 mug7	398
+勺嫲	shog8 ma2	4945
+圍身裙	vui2 shin1 kun2	398
+大麻	tai5 ma2	514
+天光日	ten1 guong1 ngid7	398
+客家話	kag7 ga1 fa5	17736
+尋死	cim2 si3	398
+對開	dui5 koi1	430
+廚師	chu2 sii1	1241
+打赤膊	da3 chag7 bog7	1455
+排場	pai2 chong2	398
+接手	ziab7 shiu2	1085
+搞水	gau3 shui3	453
+擔保	dam1 bou3	1120
+榫頭	sun3 teu2	502
+正月	zhang1 ngied8	3070
+涼爽	liong2 song3	782
+滿子	man1 zii3	658
+狗牯	geu3 gu3	3979
+狗蝨	geu3 sed7	2806
+田脣	teen2 shun2	398
+當場	dong1 chong2	1439
+發癲	bud7 deen1	398
+發風	bud7 fung1	398
+盡命	cin5 miang5	398
+竈頭	zou5 teu2	3545
+縮水	sug7 shui3	398
+耐性	nai5 sin5	611
+舅公	kiu1 gung1	767
+茅寮	mau2 leeu2	398
+被單	pi1 dan1	1456
+豬蹄	zhu1 tei2	1162
+車票	cha1 piau5	398
+里下	li3 ha5	398
+鉢頭	bad7 teu2	3220
+長命	chong2 miang5	398
+長年	chong2 neen2	398
+響炭	xiong3 tan5	398
+頭名	teu2 miang2	1325
+題目	ti2 mug8	9306
+飯糝	pon5 sam3	1054
+馬腳	ma1 giog7	398
+鷂婆	rhau5 pou2	3944
+黃鱔	vong2 sheen1	1437
+點火	deem3 fou3	398
+一工人	rhid7 gung1 ngin2	391
+下手	ha1 shiu3	1035
+下身	ha1 shin1	391
+供雞	giung1 gei1	391
+做手腳	zou5 shiu3 giog7	391
+入息	ngib8 sid7	391
+分身家	bun1 shin1 ga1	391
+力水	lid8 shui3	391
+包庇	bau1 bi5	391
+包袱	bau1 fug8	449
+化妝	fa5 zong1	1147
+原裝	ngien2 zong1	636
+叔伯兄弟	shug7 bag7 xiung1 ti5	391
+口音	keu3 rhim1	959
+名額	miang2 ngiag7	1464
+命水	miang5 shui3	1063
+圍牆	vui2 ciong2	643
+報仇	bou5 shiu2	506
+夜工	rha5 gung1	391
+大食	tai5 shid8	391
+完工	van2 gung1	391
+客棧	kag7 can3	3684
+家官	ga1 guan1	4228
+徒弟	tu2 ti5	679
+戲棚	xi5 pang2	391
+打單	da3 dan1	391
+打暗摸	da3 am5 mou1	391
+打祭墓	da3 zi5 mou5	391
+打空手	da3 gung1 shiu3	391
+投人	teu2 ngin2	391
+推銷	tui1 siau1	730
+改裝	goi3 zong1	814
+放生	biong5 sang1	393
+敢做	gam3 zou5	391
+時興	shii2 xin1	391
+有行	rhiu1 hang2	391
+服侍	fug8 sii5	391
+東家	dung1 ga1	391
+橫屋	vang2 vug7	624
+欄杆	lan2 gon1	391
+款式	kuan3 shid7	1659
+死睡	si3 shoi5	391
+氣味	ki5 mui5	1440
+氣脈	ki5 mag7	655
+求人	kiu2 ngin2	391
+求情	kiu2 cin2	499
+油漆	rhiu2 cid7	391
+清疑	cin1 ngi2	391
+潑婦	pad7 fu5	391
+火炭	fou3 tan5	391
+火磚	fou3 zhon1	950
+煙筒	rheen1 tung1	1091
+牙黃	nga2 vong2	4475
+牛牸	ngiu2 cii5	391
+猜測	cai1 ced7	1766
+獨食	tug8 shid8	391
+甕菜	vung5 coi5	391
+田缺	teen2 kied7	675
+番客	fan1 kag7	1243
+盡打	cin5 da3	391
+目汁	mug7 zhib7	871
+盲熟	mang2 shug8	391
+相熟	siong1 shug8	391
+相隔	siong1 gag7	391
+着嚇	chog8 hag7	391
+礙人	ngoi5 ngin2	391
+結舌	gied7 sheed8	1036
+老腳	lou3 giog7	391
+老蟹	lou3 hei3	1270
+耐心	nai5 sim1	1831
+腦屎	nou3 shii3	845
+腳盤	giog7 pan2	1115
+花心	fa1 sim1	391
+莫驚	mog8 giang1	391
+菜腳	coi5 giog7	391
+蛀蟲	zhu5 chung2	391
+親房	cin1 fong2	655
+親手	cin1 shiu3	805
+起鑊	ki3 vog8	391
+過房	gou5 fong2	391
+過火	gou5 fou3	391
+酸醋	son1 cii5	391
+里擺	li3 bai3	391
+野生	rha1 sang1	536
+開火	koi1 fou3	391
+開胃	koi1 vui3	391
+閒錢	heen2 cien2	391
+雪白	sied7 pag8	805
+頭家	teu2 ga1	391
+頭牲	teu2 sang1	4476
+風車	fung1 cha1	842
+馬步	ma1 pu5	391
+駝背	dou2 boi5	391
+鳥竇	deeu1 deu5	391
+鴨公	ab7 gung1	862
+麻石	ma2 shag8	391
+黃糖	vong2 tong2	391
+𠊎兜人	ngai2 deu1 ngin2	391
+㓾雞	chii2 gei1	554
+一下得	rhid7 ha5 ded7	383
+上片	shong5 peen3	383
+不勝	bud7 shin5	418
+中人	zhung1 ngin2	383
+交手	gau1 shiu3	388
+交椅	gau1 rhii3	383
+交界	gau1 gai5	383
+作價	zog7 ga5	383
+作渴	zog7 kod7	605
+侄嫂	chid8 sou3	383
+倒閉	dou3 bi5	869
+借光	zia5 guong1	383
+做人客	zou5 ngin2 kag7	383
+做月日	zou5 ngied8 ngid7	383
+做頭	zou5 teu2	383
+做麼個	zou5 mag7 gei5	383
+入神	ngib8 shin2	383
+內線	nui5 sien5	921
+冷清	len1 cin1	383
+出人工	chud7 ngin2 gung1	383
+出六	chud7 liug7	383
+出月	chud7 ngied8	1400
+刀板豆	dou1 been3 teu5	383
+利市	li5 shii5	383
+前腳	cien2 giog7	383
+勢利	shii5 li5	383
+化名	fa5 miang2	383
+半晝	ban5 zhiu5	620
+印色	rhin5 sed7	383
+原味	ngien2 mui5	383
+去嫽	ki5 liau5	383
+叔姆	shug7 mei1	383
+名望	miang2 vong5	383
+吩咐	fun1 fu5	383
+命根	miang5 giung1	383
+命歪	miang5 vai1	383
+哪儕	nei5 sa2	441
+哪時	nei5 shii2	383
+唔得法	m2 ded7 fab7	383
+唔打粗	m2 da3 cii1	383
+唔爽	m2 song3	383
+喪事	song1 sii5	383
+團魚	ton2 ngi2	383
+在乎	cai5 fu2	960
+報生	bou5 sang1	383
+墨盤	med8 pan2	2348
+大公	tai5 gung1	383
+大姐	tai5 zia3	532
+大項下	tai5 hong5 ha5	383
+好命	hou3 miang5	383
+妥當	tou1 dong5	383
+姊丈	zi3 chong1	427
+娘娘	ngiong2 ngiong2	383
+孤老	gu1 lou3	383
+孫嫂	sun1 sou3	383
+定堂	ten5 tong2	383
+定疊	ten5 teeb8	383
+家當	ga1 dong5	383
+密封	med8 fung1	383
+寒毛	hon2 mou1	827
+寬心	kuan1 sim1	383
+封口	fung1 keu3	383
+對質	dui5 zhid7	571
+局限	kiug8 heen5	383
+屋背頭	vug7 boi5 teu2	383
+屙屁	ou1 pi5	383
+帶路	dai5 lu5	383
+底底下	dei3 dei3 ha1	401
+度日	tu5 ngid7	383
+後生哥	heu5 sang1 gou1	383
+怪人	guai5 ngin2	383
+惡霸	og7 ba5	383
+手指尾	shiu3 zhii3 mui1	383
+打團	da3 ton2	383
+打獵	da3 liab8	383
+打米	da3 mi3	383
+打粗	da3 cii1	383
+打賭	da3 du3	383
+打蹬	da3 den1	383
+拗躁	au5 zau5	383
+拘禮	gi1 li1	383
+拜堂	bai5 tong2	605
+拳頭古	kien2 teu2 gu3	383
+揩擔	kai1 dam1	383
+搞新娘	gau3 sin1 ngiong2	383
+搞火	gau3 fou3	383
+搭頭	dab7 teu2	1456
+收尾	shiu1 mui1	383
+改行	goi3 hong2	383
+散裝	san3 zong1	383
+敬重	gin5 chung5	383
+新腳	sin1 giog7	383
+旁人	pong2 ngin2	390
+暗晡頭	am5 bu1 teu3	383
+暗殺	am5 sad7	438
+暗號	am5 hou5	383
+曲尺	kiud7 chag7	383
+有字墨	rhiu1 cii5 med8	383
+有興頭	rhiu1 xin3 teu2	383
+朝辰頭	zhau1 shun2 teu2	383
+東片	dung1 peen3	383
+松爽	sung1 song3	383
+查問	ca2 mun5	383
+槍決	ciong1 gied7	383
+樓腳	leu2 giog7	383
+樹尾	shu5 mui1	383
+欺侮	ki1 fu5	383
+欺生	ki1 sang1	383
+歇腳	xied7 giog7	383
+歸攏	gui1 lung3	383
+死做	si3 zou5	383
+氣色	ki5 sed7	553
+沙公	sa1 gung1	1956
+沙壩	sa1 ba5	383
+浴堂	rhug8 tong2	383
+涼亭	liong2 ten2	383
+涿水	dug7 shui3	1902
+添丁	teem1 den1	383
+清湯	cin1 tong1	383
+清爽	cin1 song3	661
+湯匙	tong1 shii2	383
+漲價	zhong5 ga5	635
+灌腸	guan5 chong2	383
+照牆	zhau5 ciong2	383
+照輪	zhau5 liun2	383
+燒鑊	shau1 vog8	383
+爛屋	lan5 vug7	383
+牆腳	ciong2 giog7	383
+猴哥	heu2 gou1	2576
+甘心	gam1 sim1	389
+甘願	gam1 ngien5	383
+用人	rhung5 ngin2	383
+番背	fan1 boi5	383
+畫押	fa5 ab7	781
+痰火	tam2 fou3	383
+白事	pag8 sii5	383
+白蟻	pag8 ngei5	401
+白行	pag8 hang2	383
+白食	pag8 shid8	383
+盡駁	cin5 bog7	383
+相近	siong1 kiun1	614
+着水	chog8 shui3	383
+着涼	chog8 liong2	383
+着算	chog8 son5	383
+着驚	chog8 giang1	383
+破相	pou5 siong5	383
+硬心	ngang5 sim1	383
+神明	shin2 min2	383
+神色	shin2 sed7	383
+空心	kung1 sim1	383
+空心肚	kung1 sim1 du3	383
+米麥	mi3 mag8	383
+粗蠻	cii1 man2	383
+糞缸	bun5 gong1	2366
+糠頭	kong1 teu2	1400
+紙煤	zhii3 mui2	383
+紙鷂	zhii3 rhau5	1413
+結屎	gied7 shii3	383
+絕種	cied8 zhung3	383
+綠豆	liug8 teu5	401
+總額	zung3 ngiag7	543
+翻渣	fan1 za1	383
+老式	lou3 shid7	383
+老早	lou3 zou3	383
+老練	lou3 leen5	383
+耐牽	nai5 kien1	383
+聽教	ten1 gau1	383
+肉色	ngiug7 sed7	388
+肚褡	du3 dab7	383
+肩胛	gien1 gab7	383
+胸脯	xiung1 pu2	441
+脫手	tod7 shiu3	383
+脫爪	tod7 zau3	383
+脫神	tod7 shin2	427
+脫色	tod7 sed7	383
+舅姆	kiu1 mei1	383
+舅婆	kiu1 pou2	779
+舊屋	kiu5 vug7	383
+舞弊	v3 bi5	383
+花舌	fa1 sheed8	383
+花轎	fa1 kiau5	2444
+花銷	fa1 siau1	383
+茶壺	ca2 fu2	383
+茶杯	ca2 bui1	383
+草鞋	cou3 hei2	383
+莫嫌	mog8 xiam2	383
+莫聲	mog8 shang1	383
+落殮	log8 liam5	383
+落肉	log8 ngiug7	383
+落葬	log8 zong5	383
+薄餅	pog8 biang3	383
+藥丸	rhog8 vien2	383
+號筒	hou5 tung2	383
+虧空	kui1 kung1	383
+蝦米	ha1 mi3	383
+蠻皮	man2 pi2	383
+街路	gai1 lu5	383
+表兄弟	biau3 xiung1 ti5	383
+被骨	pi1 gud7	383
+裏背	di1 boi5	383
+裝扮	zong1 ban5	383
+襖婆	ou3 pou2	1956
+見笑	gien5 siau5	383
+親熱	cin1 ngied8	383
+親眼	cin1 ngien3	383
+角落頭	gog7 log7 teu2	2468
+討食	tou3 shid8	383
+設法	sheed7 fab7	383
+認生	ngin5 sang1	383
+谷麥	gug7 mag8	383
+豬牸	zhu1 lung5	2348
+賺行	con5 hang2	383
+赤膊	chag7 bog7	383
+超支	chau1 zhii1	383
+超標	chau1 piau1	441
+超額	chau1 ngiag7	383
+趕燒	gon3 shau1	383
+跌價	deed7 ga5	383
+路頭	lu5 teu2	1400
+輕身	kiang1 shin1	383
+輕骨頭	kiang1 gud7 teu2	388
+轉色	zhon3 sed7	383
+轉角	zhon3 gog7	383
+轉面	zhon3 mien5	383
+追加	zhui1 ga1	418
+逃學	tou2 hog8	589
+連累	lien2 lui5	383
+過渡	gou5 tu5	1003
+過燒	gou5 shau1	383
+過老	gou5 lou3	383
+過荒	gou5 fong1	383
+過門	gou5 mun2	383
+過願	gou5 ngien5	383
+金針	gim1 zhim1	638
+鎖頭	sou3 teu2	864
+門路	mun2 lu5	383
+開路	koi1 lu5	383
+隨身	sui2 shin1	383
+雁鵝	ngien5 ngou2	803
+雉雞	chii1 gei1	388
+雜貨	cab8 fou5	383
+零頭	len2 teu2	1904
+雷公	lui2 gung1	6615
+電火	teen5 fou3	758
+青竹蛇	ciang1 zhug7 sha2	383
+面熟	mien5 shug8	383
+順心	shun5 sim1	383
+須姑	si1 gu1	383
+頭硬	teu2 ngang5	383
+飯飲	pon5 rhim3	4910
+魄力	pag7 lid8	383
+麻利	ma2 li5	383
+麻布	ma2 bu5	383
+麻木	ma2 mug7	426
+麻索	ma2 sog7	383
+麻衫	ma2 sam1	383
+黃猄	vong2 giang1	383
+黃蚻	vong2 cad8	415
+黃酒	vong2 ziu3	383
+一刻得	rhid7 ked7 ded7	376
+一色	rhid7 sed7	376
+丈量	chong5 liong2	376
+三河	sam1 hou2	376
+三河壩	sam1 hou2 ba5	376
+上先	shong5 sien1	376
+下作	ha5 zog7	376
+下擺	ha5 bai3	376
+下橫	ha1 vang2	376
+下片	ha1 peen3	376
+下賤	ha5 cien5	376
+不倒	bud7 dou3	376
+不夢	bud7 mung5	376
+不大水	bud7 tai5 shui3	376
+不尿積	bud7 neeu5 zid7	376
+不性	bud7 siang5	376
+不抽筋	bud7 chiu1 giun1	376
+不死	bud7 si3	633
+不泰高	bud7 tai5 gou1	376
+不火	bud7 fou3	376
+不狂	bud7 kong2	376
+不疤	bud7 ba1	376
+不痰火	bud7 tam2 fou3	376
+不瘟	bud7 vun1	376
+不癲	bud7 den1	376
+不盡認	bud7 cin5 ngin5	376
+不睡賴	bud7 shoi5 lai5	376
+不積	bud7 zid7	376
+不耳肚	bud7 ngi3 du3	376
+不肉興	bud7 ngiug7 xin3	376
+不脹	bud7 zhong5	376
+不腳	bud7 giog7	376
+不膿	bud7 nung2	376
+不蝨麻	bud7 sed7 ma2	376
+不蟲	bud7 chung2	376
+不遲	bud7 chii2	376
+不青驚	bud7 ciang1 giang1	376
+不風	bud7 fung1	376
+不驚風	bud7 giang1 fung1	376
+不魯	bud7 lu1	376
+不魯賴	bud7 lu1 lai5	376
+丙藥	biang3 rhog8	376
+丟酸	diu1 son1	376
+丫助	a1 cii5	376
+中央心	dung1 gong1 sim1	376
+主事	zhu3 sii5	376
+主家	zhu3 ga1	376
+主見	zhu3 gien5	376
+乞食客	ked7 shid8 kag7	376
+交關	gau1 guan1	376
+人味	ngin2 mui5	376
+人煙	ngin2 rheen1	376
+今裏	gim1 li3	376
+今遐	gim1 gai2	376
+仙家	sien1 ga1	376
+佛古	fud8 gu3	376
+作事	zog7 sii5	376
+作勢	zog7 shii5	376
+作晝	zog7 zhiu5	376
+作松	zog7 sung1	376
+作水	zog7 shui3	376
+作溝	zog7 geu1	376
+作用神	zog7 rhung5 shin2	376
+作肉	zog7 ngiug7	376
+作速	zog7 sug7	376
+侄哥	chid8 gou1	376
+侯北	heu2 bed7	376
+侯南	heu2 nam2	376
+係哦	hei5 ou1	376
+信皮	sin5 pi2	376
+俺兜人	en1 deu1 ngin2	376
+倒賬	dou3 zhong5	376
+借問	zia5 mun5	376
+借重	zia5 chung5	376
+做中人	zou5 zhung1 ngin2	376
+做傢伙	zou5 ga1 fou3	376
+做絕骨	zou5 cied8 gud7	376
+做花	zou5 fa1	376
+傳代	chon2 toi5	376
+傳種	chon2 zhung3	376
+傷食	shong1 shid8	376
+僵屍	giong1 shii1	376
+兇險	xiung1 xiam3	376
+光旺	guong1 vong5	376
+光行	guong1 hong2	376
+入藥	ngib8 rhog8	376
+入被	ngib8 pi1	376
+入賬	ngib8 zhong5	376
+入迷	ngib8 mi2	376
+入隔	ngib8 gag7	376
+內相	nui5 siong5	376
+全信	cion2 sin5	376
+全好	cion2 hou3	376
+全閒	cion2 heen2	376
+共頭	kung5 teu2	376
+冷目	len1 mug7	376
+凶死	xiung1 si3	376
+凹下	au1 ha1	376
+凹項	au1 hong5	376
+刀口藥	dou1 keu3 rhog8	376
+刀柄	dou1 biang5	376
+刀麻	dou1 ma2	376
+分路	bun1 lu5	376
+初峯	cii1 fung1	376
+別儕	pied8 sa2	376
+別摖	pied8 ci5	376
+到角	dou5 gog7	376
+到轉來	dou5 zhon3 loi2	376
+刻事	ked7 sii5	376
+刻板	ked7 ban3	376
+前頭下晝	cien2 teu2 ha1 zhiu5	376
+前頭日	cien2 teu2 ngid7	376
+前頭晡夜	cien2 teu2 bu1 rha5	376
+前頭朝脣	cien2 teu2 zhau1 shun2	376
+前頭熱晝	cien3 teu2 ngied8 zhiu5	376
+剛常	gong1 shong2	376
+剪發	zien3 fad7	376
+劣腳貨	lod7 giog7 fou5	376
+勇頸	rhung3 giang3	376
+動彈	tung1 tan5	376
+包伙食	bau1 fou3 shid8	376
+包攬	bau1 lam5	376
+包贏	bau1 rhang2	376
+包輸	bau1 shu1	376
+化膿	fa5 nung2	376
+化裝	fa5 zong1	376
+半東腰	ban5 dung1 rhau1	376
+原封	ngien2 fung1	376
+合身	hab8 shin1	376
+吞吞吐吐	tun1 tun1 tu5 tu5	376
+哪久時	nei5 giu3 shii2	376
+哪往得	nei5 vong1 ded7	376
+哪擺	nei5 bai3	376
+哪田得	nei5 teen2 ded7	376
+唔上教	m2 shong1 gau1	376
+唔大數	m2 tai5 sii5	376
+唔定擔	m2 ten5 dam1	376
+唔定頭	m2 ten5 teu2	376
+唔思隔	m2 sii1 gag7	376
+唔燒暖	m2 shau1 non1	376
+唔落力	m2 log8 lid8	376
+唔近性	m2 kiun5 sin5	376
+唔隔	m2 gag7	376
+啞佬	a3 lou3	376
+喊做麼人	hen5 zou5 ma3 ngin2	376
+單隻哥	dan1 zhag7 gou1	376
+嘆氣	tan5 ki5	376
+嘆錢	tan5 cien2	376
+嘆食	tan5 shid8	376
+圍樓	vui2 leu2	376
+團近	ton2 kiun5	376
+地腳	ti5 giog7	376
+執事	zhid7 sii5	376
+執性	zhib7 sin5	376
+執死理	zhib7 si3 li1	376
+堚邊	gun2 pen3	376
+夭壽	rhau1 shiu5	376
+失接	shid7 ziab7	376
+失聲	shid7 shang1	376
+如勢	rhu2 shii5	376
+妹郎	moi5 long2	376
+姜麻	giong1 ma2	376
+威武	vui1 v3	376
+嬸娘	bu1 ngiong2	376
+嬸娘哥	bu1 ngiong2 gou1	376
+孤相	gu1 siong5	376
+孤身	gu1 shin1	376
+孫哥	sun1 gou1	376
+孫郎	sun1 long2	376
+孽星	ngied7 sen1	376
+安份	on1 fun5	376
+安生	on1 sen1	376
+安身	on1 shin1	376
+安頓	on1 dun3	376
+完墳	van2 pun2	376
+完神	van2 shin2	376
+定尋	ten5 cim2	376
+定扛	ten5 gong1	376
+定擔	ten5 dam1	376
+定燒火	ten5 shau1 fou3	376
+定腳	ten5 giog7	376
+定衆	ten5 zhung5	376
+定行	ten5 hang2	376
+定覓食	ten5 med7 shid8	376
+定頭	ten5 teu2	376
+定食	ten5 shid8	376
+客家語	kag7 ga1 ngi1	376
+客語	kag7 ngi1	376
+家婆	ga1 pou2	376
+寒天時	hon2 teen1 shii2	376
+寒心	hon2 sim1	376
+寬限	kuan1 heen5	376
+寶斗	bou3 deu3	376
+封皮	fung1 pi2	376
+尋味	cim2 mui5	376
+對人死	dui5 ngin2 si3	376
+對親	dui5 cin1	376
+對調	dui5 teeu5	376
+對路	dui5 lu5	376
+尖頭	ziam1 teu2	376
+尾項	mui1 hong5	376
+屈才	kiud7 cai2	376
+屋下儕	vug7 ha1 sa2	376
+屋腳下	vug7 giog7 ha1	376
+屙斗	ou1 deu3	376
+左片	zou3 peen3	376
+巴掌古	ba1 zhong3 gu3	376
+帶先	dai5 sien1	376
+平局	piang2 kiug8	376
+底細	dei3 sei5	376
+店下	deem5 ha1	376
+庚骨	gang1 gud7	376
+度人	tu5 ngin2	376
+影跡	rhang3 ziag7	376
+後娘	heu5 oi1	376
+後晡夜	heu1 bu1 rha5	376
+後朝脣	heu1 zhau1 shun2	376
+怨務	vien5 v5	376
+怪事	guai5 sii5	376
+恁暗	an2 am5	376
+恁遽	an2 giag7	376
+情禮	cin2 li1	376
+想入神	siong3 ngib8 shin2	376
+慣暗	guan5 am5	376
+慣食	guan5 shid8	376
+懶去	nan1 ki5	376
+懶行	nan1 hang2	376
+我兜人	ngai2 deu1 ngin2	376
+戲文	xi5 vun2	376
+手指丫	shiu3 zhii3 a1	376
+手掙	shiu3 zang1	376
+打傷風	da3 shong1 fung1	376
+打屁	da3 pi5	376
+打平過	da3 piang2 gou5	376
+打慣	da3 guan5	376
+打擔	da3 dam1	376
+打獅	da3 sii1	376
+打當晝	da3 dong1 zhiu5	376
+打腳偏	da3 giog7 pien1	376
+打草鞋	da3 cou3 hei2	376
+打蓆	da3 ciag8	376
+打貨	da3 fou5	376
+打走	da3 zeu2	376
+打響聲	da3 xiong3 shang1	376
+扮相	ban5 sion5	376
+扷搋	ou1 chei1	376
+批駁	pei1 bog7	376
+抆田	vun2 teen2	376
+把尿	ba3 neeu5	376
+把屍	ba3 shii1	376
+折壽	zheed7 shiu5	376
+抵賴	di3 lai5	376
+抽稅	chiu1 shoi5	376
+拉客	la1 kag7	376
+拖光	tou1 guong1	376
+拖沙肉	tou1 sa1 ngiug7	376
+拗性	au5 sin5	376
+拗暴	au5 bau5	376
+招人	zhau1 ngin2	1309
+招客	zhau1 kag7	376
+拿準	na1 zhun3	376
+捷才	ciab8 cai2	376
+捷針	kien5 zhim1	376
+排尿	pai2 neeu5	376
+排水	pai2 shui3	376
+推辭	tui1 cii2	376
+提化	ti2 fa5	376
+損神	sun3 shin2	376
+搗牴	dou2 di3	376
+摸摸風	mou1 mou1 fung1	376
+撇子	pied7 zii3	376
+擔頭	dam1 teu2	376
+擺門面	bai3 mun3 mien5	376
+攮攮搋搋	nong2 nong2 chei1 chei1	376
+改嫁	goi3 ga5	376
+放命	biong5 miang5	376
+放樹	biong5 shu5	376
+放米	biong5 mi3	376
+放蜂	biong5 pung1	376
+敗家子	pai5 ga1 zii3	376
+敗身家	pai5 shin1 ga1	376
+散腳	san3 giog7	376
+敲詐	kau1 za5	376
+數尾	sii5 mui1	376
+斑皮	been1 pi2	376
+斟嘴	ziam1 zui3	376
+斤打半	gin1 da3 ban5	376
+斷做	don5 zou5	376
+斷棺	don5 guan1	376
+旁片	pong2 peen3	376
+日時頭	ngid7 shii2 teu2	376
+昨晡夜	cag8 bu1 rha5	376
+時氣	shii2 ki5	376
+晝時頭	zhiu5 shii2 teu2	376
+暗哨	am5 sau5	376
+有人味	rhiu1 ngin2 mui5	376
+有得做	rhiu1 ded7 zou5	376
+有得苦	rhiu1 ded7 ku3	376
+有得食	rhiu1 ded7 shid8	376
+有搞頭	rhiu1 gau3 teu2	376
+有撿	rhiu1 giam3	376
+有望頭	rhiu1 mong5 teu2	376
+有看頭	rhiu1 kon5 teu2	376
+有行頭	rhiu1 hang2 teu2	376
+有路數	rhiu1 lu5 sii5	376
+有身項	rhiu1 shin1 hong5	376
+有靠爭	rhiu1 kau5 zang1	376
+有靠疾	rhiu1 kau5 cid8	376
+有靠省	rhiu1 kau5 sang3	376
+有靠近	rhiu1 kau5 kiun1	376
+有食頭	rhiu1 shid8 teu2	376
+有駁	rhiu1 bog7	376
+服氣	fug8 ki5	376
+朝晨早	zhau1 shun2 zou3	376
+朝朝	zhau1 zhau1	376
+朝辰早	zhau1 shun2 zou3	376
+本行	bun3 hong2	376
+杓麻	shog8 ma2	376
+松香	ciung2 xiong1	376
+板帕	ban3 pa5	376
+枮頭	zem1 teu2	376
+查家門	ca2 ga1 mun2	376
+格格好	gag7 gag7 hou3	376
+案桌	on5 zog7	376
+桐身	tung2 shin2	376
+梓叔	zii3 shug3	376
+條直	teeu2 chid8	376
+棕衣	zung1 rhii1	376
+椏杈	a1 ca1	376
+楓朗	bung1 long5	376
+極極笑	kid8 kid8 siau5	376
+極遽	gid8 giag7	376
+樹山	shu5 san1	376
+樹頭	shu5 teu2	376
+橫桌	vang2 zog7	376
+橫路	vang2 lu5	376
+檐唇頭	rham2 shun1 teu2	376
+檐池	rham2 chii2	376
+次裏	cii5 li3	376
+次遐	cii5 cai2	376
+歇當晝	xied7 dong1 zhiu5	376
+歇神	xied7 shin2	376
+歪味	vai1 mui5	376
+歪腳	vai1 giog7	376
+歸總	gui1 zung3	376
+死食	si3 shid8	376
+毋係哦	m2 hei5 ou1	376
+毋愛	m2 ai5	376
+毋愛	m2 oi5	376
+氣大	ki5 tai5	376
+氣頭項	ki5 teu2 hong5	376
+求饒	kiu2 ngiau2	376
+汗斑	hon5 been1	376
+汗衫	hon5 sam1	376
+汗酸	hon5 son1	376
+汝兜人	hen2 deu1 ngin2	376
+沒水	mud8 shui3	376
+沕水	mi5 shui3	376
+沙目	sa1 mug7	376
+沙頭	sa1 teu2	376
+河心	hou2 sim1	376
+油紙	rhiu2 zhii3	376
+泥屍	nei2 shii1	376
+泥板	nei2 ban3	376
+浴帕	rhug8 pa5	376
+浴盆	rhug8 pun2	376
+淨收	ciang5 shiu1	376
+淨賺	ciang5 con5	376
+淺白	cien3 pag8	376
+添財	teem1 cai2	376
+添飯	teem1 pon5	376
+清早	cin1 zou3	376
+清秀	cin1 siu5	376
+清點	cin1 deem3	376
+湖寮	fu2 liau5	376
+滴細	did8 sei5	376
+滿公	man1 gung1	376
+滿叔	man1 shug7	376
+滿婆	man1 pou2	376
+滿舅	man1 kiu1	376
+滿門	man1 mun2	376
+滿額	man1 ngiag7	376
+漏嘴風	leu5 zhoi5 fung1	376
+漏瘦	leu5 seu5	376
+澀屎	seb7 shii3	376
+火燂煤	fou3 tam2 mui2	376
+火老堆	fou3 lou3 dui1	376
+煞尾	sad7 mui1	376
+煞手	sad7 shiu3	376
+照分	zhau5 bun1	376
+照斂	zhau5 liam1	376
+熱晝	ngied8 zhiu5	376
+燒窯	shau1 rhau2	376
+燙斗	tong5 deu3	376
+爛災	lan5 zai1	376
+爬灰	pa2 foi1	376
+爽脫	song3 tod7	376
+牙床	nga2 cong2	376
+牙齦肉	nga2 ngien2 ngiug7	376
+牛古	ngiu2 gu3	376
+牛𤙓	ngiu2 tung1	376
+狂吠	kong2 pui5	376
+猜拳	cai1 kien2	376
+現捉	xien5 zog7	376
+現錢	xien5 cien2	376
+瓜生	gua1 sang1	376
+瓜青	gua1 ciang1	376
+瓦胚	nga3 poi1	376
+生手	sang1 shiu3	376
+生趣	sen1 ci5	376
+畏事	vui5 sii5	376
+畫眉	fa5 mi2	376
+當熱	dong1 ngied8	376
+疑團	ngi2 ton2	376
+疤跡	ba1 ziag7	376
+病勢	piang5 shii5	376
+癡漢精	chii1 hon5 zin1	376
+癩痢頭	lad7 li2 teu2	376
+癲鬼	deen1 gui3	376
+白歇	pag8 xied7	376
+百侯	bag7 heu2	376
+百侯拼音	bag7 heu2 pin1 rhim1	376
+百侯聲	bag7 heu2 shang1	376
+百侯鎮	bag7 heu2 zhin3	376
+的尖	did7 ziam1	376
+的的轉	did7 did7 zhon3	376
+盡交帶	cin5 gau1 dai5	376
+盡功夫	cin5 gung1 fu1	376
+盡問	cin5 mun5	376
+盡尋	cin5 cim2	376
+盡屙	cin5 ou1	376
+盡心	cin5 sim1	376
+盡忍	cin5 ngiun1	376
+盡想	cin5 siong3	376
+盡洗	cin5 sei3	376
+盡罵	cin5 ma5	376
+盡贏	cin5 rhang2	376
+盡輸	cin5 shu1	376
+盡辦	cin5 pan5	376
+盡鬥	cin5 deu5	376
+盤剝	pan2 bog7	376
+盤纏	pan2 cheen2	376
+盤駁	pan2 bog7	376
+目屎	mug7 shii3	376
+目神	mug7 shin2	376
+盲定着	mang2 ten5 chog8	376
+盲知天	mang2 di1 teen1	376
+直爽	chid8 song3	376
+相共	siong1 kiung5	376
+相咬	siong1 ngau1	376
+相惹	siong1 ngia1	376
+相搞	siong1 gau3	376
+相爭	siong1 zang1	376
+相生	siong1 sen1	376
+相罵	siong1 ma5	376
+相鬥	siong1 deu5	376
+看牛	kon5 ngiu2	376
+看醒	kon5 siang3	376
+眼下	ngien3 ha5	376
+眼時	ngien3 shii2	376
+着划	chog8 fa2	376
+着力	chog8 lid8	376
+着標	chog8 biau1	376
+着病	chog8 piang5	376
+知矣	di1 lie5	376
+短工	don3 gung1	376
+矮古	ei3 gu3	376
+石壁	shag8 biag7	376
+石頭古	shag8 teu2 gu3	376
+砧板	zhem1 ban3	376
+破身	pou5 shin1	376
+硬手	ngang5 shiu3	376
+磨石	mou5 shag8	376
+神造	shin2 cou5	376
+禾咇	vou2 bid7	376
+禾埕	vou2 chang2	376
+禾頭	vou2 teu2	376
+秧地	rhong1 ti5	376
+積壓	zid7 ab7	376
+空名	kung1 miang2	376
+空殼	kung1 kog7	376
+空腹	kung1 bug7	376
+空話	kung1 fa5	376
+窣聲	sud8 zhang1	376
+筍粄	sun3 ban3	376
+答肉	dab7 ngiug7	376
+箇邊	gei5 pen3	376
+算乖	son5 guai1	376
+算仔細	son5 zii3 sei5	376
+算健	son5 kien5	376
+算大	son5 tai5	376
+算安樂	son5 on1 log8	376
+算有心	son5 rhiu1 sim1	376
+算條直	son5 teeu2 chid8	376
+算清閒	son5 cin1 heen2	376
+算直別	son5 chid8 pied8	376
+算省	son5 sang3	376
+算硬	son5 ngang5	376
+算精	son5 zin1	376
+算精神	son5 zin1 shin2	376
+算純謹	son5 shun2 giun3	376
+算賢	son5 xien2	376
+算近	son5 kiun1	376
+算高	son5 gou1	376
+簷蛇	rham2 sha2	376
+簽詩	ciam1 shii1	376
+粉乾	fun3 gon1	376
+粗工	cii1 gung1	376
+粗悍	cii1 hon5	376
+粢巴	ci2 ba1	376
+精裝	zin1 zong1	376
+糧荒	liong2 fong1	376
+純謹	shun2 giun3	376
+索條	sog7 teeu2	376
+索頭	sog7 teu2	376
+結凍	gied7 dung5	376
+絕代	cied8 toi5	376
+絕骨	cied8 gud7	376
+經問	gen1 mun5	376
+經講	gen1 gong3	376
+總紐	zung3 neu3	376
+總頭	zung3 teu2	376
+缺腳	kied7 giog7	376
+羅拖	lou2 tou1	376
+羊嬤	rhong2 ma2	376
+羊家	rhong2 ga1	376
+羊牯	rhong2 gu3	376
+羞歪	siu1 vai1	376
+翼尖	rhid8 ziam1	376
+老道	lou3 tou5	376
+老郎	lou3 long2	376
+老鴉	lou3 a1	376
+耐命	nai5 miang5	376
+耐唔何	nai5 m2 hou2	376
+耐寒	nai5 hong2	376
+耐得何	nai5 de3 hou2	376
+耐旱	nai5 hong1	376
+耐看	nai5 kon5	376
+耐飽	nai5 bau3	376
+聽爆	ten5 bau5	376
+聾哥	lung1 gou1	376
+聾耳	lung1 ngi3	376
+肥屍兜	pui2 shii1 deu1	376
+肪油	biong1 rhiu2	376
+背跡	boi5 ziag7	376
+胸姑前	xiung1 gu1 cien2	376
+胸隔	xiung1 gag7	376
+脫夢	tod7 mung5	376
+脫水	tod7 shui3	376
+脫腕	tod7 van3	376
+脫調	tod7 teeu5	376
+脫身	tod7 shin1	376
+脫隔	tod7 gag7	376
+腆忘	teem1 piong5	376
+腳目珠	giog7 mug7 zhu1	376
+腹祿項	bug7 lug7 hong5	376
+膽水	dam3 shui3	376
+色目	sed7 mug8	376
+艻頭	led7 teu2	376
+花燭	fa1 zhug7	376
+花蕾	fa1 lui2	376
+若忦煞	ngiong5 gad7 sad7	376
+若般	ngiong5 ban1	376
+若講	ngiong5 gong3	376
+茶盤	ca2 pan2	376
+草菇壩	cou3 gu1 ba5	376
+菜色	coi5 sed7	376
+菲紅	bui1 fung2	376
+落名	log8 miang2	376
+落崗	log8 gong1	376
+落斷	log8 don5	376
+落月死	log8 ngied8 si3	376
+落榫	log8 sun3	376
+落火	log8 fou3	376
+落祠	log8 tung2	376
+落色	log8 sed7	376
+落隔	log8 gag7	376
+著緊衫	zhog7 gin3 sam1	376
+蒲芍菜	pu2 shog8 coi5	376
+蓄水	xiud7 shui3	376
+蔑囊	meed8 nong2	376
+蔑青	meed8 ciang1	376
+虐削	ngiog7 siog7	376
+虔神	kien2 shin2	376
+號嘴	vou3 zhoi5	376
+虧待	kui1 tai5	376
+虧心	kui1 sim1	376
+蜂蟲	pung1 chung2	376
+蝨麻	sed7 ma2	376
+蝲䗁	la2 kia2	376
+蟲屍	chung1 shii1	376
+行房	hang2 fong2	376
+行踏	hang2 tab8	376
+衣膜	rhii1 mog8	376
+裏邊	li3 pen3	376
+覓熟	med7 shug8	376
+覓燒	med7 shau1	376
+討債	tou3 zai5	376
+記才	gi5 cai2	376
+記號	gi5 hou5	376
+該疾	gai1 cid8	376
+該絕	gai1 cied8	376
+該食	gai1 shid8	376
+認床	ngin5 cong2	376
+認賬	ngin5 zhong5	376
+誤事	ngu5 sii5	376
+誤人	ngu5 ngin2	376
+請神	ciang3 shin2	376
+謙瘦	kiam1 seu5	376
+講定着	gong3 ten5 chog8	376
+識食	shid7 shid8	376
+豬哥	zhu1 gou1	376
+豬麻	zhu1 ma2	376
+財主	cai2 zhu3	376
+買氣受	mai1 ki5 shiu5	376
+買疾	mai1 cid8	376
+賞頭	shong3 teu2	376
+賭氣	du3 ki5	376
+賴賬	lai5 zhong5	376
+賺疾	con5 cid8	376
+赤目	chag7 mug7	376
+赤肉	chag7 ngiug7	376
+赤腳	chag7 giog7	376
+赤豆	chag7 teu5	376
+赤貧	chag7 pin2	376
+走生	zeu3 sang1	376
+走色	zeu3 sed7	376
+超生	chau1 sen1	376
+超齡	chau1 lin2	376
+趕淨	gon3 ciang5	376
+趕路	gon3 lu5	376
+跌苦	deed7 ku3	376
+路條	lu5 teeu2	376
+路碑	lu5 bi1	376
+踏串空	tab8 chon5 kung1	376
+踡背	ten2 boi5	376
+踢尖古	ted7 ziam1 gu3	376
+蹺哥	kiau1 gou1	376
+身背項	shin1 boi5 hong5	376
+車錢	cha1 cien2	376
+軟教	ngion1 gau5	376
+軟門	ngion1 mun2	376
+較好	kau5 hou3	550
+較著	kau5 chog8	376
+轉塘	zhon3 tong2	376
+轉寒	zhon3 hon2	376
+轉暖	zhon3 non1	376
+轉水	zhon3 shui3	376
+轉火	zhon3 fou3	376
+近性	kiun5 sin5	376
+退火	tui5 fou3	376
+退路	tui5 lu5	376
+送命	sung5 miang5	376
+送死	sung5 si3	376
+送羹	sung5 gang1	376
+逃債	tou2 zai5	376
+逃命	tou2 miang5	376
+逃難	tou2 nan5	376
+逆耳	ngiag8 ngi3	376
+通融	tung1 rhung2	376
+通𢰊	tung1 sung3	376
+連鯉	lien2 li1	376
+進火	zin5 fou3	376
+進貨	zin5 fou5	454
+過得心	gou5 ded7 sim1	376
+過得日	gou5 ded7 ngid7	376
+過得隔	gou5 ded7 gag7	376
+過心	gou5 sim1	376
+過神	gou5 shin2	376
+過脫	gou5 tod7	376
+過道	gou5 tou5	376
+遐個	gai2 gei5	376
+邊角	bien1 gog7	376
+邊項	bien1 hong5	376
+酒桌	ziu3 zog7	376
+酒醉	ziu3 zui5	376
+酒頭	ziu3 teu2	376
+酸棗	son1 zou3	376
+里得	li3 ded7	376
+里田得	li3 teen2 ded7	376
+重艾	chung5 ngei5	376
+野老公	rha1 lou3 gung1	376
+錄相	liud8 siong5	376
+門斷	mun2 don5	376
+門楣	mun2 mi2	376
+門楣頭	mun2 mi2 teu2	376
+開打	koi1 da3	376
+開春	koi1 chun1	376
+開柴	koi1 cai2	376
+開膊	koi1 bog7	376
+開鐮	koi1 liam2	376
+開闊	koi1 kuad7	376
+閹牯	rham1 gu3	376
+闊氣	kuad7 ki5	376
+闊綽	kuad7 chog7	376
+阻隔	zii3 gag7	376
+阿奶	a1 nei3	376
+阿奶	a1 nen5	376
+阿爹	a1 da1	376
+阿舍	a1 sha5	376
+陂頭	bi1 teu2	376
+陰文	rhim1 vun2	376
+隔屋	gag7 vug7	376
+隔崗	gag7 gong1	376
+隔手	gag7 shiu3	376
+雄雞	xiung2 gei1	376
+雙溪	sung1 kei1	376
+雜食	cab8 shid8	376
+雞僆	gei1 lon5	376
+雞谷	gei1 gug7	376
+雞麻	gei1 ma2	376
+難惹	nan2 ngia1	376
+難覓	nan2 med7	376
+靠分醒	kau5 fun1 siang3	376
+靠各趣	kau5 gog7 ci5	376
+靠寒	kau5 hon2	376
+靠得	kau5 ded7	376
+靠懶屍	kau5 nan1 shii1	376
+靠清閒	kau5 cin1 heen2	376
+靠疾	kau5 cid8	376
+靠落火	kau5 log8 fou3	376
+靠識	kau5 shid7	376
+靠軟	kau5 ngiong1	376
+面生	mien5 sang1	376
+響聲	xiong3 shang1	376
+頂真	den3 zhin1	376
+順溜	shun5 liu3	376
+頓頭	dun3 teu2	376
+頭作惡	teu2 zog7 og7	376
+頭健	teu2 kien5	376
+頭分醒	teu2 fun1 siang3	376
+頭勞心	teu2 lou2 sim1	376
+頭大	teu2 tai5	376
+頭寒	teu2 hon2	376
+頭思幅	teu2 sii1 gag7	376
+頭懶屍	teu2 nan1 shii1	376
+頭時興	teu2 shii2 xin1	376
+頭松爽	teu2 sung1 song3	376
+頭江	teu2 gong1	376
+頭淨	teu2 ciang5	376
+頭澀屎	teu2 seb7 shii3	376
+頭熟	teu2 shug8	376
+頭爽	teu2 song3	376
+頭爽脫	teu2 song3 tod7	376
+頭畏事	teu2 vui5 sii5	376
+頭盡在	teu2 cin5 cai5	376
+頭省	teu2 sang3	376
+頭着	teu2 chog8	376
+頭着划	teu2 chog8 fa2	376
+頭短	teu2 don3	376
+頭矮	teu2 ei3	376
+頭神氣	teu2 shin2 ki5	376
+頭粗蠻	teu2 cii1 man2	376
+頭精神	teu2 zin1 shin2	376
+頭細	teu2 sei5	376
+頭老	teu2 lou3	376
+頭肥	teu2 pui2	376
+頭興	teu2 xin3	376
+頭虐削	teu2 ngiog7 siog7	376
+頭衰	teu2 sui1	376
+頭親	teu2 cin1	376
+頭財喜	teu2 cai2 xi3	376
+頭財神	teu2 cai2 shin2	376
+頭賺	teu2 con5	376
+頭跌苦	teu2 deed7 ku3	376
+頭軟教	teu2 ngion1 gau5	376
+頭那刑	teu2 na2 xin2	376
+頭長	teu2 chong2	376
+頭險	teu2 xiam3	376
+頭靜	teu2 cin5	376
+頭響	teu2 xiong3	376
+頭風神	teu2 fung1 shin2	376
+頸根	giang3 giung1	376
+額角頭	ngiag7 gog7 teu2	376
+風時水	fung1 shii2 shui3	376
+風疾	fung1 cid8	376
+颾颾	sau2 sau2	376
+飛驚鼠	bui1 giang1 chu3	376
+食大債	shid8 tai5 zai5	376
+食錢	shid8 cien2	376
+飯匙	pon5 shii2	376
+飯炊	pon5 choi1	376
+飽脹	bau3 zhong5	376
+養承	rhong1 shin2	376
+馬齊蔥	ma1 ci2 cung1	376
+駁命	bog7 miang5	376
+駁腳娘	bog7 giog7 oi1	376
+駁腳爺	bog7 giog7 rha2	376
+高姓	gou1 siang5	376
+高燒	gou1 shau1	376
+高礤	gou1 zai5	376
+高粗	gou1 cii1	376
+魯賴	lu1 lai5	376
+魯鈍	lu1 tun5	376
+鴉鵲	a1 siag7	376
+鴨腳樹	ab7 giog7 shu5	376
+鵝頭間	ngou2 teu2 gien1	376
+麥板	mag8 ban3	376
+麫灰	mien5 foi1	376
+麫線	mien5 sien5	376
+麻袋	ma2 toi5	376
+黃蠔	vong2 cad8	376
+齋果	zai1 gou3	376
+龍神	liung2 shin2	376
+𨄜人	lau1 ngin2	376
+𨄜田	lau1 teen2	376
+食夜	shid8 rha5	1622
+轉頭	zhon3 teu2	1329
+知己	di1 gi3	353
+頭多	teu2 dou1	353
+頭高	teu2 gou1	353
+麼個	mag7 gei5	346
+䉂公	lui3 gung1	338
+出神	chud7 shin2	338
+失神	shid7 shin2	338
+打路	da3 lu5	338
+毋係	m2 hei5	17736
+風聲	fung1 shang1	338
+世風	shii5 fung1	331
+初頭	cii1 teu2	331
+吂曾	mang2 cien2	331
+唪神	fung3 shin2	331
+招手	zhau1 shiu3	331
+排頭	pai2 teu3	331
+掛名	gua5 miang2	331
+盡量	cin5 liong5	9389
+落袋	log8 toi5	331
+遂意	sui5 rhii5	331
+吂得時	mang2 ded7 shii2	323
+打滷	da3 lu1	323
+格格	gag7 gag7	323
+算值	son5 chid8	323
+頭少	teu2 shau3	323
+鬥倒	deu5 dou3	323
+另摖	len5 ci5	316
+吂知	mang2 di1	17736
+掟手	ten5 shiu3	316
+撿遒	giam3 ciu1	316
+識相	shid7 siong5	316
+有搞	rhiu1 gau3	308
+花費	fa1 fui5	2446
+識理	shid7 li1	308
+豬牯	zhu1 gu3	4165
+定事	ten5 sii5	301
+主顧	zhu3 gu5	293
+失事	shid7 sii5	293
+出氣	chud7 ki5	286
+開基	koi1 gi1	286
+放落心	biong5 log8 sim1	278
+氣命	ki5 miang5	278
+私情	sii1 cin2	263
+買主	mai1 zhu3	263
+事頭	sii5 teu2	255
+里個	li3 gei5	255
+交代	gau1 dai5	2708
+毋知	m2 di1	17736
+籬頭	li2 teu2	248
+粉紅	fun3 fung2	1081
+搞人	gau3 ngin2	233
+對症	dui5 zhin3	226
+過手	gou5 shiu3	226
+麼人	ma3 ngin2	17736
+時行	shii2 hang2	218
+馬子	ma1 zii3	218
+店頭	deem5 teu2	210
+爺娘	rha2 oi1	210
+生錢	sang1 cien2	210
+著衫	zhog7 sam1	1010
+頭平	teu2 piang2	210
+懶看	nan1 kon5	203
+樹孫	shu5 sun1	203
+牛麻	ngiu2 ma2	203
+狗麻	geu3 ma2	203
+番鴨	fan1 ab7	203
+盤貨	pan2 fou5	203
+鳥麻	deeu1 ma2	203
+推諉	tui1 vui1	196
+有划頭	rhiu1 fa2 teu2	196
+腳睜	giog7 zang1	196
+嘗產	shong2 san3	188
+眠床	min2 cong2	180
+起工	ki3 gung1	173

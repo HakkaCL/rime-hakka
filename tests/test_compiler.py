@@ -157,7 +157,7 @@ def test_wenbai_and_variant_borrow_guards() -> None:
     repo_pairs = load_variant_borrow(REPO_ROOT / "upstream/variant_borrow.tsv")
     repo_rules = load_wenbai_rules(REPO_ROOT / "upstream/wenbai_literary.tsv")
     assert len(repo_pairs) == 40
-    assert len(repo_rules) == 19
+    assert len(repo_rules) == 21
     checked_sids = {r.dialect_id for r in repo_rules} | {"hakka_huiyang", "hakka_hk"}
     for sid in sorted(checked_sids):
         _, c_entries = load_dict_entries(REPO_ROOT / f"{sid}.dict.yaml")
@@ -171,7 +171,12 @@ def test_wenbai_and_variant_borrow_guards() -> None:
 
 
 def test_v030_upgrade_and_gram_mirroring(tmp_path: Path) -> None:
-    from compiler.gram import build_gram_from_tsv, mirror_gram_orthography, read_gram_entries
+    from compiler.gram import (
+        build_gram_from_tsv,
+        enrich_and_clean_gram,
+        mirror_gram_orthography,
+        read_gram_entries,
+    )
     from compiler.v030_upgrade import apply_v030_dialect_upgrade, is_clean_trad_word
 
     # 1. Word-level Traditional filter retains polysemous Traditional words & blocks Simplified.
@@ -203,7 +208,23 @@ def test_v030_upgrade_and_gram_mirroring(tmp_path: Path) -> None:
     e2 = read_gram_entries(g_path)
     assert e1 == e2
 
-    # 3. `apply_v030_dialect_upgrade` keeps L1 headwords untouched, adds `个`, rescales to 1e8, deterministic.
+    # 2b. `enrich_and_clean_gram` migrates Kangxi/`部份` cleanly, mirrors `個->个`, and is idempotent.
+    enr_src = tmp_path / "enr_src.tsv"
+    enr_src.write_text("一個\t20.0\n成爲\t15.0\n部份\t12.0\n好$\t5.0\n", encoding="utf-8")
+    enr_g = tmp_path / "enr.gram"
+    build_gram_from_tsv(enr_src, enr_g, REPO_ROOT / "tools")
+    es_toy = {"社會": 500, "經濟": 400, "使用": 600}
+    enrich_and_clean_gram(enr_g, enr_g, REPO_ROOT / "tools", es_words=es_toy, bg_min_c=100, tg_min_c=100)
+    ge1 = read_gram_entries(enr_g)
+    assert "成為" in ge1 and "成爲" not in ge1
+    assert "部分" in ge1 and "部份" not in ge1
+    assert "一个" in ge1 and "一個" in ge1
+    enrich_and_clean_gram(enr_g, enr_g, REPO_ROOT / "tools", es_words=es_toy, bg_min_c=100, tg_min_c=100)
+    ge2 = read_gram_entries(enr_g)
+    assert ge1 == ge2
+
+    # 3. `apply_v030_dialect_upgrade` keeps L1 headwords untouched, lifts L1 across tone mismatch,
+    #    demotes Kangxi/`部份` variants, adds `个`, rescales to 1e8, deterministic.
     dialect = {"id": "hakka_huiyang", "slug": "huiyang", "tones": ["1", "2", "3", "5", "7", "8"]}
     core = [
         ("𠊎", "ngai2", 500000),
@@ -218,16 +239,23 @@ def test_v030_upgrade_and_gram_mirroring(tmp_path: Path) -> None:
         ("爲", "vui2", 5000),
         ("日", "ngid7", 50000),
         ("頭", "teu2", 50000),
+        ("使", "su3", 20000),
+        ("用", "iung5", 25000),
+        ("成", "sin2", 20000),
         ("食飯", "sid8 fan5", 100000),
         ("日頭", "ngid7 teu2", 80000),
         ("唔係", "m1 he5", 90000),
         ("攤屍", "tan1 si1", 1632),
+        # L1 reading (`si3 iung5`) differs from top-char G2P (`su3 iung5`) -> must still get lifted!
+        ("使用", "si3 iung5", 2000),
+        ("成為", "sin2 vui2", 1000),
+        ("成爲", "sin2 vui2", 4000),
     ]
     resources = {
         "td_all": {"為": 50000, "人": 60000, "台灣": 40000},
         "td_chars": {"為": 50000, "人": 60000, "灣": 20000},
         "cp_uni": {"人": 700000},
-        "word_pool": [("台灣", 120.0), ("游泳", 80.0)],
+        "word_pool": [("使用", 280.0), ("台灣", 120.0), ("游泳", 80.0)],
         "char_ppm": {"灣": 30.0},
         "hakka_words": [("客家人", 50.0)],
     }
@@ -247,6 +275,9 @@ def test_v030_upgrade_and_gram_mirroring(tmp_path: Path) -> None:
     assert ("个", "ge5") in m1
     assert ("灣", "van1") in m1
     assert c1[("為", "vui2")] > c1[("爲", "vui2")]
+    assert w1[("成為", "sin2 vui2")] > w1[("成爲", "sin2 vui2")]
+    assert st1["l1_tone_lifted"] >= 1
+    assert st1["kx_demoted"] >= 1
     assert 99_900_000 <= st1["total_weight"] <= 100_100_000
     assert st1["floor_discounted"] == 1
 
