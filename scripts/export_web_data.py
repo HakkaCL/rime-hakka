@@ -49,7 +49,7 @@ FLAG_TEXT_ID_32 = 1 << 1
 FLAG_COMMON = 1 << 2
 FLAG_ABBREV = 1 << 3
 
-TONE_RE = re.compile(r"[1-8]+$")
+TONE_RE = re.compile(r"[0-8]+$")
 RULE_RE = re.compile(r"^(derive|xform|erase|abbrev)$")
 
 
