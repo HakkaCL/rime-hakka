@@ -21,8 +21,9 @@
 僅存放「不適合寫入學術田野表、但輸入法編譯與日常打字需要」的真源資料，**絕不複製 Layer 1 任何詞條**：
 
 - 現行已啟用（位於 `upstream/` 與 `data/`）：
-  - `upstream/wenbai_literary.tsv`：現代詞層（`*_common.dict.yaml`）文白異讀精校規則（19 條；嚴格受方言封閉守衛、排除詞清單與碰撞檢測保護，絕不改動 Layer-1 田野核心表）
+  - `upstream/wenbai_literary.tsv`：現代詞層（`*_common.dict.yaml`）文白異讀精校規則（21 條；嚴格受方言封閉守衛、排除詞清單與碰撞檢測保護，絕不改動 Layer-1 田野核心表）
   - `upstream/variant_borrow.tsv`：繁體對繁體常用異體借音表（40 組；僅補齊各腔核心字表缺收字形並以 `0.15×` 折扣寫入 `*_common.dict.yaml`，嚴禁簡體字）
+  - `upstream/colloquial_readings.tsv`：口語高頻虛詞／白讀與句末語氣助詞增補表（144 條；分 `core`／`particle` 兩檔，支援輕聲 `0` 調如大埔 `仔 der0`，僅寫入 `*_common.dict.yaml` 並設 L1 `#1` 保護上限；大埔 `會 voi5` 已直接回補至 Layer-1）
   - `data/corpus_priors.tsv`：匿名整數詞頻先驗
   - `data/common_chars.txt`：CC0 常用繁體單字集合
   - `data/hakka_predict.tsv`：靜態 1–3 字聯想預測表

@@ -14,7 +14,6 @@ columns:
   - weight
 ...
 
-# 現代常用詞與繁體補字增補（v0.3.1）
 个	ge5	459946
 自己	cii3 gi3	241763
 如果	i2 go3	241763
@@ -215,6 +214,7 @@ columns:
 未來	vi3 loi2	30204
 整個	zhang3 ge5	30138
 才能	coi2 nen2	30038
+毋	m2	30000
 當年	dong1 nien2	29977
 只能	zhid7 nen2	29931
 表現	biau3 shien3	29865
@@ -730,6 +730,7 @@ columns:
 𠊎唔	ngai2 m2	12068
 圖片	tu2 pien3	12067
 不僅	bud7 giun3	12005
+仔	e3	12000
 認真	ngin3 zhin1	11984
 參加	cam1 ga1	11976
 產品經理	san3 pin3 gin1 li1	11968
@@ -3659,6 +3660,14 @@ columns:
 勇氣	iung3 shi5	2503
 格式	gag7 shid7	2502
 太空	tai5 kung1	2502
+咧	le1	2500
+啦	la1	2500
+呀	a1	2500
+呀	ia1	2500
+嘛	ma1	2500
+咩	me1	2500
+哈	ha1	2500
+哎	ai1	2500
 邊緣	bien1 ien2	2499
 合併	gab7 bin3	2499
 像是	ciong5 shi3	2498
@@ -5743,6 +5752,11 @@ columns:
 直接用	chid8 ziab7 iung3	1500
 漲停	zhong3 tin2	1500
 諸多	zhu1 do1	1500
+咧	le5	1500
+嘛	ma2	1500
+咩	me5	1500
+嗯	ng3	1500
+嗯	m3	1500
 有力	iu1 lid8	1499
 聯合國	lien2 gab7 ged7	1499
 兩姊妹	liong1 zi3 moi5	1499

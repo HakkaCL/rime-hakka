@@ -14,7 +14,6 @@ columns:
   - weight
 ...
 
-# 現代常用詞與繁體補字增補（v0.3.1）
 个	ge5	431549
 自己	cii2 gi3	212305
 但是	dan5 sii5	212305
@@ -143,6 +142,7 @@ columns:
 效果	hau5 guo3	30557
 是否	sii5 feu3	30527
 於是	i1 sii5	30101
+毋	m2	30000
 提昇	ti2 siin1	29892
 是什麼	sii5 siib8 mo2	29689
 價格	ga5 gag7	29561
@@ -490,6 +490,7 @@ columns:
 一邊	id7 bien1	12050
 許多	hi3 do1	12037
 不好	bud7 hau3	12017
+仔	e3	12000
 距離	zab8 li2	11948
 長期	cong2 ki2	11930
 很大	hen1 tai5	11929
@@ -2729,6 +2730,9 @@ columns:
 上年	hong5 ngian1	2500
 也許是	ia1 hi3 sii5	2500
 詹姆斯	zam1 me1 sii1	2500
+呢	ne1	2500
+嘛	ma1	2500
+哎	ai1	2500
 崩潰	ben1 foi5	2499
 弟弟	tai1 tai1	2499
 就不能	ciu5 bud7 nen2	2498
@@ -4394,6 +4398,10 @@ columns:
 建制	gian5 zii5	1500
 原始	ngian2 sii3	1500
 注重	zu5 cung1	1500
+呢	ni2	1500
+嘛	ma2	1500
+嗯	ng3	1500
+嗯	m3	1500
 帥哥	sai5 go1	1499
 清理	cin1 li1	1498
 有許多	iu1 hi3 do1	1498

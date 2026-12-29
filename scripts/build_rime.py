@@ -43,7 +43,9 @@ from compiler.panlex import (  # noqa: E402
     PROD_PANLEX_CFG,
     apply_wenbai_to_common,
     build_borrowed_variant_entries,
+    build_colloquial_entries,
     filter_existing_common_entries,
+    load_colloquial_readings,
     load_variant_borrow,
     load_wenbai_rules,
 )
@@ -157,14 +159,21 @@ def apply_upstream_common(
     only_ids: set[str] | None,
     variant_borrow_path: Path,
     wenbai_path: Path,
+    colloquial_path: Path | None = None,
     borrow_discount: float = 0.15,
 ) -> dict[str, Any]:
-    """Idempotently apply Layer-2 wenbai & variant-borrow tables to `*_common.dict.yaml`."""
+    """Idempotently apply Layer-2 wenbai, variant-borrow & colloquial tables to `*_common.dict.yaml`."""
     variant_pairs = load_variant_borrow(variant_borrow_path) if variant_borrow_path.is_file() else []
     wenbai_rules = load_wenbai_rules(wenbai_path) if wenbai_path.is_file() else []
+    colloquial_rules = (
+        load_colloquial_readings(colloquial_path)
+        if (colloquial_path is not None and colloquial_path.is_file())
+        else []
+    )
     report: dict[str, Any] = {
         "variant_pairs_loaded": len(variant_pairs),
         "wenbai_rules_loaded": len(wenbai_rules),
+        "colloquial_readings_loaded": len(colloquial_rules),
         "dialects": {},
     }
 
@@ -192,12 +201,15 @@ def apply_upstream_common(
         borrowed = build_borrowed_variant_entries(
             core_char_w, updated_comm, variant_pairs, discount=borrow_discount
         )
+        colloquial_added = build_colloquial_entries(
+            sid, core_char_w, updated_comm + borrowed, colloquial_rules
+        )
         rewritten = [a for a in wb_audit if a["status"] == "rewritten"]
         collisions = [a for a in wb_audit if a["status"] == "skipped_collision"]
         guard_skips = [a for a in wb_audit if a["status"] == "skipped_dialect_guard"]
 
-        changed_common = bool(rewritten or borrowed)
-        combined_comm = updated_comm + borrowed
+        changed_common = bool(rewritten or borrowed or colloquial_added)
+        combined_comm = updated_comm + borrowed + colloquial_added
         comm_w = {(w, c): wt for w, c, wt in combined_comm}
         tot_before = sum(core_char_w.values()) + sum(core_word_w.values()) + sum(comm_w.values()) + sum(frag_w.values())
         rescaled = False
@@ -237,6 +249,7 @@ def apply_upstream_common(
             "wenbai_guard_skips": len(guard_skips),
             "borrowed_entries": len(borrowed),
             "borrowed_chars": sorted({w for w, _c, _wt in borrowed}),
+            "colloquial_entries": len(colloquial_added),
             "total_before": tot_before,
             "total_after": tot_after,
             "rescaled_to_1e8": rescaled,
@@ -256,6 +269,7 @@ def run_sync(
     apply_common: bool = False,
     variant_borrow_path: Path | None = None,
     wenbai_path: Path | None = None,
+    colloquial_path: Path | None = None,
 ) -> dict[str, Any]:
     bumped: list[str] = []
     schemas: list[str] = []
@@ -287,6 +301,7 @@ def run_sync(
             only_ids=only_ids,
             variant_borrow_path=variant_borrow_path or (out_dir / "upstream/variant_borrow.tsv"),
             wenbai_path=wenbai_path or (out_dir / "upstream/wenbai_literary.tsv"),
+            colloquial_path=colloquial_path or (out_dir / "upstream/colloquial_readings.tsv"),
         )
     return out
 
@@ -314,6 +329,7 @@ def run_build(
     hpylm_gram: bool = False,
     variant_borrow_path: Path | None = None,
     wenbai_path: Path | None = None,
+    colloquial_path: Path | None = None,
 ) -> dict[str, Any]:
     out_dir.mkdir(parents=True, exist_ok=True)
     priors = load_corpus_priors(priors_path)
@@ -332,6 +348,11 @@ def run_build(
     wenbai_rules = (
         load_wenbai_rules(wenbai_path)
         if (wenbai_path and wenbai_path.is_file())
+        else []
+    )
+    colloquial_rules = (
+        load_colloquial_readings(colloquial_path)
+        if (colloquial_path and colloquial_path.is_file())
         else []
     )
     allowed_borrowed = {v for v, _s, _k, _n in variant_pairs}
@@ -471,15 +492,24 @@ def run_build(
             comm_rows = [(w, c, wt) for (w, c), wt in _sort_entries(sup.entries)]
         else:
             existing_comm = _load_existing_common(REPO_ROOT / f"{sid}_common.dict.yaml")
+            allowed_colloquial_pairs = {
+                (r.char, r.code) for r in colloquial_rules if r.dialect_id == sid
+            }
             comm_rows = filter_existing_common_entries(
                 _sort_entries(existing_comm),
                 allowed_chars,
                 allowed_borrowed_chars=allowed_borrowed,
+                allowed_colloquial_pairs=allowed_colloquial_pairs,
             )
 
         comm_rows, _wb_audit = apply_wenbai_to_common(sid, char_w, comm_rows, wenbai_rules)
         borrowed_rows = build_borrowed_variant_entries(char_w, comm_rows, variant_pairs, discount=0.15)
-        comm_w = {(w, c): wt for w, c, wt in comm_rows + borrowed_rows if (w, c) not in word_w}
+        colloquial_rows = build_colloquial_entries(sid, char_w, comm_rows + borrowed_rows, colloquial_rules)
+        comm_w = {
+            (w, c): wt
+            for w, c, wt in comm_rows + borrowed_rows + colloquial_rows
+            if (w, c) not in word_w
+        }
 
         c_s, w_s, m_s, f_s = rescale_weights_to_librime(char_w, word_w, comm_w, frag_w)
         c_rows, w_core_rows, f_extra_rows = split_core_and_frag(
@@ -580,6 +610,7 @@ def run_v030(
     rime_essay_path: Path,
     variant_borrow_path: Path,
     wenbai_path: Path,
+    colloquial_path: Path | None = None,
     tools_dir: Path,
     common_top_k: int = 180_000,
     max_len: int = 5,
@@ -612,6 +643,11 @@ def run_v030(
     )
     variant_pairs = load_variant_borrow(variant_borrow_path) if variant_borrow_path.is_file() else []
     wenbai_rules = load_wenbai_rules(wenbai_path) if wenbai_path.is_file() else []
+    colloquial_rules = (
+        load_colloquial_readings(colloquial_path)
+        if (colloquial_path is not None and colloquial_path.is_file())
+        else []
+    )
 
     report: dict[str, Any] = {
         "mode": "v030",
@@ -661,6 +697,7 @@ def run_v030(
             tshetuinh_map=tu_map,
             wenbai_rules=wenbai_rules,
             variant_pairs=variant_pairs,
+            colloquial_readings=colloquial_rules,
             top_k=common_top_k,
             max_len=max_len,
             beta=beta,
@@ -730,6 +767,7 @@ def run_v030(
                 tshetuinh_map=tu_map,
                 wenbai_rules=wenbai_rules,
                 variant_pairs=variant_pairs,
+                colloquial_readings=colloquial_rules,
                 top_k=ext_top_k,
                 max_len=max_len,
                 beta=beta,
@@ -808,6 +846,7 @@ def main() -> None:
     ap.add_argument("--common-chars", type=Path, default=REPO_ROOT / "data/common_chars.txt")
     ap.add_argument("--variant-borrow", type=Path, default=REPO_ROOT / "upstream/variant_borrow.tsv")
     ap.add_argument("--wenbai", type=Path, default=REPO_ROOT / "upstream/wenbai_literary.tsv")
+    ap.add_argument("--colloquial", type=Path, default=REPO_ROOT / "upstream/colloquial_readings.tsv")
     ap.add_argument("--tshetuinh-table", type=Path, default=REPO_ROOT / "dist/tshetuinh_toned.json")
     ap.add_argument("--common-top-k", type=int, default=180_000)
     ap.add_argument("--baseline-git-ref", type=str, default=None, help="Read clean baseline dicts/grams from git ref in --mode v030")
@@ -840,6 +879,7 @@ def main() -> None:
             apply_common=args.apply_upstream_common,
             variant_borrow_path=args.variant_borrow,
             wenbai_path=args.wenbai,
+            colloquial_path=args.colloquial,
         )
     elif args.mode == "v030":
         if not args.typeduck_essay or not args.rime_essay:
@@ -855,6 +895,7 @@ def main() -> None:
             rime_essay_path=args.rime_essay,
             variant_borrow_path=args.variant_borrow,
             wenbai_path=args.wenbai,
+            colloquial_path=args.colloquial,
             tools_dir=args.tools_dir,
             common_top_k=args.common_top_k,
             build_ext_dir=args.build_ext_dir,
@@ -884,6 +925,7 @@ def main() -> None:
             hpylm_gram=args.hpylm_gram,
             variant_borrow_path=args.variant_borrow,
             wenbai_path=args.wenbai,
+            colloquial_path=args.colloquial,
         )
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

@@ -1,0 +1,151 @@
+# HakkaCL/rime-hakka Layer-2 口語高頻虛詞／白讀與句末語氣助詞增補表
+# 僅編譯至 `hakka_<d>_common.dict.yaml`，不改動 Layer-1 田野核心字詞表（`hakka_<d>.dict.yaml`）。
+# 註：#1 `hakka_dabu` `會 voi5` 已直接回補至 Layer-1 `Hakka-Char-Tables/data/dabu-baihou/大埔百侯.tsv` 與 `hakka_dabu.dict.yaml`。
+#方言	字	客拼	檔位	基準權重	備註
+# --- 第一部分：核心高頻虛詞／白讀（core，35 條） ---
+hakka_huidong	會	voi5	core	25000	梅惠通讀口語白讀（原僅切韻音 goi5）
+hakka_huidong	會	fui5	core	20000	梅惠通讀文讀（原僅切韻音 goi5）
+hakka_danshui	會	voi5	core	25000	梅惠通讀口語白讀（原僅切韻音 goi5）
+hakka_danshui	會	fui5	core	20000	梅惠通讀文讀（原僅切韻音 goi5）
+hakka_danshui	係	he5	core	120000	惠陽淡水核心系詞（原僅切韻音 gi5）
+hakka_dabu	个	gei5	core	42000	對齊本腔「個 gei5」（與 ge5 並行）
+hakka_dabu	个	e3	core	45000	大埔口語弱化音 e3
+hakka_huidong	个	gai5	core	80000	對齊本腔「個 gai5」（與 ge5 並行）
+hakka_huiyang	个	go5	core	16000	對齊本腔「個 go5」（與 ge5 並行）
+hakka_hk	个	go5	core	45000	對齊本腔「個 go5」（與 ge5 並行）
+hakka_huiyang	毋	m1	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_hk	毋	m1	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_baoan	毋	m1	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_danshui	毋	m1	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_meixian	毋	m2	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_wuhua	毋	m2	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_xingning	毋	m2	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_huidong	毋	m2	core	30000	客語正字否定詞（與唔同音，不覆蓋唔 #1）
+hakka_dabu	仔	der0	core	25000	大埔百侯口語小稱輕聲後綴
+hakka_huiyang	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_meixian	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_wuhua	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_xingning	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_hk	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_baoan	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_huidong	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_danshui	仔	e3	core	12000	梅惠口語小稱後綴
+hakka_huidong	這	ngia3	core	12000	對齊惠陽／香港新界近指代詞
+hakka_huidong	這	za3	core	3500	對齊惠陽／香港新界近指代詞
+hakka_danshui	這	ngia3	core	12000	對齊惠陽／香港新界近指代詞
+hakka_danshui	這	za3	core	3500	對齊惠陽／香港新界近指代詞
+hakka_danshui	哪	lai5	core	15000	淡水泥來合流，對齊香港新界 lai5
+hakka_danshui	哪	la2	core	3500	淡水泥來合流，對齊香港新界 la2
+hakka_huidong	冇	mau2	core	60000	惠陽系否定動詞「冇」
+hakka_dabu	冇	pang5	core	3500	大埔空心義白讀 pang5
+# --- 第二部分：大埔百侯句末語氣助詞與感嘆詞（particle，20 條） ---
+hakka_dabu	咧	lie5	particle	2500	大埔百侯句末語氣助詞
+hakka_dabu	咧	liei5	particle	1500	大埔百侯句末語氣助詞（複韻母讀法）
+hakka_dabu	哩	li1	particle	2500	大埔百侯句末語氣助詞
+hakka_dabu	啦	la1	particle	2500	大埔百侯句末語氣助詞
+hakka_dabu	啦	la5	particle	1500	大埔百侯句末語氣助詞
+hakka_dabu	囉	lio1	particle	2500	大埔百侯句末語氣助詞（帶 i 介音）
+hakka_dabu	咯	lio3	particle	2000	大埔百侯句末語氣助詞（帶 i 介音）
+hakka_dabu	啊	a1	particle	2500	大埔百侯句末語氣助詞／感嘆詞
+hakka_dabu	啊	a5	particle	1500	大埔百侯句末語氣助詞／感嘆詞
+hakka_dabu	呀	ia1	particle	2500	大埔百侯句末語氣助詞（原僅切韻音 ha1）
+hakka_dabu	呀	a1	particle	1500	大埔百侯句末語氣助詞
+hakka_dabu	呢	ne1	particle	2500	大埔百侯疑問助詞（補 L1 nei1，兼容 ne 拼法）
+hakka_dabu	嘛	ma1	particle	2500	大埔百侯句末語氣助詞
+hakka_dabu	嘛	ma5	particle	1500	大埔百侯句末語氣助詞
+hakka_dabu	咩	me1	particle	2500	大埔百侯疑問語氣助詞
+hakka_dabu	咩	mei1	particle	1500	大埔百侯疑問語氣助詞
+hakka_dabu	喂	vei2	particle	2500	大埔百侯呼語／感嘆詞
+hakka_dabu	喂	vei5	particle	1500	大埔百侯呼語／感嘆詞
+hakka_dabu	哎	ai1	particle	2500	大埔百侯感嘆詞
+hakka_dabu	哎	ai5	particle	1500	大埔百侯感嘆詞
+# --- 第三部分：其餘九腔句末語氣助詞與感嘆詞（particle，89 條） ---
+hakka_huiyang	咧	le1	particle	2500	句末語氣助詞（補 L1 入聲 lied8）
+hakka_huiyang	咧	le5	particle	1500	句末語氣助詞（補 L1 入聲 lied8）
+hakka_hk	咧	le1	particle	2500	句末語氣助詞（補 L1 入聲 lied8）
+hakka_hk	咧	le5	particle	1500	句末語氣助詞（補 L1 入聲 lied8）
+hakka_baoan	咧	le1	particle	2500	句末語氣助詞（補 L1 入聲 led8）
+hakka_baoan	咧	le5	particle	1500	句末語氣助詞（補 L1 入聲 led8）
+hakka_wuhua	咧	le1	particle	2500	句末語氣助詞
+hakka_wuhua	咧	le5	particle	1500	句末語氣助詞
+hakka_huidong	咧	le1	particle	2500	句末語氣助詞
+hakka_huidong	咧	le5	particle	1500	句末語氣助詞
+hakka_huidong	咧	lied8	particle	1500	惠陽系入聲讀法 lied8
+hakka_danshui	咧	le1	particle	2500	句末語氣助詞
+hakka_danshui	咧	le5	particle	1500	句末語氣助詞
+hakka_danshui	咧	lied8	particle	1500	惠陽系入聲讀法 lied8
+hakka_wuhua	啦	la1	particle	2500	句末語氣助詞
+hakka_huidong	啦	la1	particle	2500	句末語氣助詞
+hakka_danshui	啦	la1	particle	2500	句末語氣助詞
+hakka_huidong	哩	li1	particle	2500	句末語氣助詞
+hakka_huidong	哩	le1	particle	2000	句末語氣助詞
+hakka_danshui	哩	li1	particle	2500	句末語氣助詞
+hakka_danshui	哩	le1	particle	2000	句末語氣助詞
+hakka_huiyang	啊	a1	particle	2500	句末語氣助詞／感嘆詞（補 L1 o1）
+hakka_hk	啊	a1	particle	2500	句末語氣助詞／感嘆詞（補 L1 o1）
+hakka_baoan	啊	a1	particle	2500	句末語氣助詞／感嘆詞（補 L1 o1）
+hakka_huidong	啊	a1	particle	2500	句末語氣助詞／感嘆詞
+hakka_huidong	啊	o1	particle	2000	對齊惠陽系 o1
+hakka_danshui	啊	a1	particle	2500	句末語氣助詞／感嘆詞
+hakka_danshui	啊	o1	particle	2000	對齊惠陽系 o1
+hakka_wuhua	呀	a1	particle	2500	句末語氣助詞（補 L1 nga5）
+hakka_wuhua	呀	ia1	particle	2500	句末語氣助詞（補 L1 nga5）
+hakka_huidong	呀	a1	particle	2500	句末語氣助詞（原僅切韻音 ha1）
+hakka_huidong	呀	ia1	particle	2500	句末語氣助詞（原僅切韻音 ha1）
+hakka_danshui	呀	a1	particle	2500	句末語氣助詞（原僅切韻音 ha1）
+hakka_danshui	呀	ia1	particle	2500	句末語氣助詞（原僅切韻音 ha1）
+hakka_meixian	呢	ne1	particle	2500	疑問／句末助詞（原僅切韻音 ngii2）
+hakka_meixian	呢	ni2	particle	1500	疑問／句末助詞（原僅切韻音 ngii2）
+hakka_huidong	呢	ne1	particle	2500	疑問／句末助詞（原僅切韻音 ngi2）
+hakka_huidong	呢	ni2	particle	1500	疑問／句末助詞（原僅切韻音 ngi2）
+hakka_danshui	呢	le1	particle	2500	淡水泥來合流（原僅切韻音 ngi2）
+hakka_danshui	呢	li2	particle	1500	淡水泥來合流（原僅切韻音 ngi2）
+hakka_meixian	嘛	ma1	particle	2500	句末語氣助詞
+hakka_meixian	嘛	ma2	particle	1500	句末語氣助詞
+hakka_wuhua	嘛	ma1	particle	2500	句末語氣助詞
+hakka_wuhua	嘛	ma2	particle	1500	句末語氣助詞
+hakka_huidong	嘛	ma1	particle	2500	句末語氣助詞
+hakka_huidong	嘛	ma2	particle	1500	句末語氣助詞
+hakka_danshui	嘛	ma1	particle	2500	句末語氣助詞
+hakka_danshui	嘛	ma2	particle	1500	句末語氣助詞
+hakka_wuhua	咩	me1	particle	2500	疑問語氣助詞
+hakka_wuhua	咩	me5	particle	1500	疑問語氣助詞
+hakka_huidong	咩	me1	particle	2500	疑問語氣助詞
+hakka_huidong	咩	me5	particle	1500	疑問語氣助詞
+hakka_danshui	咩	me1	particle	2500	疑問語氣助詞
+hakka_danshui	咩	me5	particle	1500	疑問語氣助詞
+hakka_huiyang	哈	ha1	particle	2500	感嘆／擬聲詞（補 L1 入聲 hab8）
+hakka_hk	哈	ha1	particle	2500	感嘆／擬聲詞（補 L1 入聲 hab8）
+hakka_wuhua	哈	ha1	particle	2500	感嘆／擬聲詞（補 L2 入聲 ngab8）
+hakka_huidong	哈	ha1	particle	2500	感嘆／擬聲詞（補 L2 入聲 ngab8）
+hakka_danshui	哈	ha1	particle	2500	感嘆／擬聲詞（補 L2 入聲 ngab8）
+hakka_meixian	哎	ai1	particle	2500	感嘆詞
+hakka_wuhua	哎	ai1	particle	2500	感嘆詞
+hakka_huidong	哎	ai1	particle	2500	感嘆詞
+hakka_danshui	哎	ai1	particle	2500	感嘆詞
+hakka_huidong	喂	vui1	particle	2500	呼語／感嘆詞
+hakka_huidong	喂	vui3	particle	1500	呼語／感嘆詞
+hakka_danshui	喂	vui1	particle	2500	呼語／感嘆詞
+hakka_danshui	喂	vui3	particle	1500	呼語／感嘆詞
+hakka_meixian	嗯	ng3	particle	1500	應答感嘆詞（不覆蓋㚢 #1）
+hakka_meixian	嗯	m3	particle	1500	應答感嘆詞
+hakka_wuhua	嗯	ng3	particle	1500	應答感嘆詞
+hakka_wuhua	嗯	m3	particle	1500	應答感嘆詞
+hakka_xingning	嗯	ng3	particle	1500	應答感嘆詞
+hakka_xingning	嗯	m3	particle	1500	應答感嘆詞
+hakka_baoan	嗯	ng3	particle	1500	應答感嘆詞
+hakka_baoan	嗯	m3	particle	1500	應答感嘆詞
+hakka_huidong	嗯	ng3	particle	1500	應答感嘆詞
+hakka_huidong	嗯	m3	particle	1500	應答感嘆詞
+hakka_danshui	嗯	ng3	particle	1500	應答感嘆詞
+hakka_danshui	嗯	m3	particle	1500	應答感嘆詞
+hakka_huidong	嗎	ma3	particle	2500	疑問語氣助詞
+hakka_huidong	嗎	ma1	particle	1500	疑問語氣助詞
+hakka_danshui	嗎	ma3	particle	2500	疑問語氣助詞
+hakka_danshui	嗎	ma1	particle	1500	疑問語氣助詞
+hakka_changting	嗎	ma3	particle	2500	疑問語氣助詞
+hakka_changting	嗎	ma1	particle	1500	疑問語氣助詞
+hakka_huidong	咯	lo3	particle	2500	句末語氣助詞
+hakka_huidong	咯	gog8	particle	1500	入聲讀法 gog8
+hakka_danshui	咯	lo3	particle	2500	句末語氣助詞
+hakka_danshui	咯	gog8	particle	1500	入聲讀法 gog8

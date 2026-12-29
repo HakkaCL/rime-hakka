@@ -14,7 +14,6 @@ columns:
   - weight
 ...
 
-# 現代常用詞與繁體補字增補（v0.3.1）
 自己	cu5 gi3	275401
 如果	i2 go3	275401
 可以	ko3 i1	275401
@@ -182,6 +181,7 @@ columns:
 代表	toi5 biau3	30335
 答案	dab7 on5	30251
 可能是	ko3 nen2 si5	30189
+毋	m1	30000
 品牌	pin3 pai2	29997
 資料	zu1 liau5	29793
 發生	fad7 sang1	29569
@@ -467,6 +467,7 @@ columns:
 結構	gied7 geu5	16058
 粉絲	fun3 su1	16054
 帶來	dai5 loi2	16011
+个	go5	16000
 政策	zin5 cag7	15979
 保證	bau3 zin5	15938
 面試	mien5 ci5	15920
@@ -648,6 +649,7 @@ columns:
 索子	sog7 zu3	12042
 指出	zi3 cud7	12042
 打麻雀	da3 ma2 ziog7	12026
+仔	e3	12000
 願意	ngien5 i5	11996
 比例	bi3 li5	11987
 直播	cid8 bo5	11982
@@ -3367,6 +3369,9 @@ columns:
 溫暖	vun1 non1	2503
 奈兜	nai5 deu1	2502
 對接	dui5 ziab7	2501
+咧	le1	2500
+啊	a1	2500
+哈	ha1	2500
 音色	im1 sed7	2497
 扎實	zad7 sid8	2497
 壓製	eb7 ze5	2493
@@ -5482,6 +5487,7 @@ columns:
 曲目	kiug7 mug7	1501
 開槍	hoi1 ciong1	1500
 你看看	ni3 kon5 kon5	1500
+咧	le5	1500
 爆款	bau5 kan3	1499
 就是了	ciu5 si5 liau3	1499
 廚師	cu2 su1	1499

@@ -14,7 +14,6 @@ columns:
   - weight
 ...
 
-# 現代常用詞與繁體補字增補（v0.3.1）
 因為	in1 vui2	246880
 但是	tan3 si3	246880
 个	ge5	223331
@@ -78,6 +77,7 @@ columns:
 有些	iu1 sia1	31249
 手機	su3 gi1	30986
 只能	zid7 len2	30565
+毋	m1	30000
 最終	zui5 zung1	29930
 運動	iun3 tung1	29791
 關注	gan1 zu5	29548
@@ -295,6 +295,7 @@ columns:
 你就	li1 ciu3	12031
 永遠	iun1 ien3	12012
 從而	ciung2 i2	12004
+仔	e3	12000
 場景	cong2 gin3	11947
 不需要	bud7 si1 iau1	11877
 是我	si3 ngo1	11827
@@ -1990,6 +1991,8 @@ columns:
 總有	zung3 iu1	2504
 軟件測試	ngion1 ken3 ced7 si5	2501
 早點	zau3 diam3	2501
+咧	le1	2500
+啊	a1	2500
 售價	su2 ga5	2499
 早先	zau3 sen1	2499
 唔食	m1 sid8	2498
@@ -3445,6 +3448,9 @@ columns:
 朝辰頭	zau1 sin2 tiu2	1501
 浙江	zed7 gong1	1501
 介紹一下	gai5 sau2 id7 ha1	1500
+咧	le5	1500
+嗯	ng3	1500
+嗯	m3	1500
 不知道怎麼	bud7 di1 tau3 zam3 ma3	1499
 就相當於	ciu3 siong1 dong1 i1	1499
 營收	iang2 su1	1499

@@ -643,14 +643,16 @@ def filter_existing_common_entries(
     entries: Sequence[tuple[str, str, int]],
     allowed_chars: set[str],
     allowed_borrowed_chars: set[str] | None = None,
+    allowed_colloquial_pairs: set[tuple[str, str]] | None = None,
 ) -> list[tuple[str, str, int]]:
-    """Keep closed-vocabulary Traditional supplement entries and allowed borrowed variants."""
+    """Keep closed-vocabulary Traditional supplement entries and allowed borrowed/colloquial chars."""
     borrowed = allowed_borrowed_chars or set()
+    colloquial = allowed_colloquial_pairs or set()
     return [
         (w, c, wt)
         for w, c, wt in entries
         if (len(w) > 1 and all(ch in allowed_chars for ch in w))
-        or (len(w) == 1 and w in borrowed)
+        or (len(w) == 1 and (w in borrowed or (w, c) in colloquial))
     ]
 
 
@@ -856,3 +858,128 @@ def apply_wenbai_to_common(
         )
 
     return out_entries, audit
+
+
+@dataclass(frozen=True)
+class ColloquialReading:
+    """Layer-2 colloquial high-frequency functional reading or sentence-final particle."""
+
+    dialect_id: str
+    char: str
+    code: str
+    tier: str
+    weight: int
+    note: str = ""
+
+
+_COLLOQUIAL_CODE_RE = re.compile(r"^[a-z]+[0-8]$")
+_HUIYANG_PROTECTED_TOP1: tuple[tuple[str, str], ...] = (
+    ("係", "he"),
+    ("唔", "m"),
+    ("佢", "gi"),
+    ("食", "sid"),
+    ("人", "ngin"),
+)
+
+
+def load_colloquial_readings(path: Path) -> list[ColloquialReading]:
+    """Load `upstream/colloquial_readings.tsv` (6 TAB columns; `note` optional)."""
+    items: list[ColloquialReading] = []
+    seen: set[tuple[str, str, str]] = set()
+    for lineno, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = raw.split("\t")
+        if len(parts) < 5:
+            raise ValueError(f"{path.name}:{lineno}: expected >=5 TAB columns, got {raw!r}")
+        did = parts[0].strip()
+        ch = parts[1].strip()
+        code = parts[2].strip()
+        tier = parts[3].strip()
+        wt_s = parts[4].strip()
+        note = parts[5].strip() if len(parts) >= 6 else ""
+        if not did or len(ch) != 1:
+            raise ValueError(f"{path.name}:{lineno}: invalid dialect/char: {raw!r}")
+        if not _COLLOQUIAL_CODE_RE.fullmatch(code):
+            raise ValueError(f"{path.name}:{lineno}: malformed H++ code {code!r}: {raw!r}")
+        if tier not in ("core", "particle"):
+            raise ValueError(f"{path.name}:{lineno}: tier must be 'core' or 'particle', got {tier!r}")
+        try:
+            wt = int(wt_s)
+        except ValueError as exc:
+            raise ValueError(f"{path.name}:{lineno}: non-integer weight {wt_s!r}") from exc
+        if not (1 <= wt <= 1_000_000):
+            raise ValueError(f"{path.name}:{lineno}: weight out of range [1, 1_000_000]: {wt}")
+        key = (did, ch, code)
+        if key in seen:
+            raise ValueError(f"{path.name}:{lineno}: duplicate colloquial entry {key}")
+        seen.add(key)
+        items.append(
+            ColloquialReading(
+                dialect_id=did,
+                char=ch,
+                code=code,
+                tier=tier,
+                weight=wt,
+                note=note,
+            )
+        )
+    return items
+
+
+def build_colloquial_entries(
+    dialect_id: str,
+    core_char_weights: Mapping[tuple[str, str], int],
+    existing_common_entries: Sequence[tuple[str, str, int]],
+    entries: Sequence[ColloquialReading],
+) -> list[tuple[str, str, int]]:
+    """Build non-duplicate Layer-2 colloquial entries with L1 #1 ranking safety clamps."""
+    active = [r for r in entries if r.dialect_id == dialect_id]
+    if not active:
+        return []
+
+    occupied: set[tuple[str, str]] = set(core_char_weights) | {
+        (w, c) for w, c, _wt in existing_common_entries
+    }
+    core_max_by_char_tl: dict[tuple[str, str], int] = defaultdict(int)
+    for (ch, code), wt in core_char_weights.items():
+        tl = _tless(code)
+        if wt > core_max_by_char_tl[(ch, tl)]:
+            core_max_by_char_tl[(ch, tl)] = int(wt)
+
+    added: list[tuple[str, str, int]] = []
+    for r in active:
+        key = (r.char, r.code)
+        if key in occupied:
+            continue
+        wt = int(r.weight)
+        tl = _tless(r.code)
+
+        # Safety clamps: never let Layer-2 colloquial readings outrank protected L1 #1 chars.
+        if tl == "m" and r.char != "唔":
+            cap_w = core_max_by_char_tl.get(("唔", "m"), 0)
+            if cap_w > 0:
+                wt = min(wt, max(1, int(cap_w * 0.50)))
+        if dialect_id == "hakka_meixian" and tl in ("ng", "ngi") and r.char != "㚢":
+            cap_w = core_max_by_char_tl.get(("㚢", tl), 0)
+            if cap_w > 0:
+                wt = min(wt, max(1, int(cap_w * 0.50)))
+        if tl == "ngai" and r.char != "𠊎":
+            cap_w = core_max_by_char_tl.get(("𠊎", "ngai"), 0)
+            if cap_w > 0:
+                wt = min(wt, max(1, int(cap_w * 0.50)))
+        if dialect_id == "hakka_huiyang":
+            for prot_ch, prot_tl in _HUIYANG_PROTECTED_TOP1:
+                if tl == prot_tl and r.char != prot_ch:
+                    cap_w = core_max_by_char_tl.get((prot_ch, prot_tl), 0)
+                    if cap_w > 0:
+                        wt = min(wt, max(1, int(cap_w * 0.50)))
+        if r.char == "个":
+            cap_w = core_max_by_char_tl.get(("個", tl), 0)
+            if cap_w > 0:
+                wt = min(wt, max(1, int(cap_w * 0.85)))
+
+        occupied.add(key)
+        added.append((r.char, r.code, max(1, wt)))
+    return added

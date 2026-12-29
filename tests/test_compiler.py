@@ -25,6 +25,8 @@ from compiler.panlex import (  # noqa: E402
     WenbaiRule,
     apply_wenbai_to_common,
     build_borrowed_variant_entries,
+    build_colloquial_entries,
+    load_colloquial_readings,
     load_variant_borrow,
     load_wenbai_rules,
 )
@@ -280,4 +282,44 @@ def test_v030_upgrade_and_gram_mirroring(tmp_path: Path) -> None:
     assert st1["kx_demoted"] >= 1
     assert 99_900_000 <= st1["total_weight"] <= 100_100_000
     assert st1["floor_discounted"] == 1
+
+
+def test_colloquial_readings_and_guards(tmp_path: Path) -> None:
+    tsv = tmp_path / "colloquial.tsv"
+    tsv.write_text(
+        "#方言\t字\t客拼\t檔位\t基準權重\t備註\n"
+        "hakka_dabu\t仔\tder0\tcore\t25000\t輕聲小稱\n"
+        "hakka_dabu\t會\tvoi5\tcore\t25000\tL1已收應去重\n"
+        "hakka_dabu\t个\tgei5\tcore\t90000\t應壓低於個\n"
+        "hakka_dabu\t咧\tlie5\tparticle\t2500\tL2已收應去重\n"
+        "hakka_meixian\t毋\tm2\tcore\t90000\t應壓低於唔\n"
+        "hakka_meixian\t嗯\tng3\tparticle\t90000\t應壓低於㚢\n",
+        encoding="utf-8",
+    )
+    items = load_colloquial_readings(tsv)
+    assert len(items) == 6
+
+    dabu_core = {("會", "voi5"): 15344, ("個", "gei5"): 50370}
+    dabu_comm = [("咧", "lie5", 2500)]
+    dabu_added = dict(((w, c), wt) for w, c, wt in build_colloquial_entries("hakka_dabu", dabu_core, dabu_comm, items))
+    assert dabu_added[("仔", "der0")] == 25000
+    assert ("會", "voi5") not in dabu_added
+    assert ("咧", "lie5") not in dabu_added
+    assert dabu_added[("个", "gei5")] == int(50370 * 0.85)
+
+    mx_core = {("唔", "m2"): 74914, ("㚢", "ng2"): 75531}
+    mx_added = dict(((w, c), wt) for w, c, wt in build_colloquial_entries("hakka_meixian", mx_core, [], items))
+    assert mx_added[("毋", "m2")] == int(74914 * 0.50)
+    assert mx_added[("嗯", "ng3")] == int(75531 * 0.50)
+
+    # Real repo table loads cleanly (144 rows) and is strictly idempotent across all 10 dialects
+    repo_col = load_colloquial_readings(REPO_ROOT / "upstream/colloquial_readings.tsv")
+    assert len(repo_col) == 144
+    for sid in sorted({r.dialect_id for r in repo_col}):
+        _, c_entries = load_dict_entries(REPO_ROOT / f"{sid}.dict.yaml")
+        _, m_entries = load_dict_entries(REPO_ROOT / f"{sid}_common.dict.yaml")
+        c_w = {(w, c): wt for w, c, wt in c_entries if len(w) == 1}
+        assert build_colloquial_entries(sid, c_w, m_entries, repo_col) == [], (
+            f"{sid} still has unapplied colloquial readings"
+        )
 

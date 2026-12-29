@@ -20,6 +20,7 @@ except ImportError:
 from .panlex import (
     apply_wenbai_to_common,
     build_borrowed_variant_entries,
+    build_colloquial_entries,
     load_variant_borrow,
     load_wenbai_rules,
 )
@@ -270,10 +271,18 @@ def _strip_tone_phrase(code: str) -> str:
     return " ".join(_strip_tone(tok) for tok in code.split())
 
 
-def _valid_toned_syl(syl: str, allowed_tones: set[str], slug: str, pyhakka_mod: Any) -> bool:
+def _valid_toned_syl(
+    syl: str,
+    allowed_tones: set[str],
+    slug: str,
+    pyhakka_mod: Any,
+    *,
+    allow_neutral_tone: bool = False,
+) -> bool:
     if not _SYL_RE.fullmatch(syl):
         return False
-    if syl[-1] not in allowed_tones:
+    tones_ok = (allowed_tones | {"0"}) if allow_neutral_tone else allowed_tones
+    if syl[-1] not in tones_ok:
         return False
     if pyhakka_mod is not None:
         raw_syl = ("'iu" + syl[3:]) if syl.startswith("iiu") else syl
@@ -299,6 +308,7 @@ def apply_v030_dialect_upgrade(
     tshetuinh_map: Mapping[str, Sequence[str]],
     wenbai_rules: Sequence[Any],
     variant_pairs: Sequence[Any],
+    colloquial_readings: Sequence[Any] = (),
     top_k: int = 180_000,
     max_len: int = 5,
     beta: float = 0.65,
@@ -414,7 +424,10 @@ def apply_v030_dialect_upgrade(
             continue
         if any(ch in STRICT_SIMP_ONLY or ch in ("□", "…") for ch in w):
             continue
-        if not all(_valid_toned_syl(s, allowed_tones, slug, pyhakka_mod) for s in c.split()):
+        if not all(
+            _valid_toned_syl(s, allowed_tones, slug, pyhakka_mod, allow_neutral_tone=True)
+            for s in c.split()
+        ):
             continue
         if len(w) == 1:
             if wt > comm_cw.get((w, c), 0):
@@ -612,14 +625,22 @@ def apply_v030_dialect_upgrade(
         if w in core_set and wt < core_word_floor:
             comm_ww[(w, c)] = core_word_floor
 
-    # 6. Idempotently re-apply Layer-2 wenbai & variant-borrow tables.
+    # 6. Idempotently re-apply Layer-2 wenbai, variant-borrow & colloquial tables.
     comm_list = [(w, c, wt) for (w, c), wt in {**comm_cw, **comm_ww}.items()]
     updated_comm, wb_audit = apply_wenbai_to_common(sid, core_cw, comm_list, wenbai_rules)
     borrowed = build_borrowed_variant_entries(
         core_cw, updated_comm, variant_pairs, discount=borrow_discount
     )
+    colloquial_raw = build_colloquial_entries(
+        sid, core_cw, updated_comm + borrowed, colloquial_readings
+    )
+    colloquial_added = [
+        (w, c, wt)
+        for w, c, wt in colloquial_raw
+        if _valid_toned_syl(c, allowed_tones, slug, pyhakka_mod, allow_neutral_tone=True)
+    ]
     comm_merged: dict[tuple[str, str], int] = {}
-    for w, c, wt in updated_comm + borrowed:
+    for w, c, wt in updated_comm + borrowed + colloquial_added:
         if (w, c) in existing_l1_pairs or w in banned:
             continue
         if wt > comm_merged.get((w, c), 0):
@@ -740,6 +761,7 @@ def apply_v030_dialect_upgrade(
         "added_hakka_words": added_hakka,
         "wenbai_rewritten": sum(1 for a in wb_audit if a["status"] == "rewritten"),
         "borrowed_entries": len(borrowed),
+        "colloquial_entries": len(colloquial_added),
         "ge_code": ge_code,
         "total_weight": sum(c_s.values()) + sum(w_s.values()) + sum(m_s.values()) + sum(f_s.values()),
     }

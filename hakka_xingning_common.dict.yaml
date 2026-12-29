@@ -14,7 +14,6 @@ columns:
   - weight
 ...
 
-# 現代常用詞與繁體補字增補（v0.3.1）
 个	ge5	16756644
 個個	ge5 ge5	1537804
 妳	ni1	628374
@@ -123,6 +122,7 @@ columns:
 企業	ki1 niag8	30436
 並且	bun5 cia3	30374
 不要	bud7 rhau1	30347
+毋	m2	30000
 用戶	rhung5 fu5	29710
 孩子	hai2 zii3	29504
 首先	shu3 sien1	29137
@@ -478,6 +478,7 @@ columns:
 反應	fan3 rhin5	12140
 感受	gang3 shu5	12079
 不用	bud7 rhung5	12046
+仔	e3	12000
 年代	nien2 toi5	11983
 之外	zhii1 ngoi5	11957
 發布	bod7 bu5	11941
@@ -4406,6 +4407,8 @@ columns:
 對不起	dui5 bud7 shii3	1502
 原版	nien2 ban3	1502
 人設	nin2 shed7	1501
+嗯	ng3	1500
+嗯	m3	1500
 比較容易	bi3 gau2 rhung2 rhid8	1499
 佳能	ga1 nien2	1499
 領取	liang1 ci3	1498

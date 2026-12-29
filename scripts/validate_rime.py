@@ -41,7 +41,11 @@ if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
 from compiler.gram import audit_gram_binary  # noqa: E402
-from compiler.panlex import load_variant_borrow, load_wenbai_rules  # noqa: E402
+from compiler.panlex import (  # noqa: E402
+    load_colloquial_readings,
+    load_variant_borrow,
+    load_wenbai_rules,
+)
 from compiler.upstream import (  # noqa: E402
     FRAG_DIALECTS,
     load_fieldwork_word_set,
@@ -471,6 +475,12 @@ def validate_repo(
             if any(e[0] == "倕" for e in entries):
                 errors.append(f"{sid}: superseded OCR glyph `倕` remains in dictionary")
 
+        if sid == "hakka_dabu":
+            for q, exp in (("voi", "會"), ("der", "仔"), ("lie", "咧"), ("e", "个")):
+                got = by_toneless.get(q, [("", "", 0)])[0][0]
+                if got != exp:
+                    errors.append(f"{sid}: expected {exp!r} #1 for {q!r}, got {got!r}")
+
         if sid == "hakka_huiyang":
             checks = [("he", "係"), ("m", "唔"), ("gi", "佢"), ("sid", "食"), ("ngin", "人")]
             for q, exp in checks:
@@ -641,19 +651,29 @@ def validate_repo(
             if top_sim != nl_sim:
                 errors.append(f"hakka_nl_fuzzy: top vs append mismatch: top={top_sim} append={nl_sim}")
 
-    # 8. Layer-2 upstream tables validation (variant_borrow.tsv & wenbai_literary.tsv)
+    # 8. Layer-2 upstream tables validation (variant_borrow.tsv, wenbai_literary.tsv, colloquial_readings.tsv)
     valid_sids = {d["id"] for d in dialects}
+    dialect_by_id = {d["id"]: d for d in dialects}
     core_tless_by_sid: dict[str, dict[str, set[str]]] = {}
+    present_pairs_by_sid: dict[str, set[tuple[str, str]]] = {}
     for sid in valid_sids:
         dp = repo_root / f"{sid}.dict.yaml"
+        mp = repo_root / f"{sid}_common.dict.yaml"
         if not dp.exists():
             continue
         _meta, c_entries = load_dict_entries(dp)
         tmap: dict[str, set[str]] = defaultdict(set)
+        pairs_set: set[tuple[str, str]] = set()
         for w, code, _wt in c_entries:
+            pairs_set.add((w, code))
             if len(w) == 1:
                 tmap[w].add(re.sub(r"[0-8]$", "", code))
+        if mp.exists():
+            _mmeta, m_entries = load_dict_entries(mp)
+            for w, code, _wt in m_entries:
+                pairs_set.add((w, code))
         core_tless_by_sid[sid] = tmap
+        present_pairs_by_sid[sid] = pairs_set
 
     vb_path = repo_root / "upstream" / "variant_borrow.tsv"
     if not vb_path.exists():
@@ -703,6 +723,59 @@ def validate_repo(
                     )
         except ValueError as exc:
             errors.append(f"upstream/wenbai_literary.tsv parse error: {exc}")
+
+    col_path = repo_root / "upstream" / "colloquial_readings.tsv"
+    if not col_path.exists():
+        errors.append("Missing upstream/colloquial_readings.tsv")
+    else:
+        banned_ocr = {
+            "hakka_meixian": {"倕", "攸"},
+            "hakka_xingning": {"倕"},
+            "hakka_changting": {"倕"},
+            "hakka_wuhua": {"倕"},
+        }
+        try:
+            col_items = load_colloquial_readings(col_path)
+            if not col_items:
+                errors.append("upstream/colloquial_readings.tsv is empty")
+            for r in col_items:
+                if r.dialect_id not in valid_sids:
+                    errors.append(
+                        f"upstream/colloquial_readings.tsv: unknown dialect {r.dialect_id!r}"
+                    )
+                    continue
+                if r.char in STRICT_SIMP_ONLY:
+                    errors.append(
+                        f"upstream/colloquial_readings.tsv: simplified-only char {r.char!r} in {r.dialect_id}"
+                    )
+                if r.char in banned_ocr.get(r.dialect_id, set()):
+                    errors.append(
+                        f"upstream/colloquial_readings.tsv: banned OCR glyph {r.char!r} in {r.dialect_id}"
+                    )
+                d_info = dialect_by_id[r.dialect_id]
+                allowed_t = {str(t) for t in d_info["tones"]} | {"0"}
+                if r.code[-1] not in allowed_t:
+                    errors.append(
+                        f"upstream/colloquial_readings.tsv: tone {r.code[-1]!r} disallowed for "
+                        f"{r.dialect_id}:{r.char} {r.code} (allowed={sorted(allowed_t)})"
+                    )
+                if pyhakka_mod is not None:
+                    vr = pyhakka_mod.validate_syllable(
+                        r.code, scheme=pyhakka_mod.DEFAULT_SCHEME, dialect=d_info["slug"]
+                    )
+                    if not vr.valid:
+                        errors.append(
+                            f"upstream/colloquial_readings.tsv: pyhakka invalid "
+                            f"{r.dialect_id}:{r.char} {r.code}: {vr.errors}"
+                        )
+                present = present_pairs_by_sid.get(r.dialect_id)
+                if present is not None and (r.char, r.code) not in present:
+                    errors.append(
+                        f"upstream/colloquial_readings.tsv: missing from compiled dict "
+                        f"{r.dialect_id}:{r.char} {r.code}"
+                    )
+        except ValueError as exc:
+            errors.append(f"upstream/colloquial_readings.tsv parse error: {exc}")
 
     return errors
 
